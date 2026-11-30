@@ -283,7 +283,7 @@
       {
         "Date": "2006/11/18",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-11-18-badgers-boland"
@@ -497,15 +497,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "13",
-        "Runs": "202",
-        "Average": "20.20",
-        "Strike-Rate": "50.37",
-        "Opposition": "Badgers",
-        "Date": "2006/11/18",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "40",
         "Average": "-",
@@ -612,17 +603,86 @@
         "Opposition": "Warriors",
         "Date": "2006/10/22",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "13",
-        "Runs": "202",
-        "Average": "20.20",
-        "Strike-Rate": "50.37",
-        "Opposition": "Badgers",
-        "Date": "2006/11/18",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/06",
+      "team": "Boland",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2005-11-06-cobras-boland",
+      "bat": {
+        "runs": "40*",
+        "balls": 62
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/06",
+      "team": "Boland",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2005-11-06-cobras-boland",
+      "bat": {
+        "runs": "40*",
+        "balls": 62
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/11/18",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2006-11-18-badgers-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 13,
+        "List A": 13,
+        "T20": 0
+      },
+      "runs": {
+        "total": 202,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "40*",
+        "format": "List A",
+        "date": "2005/11/06",
+        "slug": "2005-11-06-cobras-boland",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -274,5 +274,91 @@
       "Metric": "Last Match",
       "Value": "2013/03/09"
     }
-  ]
+  ],
+  "page": {
+    "city": "Stellenbosch",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Boland",
+        "matches": 4,
+        "from": "05/06",
+        "to": "12/13"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 4,
+        "first": "2006/02/18",
+        "last": "2013/03/09",
+        "bf": 1,
+        "ch": 3
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2013/03/09",
+        "season": "12/13",
+        "format": "List A",
+        "venue": "Van der Stel Ground",
+        "winner": "Boland",
+        "margin": "243",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2013-03-09-boland-kei",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Kei"
+      },
+      {
+        "date": "2011/02/13",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "Van der Stel Ground",
+        "winner": "Boland",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2011-02-13-boland-warriors",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Warriors"
+      },
+      {
+        "date": "2009/10/31",
+        "season": "09/10",
+        "format": "List A",
+        "venue": "Van der Stel Ground",
+        "winner": "Boland",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2009-10-31-boland-badgers",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2006/02/18",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Van der Stel Ground",
+        "winner": "Iinyathi",
+        "margin": "3",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2006-02-18-boland-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Iinyathi"
+      }
+    ]
+  }
 }

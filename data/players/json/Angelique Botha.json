@@ -670,5 +670,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "18/19",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/02/23",
+      "team": "Rhinos",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2019-02-23-rhinos-dolphins",
+      "bat": {
+        "runs": "4",
+        "balls": 22
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/02/06",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2022-02-06-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "13",
+        "balls": 14
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 5,
+        "T20": 4
+      },
+      "runs": {
+        "total": 94,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "50",
+        "format": "List A",
+        "date": "2019/11/02",
+        "slug": "2019-11-02-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

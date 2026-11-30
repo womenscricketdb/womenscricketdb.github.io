@@ -136,7 +136,7 @@
       {
         "Date": "2016/02/28",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
         "Match_Slug": "2016-02-28-dragons-lions"
@@ -144,7 +144,7 @@
       {
         "Date": "2014/12/07",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2014-12-07-titans-lions"
@@ -152,44 +152,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2014/12/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2016/02/28",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2014/12/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2016/02/28",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -210,5 +173,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "14/15",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/12/07",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2014-12-07-titans-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2014/12/07",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2014-12-07-titans-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2016/02/28",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2016-02-28-dragons-lions",
+      "bat": null,
+      "bowl": "0/16",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 0,
+        "T20": 2
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/16",
+        "format": "T20",
+        "date": "2016/02/28",
+        "slug": "2016-02-28-dragons-lions",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

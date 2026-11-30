@@ -423,5 +423,92 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "09/10",
+        "last": "09/10",
+        "captain": []
+      },
+      {
+        "team": "Kei",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2009/11/22",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2009-11-22-badgers-warriors",
+      "bat": {
+        "runs": "7",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/11/22",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2009-11-22-badgers-warriors",
+      "bat": {
+        "runs": "7",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2019/12/01",
+      "team": "Kei",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2019-12-01-boland-kei",
+      "bat": {
+        "runs": "1",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 22,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2009/11/22",
+        "slug": "2009-11-22-badgers-warriors",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

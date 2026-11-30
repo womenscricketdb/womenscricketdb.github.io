@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/records.html">
     <meta name="description" content="All-time leaderboards across batting, bowling, fielding, partnerships, doubles and team records.">
@@ -34,152 +35,44 @@
     <link rel="stylesheet" href="assets/css/site.css">
 
     <style>
-        .wca-section-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-            margin-bottom: 1.25rem;
-            font-family: var(--wca-font-body);
-        }
-        .wca-section-pills a {
-            padding: 0.5rem 0.9rem;
-            border-radius: 20px;
-            background: var(--wca-surface);
-            border: 1px solid var(--wca-border);
-            color: var(--wca-text);
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-        .wca-section-pills a:hover { border-color: var(--wca-gold); text-decoration:none; }
-        .wca-section-pills a.active {
-            background: var(--wca-gold);
-            color: #101010;
-            border-color: var(--wca-gold);
-        }
-
-        .wca-type-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-            margin-bottom: 1.5rem;
-        }
-        .wca-type-list a {
-            padding: 0.35rem 0.7rem;
-            border-radius: 6px;
-            background: transparent;
-            border: 1px solid var(--wca-border);
-            color: var(--wca-text-dim);
-            font-family: var(--wca-font-body);
-            font-size: 0.8rem;
-            text-decoration: none;
-        }
-        .wca-type-list a:hover { color: #fff; border-color: var(--wca-text-dim); text-decoration:none; }
-        .wca-type-list a.active {
-            background: var(--wca-header-alt);
-            color: #fff;
-            border-color: var(--wca-header-alt);
-        }
-
-        /* Mobile collapse: on a narrow screen, ~17 type pills plus 7
-           section pills push the actual table well below the fold before
-           any data is visible. Two compact <select> controls replace both
-           pill rows below the site's existing 767px breakpoint (same one
-           venues.html's "Group Nearby/Individual" toggle already uses),
-           driven by the exact same currentSection/currentType state and
-           loadAndRender() call as the desktop pills - never a second,
-           divergent source of truth. Desktop is completely unaffected;
-           .wca-mobile-only stays hidden until the breakpoint applies.
-        */
-        .wca-mobile-only { display: none; }
-        .wca-mobile-select-group {
-            display: none;
-            flex-direction: column;
-            gap: 0.6rem;
-            margin-bottom: 1.25rem;
-        }
-        .wca-mobile-select-group select {
-            font-family: var(--wca-font-body);
-            font-size: 0.9rem;
-            background: var(--wca-surface-raised);
-            color: var(--wca-text);
-            border: 1px solid var(--wca-border);
-            border-radius: 8px;
-            padding: 0.5rem 0.75rem;
-        }
+        /* Sidebar of record types: the open section lists its records (Career / Innings), the others are
+           collapsed with their counts. On a phone the sidebar is a full-screen picker behind a "Change" button. */
+        .wca-rec-layout { display: flex; gap: 2rem; align-items: flex-start; }
+        .wca-rec-nav { flex: 0 0 250px; font-family: var(--wca-font-body); font-size: 0.9rem; border-right: 1px solid var(--wca-border); padding-right: 1.25rem; }
+        .wca-rec-main { flex: 1 1 0; min-width: 0; }
+        .wca-rec-sec { width: 100%; display: flex; justify-content: space-between; align-items: center; background: none; border: 0;
+                       border-top: 1px solid var(--wca-border); padding: 0.6rem 0; font: 700 0.95rem var(--wca-font-body); color: var(--wca-link); text-align: left; }
+        .wca-rec-sec:first-child { border-top: 0; }
+        .wca-rec-sec.open { color: var(--wca-text); }
+        .wca-rec-sec .count { font-weight: 400; font-size: 0.8rem; color: var(--wca-text-dim); }
+        .wca-rec-grp { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--wca-text-dim); margin: 0.6rem 0 0.2rem; }
+        .wca-rec-types a { display: block; padding: 0.3rem 0.6rem; margin-left: -0.6rem; color: var(--wca-link); text-decoration: none; }
+        .wca-rec-types a:hover { background: var(--wca-surface-raised); }
+        .wca-rec-types a[aria-current="page"] { font-weight: 700; color: var(--wca-text); background: var(--wca-surface-raised); }
+        .wca-rec-types { padding-bottom: 0.6rem; }
+        .wca-rec-single { padding-bottom: 0; }
+        .wca-rec-single a.wca-rec-sec { display: flex; margin: 0; padding: 0.6rem 0; color: var(--wca-link); }
+        .wca-rec-single a.wca-rec-sec[aria-current="page"] { color: var(--wca-text); background: none; }
+        .wca-rec-kicker { font-family: var(--wca-font-body); font-size: 0.85rem; color: var(--wca-text-dim); }
+        .wca-rec-change, .wca-rec-close { display: none; }
         @media (max-width: 767px) {
-            .wca-mobile-only { display: block; }
-            .wca-mobile-select-group { display: flex; }
-            .wca-section-pills, .wca-type-list { display: none; }
-        }
-
-        /* Used only when a section mixes career and innings records (see
-           renderTypeList). #typeList is itself a flex-wrap row, so each
-           group's label and pill-row need flex-basis:100% to force them
-           onto their own line rather than sitting side by side. */
-        .wca-type-group-label {
-            flex-basis: 100%;
-            width: 100%;
-            font-family: var(--wca-font-body);
-            font-weight: 700;
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            color: var(--wca-text-dim);
-            margin: 0.6rem 0 0.35rem;
-        }
-        .wca-type-group-label:first-child { margin-top: 0; }
-        .wca-type-group-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-            flex-basis: 100%;
-            width: 100%;
-            margin-bottom: 0.25rem;
-        }
-        .wca-type-group-pills a {
-            padding: 0.35rem 0.7rem;
-            border-radius: 6px;
-            background: transparent;
-            border: 1px solid var(--wca-border);
-            color: var(--wca-text-dim);
-            font-family: var(--wca-font-body);
-            font-size: 0.8rem;
-            text-decoration: none;
-        }
-        .wca-type-group-pills a:hover { color: #fff; border-color: var(--wca-text-dim); text-decoration:none; }
-        .wca-type-group-pills a.active {
-            background: var(--wca-header-alt);
-            color: #fff;
-            border-color: var(--wca-header-alt);
-        }
-
-        .wca-mode-toggle {
-            display: inline-flex;
-            gap: 0.25rem;
-            padding: 0.2rem;
-            border: 1px solid var(--wca-border);
-            border-radius: 8px;
-            margin-bottom: 1rem;
-        }
-        .wca-mode-toggle button {
-            font-family: var(--wca-font-body);
-            font-size: 0.82rem;
-            font-weight: 600;
-            padding: 0.35rem 0.8rem;
-            border-radius: 6px;
-            border: none;
-            background: transparent;
-            color: var(--wca-text-dim);
-            cursor: pointer;
-        }
-        .wca-mode-toggle button:hover { color: #fff; }
-        .wca-mode-toggle button.active {
-            background: var(--wca-gold);
-            color: #101010;
+            .wca-rec-layout { display: block; }
+            .wca-rec-nav { display: none; }
+            #recordKicker { display: none; }
+            #recordTableRoot .dataTables_filter { display: none; }
+            /* same look as the site's inline selects: link colour, dotted underline, no box */
+            .wca-rec-change { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 44px; margin: 0.25rem 0 0; padding: 0;
+                              background: none; border: 0; font: 400 0.85rem var(--wca-font-body); color: var(--wca-text-dim); text-align: left; }
+            .wca-rec-change .act { color: var(--wca-link); font-weight: 600; font-size: 0.9rem; border-bottom: 1px dotted var(--wca-text-dim); white-space: nowrap; }
+            .wca-rec-change:hover .act, .wca-rec-change:focus-visible .act { color: var(--wca-link-hover); }
+            body.wca-picker-open { overflow: hidden; }
+            body.wca-picker-open .wca-rec-nav { display: block; position: fixed; inset: 0; z-index: 1050; overflow-y: auto;
+                                                background: var(--wca-bg); border: 0; padding: 1rem 1rem 2rem; }
+            .wca-rec-close { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
+            .wca-rec-close h2 { font-family: var(--wca-font-display); font-weight: 700; font-size: 1.35rem; margin: 0; }
+            .wca-rec-close button { width: 44px; height: 44px; background: none; border: 0; font-size: 1.4rem; color: var(--wca-text); }
+            .wca-rec-sec { min-height: 48px; font-size: 1rem; }
+            .wca-rec-types a { padding: 0.6rem 0.75rem; margin: 0 -0.75rem; font-size: 0.95rem; }
         }
     </style>
 </head>
@@ -188,20 +81,16 @@
 <div id="wca-header-root"></div>
 
 <main class="container py-4">
-    <div class="wca-breadcrumb"><a href="index.html">Home</a> / Records</div>
-    <h1 class="wca-section-title" id="recordPageTitle">Records</h1>
-
-    <div class="wca-mobile-select-group">
-        <select class="wca-mobile-only" id="sectionSelectMobile" aria-label="Record section"></select>
-        <select class="wca-mobile-only" id="typeSelectMobile" aria-label="Record type"></select>
-    </div>
-    <div class="wca-section-pills" id="sectionPills"></div>
-    <div class="wca-type-list" id="typeList"></div>
-    <div id="recordModeToggle"></div>
-    <p class="wca-record-qualifier" id="recordQualifierLine"></p>
-
-    <div id="recordTableRoot">
-        <div class="wca-loading"><div class="wca-spinner"></div> Loading records…</div>
+    <div class="wca-rec-layout">
+        <nav class="wca-rec-nav" id="recordNav" aria-label="Record types"></nav>
+        <div class="wca-rec-main">
+            <div class="wca-rec-kicker" id="recordKicker"></div>
+            <button type="button" class="wca-rec-change" id="recordChange" aria-haspopup="dialog"></button>
+            <h1 class="wca-section-title" id="recordPageTitle">Records</h1>
+            <div id="recordModeToggle"></div>
+            <p class="wca-record-qualifier" id="recordQualifierLine"></p>
+            <div id="recordTableRoot"></div>
+        </div>
     </div>
 </main>
 
@@ -223,16 +112,20 @@
     WCA_NAV.renderFooter();
 
     const params = new URLSearchParams(location.search);
-    const sectionKeys = Object.keys(WCA_RECORD_SECTIONS);
+    const SECTION_ORDER = ["batting", "bowling", "fielding", "partnerships", "doubles", "team", "misc"];
+    const sectionKeys = SECTION_ORDER.filter(k => WCA_RECORD_SECTIONS[k]).concat(Object.keys(WCA_RECORD_SECTIONS).filter(k => !SECTION_ORDER.includes(k)));
     let currentSection = params.get("section");
     if (!sectionKeys.includes(currentSection)) currentSection = sectionKeys[0];
 
     function typesFor(sectionKey) { return WCA_RECORD_SECTIONS[sectionKey].types; }
 
     let currentType = params.get("type");
+    // old links to one of the ten Doubles types land on the merged All-round record
+    if (currentSection === "doubles" && /^D_\d+_\d+$/.test(currentType || "")) currentType = "All_Round";
     if (!typesFor(currentSection).some(t => t.file === currentType)) {
         currentType = typesFor(currentSection)[0].file;
     }
+    let openSection = currentSection;
 
     function setUrl(section, type) {
         const p = new URLSearchParams();
@@ -241,101 +134,75 @@
         history.replaceState(null, "", `records.html?${p.toString()}`);
     }
 
-    function renderPills() {
-        const root = document.getElementById("sectionPills");
-        root.innerHTML = sectionKeys.map(key => {
-            const s = WCA_RECORD_SECTIONS[key];
-            const cls = key === currentSection ? "active" : "";
-            return `<a href="#" data-section="${key}" class="${cls}">${s.label}</a>`;
-        }).join("");
-        root.querySelectorAll("a").forEach(a => {
-            a.addEventListener("click", (e) => {
-                e.preventDefault();
-                currentSection = a.dataset.section;
-                currentType = typesFor(currentSection)[0].file;
-                seasonLeaderboardMode = false;
-                loadAndRender();
-            });
+    const GRAIN_LABEL = { career: "Career", innings: "Innings" };
+    function renderNav() {
+        const nav = document.getElementById("recordNav");
+        let html = `<div class="wca-rec-close"><h2>Choose a record</h2><button type="button" aria-label="Close" id="recordNavClose">&times;</button></div>`;
+        sectionKeys.forEach(key => {
+            const sec = WCA_RECORD_SECTIONS[key];
+            const types = sec.types;
+            if (types.length === 1) {       // one record (All-round): the section name is the link
+                const t = types[0];
+                const here = key === currentSection;
+                html += `<div class="wca-rec-types wca-rec-single"><a class="wca-rec-sec${here ? " open" : ""}" href="records.html?section=${key}&type=${encodeURIComponent(t.file)}"`
+                      + ` data-section="${key}" data-type="${t.file}"${here ? ' aria-current="page"' : ""}><span>${WCA.escapeHtml(sec.label)}</span></a></div>`;
+                return;
+            }
+            const open = key === openSection;
+            html += `<button type="button" class="wca-rec-sec${open ? " open" : ""}" data-section="${key}" aria-expanded="${open}">`
+                  + `<span>${WCA.escapeHtml(sec.label)}</span><span class="count">${types.length}</span></button>`;
+            if (!open) return;
+            const grains = Array.from(new Set(types.map(t => t.grain).filter(Boolean)));
+            const link = t => `<a href="records.html?section=${key}&type=${encodeURIComponent(t.file)}" data-section="${key}" data-type="${t.file}"`
+                             + `${key === currentSection && t.file === currentType ? ' aria-current="page"' : ""}>${WCA.escapeHtml(t.label)}</a>`;
+            html += `<div class="wca-rec-types">`;
+            if (grains.length > 1) {
+                ["career", "innings"].forEach(g => {
+                    const list = types.filter(t => t.grain === g);
+                    if (list.length) html += `<div class="wca-rec-grp">${GRAIN_LABEL[g]}</div>` + list.map(link).join("");
+                });
+            } else {
+                html += types.map(link).join("");
+            }
+            html += `</div>`;
         });
-
-        // Mobile <select> equivalent - same currentSection state, same
-        // reset-to-first-type-on-section-change behaviour, same
-        // loadAndRender() call as the desktop pills above. Rebuilt every
-        // call (cheap, 7 options) rather than tracked separately, so it
-        // can never drift out of sync with which section is actually active.
-        const mobileSelect = document.getElementById("sectionSelectMobile");
-        mobileSelect.innerHTML = sectionKeys.map(key =>
-            `<option value="${key}">${WCA_RECORD_SECTIONS[key].label}</option>`
-        ).join("");
-        mobileSelect.value = currentSection;
-        mobileSelect.onchange = () => {
-            currentSection = mobileSelect.value;
-            currentType = typesFor(currentSection)[0].file;
+        nav.innerHTML = html;
+        nav.querySelectorAll("button.wca-rec-sec").forEach(btn => btn.addEventListener("click", () => {
+            openSection = btn.dataset.section;
+            renderNav();
+        }));
+        nav.querySelectorAll(".wca-rec-types a").forEach(a => a.addEventListener("click", e => {
+            e.preventDefault();
+            currentSection = a.dataset.section;
+            currentType = a.dataset.type;
+            openSection = currentSection;
             seasonLeaderboardMode = false;
+            document.body.classList.remove("wca-picker-open");
             loadAndRender();
-        };
+            window.scrollTo({ top: 0 });
+        }));
+        const close = document.getElementById("recordNavClose");
+        if (close) close.addEventListener("click", () => document.body.classList.remove("wca-picker-open"));
     }
+    document.getElementById("recordChange").addEventListener("click", () => {
+        openSection = currentSection;
+        renderNav();
+        document.body.classList.add("wca-picker-open");
+    });
 
-    function renderTypeList() {
-        const root = document.getElementById("typeList");
-        const types = typesFor(currentSection);
-        const grains = Array.from(new Set(types.map(t => t.grain).filter(Boolean)));
-
-        const pillHtml = t => {
-            const cls = t.file === currentType ? "active" : "";
-            return `<a href="#" data-type="${t.file}" class="${cls}">${t.label}</a>`;
-        };
-
-        // Only split into groups when the section actually mixes grains.
-        // Sections that are already single-grain (misc, partnerships,
-        // doubles) fall through to the flat list, same as always, since a
-        // group heading with nothing to contrast it against is just noise.
-        if (grains.length > 1) {
-            const groupLabels = { career: "Career Records", innings: "Innings Records" };
-            const order = ["career", "innings"];
-            root.innerHTML = order
-                .filter(g => types.some(t => t.grain === g))
-                .map(g => `
-                    <div class="wca-type-group-label">${groupLabels[g]}</div>
-                    <div class="wca-type-group-pills">${types.filter(t => t.grain === g).map(pillHtml).join("")}</div>
-                `).join("");
-        } else {
-            root.innerHTML = types.map(pillHtml).join("");
-        }
-
-        root.querySelectorAll("a").forEach(a => {
-            a.addEventListener("click", (e) => {
-                e.preventDefault();
-                currentType = a.dataset.type;
-                seasonLeaderboardMode = false;
-                loadAndRender();
-            });
-        });
-
-        // Mobile <select> equivalent. optgroups mirror the same
-        // career/innings split the desktop pill-groups use when a section
-        // mixes grains, so the grouping information isn't lost just
-        // because it's collapsed into a dropdown - single-grain sections
-        // (misc, partnerships, doubles) get a flat option list, same as
-        // their desktop pill-list does.
-        const mobileSelect = document.getElementById("typeSelectMobile");
-        const optionHtml = t => `<option value="${t.file}">${t.label}</option>`;
-        if (grains.length > 1) {
-            const groupLabels = { career: "Career Records", innings: "Innings Records" };
-            const order = ["career", "innings"];
-            mobileSelect.innerHTML = order
-                .filter(g => types.some(t => t.grain === g))
-                .map(g => `<optgroup label="${groupLabels[g]}">${types.filter(t => t.grain === g).map(optionHtml).join("")}</optgroup>`)
-                .join("");
-        } else {
-            mobileSelect.innerHTML = types.map(optionHtml).join("");
-        }
-        mobileSelect.value = currentType;
-        mobileSelect.onchange = () => {
-            currentType = mobileSelect.value;
-            seasonLeaderboardMode = false;
-            loadAndRender();
-        };
+    /** All-round: the ten Doubles band files merged into one list of matches (List A and T20 rows only;
+     *  the OVERALL rows repeat them). Wickets_FilterOnly (hidden) gives the "Minimum" filter a plain number. */
+    async function fetchAllRound(typeMeta) {
+        const parts = await Promise.all(typeMeta.sources.map(f => WCA.fetchRecord("doubles", f).catch(() => [])));
+        const rows = [];
+        parts.forEach(list => (list || []).forEach(r => {
+            if (r.Format !== "List A" && r.Format !== "T20") return;
+            const [w] = String(r.Bowl).split(/[-\/]/);
+            rows.push({ Player: r.Player, Runs: r.Bat, Bowling: String(r.Bowl).replace("-", "/"),
+                        Date: r.Date, Opposition: r.Opposition, Format: r.Format, Wickets_FilterOnly: w });
+        }));
+        rows.sort((a, b) => String(b.Date).localeCompare(String(a.Date)));
+        return rows;
     }
 
     // Loaded once, reused by every table render on this page, table-render.js
@@ -438,20 +305,57 @@
         });
     }
 
+    // The manifest's Notes column ("Showing the top 25 for the selected
+    // filters.") is the source of truth for how many rows a record type's
+    // exported data is guaranteed complete for. N is read from that same
+    // text so the cap can never drift from what the visitor is told.
+    // Types whose note doesn't say "top N" (e.g. "Showing every qualifying
+    // performance.") return null and stay uncapped.
+    function topNFor(typeMeta) {
+        const m = typeMeta && typeMeta.note ? /\btop\s+(\d+)\b/i.exec(typeMeta.note) : null;
+        return m ? parseInt(m[1], 10) : null;
+    }
+
     async function loadAndRender() {
         setUrl(currentSection, currentType);
-        renderPills();
-        renderTypeList();
+        renderNav();
 
         const typeMeta = typesFor(currentSection).find(t => t.file === currentType);
-        document.getElementById("recordPageTitle").textContent = typeMeta ? typeMeta.label : "Records";
+        const label = typeMeta ? typeMeta.label : "Records";
+        document.getElementById("recordPageTitle").textContent = label;
+        document.title = `${label} - Records - Women's Provincial Cricket Database`;
+        const secLabel = WCA_RECORD_SECTIONS[currentSection].label;
+        const single = typesFor(currentSection).length === 1;
+        const kicker = single ? "Records" : secLabel + (typeMeta && typeMeta.grain && new Set(typesFor(currentSection).map(t => t.grain)).size > 1 ? ` · ${GRAIN_LABEL[typeMeta.grain]}` : "");
+        document.getElementById("recordKicker").textContent = kicker;
+        document.getElementById("recordChange").innerHTML =
+            `<span>${WCA.escapeHtml(kicker)}</span><span class="act">Change record &#9662;</span>`;
 
         const root = document.getElementById("recordTableRoot");
         root.innerHTML = `<div class="wca-loading"><div class="wca-spinner"></div> Loading ${typeMeta ? typeMeta.label.toLowerCase() : "records"}…</div>`;
 
         if (matchLookupIndex === null) matchLookupIndex = await WCA.fetchMatchLookupIndex();
 
-        const rows = await WCA.fetchRecord(currentSection, currentType);
+        let rows = (typeMeta && typeMeta.sources) ? await fetchAllRound(typeMeta) : await WCA.fetchRecord(currentSection, currentType);
+        // On a phone the record's own number sits right after the name, so it never scrolls out of sight.
+        const LEAD = { Highest_Score: "Runs Scored", Innings_Bat_SR: "Strike-Rate", Innings_Boundary: "Boundary %",
+            Highest_PercentTotal: "Percentage", Fastest_50: "Balls", Fastest_100: "Balls", Fastest_150: "Balls", Fastest_200: "Balls",
+            Debut_Batting: "Runs", Highest_Score_By_Position: "Runs", Carried_Bat: "Runs", Best_Inns_Economy: "Economy",
+            Best_Bowl_Performance: "Bowling Figures", Debut_Bowling: "Figures", Hattricks: "Figures", Inns_Field_Catches: "Catches",
+            Inns_WK_Dismissals: "Dismissals", Highest_Partnership: "Runs", Partnership_By_Wicket: "Runs", Highest_Total: "Total",
+            Lowest_Total: "Total", Highest_Successful_Chase: "Score", Lowest_Total_Defended: "Score", Highest_Agg_Runs: "Runs Scored",
+            Lowest_Agg_Runs: "Runs Scored", Win_By_Runs: "Win Margin", Win_By_Wickets: "Win Margin", Win_By_Balls: "Win Margin" };
+        const lead = typeMeta && (typeMeta.sortCol || LEAD[typeMeta.file]);
+        if (window.matchMedia("(max-width: 767px)").matches && lead && rows && rows.length && lead in rows[0]) {
+            rows = rows.map(r => {
+                const keys = Object.keys(r);
+                const out = {};
+                out[keys[0]] = r[keys[0]];
+                out[lead] = r[lead];
+                keys.slice(1).forEach(k => { if (k !== lead) out[k] = r[k]; });
+                return out;
+            });
+        }
 
         // The toggle's own visibility depends on the data that was just
         // fetched (see hasRealSeasonData above), so this has to run after
@@ -467,10 +371,14 @@
             emptyMessage: seasonLeaderboardMode
                 ? "No individual-season records found for this category yet."
                 : "No records found for this category yet.",
-            defaultToOverall: true,
             linkMatchDate: true,
             matchDateLink: { index: matchLookupIndex || {} },
             seasonLeaderboard: seasonLeaderboardMode,
+            // the design: Format and Opposition as buttons, List A first, top 10 then "Show all"
+            filterButtons: true,
+            defaultFormat: "List A",
+            previewRows: 10,
+            bandFilters: (typeMeta && typeMeta.bands) || undefined,
             // Safe site-wide EXCEPT for the two career-point peak/trough
             // records (Peak_Batting_Average, Best_Career_Bowling_Average),
             // which opt out via records-manifest.js's noThresholdFilter -
@@ -478,12 +386,16 @@
             // so trim_to_necessary_rows's guarantee doesn't cover them. See
             // that manifest entry for the full reasoning.
             enableThresholdFilter: !(typeMeta && typeMeta.noThresholdFilter),
-            // Type-specific filters beyond the generic Format/Season/Tier
-            // set - currently just Milestone, on the two milestone-crossing
-            // types (see records-manifest.js). Passed straight through;
-            // WCA_TABLE.render already drops any filter whose column turns
-            // out to have no non-blank values in this particular row set.
-            extraFilters: (typeMeta && typeMeta.extraFilters) || undefined,
+            // Hard cap for "top N" types (see topNFor above). Without this
+            // the table offered a pager, a "Show N" control and an entry
+            // count over rows that are only guaranteed correct up to rank N -
+            // page 2 skipped real players and showed ones ranked far lower.
+            topN: topNFor(typeMeta) || undefined,
+            // Clicking a header should open on the "best first" direction.
+            // For the lower-is-better types (bowling average, economy,
+            // fastest-to-milestone...) that is ascending; the ranked column
+            // is the one the manifest names as sortCol.
+            lowerIsBetterCols: (typeMeta && typeMeta.lowerIsBetter && typeMeta.sortCol) ? [typeMeta.sortCol] : [],
             // Only meaningful in seasonLeaderboard mode (otherwise the file's
             // own row order, already correctly ranked for the selected
             // Season/Format/Tier combination, is left alone). typeMeta.sortCol

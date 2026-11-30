@@ -89,22 +89,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2008/03/28",
-        "Opposition": "Tuskers",
-        "Position": "7",
+        "Date": "2008/03/26",
+        "Opposition": "Warriors",
+        "Position": "10",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "9",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2008/03/26",
-        "Opposition": "Warriors",
-        "Position": "10",
+        "Date": "2008/03/28",
+        "Opposition": "Tuskers",
+        "Position": "7",
         "Runs": "0",
-        "Balls": "9",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -306,5 +306,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/03/26",
+      "team": "Rhinos",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2008-03-26-warriors-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2008/03/29",
+      "team": "Rhinos",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2008-03-29-rhinos-badgers",
+      "bat": {
+        "runs": "8",
+        "balls": 35
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2008/03/29",
+        "slug": "2008-03-29-rhinos-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

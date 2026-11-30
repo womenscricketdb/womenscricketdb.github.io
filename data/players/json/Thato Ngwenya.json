@@ -656,7 +656,7 @@
       {
         "Date": "2017/10/14",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "4/13",
         "Fielding": "",
         "Match_Slug": "2017-10-14-tuskers-rhinos"
@@ -738,7 +738,7 @@
       {
         "Date": "2016/02/28",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-02-28-rhinos-tuskers"
@@ -811,26 +811,17 @@
       },
       {
         "Innings": "7",
-        "Runs": "5",
-        "Average": "1.00",
-        "Strike-Rate": "11.36",
-        "Opposition": "Tuskers",
-        "Date": "2017/10/14",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
         "Runs": "6",
-        "Average": "1.00",
+        "Average": "1.20",
         "Strike-Rate": "11.76",
         "Opposition": "Dolphins",
         "Date": "2018/01/13",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "14",
-        "Average": "2.00",
+        "Average": "2.33",
         "Strike-Rate": "22.58",
         "Opposition": "Kei",
         "Date": "2023/11/18",
@@ -847,35 +838,26 @@
       },
       {
         "Innings": "2",
-        "Runs": "9",
-        "Average": "4.50",
-        "Strike-Rate": "128.57",
-        "Opposition": "Tuskers",
-        "Date": "2016/02/28",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "10",
-        "Average": "3.33",
+        "Average": "5.00",
         "Strike-Rate": "100.00",
         "Opposition": "Tuskers",
         "Date": "2017/10/15",
         "Format": "T20"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "10",
-        "Average": "2.50",
+        "Average": "3.33",
         "Strike-Rate": "90.91",
         "Opposition": "Dolphins",
         "Date": "2018/01/14",
         "Format": "T20"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "12",
-        "Average": "3.00",
+        "Average": "4.00",
         "Strike-Rate": "66.67",
         "Opposition": "Eastern Storm",
         "Date": "2024/02/25",
@@ -946,62 +928,44 @@
       },
       {
         "Innings": "8",
-        "Runs": "14",
-        "Average": "2.33",
-        "Strike-Rate": "27.45",
-        "Opposition": "Tuskers",
-        "Date": "2016/02/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "14",
-        "Average": "2.00",
-        "Strike-Rate": "27.45",
-        "Opposition": "Tuskers",
-        "Date": "2017/10/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
         "Runs": "15",
-        "Average": "1.88",
+        "Average": "2.50",
         "Strike-Rate": "27.78",
         "Opposition": "Tuskers",
         "Date": "2017/10/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "16",
-        "Average": "1.78",
+        "Average": "2.29",
         "Strike-Rate": "26.23",
         "Opposition": "Dolphins",
         "Date": "2018/01/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "16",
-        "Average": "1.60",
+        "Average": "2.00",
         "Strike-Rate": "25.81",
         "Opposition": "Dolphins",
         "Date": "2018/01/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "24",
-        "Average": "2.18",
+        "Average": "2.67",
         "Strike-Rate": "32.88",
         "Opposition": "Kei",
         "Date": "2023/11/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "12",
         "Runs": "26",
-        "Average": "2.36",
+        "Average": "2.89",
         "Strike-Rate": "32.50",
         "Opposition": "Eastern Storm",
         "Date": "2024/02/25",
@@ -1100,5 +1064,98 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "13/14",
+        "last": "23/24",
+        "captain": []
+      },
+      {
+        "team": "Boland",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/02/08",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2014-02-08-rhinos-lions",
+      "bat": {
+        "runs": "2*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2014/02/08",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2014-02-08-rhinos-lions",
+      "bat": {
+        "runs": "2*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2024/02/25",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2024-02-25-eastern-storm-rhinos",
+      "bat": {
+        "runs": "2*",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 14,
+        "List A": 9,
+        "T20": 5
+      },
+      "runs": {
+        "total": 26,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "9",
+        "format": "T20",
+        "date": "2015/10/11",
+        "slug": "2015-10-11-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 6,
+        "List A": 5,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "4/13",
+        "format": "List A",
+        "date": "2017/10/14",
+        "slug": "2017-10-14-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 7,
+        "caught": 6,
+        "stumped": 1
+      }
+    }
   }
 }

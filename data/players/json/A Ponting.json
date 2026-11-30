@@ -110,6 +110,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2007/03/17",
+        "Opposition": "Dragons",
+        "Position": "4",
+        "Runs": "19",
+        "Balls": "24",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "79.17"
+      },
+      {
+        "Format": "List A",
         "Date": "2007/01/14",
         "Opposition": "Titans",
         "Position": "2",
@@ -118,6 +129,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "30.51"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/03/17",
+        "Opposition": "Lions",
+        "Position": "2",
+        "Runs": "5",
+        "Balls": "11",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "45.45"
       },
       {
         "Format": "List A",
@@ -140,28 +162,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
-        "Date": "2007/03/17",
-        "Opposition": "Lions",
-        "Position": "2",
-        "Runs": "5",
-        "Balls": "11",
-        "Fours": "1",
-        "Sixes": "0",
-        "Strike-Rate": "45.45"
-      },
-      {
-        "Format": "List A",
-        "Date": "2007/03/17",
-        "Opposition": "Dragons",
-        "Position": "4",
-        "Runs": "19",
-        "Balls": "24",
-        "Fours": "1",
-        "Sixes": "0",
-        "Strike-Rate": "79.17"
       }
     ],
     "bySeason": [
@@ -276,14 +276,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/01/14",
-        "Opposition": "Titans",
-        "Figures": "1-12",
-        "Overs": "4",
-        "Economy": "3"
-      },
-      {
-        "Format": "List A",
         "Date": "2007/03/17",
         "Opposition": "Lions",
         "Figures": "1-5",
@@ -292,11 +284,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/03/17",
-        "Opposition": "Dragons",
-        "Figures": "0-18",
+        "Date": "2007/01/14",
+        "Opposition": "Titans",
+        "Figures": "1-12",
         "Overs": "4",
-        "Economy": "4.5"
+        "Economy": "3"
       },
       {
         "Format": "List A",
@@ -305,6 +297,14 @@
         "Figures": "0-11",
         "Overs": "3",
         "Economy": "3.67"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/03/17",
+        "Opposition": "Dragons",
+        "Figures": "0-18",
+        "Overs": "4",
+        "Economy": "4.5"
       }
     ],
     "bySeason": [
@@ -385,7 +385,7 @@
       {
         "Date": "2007/01/13",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
         "Match_Slug": "2007-01-13-limpopo-lillies-rhinos"
@@ -430,35 +430,26 @@
       },
       {
         "Innings": "3",
-        "Runs": "24",
-        "Average": "8.00",
-        "Strike-Rate": "60.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2007/01/13",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "42",
-        "Average": "10.50",
+        "Average": "14.00",
         "Strike-Rate": "42.42",
         "Opposition": "Titans",
         "Date": "2007/01/14",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "61",
-        "Average": "12.20",
+        "Average": "15.25",
         "Strike-Rate": "49.59",
         "Opposition": "Dragons",
         "Date": "2007/03/17",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "66",
-        "Average": "11.00",
+        "Average": "13.20",
         "Strike-Rate": "49.25",
         "Opposition": "Lions",
         "Date": "2007/03/17",
@@ -484,35 +475,26 @@
       },
       {
         "Innings": "3",
-        "Runs": "24",
-        "Average": "8.00",
-        "Strike-Rate": "60.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2007/01/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "42",
-        "Average": "10.50",
+        "Average": "14.00",
         "Strike-Rate": "42.42",
         "Opposition": "Titans",
         "Date": "2007/01/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "61",
-        "Average": "12.20",
+        "Average": "15.25",
         "Strike-Rate": "49.59",
         "Opposition": "Dragons",
         "Date": "2007/03/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "66",
-        "Average": "11.00",
+        "Average": "13.20",
         "Strike-Rate": "49.25",
         "Opposition": "Lions",
         "Date": "2007/03/17",
@@ -611,5 +593,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/10/28",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-10-28-rhinos-dragons",
+      "bat": {
+        "runs": "23",
+        "balls": 37
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2006/10/28",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-10-28-rhinos-dragons",
+      "bat": {
+        "runs": "23",
+        "balls": 37
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/03/17",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2007-03-17-lions-rhinos",
+      "bat": {
+        "runs": "5",
+        "balls": 11
+      },
+      "bowl": "1/5",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 66,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "23",
+        "format": "List A",
+        "date": "2006/10/28",
+        "slug": "2006-10-28-rhinos-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/24",
+        "format": "List A",
+        "date": "2006/11/25",
+        "slug": "2006-11-25-rhinos-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

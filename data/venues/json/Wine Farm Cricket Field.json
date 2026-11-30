@@ -492,5 +492,91 @@
       "Metric": "Last Match",
       "Value": "2019/01/13"
     }
-  ]
+  ],
+  "page": {
+    "city": "Distell",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Boland",
+        "matches": 4,
+        "from": "18/19",
+        "to": "18/19"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2018/11/17",
+        "last": "2019/01/12",
+        "bf": 2,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 2,
+        "first": "2018/11/18",
+        "last": "2019/01/13",
+        "bf": 2,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2019/01/13",
+        "season": "18/19",
+        "format": "T20",
+        "venue": "Wine Farm Cricket Field",
+        "winner": "Cobras",
+        "margin": "49",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-01-13-boland-cobras",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2019/01/12",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "Wine Farm Cricket Field",
+        "winner": "Cobras",
+        "margin": "138",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-01-12-boland-cobras",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2018/11/18",
+        "season": "18/19",
+        "format": "T20",
+        "venue": "Wine Farm Cricket Field",
+        "winner": "Boland",
+        "margin": "26",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-11-18-boland-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Iinyathi"
+      },
+      {
+        "date": "2018/11/17",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "Wine Farm Cricket Field",
+        "winner": "Iinyathi",
+        "margin": "63",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-11-17-boland-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Iinyathi"
+      }
+    ]
+  }
 }

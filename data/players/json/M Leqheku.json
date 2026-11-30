@@ -96,11 +96,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2015/04/11",
-        "Opposition": "Dragons",
+        "Date": "2015/03/28",
+        "Opposition": "Titans",
         "Position": "11",
-        "Runs": "0*",
-        "Balls": "1",
+        "Runs": "0",
+        "Balls": "9",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -118,11 +118,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2015/03/28",
-        "Opposition": "Titans",
+        "Date": "2015/04/11",
+        "Opposition": "Dragons",
         "Position": "11",
-        "Runs": "0",
-        "Balls": "9",
+        "Runs": "0*",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -390,5 +390,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "14/15",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/03/14",
+      "team": "Knights",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2015-03-14-lions-knights",
+      "bat": {
+        "runs": "1",
+        "balls": 21
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2015/03/14",
+      "team": "Knights",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2015-03-14-lions-knights",
+      "bat": {
+        "runs": "1",
+        "balls": 21
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/04/11",
+      "team": "Knights",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2015-04-11-knights-dragons",
+      "bat": {
+        "runs": "0*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "runs": {
+        "total": 7,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "T20",
+        "date": "2015/03/15",
+        "slug": "2015-03-15-lions-knights",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

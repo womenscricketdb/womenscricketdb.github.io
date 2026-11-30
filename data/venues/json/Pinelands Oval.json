@@ -500,5 +500,77 @@
       "Metric": "Last Match",
       "Value": "2016/11/12"
     }
-  ]
+  ],
+  "page": {
+    "city": "Cape Town",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Cobras",
+        "matches": 3,
+        "from": "16/17",
+        "to": "16/17"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2016/10/15",
+        "last": "2016/11/12",
+        "bf": 0,
+        "ch": 2
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2016/10/16",
+        "last": "2016/10/16",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2016/11/12",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "Pinelands Oval",
+        "winner": "Cobras",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2016-11-12-cobras-knights",
+        "no_scorecard": false,
+        "home_team": "Cobras",
+        "away_team": "Knights"
+      },
+      {
+        "date": "2016/10/16",
+        "season": "16/17",
+        "format": "T20",
+        "venue": "Pinelands Oval",
+        "winner": "Cobras",
+        "margin": "101",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2016-10-16-cobras-dragons",
+        "no_scorecard": false,
+        "home_team": "Cobras",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2016/10/15",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "Pinelands Oval",
+        "winner": "Cobras",
+        "margin": "6",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2016-10-15-cobras-dragons",
+        "no_scorecard": false,
+        "home_team": "Cobras",
+        "away_team": "Dragons"
+      }
+    ]
+  }
 }

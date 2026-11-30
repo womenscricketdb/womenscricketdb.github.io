@@ -164,7 +164,7 @@
       {
         "Date": "2015/03/07",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
         "Match_Slug": "2015-03-07-titans-boland"
@@ -174,7 +174,7 @@
       {
         "Date": "2015/03/08",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-03-08-titans-boland"
@@ -182,44 +182,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2015/03/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2015/03/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2015/03/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2015/03/08",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -240,5 +203,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "14/15",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/03/07",
+      "team": "Boland",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2015-03-07-titans-boland",
+      "bat": null,
+      "bowl": "0/6",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2015/03/07",
+      "team": "Boland",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2015-03-07-titans-boland",
+      "bat": null,
+      "bowl": "0/6",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/03/08",
+      "team": "Boland",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2015-03-08-titans-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/6",
+        "format": "List A",
+        "date": "2015/03/07",
+        "slug": "2015-03-07-titans-boland",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

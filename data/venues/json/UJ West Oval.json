@@ -500,5 +500,63 @@
       "Metric": "Last Match",
       "Value": "2018/02/18"
     }
-  ]
+  ],
+  "page": {
+    "city": "Johannesburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 2,
+        "from": "17/18",
+        "to": "17/18"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2018/02/17",
+        "last": "2018/02/17",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2018/02/18",
+        "last": "2018/02/18",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2018/02/18",
+        "season": "17/18",
+        "format": "T20",
+        "venue": "UJ West Oval",
+        "winner": "Dragons",
+        "margin": "32",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-02-18-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2018/02/17",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "UJ West Oval",
+        "winner": "Dragons",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2018-02-17-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      }
+    ]
+  }
 }

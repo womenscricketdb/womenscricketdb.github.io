@@ -126,17 +126,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2014/01/26",
-        "Opposition": "Badgers",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2013/11/09",
         "Opposition": "Iinyathi",
         "Position": "2",
@@ -145,6 +134,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2014/01/26",
+        "Opposition": "Badgers",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       },
       {
         "Format": "T20",
@@ -298,7 +298,7 @@
       {
         "Date": "2014/01/26",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2014-01-26-badgers-warriors"
@@ -324,7 +324,7 @@
       {
         "Date": "2015/03/15",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2015-03-15-badgers-warriors"
@@ -353,39 +353,21 @@
       },
       {
         "Innings": "3",
-        "Runs": "7",
-        "Average": "2.33",
-        "Strike-Rate": "46.67",
-        "Opposition": "Badgers",
-        "Date": "2014/01/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "42.86",
         "Opposition": "Cobras",
         "Date": "2014/02/01",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "10",
-        "Average": "2.00",
+        "Average": "2.50",
         "Strike-Rate": "37.04",
         "Opposition": "Badgers",
         "Date": "2015/03/14",
         "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2015/03/15",
-        "Format": "T20"
       },
       {
         "Innings": "1",
@@ -407,41 +389,101 @@
       },
       {
         "Innings": "3",
-        "Runs": "7",
-        "Average": "2.33",
-        "Strike-Rate": "46.67",
-        "Opposition": "Badgers",
-        "Date": "2014/01/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "42.86",
         "Opposition": "Cobras",
         "Date": "2014/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "10",
-        "Average": "2.00",
+        "Average": "2.50",
         "Strike-Rate": "37.04",
         "Opposition": "Badgers",
         "Date": "2015/03/14",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "10",
-        "Average": "1.67",
-        "Strike-Rate": "37.04",
-        "Opposition": "Badgers",
-        "Date": "2015/03/15",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "13/14",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/11/09",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2013-11-09-iinyathi-warriors",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/11/09",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2013-11-09-iinyathi-warriors",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/03/15",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2015-03-15-badgers-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 5,
+        "T20": 1
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2013/11/10",
+        "slug": "2013-11-10-warriors-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

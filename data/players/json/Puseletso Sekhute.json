@@ -2,6 +2,22 @@
   "batting": {
     "byOpposition": [
       {
+        "Format": "List A",
+        "Opposition": "Limpopo Lillies",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
+        "Format": "List A",
+        "Opposition": "Tuskers",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "0.00"
+      },
+      {
         "Format": "T20",
         "Opposition": "Limpopo Lillies",
         "Innings": "0",
@@ -16,10 +32,28 @@
         "Runs": "0",
         "Average": "-",
         "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Tuskers",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
       }
     ],
     "byVenue": [],
     "career": [
+      {
+        "Format": "List A",
+        "Innings": "1",
+        "Runs": "0",
+        "High Score": "0",
+        "Average": "-",
+        "50s": "0",
+        "100s": "0",
+        "Strike Rate*": "0.00"
+      },
       {
         "Format": "T20",
         "Innings": "0",
@@ -33,6 +67,39 @@
     ],
     "top5": [
       {
+        "Format": "List A",
+        "Date": "2026/10/24",
+        "Opposition": "Limpopo Lillies",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/11/14",
+        "Opposition": "Tuskers",
+        "Position": "11",
+        "Runs": "0*",
+        "Balls": "4",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2025/03/09",
+        "Opposition": "Limpopo Lillies",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
         "Format": "T20",
         "Date": "2026/02/08",
         "Opposition": "Titans",
@@ -45,8 +112,19 @@
       },
       {
         "Format": "T20",
-        "Date": "2025/03/09",
+        "Date": "2026/10/25",
         "Opposition": "Limpopo Lillies",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/11/15",
+        "Opposition": "Tuskers",
         "Position": "11",
         "Runs": "0",
         "Balls": "0",
@@ -54,10 +132,53 @@
         "Sixes": "0",
         "Strike-Rate": ""
       }
+    ],
+    "bySeason": [
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "1",
+        "Not Out": "1",
+        "Runs": "0",
+        "Highest Score": "0*",
+        "Average": "",
+        "Strike-Rate": "0.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Dragons",
+        "Format": "List A"
+      }
     ]
   },
   "bowling": {
     "byOpposition": [
+      {
+        "Format": "List A",
+        "Opposition": "Limpopo Lillies",
+        "Innings": "1",
+        "Wickets": "3",
+        "Average": "4.00",
+        "Economy": "1.71"
+      },
+      {
+        "Format": "List A",
+        "Opposition": "Tuskers",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "21.00",
+        "Economy": "4.20"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Limpopo Lillies",
+        "Innings": "2",
+        "Wickets": "2",
+        "Average": "12.50",
+        "Economy": "3.13"
+      },
       {
         "Format": "T20",
         "Opposition": "Titans",
@@ -68,14 +189,38 @@
       },
       {
         "Format": "T20",
-        "Opposition": "Limpopo Lillies",
+        "Opposition": "Tuskers",
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
-        "Economy": "2.00"
+        "Economy": "7.25"
       }
     ],
     "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "Polokwane Oval",
+        "Innings": "1",
+        "Wickets": "3",
+        "Average": "4.00",
+        "Economy": "1.71"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Potchefstroom Oval",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "21.00",
+        "Economy": "4.20"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Polokwane Oval",
+        "Innings": "2",
+        "Wickets": "2",
+        "Average": "12.50",
+        "Economy": "3.13"
+      },
       {
         "Format": "T20",
         "Venue": "Centurion Park",
@@ -87,17 +232,51 @@
     ],
     "career": [
       {
-        "Format": "T20",
+        "Format": "List A",
         "Innings": "2",
-        "Wickets": "1",
-        "Average": "48.00",
-        "Economy": "6.00",
-        "Best Figures": "1/40",
+        "Wickets": "4",
+        "Average": "8.25",
+        "Economy": "2.75",
+        "Best Figures": "3/12",
+        "3-fors": "1",
+        "5-fors": "0"
+      },
+      {
+        "Format": "T20",
+        "Innings": "4",
+        "Wickets": "3",
+        "Average": "31.33",
+        "Economy": "5.88",
+        "Best Figures": "2/17",
         "3-fors": "0",
         "5-fors": "0"
       }
     ],
     "top5": [
+      {
+        "Format": "List A",
+        "Date": "2026/10/24",
+        "Opposition": "Limpopo Lillies",
+        "Figures": "3-12",
+        "Overs": "7",
+        "Economy": "1.71"
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/11/14",
+        "Opposition": "Tuskers",
+        "Figures": "1-21",
+        "Overs": "5",
+        "Economy": "4.2"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Limpopo Lillies",
+        "Figures": "2-17",
+        "Overs": "4",
+        "Economy": "4.25"
+      },
       {
         "Format": "T20",
         "Date": "2026/02/08",
@@ -113,6 +292,14 @@
         "Figures": "0-8",
         "Overs": "4",
         "Economy": "2"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/11/15",
+        "Opposition": "Tuskers",
+        "Figures": "0-29",
+        "Overs": "4",
+        "Economy": "7.25"
       }
     ],
     "bySeason": [
@@ -149,6 +336,40 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Dragons",
+        "Matches": "2",
+        "Innings": "2",
+        "Overs": "12.0",
+        "Maidens": "1",
+        "Runs": "33",
+        "Wickets": "4",
+        "BBI": "3/12",
+        "Average": "8.25",
+        "Economy": "2.75",
+        "Strike-Rate": "18.00",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Dragons",
+        "Matches": "2",
+        "Innings": "2",
+        "Overs": "8.0",
+        "Maidens": "0",
+        "Runs": "46",
+        "Wickets": "2",
+        "BBI": "2/17",
+        "Average": "23.00",
+        "Economy": "5.75",
+        "Strike-Rate": "24.00",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -156,19 +377,27 @@
     "career": [],
     "span": [
       {
-        "Format": "T20",
+        "Format": "List A",
         "Teams Represented": "Dragons",
         "Total Matches": "2",
+        "First Match": "2026/10/24",
+        "Last Match": "2026/11/14",
+        "Career Span": "2026 - 2026"
+      },
+      {
+        "Format": "T20",
+        "Teams Represented": "Dragons",
+        "Total Matches": "4",
         "First Match": "2025/03/09",
-        "Last Match": "2026/02/08",
+        "Last Match": "2026/11/15",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Dragons",
-        "Total Matches": "2",
+        "Total Matches": "6",
         "First Match": "2025/03/09",
-        "Last Match": "2026/02/08",
+        "Last Match": "2026/11/15",
         "Career Span": "2025 - 2026"
       }
     ]
@@ -176,9 +405,25 @@
   "matches": {
     "T20": [
       {
+        "Date": "2026/11/15",
+        "Opponent": "Tuskers",
+        "Batting": "–",
+        "Bowling": "0/29",
+        "Fielding": "",
+        "Match_Slug": "2026-11-15-dragons-tuskers"
+      },
+      {
+        "Date": "2026/10/25",
+        "Opponent": "Limpopo Lillies",
+        "Batting": "–",
+        "Bowling": "2/17",
+        "Fielding": "",
+        "Match_Slug": "2026-10-25-limpopo-lillies-dragons"
+      },
+      {
         "Date": "2026/02/08",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/40",
         "Fielding": "",
         "Match_Slug": "2026-02-08-titans-dragons"
@@ -186,10 +431,28 @@
       {
         "Date": "2025/03/09",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/8",
         "Fielding": "",
         "Match_Slug": "2025-03-09-limpopo-lillies-dragons"
+      }
+    ],
+    "List A": [
+      {
+        "Date": "2026/11/14",
+        "Opponent": "Tuskers",
+        "Batting": "0* (4)",
+        "Bowling": "1/21",
+        "Fielding": "",
+        "Match_Slug": "2026-11-14-dragons-tuskers"
+      },
+      {
+        "Date": "2026/10/24",
+        "Opponent": "Limpopo Lillies",
+        "Batting": "–",
+        "Bowling": "3/12",
+        "Fielding": "",
+        "Match_Slug": "2026-10-24-limpopo-lillies-dragons"
       }
     ]
   },
@@ -198,37 +461,19 @@
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2025/03/09",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2026/02/08",
-        "Format": "T20"
+        "Average": "-",
+        "Strike-Rate": "0.00",
+        "Opposition": "Tuskers",
+        "Date": "2026/11/14",
+        "Format": "List A"
       },
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2025/03/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2026/02/08",
+        "Average": "-",
+        "Strike-Rate": "0.00",
+        "Opposition": "Tuskers",
+        "Date": "2026/11/14",
         "Format": "OVERALL"
       }
     ],
@@ -252,6 +497,42 @@
         "Format": "T20"
       },
       {
+        "Innings": "3",
+        "Wickets": "3",
+        "Average": "21.67",
+        "Economy": "5.42",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2026/10/25",
+        "Format": "T20"
+      },
+      {
+        "Innings": "4",
+        "Wickets": "3",
+        "Average": "31.33",
+        "Economy": "5.88",
+        "Opposition": "Tuskers",
+        "Date": "2026/11/15",
+        "Format": "T20"
+      },
+      {
+        "Innings": "1",
+        "Wickets": "3",
+        "Average": "4.00",
+        "Economy": "1.71",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2026/10/24",
+        "Format": "List A"
+      },
+      {
+        "Innings": "2",
+        "Wickets": "4",
+        "Average": "8.25",
+        "Economy": "2.75",
+        "Opposition": "Tuskers",
+        "Date": "2026/11/14",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
@@ -268,7 +549,121 @@
         "Opposition": "Titans",
         "Date": "2026/02/08",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "3",
+        "Wickets": "4",
+        "Average": "15.00",
+        "Economy": "4.00",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2026/10/24",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "4",
+        "Wickets": "6",
+        "Average": "12.83",
+        "Economy": "4.05",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2026/10/25",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "5",
+        "Wickets": "7",
+        "Average": "14.00",
+        "Economy": "4.08",
+        "Opposition": "Tuskers",
+        "Date": "2026/11/14",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "6",
+        "Wickets": "7",
+        "Average": "18.14",
+        "Economy": "4.54",
+        "Opposition": "Tuskers",
+        "Date": "2026/11/15",
+        "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "24/25",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/03/09",
+      "team": "Dragons",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2025-03-09-limpopo-lillies-dragons",
+      "bat": null,
+      "bowl": "0/8",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2026/02/08",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2026-02-08-titans-dragons",
+      "bat": null,
+      "bowl": "1/40",
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2026/11/15",
+      "team": "Dragons",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2026-11-15-dragons-tuskers",
+      "bat": null,
+      "bowl": "0/29",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 2,
+        "T20": 4
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0*",
+        "format": "List A",
+        "date": "2026/11/14",
+        "slug": "2026-11-14-dragons-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "3/12",
+        "format": "List A",
+        "date": "2026/10/24",
+        "slug": "2026-10-24-limpopo-lillies-dragons",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

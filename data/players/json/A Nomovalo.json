@@ -104,22 +104,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2018/11/10",
+        "Date": "2018/02/24",
         "Opposition": "Limpopo Lillies",
         "Position": "11",
         "Runs": "0",
-        "Balls": "6",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2018/02/24",
+        "Date": "2018/11/10",
         "Opposition": "Limpopo Lillies",
         "Position": "11",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -419,7 +419,7 @@
       {
         "Date": "2018/11/11",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
         "Match_Slug": "2018-11-11-limpopo-lillies-tuskers"
@@ -427,7 +427,7 @@
       {
         "Date": "2018/02/25",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-02-25-tuskers-limpopo-lillies"
@@ -481,26 +481,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "2",
-        "Average": "1.00",
-        "Strike-Rate": "25.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2018/02/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "2",
-        "Average": "0.67",
-        "Strike-Rate": "25.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2018/11/11",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "4.00",
         "Strike-Rate": "25.00",
         "Opposition": "Rhinos",
         "Date": "2018/11/25",
@@ -555,42 +537,24 @@
         "Innings": "3",
         "Runs": "2",
         "Average": "0.67",
-        "Strike-Rate": "22.22",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2018/02/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "0.50",
         "Strike-Rate": "13.33",
         "Opposition": "Limpopo Lillies",
         "Date": "2018/11/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "2",
-        "Average": "0.40",
-        "Strike-Rate": "13.33",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2018/11/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "3",
-        "Average": "0.50",
+        "Average": "0.75",
         "Strike-Rate": "14.29",
         "Opposition": "Rhinos",
         "Date": "2018/11/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "5",
-        "Average": "0.83",
+        "Average": "1.25",
         "Strike-Rate": "17.24",
         "Opposition": "Rhinos",
         "Date": "2018/11/25",
@@ -671,5 +635,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "16/17",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/02/26",
+      "team": "Tuskers",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2017-02-26-kei-tuskers",
+      "bat": {
+        "runs": "2",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2018/11/25",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2018-11-25-rhinos-tuskers",
+      "bat": {
+        "runs": "2*",
+        "balls": 8
+      },
+      "bowl": "0/13",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2*",
+        "format": "T20",
+        "date": "2018/11/25",
+        "slug": "2018-11-25-rhinos-tuskers",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/13",
+        "format": "T20",
+        "date": "2018/11/25",
+        "slug": "2018-11-25-rhinos-tuskers",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

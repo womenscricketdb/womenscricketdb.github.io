@@ -88,17 +88,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2024/04/06",
-        "Opposition": "Eastern Storm",
-        "Position": "10",
-        "Runs": "0*",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2024/04/02",
         "Opposition": "Tuskers",
         "Position": "10",
@@ -118,6 +107,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2024/04/06",
+        "Opposition": "Eastern Storm",
+        "Position": "10",
+        "Runs": "0*",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       },
       {
         "Format": "T20",
@@ -281,7 +281,7 @@
       {
         "Date": "2024/04/03",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2024-04-03-kei-limpopo-lillies"
@@ -318,26 +318,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2024/04/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "8.70",
         "Opposition": "Dragons",
         "Date": "2024/04/05",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "8.70",
         "Opposition": "Eastern Storm",
         "Date": "2024/04/06",
@@ -363,26 +354,17 @@
       },
       {
         "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2024/04/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "2",
-        "Average": "0.50",
+        "Average": "0.67",
         "Strike-Rate": "8.00",
         "Opposition": "Dragons",
         "Date": "2024/04/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "2",
-        "Average": "0.50",
+        "Average": "0.67",
         "Strike-Rate": "8.00",
         "Opposition": "Eastern Storm",
         "Date": "2024/04/06",
@@ -390,5 +372,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/03/17",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2024-03-17-iinyathi-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/04/06",
+      "team": "Kei",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2024-04-06-eastern-storm-kei",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2024/04/05",
+        "slug": "2024-04-05-kei-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

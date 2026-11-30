@@ -576,7 +576,7 @@
       {
         "Date": "2016/02/28",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/23",
         "Fielding": "",
         "Match_Slug": "2016-02-28-rhinos-tuskers"
@@ -584,7 +584,7 @@
       {
         "Date": "2015/01/18",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-01-18-dragons-tuskers"
@@ -600,7 +600,7 @@
       {
         "Date": "2013/10/12",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-10-12-heat-tuskers"
@@ -689,35 +689,8 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Heat",
-        "Date": "2013/10/12",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2013/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Dragons",
-        "Date": "2015/01/18",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Rhinos",
-        "Date": "2016/02/28",
         "Format": "T20"
       },
       {
@@ -797,98 +770,71 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Heat",
-        "Date": "2013/10/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2013/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "25.00",
         "Opposition": "Knights",
         "Date": "2013/11/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "1",
-        "Average": "0.25",
+        "Average": "0.33",
         "Strike-Rate": "9.09",
         "Opposition": "Heat",
         "Date": "2013/11/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "1.33",
         "Strike-Rate": "26.67",
         "Opposition": "Heat",
         "Date": "2014/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "11",
-        "Average": "2.75",
+        "Average": "3.67",
         "Strike-Rate": "45.83",
         "Opposition": "Dragons",
         "Date": "2014/02/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "16",
-        "Average": "3.20",
+        "Average": "4.00",
         "Strike-Rate": "44.44",
         "Opposition": "Limpopo Lillies",
         "Date": "2014/11/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "16",
-        "Average": "3.20",
+        "Average": "4.00",
         "Strike-Rate": "30.77",
         "Opposition": "Dragons",
         "Date": "2015/01/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "16",
-        "Average": "2.67",
-        "Strike-Rate": "30.77",
-        "Opposition": "Dragons",
-        "Date": "2015/01/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
-        "Runs": "16",
-        "Average": "2.29",
+        "Average": "3.20",
         "Strike-Rate": "27.59",
         "Opposition": "Rhinos",
         "Date": "2016/02/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "16",
-        "Average": "2.00",
-        "Strike-Rate": "27.59",
-        "Opposition": "Rhinos",
-        "Date": "2016/02/28",
         "Format": "OVERALL"
       }
     ],
@@ -984,5 +930,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "13/14",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/09/29",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2013-09-29-tuskers-dolphins",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/09/29",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2013-09-29-tuskers-dolphins",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2016/02/28",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2016-02-28-rhinos-tuskers",
+      "bat": null,
+      "bowl": "3/23",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 12,
+        "List A": 7,
+        "T20": 5
+      },
+      "runs": {
+        "total": 16,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7*",
+        "format": "List A",
+        "date": "2014/02/23",
+        "slug": "2014-02-23-tuskers-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 6,
+        "List A": 3,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "3/23",
+        "format": "T20",
+        "date": "2016/02/28",
+        "slug": "2016-02-28-rhinos-tuskers",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 6,
+        "caught": 6,
+        "stumped": 0
+      }
+    }
   }
 }

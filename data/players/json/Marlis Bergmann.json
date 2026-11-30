@@ -508,5 +508,98 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      },
+      {
+        "team": "Limpopo Lillies",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/29",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2005-10-29-dolphins-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/29",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2005-10-29-dolphins-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/03/12",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2011-03-12-limpopo-lillies-eastern-storm",
+      "bat": {
+        "runs": "30",
+        "balls": 26
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 52,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "30",
+        "format": "List A",
+        "date": "2011/03/12",
+        "slug": "2011-03-12-limpopo-lillies-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/2",
+        "format": "List A",
+        "date": "2011/02/12",
+        "slug": "2011-02-12-rhinos-limpopo-lillies",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

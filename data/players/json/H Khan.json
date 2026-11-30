@@ -69,14 +69,14 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2022/03/19",
-        "Opposition": "Badgers",
+        "Date": "2022/01/22",
+        "Opposition": "Warriors",
         "Position": "11",
-        "Runs": "0*",
-        "Balls": "1",
+        "Runs": "0",
+        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": "0"
+        "Strike-Rate": ""
       },
       {
         "Format": "List A",
@@ -91,14 +91,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2022/01/22",
-        "Opposition": "Warriors",
+        "Date": "2022/03/19",
+        "Opposition": "Badgers",
         "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
+        "Runs": "0*",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       },
       {
         "Format": "T20",
@@ -336,7 +336,7 @@
       {
         "Date": "2022/01/22",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/38",
         "Fielding": "1 ct",
         "Match_Slug": "2022-01-22-warriors-boland"
@@ -359,22 +359,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Warriors",
-        "Date": "2022/01/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Iinyathi",
         "Date": "2022/02/05",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -395,22 +386,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Warriors",
-        "Date": "2022/01/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Iinyathi",
         "Date": "2022/02/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -419,9 +401,9 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "10.00",
         "Opposition": "Badgers",
         "Date": "2022/03/20",
@@ -502,5 +484,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "21/22",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/01/22",
+      "team": "Boland",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2022-01-22-warriors-boland",
+      "bat": null,
+      "bowl": "0/38",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/03/20",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2022-03-20-boland-badgers",
+      "bat": {
+        "runs": "1",
+        "balls": 7
+      },
+      "bowl": "0/8",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 3,
+        "T20": 1
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "T20",
+        "date": "2022/03/20",
+        "slug": "2022-03-20-boland-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/6",
+        "format": "List A",
+        "date": "2022/03/19",
+        "slug": "2022-03-19-boland-badgers",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -522,5 +522,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "13/14",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/02/01",
+      "team": "Warriors",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2014-02-01-cobras-warriors",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/27",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2014/02/01",
+      "team": "Warriors",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2014-02-01-cobras-warriors",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/27",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/10/21",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2018-10-21-warriors-badgers",
+      "bat": {
+        "runs": "4",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 5,
+        "T20": 1
+      },
+      "runs": {
+        "total": 30,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2014/02/02",
+        "slug": "2014-02-02-boland-warriors",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/27",
+        "format": "List A",
+        "date": "2014/02/01",
+        "slug": "2014-02-01-cobras-warriors",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/players.html">
     <meta name="description" content="Browse every player in South African women's provincial cricket, with career, opposition and venue splits.">
@@ -42,14 +43,17 @@
             grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
             gap: 0.4rem;
         }
+        /* names are links, in the site's link colour like every other player name */
         .wca-player-grid a {
-            color: var(--wca-text);
+            color: var(--wca-link);
             text-decoration: none;
             font-family: var(--wca-font-body);
             padding: 0.35rem 0.6rem;
             border-radius: 5px;
         }
-        .wca-player-grid a:hover { background: var(--wca-surface-raised); color: var(--wca-gold); text-decoration: none; }
+        .wca-player-grid a:hover { background: var(--wca-surface-raised); color: var(--wca-link-hover); text-decoration: underline; }
+        .wca-alpha-strip { gap: 0.4rem 1.1rem; margin-bottom: 1.25rem; }
+        .wca-alpha-strip a.active { color: var(--wca-text); font-weight: 700; }
         .wca-player-count {
             font-family: var(--wca-font-body);
             color: var(--wca-text-dim);
@@ -63,11 +67,10 @@
             font-family: var(--wca-font-body);
             font-size: 0.85rem;
             font-weight: 600;
-            color: var(--wca-text-dim);
             text-decoration: none;
-            margin-top: 0.5rem;
+            margin-top: 0.6rem;
         }
-        .wca-compare-link:hover { color: var(--wca-gold); text-decoration: underline; }
+        .wca-compare-link:hover { color: var(--wca-link); text-decoration: underline; }
     </style>
 </head>
 <body>
@@ -79,11 +82,7 @@
     <h1 class="wca-section-title">Players</h1>
 
     <div class="wca-player-search">
-        <div class="input-group">
-            <span class="input-group-text bg-transparent border-secondary text-secondary"><i class="bi bi-search"></i></span>
-            <input type="text" id="playerSearch" class="form-control bg-transparent border-secondary text-light"
-                   placeholder="Search by name…" autocomplete="off">
-        </div>
+        <input type="search" id="playerSearch" class="wca-search w-100" placeholder="Search by name…" autocomplete="off" aria-label="Search players by name">
         <a href="compare.html" class="wca-compare-link"><i class="bi bi-arrow-left-right"></i> Compare two players</a>
     </div>
 
@@ -155,47 +154,54 @@
         return true;
     }
 
-    function renderSections(names, { showAlphaStrip }) {
-        const groups = groupByLetter(names);
+    // One letter at a time (A first, or ?letter=), so the page isn't one 1,700-name scroll; a search looks at everyone.
+    let letter = (new URLSearchParams(location.search).get("letter") || "A").toUpperCase();
+
+    function renderLetters(groups) {
         const letters = Object.keys(groups).sort();
+        if (!groups[letter]) letter = letters[0];
+        const strip = document.getElementById("alphaStrip");
+        strip.innerHTML = letters.map(l => `<a href="?letter=${l}" data-letter="${l}" class="${l === letter ? "active" : ""}"${l === letter ? ' aria-current="true"' : ""}>${l}</a>`).join("");
+        strip.querySelectorAll("a").forEach(a => a.addEventListener("click", e => {
+            e.preventDefault();
+            letter = a.dataset.letter;
+            history.replaceState(null, "", `players.html?letter=${letter}`);
+            renderLetters(groups);
+        }));
+        const names = groups[letter];
+        document.getElementById("playerCount").textContent = `${names.length.toLocaleString()} of ${allNames.length.toLocaleString()} players`;
+        document.getElementById("playerSections").innerHTML = grid(letter, names);
+    }
 
-        document.getElementById("alphaStrip").innerHTML = showAlphaStrip
-            ? letters.map(l => `<a href="#letter-${l}">${l}</a>`).join("")
-            : "";
-
-        const root = document.getElementById("playerSections");
-        root.innerHTML = letters.map(letter => `
-            <h2 class="wca-subtable-title" id="letter-${letter}">${letter}</h2>
-            <div class="wca-player-grid">
-                ${groups[letter].map(name => `<a href="${WCA.playerUrl(name)}">${WCA.escapeHtml(name)}</a>`).join("")}
-            </div>
-        `).join("");
+    function grid(title, names) {
+        return `<h2 class="wca-subtable-title">${WCA.escapeHtml(title)}</h2><div class="wca-player-grid">`
+            + names.map(name => `<a href="${WCA.playerUrl(name)}">${WCA.escapeHtml(name)}</a>`).join("") + `</div>`;
     }
 
     async function load() {
         allNames = await WCA.fetchNameIndex("players");
         allNames.sort((a, b) => a.localeCompare(b));
-
-        document.getElementById("playerCount").textContent = `${allNames.length.toLocaleString()} players`;
-
         if (!allNames.length) {
             document.getElementById("playerSections").innerHTML = `<div class="wca-empty-state">No players found.</div>`;
             return;
         }
-
-        renderSections(allNames, { showAlphaStrip: true });
+        renderLetters(groupByLetter(allNames));
     }
 
     document.getElementById("playerSearch").addEventListener("input", (e) => {
         const q = e.target.value;
+        const strip = document.getElementById("alphaStrip");
         if (!q.trim()) {
-            renderSections(allNames, { showAlphaStrip: true });
-            document.getElementById("playerCount").textContent = `${allNames.length.toLocaleString()} players`;
+            strip.hidden = false;
+            renderLetters(groupByLetter(allNames));
             return;
         }
-        const matches = allNames.filter(n => matchesQuery(n, q));
+        strip.hidden = true;
+        const matches = sortNames(allNames.filter(n => matchesQuery(n, q)));
         document.getElementById("playerCount").textContent = `${matches.length.toLocaleString()} match${matches.length === 1 ? "" : "es"}`;
-        renderSections(matches, { showAlphaStrip: false });
+        document.getElementById("playerSections").innerHTML = matches.length
+            ? grid("Search results", matches)
+            : `<div class="wca-empty-state">No player matches "${WCA.escapeHtml(q)}".</div>`;
     });
 
     load();

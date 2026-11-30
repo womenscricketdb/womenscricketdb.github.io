@@ -119,9 +119,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/01/13",
-        "Opposition": "Rhinos",
-        "Position": "10",
+        "Date": "2011/11/05",
+        "Opposition": "Eastern Storm",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -368,7 +368,7 @@
       {
         "Date": "2013/01/13",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/2",
         "Fielding": "",
         "Match_Slug": "2013-01-13-rhinos-titans"
@@ -376,7 +376,7 @@
       {
         "Date": "2011/11/05",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/5",
         "Fielding": "",
         "Match_Slug": "2011-11-05-eastern-storm-titans"
@@ -404,44 +404,26 @@
       },
       {
         "Innings": "2",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "17.24",
-        "Opposition": "Eastern Storm",
-        "Date": "2011/11/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "17.24",
-        "Opposition": "Rhinos",
-        "Date": "2013/01/13",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "20",
-        "Average": "6.67",
+        "Average": "20.00",
         "Strike-Rate": "40.82",
         "Opposition": "Limpopo Lillies",
         "Date": "2013/01/27",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "21",
-        "Average": "7.00",
+        "Average": "21.00",
         "Strike-Rate": "27.27",
         "Opposition": "Eastern Storm",
         "Date": "2013/02/10",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "36",
-        "Average": "9.00",
+        "Average": "18.00",
         "Strike-Rate": "36.73",
         "Opposition": "Rhinos",
         "Date": "2013/02/17",
@@ -458,44 +440,26 @@
       },
       {
         "Innings": "2",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "17.24",
-        "Opposition": "Eastern Storm",
-        "Date": "2011/11/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "17.24",
-        "Opposition": "Rhinos",
-        "Date": "2013/01/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "20",
-        "Average": "6.67",
+        "Average": "20.00",
         "Strike-Rate": "40.82",
         "Opposition": "Limpopo Lillies",
         "Date": "2013/01/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "21",
-        "Average": "7.00",
+        "Average": "21.00",
         "Strike-Rate": "27.27",
         "Opposition": "Eastern Storm",
         "Date": "2013/02/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "36",
-        "Average": "9.00",
+        "Average": "18.00",
         "Strike-Rate": "36.73",
         "Opposition": "Rhinos",
         "Date": "2013/02/17",
@@ -620,5 +584,92 @@
       "team": "Titans",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "11/12",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/10/09",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2011-10-09-titans-lions",
+      "bat": {
+        "runs": "5",
+        "balls": 29
+      },
+      "bowl": "1/23",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/10/09",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2011-10-09-titans-lions",
+      "bat": {
+        "runs": "5",
+        "balls": 29
+      },
+      "bowl": "1/23",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/02/17",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2013-02-17-titans-rhinos",
+      "bat": {
+        "runs": "15",
+        "balls": 21
+      },
+      "bowl": "1/6",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 36,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "15*",
+        "format": "List A",
+        "date": "2013/01/27",
+        "slug": "2013-01-27-limpopo-lillies-titans",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/2",
+        "format": "List A",
+        "date": "2013/01/13",
+        "slug": "2013-01-13-rhinos-titans",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

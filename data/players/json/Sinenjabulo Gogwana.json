@@ -161,8 +161,30 @@
       },
       {
         "Format": "List A",
-        "Date": "2022/02/05",
-        "Opposition": "Kei",
+        "Date": "2021/03/04",
+        "Opposition": "Knights",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "13",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2022/03/06",
+        "Opposition": "Badgers",
+        "Position": "10",
+        "Runs": "0*",
+        "Balls": "4",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2022/03/13",
+        "Opposition": "Iinyathi",
         "Position": "11",
         "Runs": "0",
         "Balls": "0",
@@ -180,28 +202,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2022/03/13",
-        "Opposition": "Iinyathi",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2022/03/06",
-        "Opposition": "Badgers",
-        "Position": "10",
-        "Runs": "0*",
-        "Balls": "4",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -584,7 +584,7 @@
       {
         "Date": "2022/02/05",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/4",
         "Fielding": "",
         "Match_Slug": "2022-02-05-kei-warriors"
@@ -626,7 +626,7 @@
       {
         "Date": "2022/10/23",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "",
         "Match_Slug": "2022-10-23-boland-warriors"
@@ -634,7 +634,7 @@
       {
         "Date": "2022/03/13",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
         "Match_Slug": "2022-03-13-iinyathi-warriors"
@@ -689,26 +689,17 @@
       },
       {
         "Innings": "5",
-        "Runs": "9",
-        "Average": "1.80",
-        "Strike-Rate": "21.95",
-        "Opposition": "Kei",
-        "Date": "2022/02/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
         "Runs": "11",
-        "Average": "2.20",
+        "Average": "2.75",
         "Strike-Rate": "22.00",
         "Opposition": "Badgers",
         "Date": "2022/03/05",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "11",
-        "Average": "1.83",
+        "Average": "2.20",
         "Strike-Rate": "21.15",
         "Opposition": "Iinyathi",
         "Date": "2022/03/12",
@@ -721,24 +712,6 @@
         "Strike-Rate": "0.00",
         "Opposition": "Badgers",
         "Date": "2022/03/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Iinyathi",
-        "Date": "2022/03/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Boland",
-        "Date": "2022/10/23",
         "Format": "T20"
       },
       {
@@ -779,56 +752,29 @@
       },
       {
         "Innings": "5",
-        "Runs": "9",
-        "Average": "1.80",
-        "Strike-Rate": "21.95",
-        "Opposition": "Kei",
-        "Date": "2022/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
         "Runs": "11",
-        "Average": "2.20",
+        "Average": "2.75",
         "Strike-Rate": "22.00",
         "Opposition": "Badgers",
         "Date": "2022/03/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "11",
-        "Average": "2.20",
+        "Average": "2.75",
         "Strike-Rate": "20.37",
         "Opposition": "Badgers",
         "Date": "2022/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "11",
-        "Average": "1.83",
+        "Average": "2.20",
         "Strike-Rate": "19.64",
         "Opposition": "Iinyathi",
         "Date": "2022/03/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "11",
-        "Average": "1.57",
-        "Strike-Rate": "19.64",
-        "Opposition": "Iinyathi",
-        "Date": "2022/03/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "11",
-        "Average": "1.38",
-        "Strike-Rate": "19.64",
-        "Opposition": "Boland",
-        "Date": "2022/10/23",
         "Format": "OVERALL"
       }
     ],
@@ -1014,5 +960,83 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "20/21",
+        "last": "20/21",
+        "captain": []
+      },
+      {
+        "team": "Warriors",
+        "first": "21/22",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/04",
+      "team": "Kei",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2021-03-04-knights-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 13
+      },
+      "bowl": "1/16",
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/10/23",
+      "team": "Warriors",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2022-10-23-boland-warriors",
+      "bat": null,
+      "bowl": "0/24",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 10,
+        "List A": 7,
+        "T20": 3
+      },
+      "runs": {
+        "total": 11,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2021/03/07",
+        "slug": "2021-03-07-warriors-kei",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/1",
+        "format": "List A",
+        "date": "2022/03/12",
+        "slug": "2022-03-12-iinyathi-warriors",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

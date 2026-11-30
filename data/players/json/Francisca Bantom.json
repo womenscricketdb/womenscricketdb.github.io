@@ -156,17 +156,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2017/02/19",
-        "Opposition": "Dolphins",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "3",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "T20",
         "Date": "2017/02/05",
         "Opposition": "Kei",
         "Position": "9",
@@ -175,6 +164,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2017/02/19",
+        "Opposition": "Dolphins",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "3",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -342,7 +342,7 @@
       {
         "Date": "2013/03/09",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-03-09-iinyathi-badgers"
@@ -368,7 +368,7 @@
       {
         "Date": "2017/02/05",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-02-05-badgers-kei"
@@ -388,35 +388,26 @@
       },
       {
         "Innings": "2",
-        "Runs": "8",
-        "Average": "8.00",
-        "Strike-Rate": "22.86",
-        "Opposition": "Iinyathi",
-        "Date": "2013/03/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "10",
-        "Average": "5.00",
+        "Average": "10.00",
         "Strike-Rate": "22.22",
         "Opposition": "Kei",
         "Date": "2013/03/23",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "12",
-        "Average": "4.00",
+        "Average": "6.00",
         "Strike-Rate": "19.67",
         "Opposition": "Kei",
         "Date": "2017/02/04",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "12",
-        "Average": "3.00",
+        "Average": "4.00",
         "Strike-Rate": "18.46",
         "Opposition": "Dolphins",
         "Date": "2017/02/18",
@@ -424,15 +415,6 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2017/02/05",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -451,53 +433,35 @@
       },
       {
         "Innings": "2",
-        "Runs": "8",
-        "Average": "8.00",
-        "Strike-Rate": "22.86",
-        "Opposition": "Iinyathi",
-        "Date": "2013/03/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "10",
-        "Average": "5.00",
+        "Average": "10.00",
         "Strike-Rate": "22.22",
         "Opposition": "Kei",
         "Date": "2013/03/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "12",
-        "Average": "4.00",
+        "Average": "6.00",
         "Strike-Rate": "19.67",
         "Opposition": "Kei",
         "Date": "2017/02/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "12",
-        "Average": "3.00",
-        "Strike-Rate": "19.67",
-        "Opposition": "Kei",
-        "Date": "2017/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "12",
-        "Average": "2.40",
+        "Average": "4.00",
         "Strike-Rate": "18.46",
         "Opposition": "Dolphins",
         "Date": "2017/02/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "12",
-        "Average": "2.00",
+        "Average": "3.00",
         "Strike-Rate": "17.65",
         "Opposition": "Dolphins",
         "Date": "2017/02/19",
@@ -505,5 +469,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "12/13",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/02/24",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2013-02-24-badgers-boland",
+      "bat": {
+        "runs": "8*",
+        "balls": 35
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/02/24",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2013-02-24-badgers-boland",
+      "bat": {
+        "runs": "8*",
+        "balls": 35
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2017/02/19",
+      "team": "Badgers",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2017-02-19-badgers-dolphins",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 5,
+        "T20": 2
+      },
+      "runs": {
+        "total": 12,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8*",
+        "format": "List A",
+        "date": "2013/02/24",
+        "slug": "2013-02-24-badgers-boland",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

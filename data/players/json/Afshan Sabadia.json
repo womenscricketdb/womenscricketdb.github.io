@@ -147,17 +147,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2022/02/05",
-        "Opposition": "Rhinos",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2021/03/04",
         "Opposition": "Tuskers",
         "Position": "11",
@@ -179,6 +168,17 @@
         "Strike-Rate": "0"
       },
       {
+        "Format": "List A",
+        "Date": "2021/03/07",
+        "Opposition": "Heat",
+        "Position": "11",
+        "Runs": "0*",
+        "Balls": "5",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
         "Format": "T20",
         "Date": "2022/01/23",
         "Opposition": "Knights",
@@ -188,6 +188,28 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "14.29"
+      },
+      {
+        "Format": "T20",
+        "Date": "2019/10/27",
+        "Opposition": "Eastern Storm",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2020/02/02",
+        "Opposition": "Tuskers",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       },
       {
         "Format": "T20",
@@ -205,28 +227,6 @@
         "Date": "2022/02/06",
         "Opposition": "Rhinos",
         "Position": "9",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2022/02/20",
-        "Opposition": "Heat",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2020/02/02",
-        "Opposition": "Tuskers",
-        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -598,7 +598,7 @@
       {
         "Date": "2022/02/20",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/4",
         "Fielding": "",
         "Match_Slug": "2022-02-20-heat-limpopo-lillies"
@@ -606,7 +606,7 @@
       {
         "Date": "2022/02/06",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-02-06-limpopo-lillies-rhinos"
@@ -622,7 +622,7 @@
       {
         "Date": "2020/02/23",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/37",
         "Fielding": "",
         "Match_Slug": "2020-02-23-limpopo-lillies-heat"
@@ -630,7 +630,7 @@
       {
         "Date": "2020/02/02",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/5",
         "Fielding": "",
         "Match_Slug": "2020-02-02-tuskers-limpopo-lillies"
@@ -638,7 +638,7 @@
       {
         "Date": "2019/10/27",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/13",
         "Fielding": "",
         "Match_Slug": "2019-10-27-limpopo-lillies-eastern-storm"
@@ -656,7 +656,7 @@
       {
         "Date": "2022/02/05",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/23",
         "Fielding": "",
         "Match_Slug": "2022-02-05-limpopo-lillies-rhinos"
@@ -701,60 +701,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2019/10/27",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2020/02/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2020/02/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "14.29",
-        "Opposition": "Knights",
-        "Date": "2022/01/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "14.29",
-        "Opposition": "Rhinos",
-        "Date": "2022/02/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "6",
-        "Runs": "1",
-        "Average": "0.20",
-        "Strike-Rate": "14.29",
-        "Opposition": "Heat",
-        "Date": "2022/02/20",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Tuskers",
         "Date": "2021/03/04",
@@ -789,17 +735,8 @@
       },
       {
         "Innings": "5",
-        "Runs": "7",
-        "Average": "1.75",
-        "Strike-Rate": "8.14",
-        "Opposition": "Rhinos",
-        "Date": "2022/02/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
         "Runs": "8",
-        "Average": "2.00",
+        "Average": "2.67",
         "Strike-Rate": "8.89",
         "Opposition": "Heat",
         "Date": "2022/02/19",
@@ -807,33 +744,15 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2019/10/27",
-        "Format": "OVERALL"
+        "Runs": "1",
+        "Average": "-",
+        "Strike-Rate": "14.29",
+        "Opposition": "Knights",
+        "Date": "2022/01/23",
+        "Format": "T20"
       },
       {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2020/02/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2020/02/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
+        "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -842,7 +761,7 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -851,66 +770,39 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "7",
-        "Average": "1.17",
+        "Average": "2.33",
         "Strike-Rate": "8.64",
         "Opposition": "Eastern Storm",
         "Date": "2021/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "4",
         "Runs": "7",
-        "Average": "1.17",
+        "Average": "2.33",
         "Strike-Rate": "8.14",
         "Opposition": "Heat",
         "Date": "2021/03/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "5",
         "Runs": "8",
-        "Average": "1.33",
+        "Average": "2.67",
         "Strike-Rate": "8.60",
         "Opposition": "Knights",
         "Date": "2022/01/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
-        "Runs": "8",
-        "Average": "1.14",
-        "Strike-Rate": "8.60",
-        "Opposition": "Rhinos",
-        "Date": "2022/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "8",
-        "Average": "1.00",
-        "Strike-Rate": "8.60",
-        "Opposition": "Rhinos",
-        "Date": "2022/02/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
+        "Innings": "6",
         "Runs": "9",
-        "Average": "1.12",
+        "Average": "3.00",
         "Strike-Rate": "9.28",
         "Opposition": "Heat",
         "Date": "2022/02/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "9",
-        "Average": "1.00",
-        "Strike-Rate": "9.28",
-        "Opposition": "Heat",
-        "Date": "2022/02/20",
         "Format": "OVERALL"
       }
     ],
@@ -1114,5 +1006,74 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "19/20",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/10/27",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2019-10-27-limpopo-lillies-eastern-storm",
+      "bat": null,
+      "bowl": "1/13",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/02/20",
+      "team": "Limpopo Lillies",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2022-02-20-heat-limpopo-lillies",
+      "bat": null,
+      "bowl": "0/4",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 12,
+        "List A": 6,
+        "T20": 6
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2021/03/06",
+        "slug": "2021-03-06-eastern-storm-limpopo-lillies",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "2/37",
+        "format": "T20",
+        "date": "2020/02/23",
+        "slug": "2020-02-23-limpopo-lillies-heat",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

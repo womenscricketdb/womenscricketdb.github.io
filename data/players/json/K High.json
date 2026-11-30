@@ -80,14 +80,14 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/02/24",
-        "Opposition": "Eastern Storm",
-        "Position": "7",
+        "Date": "2017/10/15",
+        "Opposition": "Rhinos",
+        "Position": "8",
         "Runs": "0",
-        "Balls": "2",
+        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": "0"
+        "Strike-Rate": ""
       },
       {
         "Format": "T20",
@@ -102,14 +102,14 @@
       },
       {
         "Format": "T20",
-        "Date": "2017/10/15",
-        "Opposition": "Rhinos",
-        "Position": "8",
+        "Date": "2019/02/24",
+        "Opposition": "Eastern Storm",
+        "Position": "7",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "2",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -244,7 +244,7 @@
       {
         "Date": "2017/11/26",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-11-26-dolphins-tuskers"
@@ -252,7 +252,7 @@
       {
         "Date": "2017/10/15",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-10-15-tuskers-rhinos"
@@ -273,24 +273,15 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2017/10/15",
-        "Format": "T20"
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "14.29",
+        "Opposition": "Eastern Storm",
+        "Date": "2019/02/23",
+        "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2017/11/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
+        "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -305,39 +296,12 @@
         "Strike-Rate": "14.29",
         "Opposition": "Eastern Storm",
         "Date": "2019/02/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2017/10/15",
         "Format": "OVERALL"
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2017/11/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "14.29",
-        "Opposition": "Eastern Storm",
-        "Date": "2019/02/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.25",
+        "Average": "0.50",
         "Strike-Rate": "11.11",
         "Opposition": "Eastern Storm",
         "Date": "2019/02/24",
@@ -345,5 +309,71 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "17/18",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/10/15",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2017-10-15-tuskers-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/02/24",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2019-02-24-tuskers-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 1,
+        "T20": 3
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2019/02/23",
+        "slug": "2019-02-23-tuskers-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

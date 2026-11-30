@@ -40,6 +40,76 @@ const WCA_TABLE = (() => {
         });
     }
 
+    // ------------------------------------------------------------------
+    // Numeric sorting with blanks ALWAYS last.
+    // A blank stat ("-": an average with no wickets, a strike rate with no
+    // balls faced) used to be sorted as the smallest value by DataTables'
+    // built-in "num" type. That's harmless when the best value is the
+    // biggest, but on a lower-is-better column (Bowling Average, Economy,
+    // Strike Rate - ascending is the first click) it put every blank row
+    // ABOVE the real best values: on the default T20 bowling view, ten full
+    // pages of dashes came before the first genuine average.
+    //
+    // A single sort key can't put blanks last in both directions (the
+    // descending sort just negates the comparison), so this uses
+    // DataTables' orderDataType hook: it's re-run on every sort and can see
+    // which direction the column is being sorted in, so blanks are keyed to
+    // +Infinity when ascending and -Infinity when descending - last either
+    // way. (A custom "-asc"/"-desc" comparator pair would NOT work here:
+    // DataTables only calls those when a type has no "-pre" formatter, and
+    // every numeric type does.)
+    // ------------------------------------------------------------------
+    function isBlankSortValue(v) {
+        return v === null || v === undefined || v === "" || (typeof v === "number" && isNaN(v));
+    }
+
+    let sortTypesRegistered = false;
+    // Registered lazily (first render) rather than at load, so this file
+    // doesn't depend on whether it was included before or after DataTables.
+    function ensureSortTypes() {
+        if (sortTypesRegistered) return;
+        $.fn.dataTable.ext.order["wca-blanks-last"] = function (settings, colIdx) {
+            const spec = settings.aaSorting.find(s => s[0] === colIdx);
+            const blank = (spec && spec[1] === "desc") ? -Infinity : Infinity;
+            const api = new $.fn.dataTable.Api(settings);
+            return api.cells(null, colIdx, { order: "index", search: "none" })
+                .render("sort").toArray()
+                .map(v => (isBlankSortValue(v) ? blank : Number(v)));
+        };
+        sortTypesRegistered = true;
+    }
+
+    // True when every non-blank sort value of this column is a number - the
+    // same columns DataTables' own type detection used to classify as "num".
+    function hasNumericSortData(key, rows) {
+        let numeric = 0;
+        for (const row of rows) {
+            const v = sortValue(key, row[key]);
+            if (v === null) continue;
+            if (typeof v !== "number") return false;
+            numeric += 1;
+        }
+        return numeric > 0;
+    }
+
+    // Display-only thousands separators for whole numbers of four or more
+    // digits ("6400" -> "6,400"; "1204*" -> "1,204*"), and the hanging
+    // not-out marker. Sorting, searching and
+    // the Minimum filter all read the raw value, so none of them see the
+    // commas. Columns that could hold a year-like value are left alone; in
+    // today's data only Runs, Balls and Balls Bowled reach four digits.
+    const NO_GROUPING = /year|season|date|span/i;
+    function groupThousands(key, data) {
+        const s = String(data);
+        // A trailing "*" (not out) hangs in the cell padding rather than
+        // taking up room in the digit column, so "203*" and "136" still end
+        // on the same digit when right-aligned.
+        const m = /^(\d+)(\*?)$/.exec(s);
+        if (!m || NO_GROUPING.test(key)) return WCA.escapeHtml(s);
+        const digits = m[1].length >= 4 ? m[1].replace(/\B(?=(\d{3})+(?!\d))/g, ",") : m[1];
+        return m[2] ? `${digits}<span class="wca-hang">*</span>` : digits;
+    }
+
     const LINK_KEYS = {
         Player: 1, Team: 1, Teams: 1, Team_Home: 1, Team_Away: 1,
         "Bowling Team": 1, "Batting Team": 1,
@@ -111,11 +181,73 @@ const WCA_TABLE = (() => {
         }));
     }
 
+    // Filter choices: numbers in number order, words ("Open", "OVERALL") ahead of them, everything else as text
+    // ("2005/06" before "2006/07"). So batting position reads Open, 3, 4 ... 11 rather than 10, 11, 3 ... Open.
+    function filterValueOrder(a, b) {
+        const na = a !== "" && !isNaN(Number(a)), nb = b !== "" && !isNaN(Number(b));
+        if (na && nb) return Number(a) - Number(b);
+        if (na !== nb) return na ? 1 : -1;
+        return a < b ? -1 : a > b ? 1 : 0;
+    }
+
+    /**
+     * Mouse drag-to-scroll on a table's scroll box: press anywhere that isn't a link or control and drag to move the
+     * table sideways and up / down (the box first; what it can't take scrolls the page). Touch screens already pan
+     * natively, so only the mouse is handled. A drag of a few pixels or less is still a click (sorting, links), and a
+     * real drag never sorts a column by accident.
+     */
+    function enableDragScroll(box) {
+        let start = null, dragged = false;
+        box.classList.add("wca-draggable");
+        box.addEventListener("mousedown", e => {
+            if (e.button !== 0 || e.target.closest("a, button, input, select, textarea, label")) return;
+            start = { x: e.clientX, y: e.clientY, left: box.scrollLeft, top: box.scrollTop, pageY: window.scrollY };
+            dragged = false;
+        });
+        window.addEventListener("mousemove", e => {
+            if (!start) return;
+            const dx = e.clientX - start.x, dy = e.clientY - start.y;
+            if (!dragged && Math.abs(dx) + Math.abs(dy) < 6) return;
+            if (!dragged) { dragged = true; box.classList.add("dragging"); }
+            e.preventDefault();
+            box.scrollLeft = start.left - dx;
+            const wantTop = start.top - dy;
+            box.scrollTop = wantTop;
+            const rest = wantTop - box.scrollTop;            // beyond the box's own top / bottom: move the page
+            window.scrollTo(window.scrollX, start.pageY + rest);
+        });
+        window.addEventListener("mouseup", () => {
+            if (!start) return;
+            start = null;
+            box.classList.remove("dragging");
+        });
+        box.addEventListener("click", e => {                 // the click that ends a drag must not sort or follow
+            if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; }
+        }, true);
+    }
+
     /** Parse a raw cell value into a value DataTables can sort numerically. */
+    // Dates are stored "2018/02/10" (sorting and the date -> match lookup use that); tables show "10 Feb 2018".
+    const DATE_RE = /^(\d{4})\/(\d{2})\/(\d{2})$/;
+    const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    function niceDate(v) {
+        const m = DATE_RE.exec(String(v || "").trim());
+        return m ? `${Number(m[3])} ${MONTH_NAMES[Number(m[2]) - 1]} ${m[1]}` : v;
+    }
+
     function sortValue(key, raw) {
         if (raw === null || raw === undefined) return null;
         const val = String(raw).trim();
         if (val === "" || val === "-") return null;
+
+        // Full dates ("2012/10/14") sort as one yyyymmdd number. Without this
+        // they fell through to parseFloat() below, which reads only the
+        // leading "2012" - so any Date column that wasn't a match link (e.g.
+        // the Seasons match list) sorted by YEAR alone and left everything
+        // inside a year in its original order, which is visibly wrong when
+        // sorting a season's matches newest-first.
+        const dm = /^(\d{4})\/(\d{2})\/(\d{2})$/.exec(val);
+        if (dm) return Number(dm[1]) * 10000 + Number(dm[2]) * 100 + Number(dm[3]);
 
         // Bowling figures like "3/24", sort by wickets first, runs second.
         if (/^BBI$|Best.?Bowl/i.test(key) && val.includes("/")) {
@@ -187,6 +319,7 @@ const WCA_TABLE = (() => {
      * @param {{col:string,dir:'asc'|'desc'}} [opts.defaultSort]
      * @param {string[]} [opts.lowerIsBetterCols]   columns where ascending is the "best first" direction (e.g. bowling Economy)
      * @param {boolean} [opts.enableThresholdFilter] adds a "column >= value" numeric filter control
+     * @param {Array}   [opts.bandFilters]         [{key, label, values:[50,100,...]}]: milestone buttons, row passes if key >= the chosen value
      * @param {boolean} [opts.compact]              hide DataTables paging/search/info chrome, for short fixed tables
      * @param {boolean} [opts.noFilters]             suppress the filter line entirely (use when Format/Season/Tier
      *                                                is shown as a normal visible column instead, e.g. a table
@@ -196,8 +329,17 @@ const WCA_TABLE = (() => {
      *                                                (e.g. Metric/Value) where the header is pure decoration,
      *                                                since one column already names itself. Not for anything
      *                                                with 3+ meaningfully different columns.
+     * @param {number}  [opts.topN]                  hard cap for "top N" leaderboards whose exported data is only
+     *                                                guaranteed complete up to rank N per filter combination
+     *                                                (records.html derives N from the manifest note, e.g. "Showing
+     *                                                the top 25 for the selected filters."). When set, the table
+     *                                                shows ONLY the first N rows that pass the active filters, ranked
+     *                                                in file order (or by opts.defaultSort in seasonLeaderboard mode,
+     *                                                where one file order can't rank across seasons), with no pager,
+     *                                                page-length control or entry count. See refreshAllowed() below.
      */
     function render(container, rows, opts = {}) {
+        ensureSortTypes();
         seq += 1;
         const tableId = `wcaTable${seq}`;
 
@@ -234,6 +376,18 @@ const WCA_TABLE = (() => {
         const stamp = WCA.detectStampColumns(rows);
         const cols = columnsFromRows(rows, stamp, opts);
         const lowerIsBetter = new Set(opts.lowerIsBetterCols || []);
+        cols.forEach(c => {
+            c.numericSort = !c.isLinked && !c.isDateLink && hasNumericSortData(c.key, rows);
+            // Right-aligned only when every value is a plain quantity ("160",
+            // "6,400", "53.33", "203*", or a "3/24" bowling figure). A date, a
+            // "2007 - 2026" span or a "23/24" season sorts numerically too but
+            // is a label, so it stays left-aligned like any other text.
+            c.alignEnd = c.numericSort && !NO_GROUPING.test(c.key) &&
+                rows.every(r => {
+                    const v = r[c.key];
+                    return v === null || v === undefined || v === "" || v === "-" || /^[+-]?[\d,.]+\*?$|^\d+\/\d+$/.test(String(v));
+                });
+        });
 
         // --- filter line: labeled Format / Season / Opposition Tier selects,
         // plus an optional "Minimum: <column> >= <value>" threshold filter.
@@ -259,8 +413,12 @@ const WCA_TABLE = (() => {
         // value" on that same column is redundant when higher is better
         // and actively backwards when lower is better (it would surface
         // worse-and-worse entries as the bar is raised).
+        // *_FilterOnly columns are never shown, but exist only to be filtered on (e.g. Wickets_FilterOnly
+        // next to a "4/21" figures column), so they belong in the Minimum choices too.
+        const filterOnlyCols = rows.length ? Object.keys(rows[0]).filter(k => k.endsWith("_FilterOnly"))
+            .map(k => ({ key: k, label: WCA.friendlyLabel(k) })) : [];
         const numericCols = (opts.enableThresholdFilter && !opts.noFilters)
-            ? cols.filter(c => c.key !== opts.thresholdExcludeCol && isNumericColumn(c.key, rows))
+            ? cols.concat(filterOnlyCols).filter(c => c.key !== opts.thresholdExcludeCol && isNumericColumn(c.key, rows))
             : [];
 
         // A filterDef's column can exist in the schema (detectStampColumns
@@ -283,8 +441,7 @@ const WCA_TABLE = (() => {
             // Milestone values ("500", "1000", "1500"...) don't - plain
             // string sort puts "1000" before "500" - so any filter column
             // whose values are ALL numeric sorts numerically instead.
-            const allNumeric = values.every(v => v !== "" && !isNaN(Number(v)));
-            values.sort(allNumeric ? (a, b) => Number(a) - Number(b) : undefined);
+            values.sort(filterValueOrder);
             filterValues.set(f.key, values);
         });
         const activeFilterDefs = filterDefs.filter(f => filterValues.get(f.key).length > 0);
@@ -304,17 +461,20 @@ const WCA_TABLE = (() => {
         let defaultScopeRows = rows;
         filterDefs.forEach(f => {
             const inScope = Array.from(new Set(defaultScopeRows.map(r => r[f.key]).filter(v => v !== undefined && v !== null && v !== "")));
-            const allNumeric = inScope.every(v => v !== "" && !isNaN(Number(v)));
-            inScope.sort(allNumeric ? (a, b) => Number(a) - Number(b) : undefined);
+            inScope.sort(filterValueOrder);
             const fallback = filterValues.get(f.key);
             const scoped = inScope.length ? inScope : fallback;
-            const defaultVal = scoped.includes("OVERALL") ? "OVERALL" : scoped[0];
+            const defaultVal = (f.key === "Format" && opts.defaultFormat && scoped.includes(opts.defaultFormat))
+                ? opts.defaultFormat
+                : (scoped.includes("OVERALL") ? "OVERALL" : scoped[0]);
             filterDefaults.set(f.key, defaultVal);
             defaultScopeRows = defaultScopeRows.filter(r => r[f.key] === defaultVal);
         });
 
         let filterLineHtml = "";
-        if (filterDefs.length || numericCols.length) {
+        const bands = (Array.isArray(opts.bandFilters) && !opts.noFilters) ? opts.bandFilters : [];
+        const bandMin = new Map(bands.map(b => [b.key, b.values[0]]));
+        if (filterDefs.length || numericCols.length || bands.length) {
             const segments = filterDefs.map(f => {
                 const values = filterValues.get(f.key);
                 // No blank "All X" option any more - OVERALL already exists
@@ -330,14 +490,33 @@ const WCA_TABLE = (() => {
                 // f.key is a tier column, not just one specific file.
                 const isTier = /_Opposition_Tier$/.test(f.key);
                 const tooltip = isTier
-                    ? ` <i class="bi bi-info-circle-fill text-warning" data-bs-toggle="tooltip" data-bs-placement="top"
+                    ? ` <i class="bi bi-info-circle-fill wca-info-icon" data-bs-toggle="tooltip" data-bs-placement="top"
                            title="For some seasons, official divisions did not exist. Selecting Div 1 or Div 2 applies a &#39;Proxy Opposition Tier&#39; based on end-of-season standings. This can be used to distinguish the standard of opposition rather than the official competition structure. See the About page for more information."></i>`
                     : "";
+                // opts.filterButtons: a filter with at most four choices (Format, Opposition Tier) shows as a row of
+                // buttons; the <select> stays (hidden) and remains the one source of truth, so everything that
+                // reads or listens to it works unchanged.
+                if (opts.filterButtons && values.length <= 4) {
+                    const order = v => f.key === "Format" ? ["List A", "T20", "OVERALL"].indexOf(v) : (v === "OVERALL" ? -1 : 0);
+                    const shown = values.slice().sort((a, b) => order(a) - order(b));
+                    const label = v => v === "OVERALL" ? (f.key === "Format" ? "Both" : "All") : (/bio-bubble/i.test(v) ? "No division" : v);
+                    const buttons = shown.map(v => `<button type="button" class="wca-seg-btn${v === defaultVal ? " active" : ""}" data-col-key="${f.key}" data-value="${WCA.escapeHtml(v)}" aria-pressed="${v === defaultVal}" title="${WCA.escapeHtml(WCA.displayValue(v))}">${WCA.escapeHtml(label(v))}</button>`).join("");
+                    return `<span class="wca-filter-label">${WCA.escapeHtml(f.label)}${tooltip}:</span>
+                        <span class="wca-seg" role="group" aria-label="${WCA.escapeHtml(f.label)}">${buttons}</span>
+                        <select class="wca-filter-select" data-col-key="${f.key}" aria-hidden="true" tabindex="-1" hidden>${options}</select>`;
+                }
                 return `<span class="wca-filter-label">${WCA.escapeHtml(f.label)}${tooltip}:</span>
                     <select class="wca-inline-select wca-filter-select" data-col-key="${f.key}" aria-label="${WCA.escapeHtml(f.label)}">
                         ${options}
                     </select>`;
             }).filter(Boolean);
+
+            // opts.bandFilters: milestone choices such as Runs 50+ / 100+ / 150+ / 200+, each a ">= value" filter
+            bands.forEach(b => {
+                const buttons = b.values.map((v, i) => `<button type="button" class="wca-seg-btn wca-band-btn${i === 0 ? " active" : ""}" data-band-key="${b.key}" data-min="${v}" aria-pressed="${i === 0}">${v}+</button>`).join("");
+                segments.push(`<span class="wca-filter-label">${WCA.escapeHtml(b.label)}:</span>
+                    <span class="wca-seg" role="group" aria-label="${WCA.escapeHtml(b.label)}">${buttons}</span>`);
+            });
 
             if (numericCols.length) {
                 segments.push(`<span class="wca-filter-label">Minimum:</span>
@@ -349,44 +528,52 @@ const WCA_TABLE = (() => {
                 <input type="number" class="wca-inline-number" id="${tableId}ThresholdVal" placeholder="value" aria-label="Minimum value">`);
             }
 
-            filterLineHtml = `<p class="wca-filter-line">${segments.join(" <span class=\"wca-filter-line-sep\">·</span> ")}</p>`;
+            // each label stays on one line with its control, so a wrap never splits "Opposition Tier" from its choices
+            filterLineHtml = `<p class="wca-filter-line">${segments.map(x => `<span class="wca-filter-item">${x}</span>`).join(" <span class=\"wca-filter-line-sep\">·</span> ")}</p>`;
         }
 
         // Records tables backed by trim_to_necessary_rows (consolidate.py)
-        // are only PROVEN correct up to rank 25 of whatever filter is
-        // active - the trimmed data beyond that is a gap-riddled leftover
-        // from OTHER filter combinations, not a real rank-26+ leaderboard.
-        // So wherever enableThresholdFilter is on, the length-changer ("l",
-        // Show 25/50/100/500) and pagination ("p", Next/Previous) controls
-        // must be off too, in the same place, rather than as a separately
-        // toggleable option a future change could enable without the
-        // other and silently reintroduce exactly this bug.
-        // Two genuinely separate concerns that happen to coincide on the
-        // Records page but not on Archive - conflating them by deriving
-        // one from enableThresholdFilter was a real bug: Archive also
-        // sets enableThresholdFilter (it's had that filter for longer
-        // than Records has), but Archive's data is deliberately uncapped
-        // and safe to page through in full, unlike trim_to_necessary_
-        // rows-backed Records data, which is only proven correct up to
-        // rank 25. So this needs its own explicit opt, set only where
-        // it's actually true, not inferred from a flag both pages share.
-        const hardCapTop25 = opts.hardCapTopN && !opts.noFilters;
+        // are only PROVEN correct up to rank N (25) of whatever filter
+        // combination is active - rows beyond that are a gap-riddled
+        // leftover kept for OTHER filter combinations, not a real rank N+1
+        // leaderboard. Such tables opt in with opts.topN, which does two
+        // things together, in one place, so one can't be switched on without
+        // the other:
+        //   1. the pager, "Show N" length control and "Showing x of y
+        //      entries" count are removed (the count would be a number of
+        //      leftover rows, not of real qualifying records), and
+        //   2. the rows themselves are capped to the first N that pass the
+        //      active filters (refreshAllowed() below) BEFORE any user
+        //      sorting - capping only what is shown on page 1 would still let
+        //      a click on another column header pull leftover rows into view.
+        // This used to be a boolean (hardCapTopN) that nothing ever passed,
+        // so every Records table showed a pager and a page 2 of wrong ranks.
+        // It is a separate, explicit opt (not inferred from
+        // enableThresholdFilter) because Archive also uses the threshold
+        // filter but its data is uncapped and safe to page through in full.
+        const topN = (Number.isInteger(opts.topN) && opts.topN > 0 && !opts.noFilters) ? opts.topN : null;
 
         const dtDom = opts.compact
             ? "t"
-            : hardCapTop25
+            : topN
                 ? "<'d-flex flex-wrap justify-content-between align-items-center mb-3'f>rt"
                 : "<'d-flex flex-wrap justify-content-between align-items-center mb-3'lf>rt<'d-flex flex-wrap justify-content-between align-items-center mt-2'ip>";
 
+        // A long table that is also wider than the page scrolls inside its own box on desktop, with the header kept
+        // in view, so the sideways scroll bar sits at the bottom of the screen instead of 50 rows down.
+        const tallTable = !opts.compact && (topN ? topN > 15 : (opts.pageLength || 25) > 15);
         container.innerHTML = `
         <div class="wca-table-container">
             ${filterLineHtml}
+            <div class="wca-scroll-wrap${tallTable ? " wca-scroll-tall" : ""}">
             <div class="table-responsive">
-                <table id="${tableId}" class="table table-dark table-striped table-hover wca-datatable ${opts.compact2col ? "wca-no-header" : ""}" style="width:100%">
+                <table id="${tableId}" class="table table-striped table-hover wca-datatable ${opts.compact2col ? "wca-no-header" : ""}" style="width:100%">
                     <thead>
                         <tr>${cols.map(c => `<th>${WCA.escapeHtml(c.label)}</th>`).join("")}</tr>
                     </thead>
                 </table>
+            </div>
+            <div class="wca-scroll-fade" aria-hidden="true"></div>
             </div>
         </div>`;
 
@@ -397,7 +584,7 @@ const WCA_TABLE = (() => {
             container.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
         }
 
-        const pageLength = hardCapTop25 ? 25 : (opts.pageLength || (opts.compact ? rows.length : 25));
+        const pageLength = topN ? topN : (opts.pageLength || (opts.compact ? rows.length : 25));
 
         const dt = $(`#${tableId}`).DataTable({
             data: rows,
@@ -409,7 +596,17 @@ const WCA_TABLE = (() => {
                 // protects any current or future column name containing a
                 // literal dot, not just this one.
                 data: c.key.replace(/\./g, "\\."),
-                className: (c.isLinked || c.isDateLink) ? "wrap-text" : "text-center",
+                // Numeric columns sort via the blanks-last hook registered in
+                // ensureSortTypes(); everything else keeps DataTables' own
+                // type detection (string, etc.).
+                type: c.numericSort ? "num" : undefined,
+                orderDataType: c.numericSort ? "wca-blanks-last" : undefined,
+                // Quantities right-aligned so digits line up (with tabular
+                // figures, see .wca-datatable in site.css). Labels that merely
+                // sort numerically (a "2007 - 2026" span, a "23/24" season)
+                // read as text, so they stay left-aligned like other text.
+                // dates ("10 Feb 2018") are short and never wrap, so they don't get the 150px wrap-text minimum
+                className: c.isDateLink ? "text-nowrap" : c.isLinked ? "wrap-text" : (c.alignEnd ? "text-end" : ""),
                 orderSequence: (c.isLinked || c.isDateLink) ? ["asc", "desc"] : (lowerIsBetter.has(c.key) ? ["asc", "desc"] : ["desc", "asc"]),
                 // Full row (3rd arg) is needed for isDateLink, the link
                 // target depends on this row's Opposition/Opponent value
@@ -421,12 +618,15 @@ const WCA_TABLE = (() => {
                                 ? opts.matchDateLink.index[`${data}|${row[c.pairKey]}`]
                                 : null;
                             if (data === null || data === undefined || data === "") return "-";
+                            // the lookup uses the stored "2018/02/10"; only what's shown changes
                             return slug
-                                ? `<a class="wca-entity-link" href="${WCA.matchUrl(slug)}">${WCA.escapeHtml(data)}</a>`
-                                : WCA.escapeHtml(data); // miss, plain text, never a dead link
+                                ? `<a class="wca-entity-link" href="${WCA.matchUrl(slug)}">${WCA.escapeHtml(niceDate(data))}</a>`
+                                : WCA.escapeHtml(niceDate(data)); // miss, plain text, never a dead link
                         }
                         if (c.isLinked) return WCA.renderCell(c.key, data);
-                        return (data === null || data === undefined || data === "") ? "-" : WCA.escapeHtml(data);
+                        if (data === null || data === undefined || data === "") return "-";
+                        if (DATE_RE.test(String(data))) return WCA.escapeHtml(niceDate(data));
+                        return c.numericSort ? groupThousands(c.key, data) : WCA.escapeHtml(data);
                     }
                     if (dtType === "sort" || dtType === "type") {
                         return (c.isLinked || c.isDateLink) ? String(data || "") : sortValue(c.key, data);
@@ -439,9 +639,9 @@ const WCA_TABLE = (() => {
             searching: true, // must stay on even in compact mode, it gates the whole
                               // custom-filter pipeline (Format/Season/threshold), not just
                               // the visible search box, which is hidden via the dom string instead
-            info: !opts.compact && !hardCapTop25,
+            info: !opts.compact && !topN,
             pageLength: pageLength,
-            lengthMenu: hardCapTop25 ? undefined : [25, 50, 100, 500],
+            lengthMenu: topN ? undefined : [25, 50, 100, 500],
             order: (() => {
                 if (!opts.defaultSort) return [];
                 const idx = cols.findIndex(c => c.key === opts.defaultSort.col);
@@ -479,6 +679,28 @@ const WCA_TABLE = (() => {
             const select = container.querySelector(`.wca-filter-select[data-col-key="${f.key}"]`);
             select.addEventListener("change", applyCustomFilter);
         });
+        container.querySelectorAll(".wca-band-btn").forEach(btn => btn.addEventListener("click", () => {
+            const key = btn.dataset.bandKey;
+            bandMin.set(key, parseFloat(btn.dataset.min));
+            container.querySelectorAll(`.wca-band-btn[data-band-key="${key}"]`).forEach(b => {
+                const on = b === btn;
+                b.classList.toggle("active", on);
+                b.setAttribute("aria-pressed", on);
+            });
+            applyCustomFilter();
+        }));
+        container.querySelectorAll(".wca-seg-btn[data-col-key]").forEach(btn => btn.addEventListener("click", () => {
+            const key = btn.dataset.colKey;
+            const select = container.querySelector(`.wca-filter-select[data-col-key="${key}"]`);
+            if (!select || select.value === btn.dataset.value) return;
+            select.value = btn.dataset.value;
+            container.querySelectorAll(`.wca-seg-btn[data-col-key="${key}"]`).forEach(b => {
+                const on = b === btn;
+                b.classList.toggle("active", on);
+                b.setAttribute("aria-pressed", on);
+            });
+            select.dispatchEvent(new Event("change"));
+        }));
 
         // numeric threshold filter, plugged into DataTables' custom search API
         const thresholdColSel = document.getElementById(`${tableId}ThresholdCol`);
@@ -486,11 +708,16 @@ const WCA_TABLE = (() => {
         if (thresholdColSel) thresholdColSel.addEventListener("change", applyCustomFilter);
         if (thresholdValInput) thresholdValInput.addEventListener("keyup", applyCustomFilter);
 
-        const customFilterFn = function (settings, searchData, dataIndex, rowData) {
-            if (settings.nTable !== dt.table().node()) return true; // don't affect other tables on the page
+        // Does this row satisfy the Format/Season/Tier selects and the
+        // Minimum filter? (Pure predicate - no cap applied here.)
+        function rowPasses(rowData) {
             for (const f of filterDefs) {
                 const select = container.querySelector(`.wca-filter-select[data-col-key="${f.key}"]`);
                 if (select && select.value && rowData[f.key] !== select.value) return false;
+            }
+            for (const [key, min] of bandMin) {
+                const val = sortValue(key, rowData[key]);
+                if (typeof val !== "number" || val < min) return false;
             }
             if (thresholdColSel && thresholdColSel.value && thresholdValInput.value !== "") {
                 const min = parseFloat(thresholdValInput.value);
@@ -499,16 +726,71 @@ const WCA_TABLE = (() => {
                 if (typeof val !== "number" || isNaN(min) || val < min) return false;
             }
             return true;
+        }
+
+        // topN tables only: the DataTables row indexes allowed to show. Built
+        // from the ORIGINAL rows (index i === rows[i], the order they were
+        // handed to DataTables), never from DataTables' own pass order, which
+        // follows the current sort and would make "the first N" depend on
+        // whichever column was last clicked.
+        //   - Normal case: the first N passing rows in file order - the file
+        //     is already ranked within each Format/Season/Tier combination
+        //     (verified for every capped Records type).
+        //   - seasonLeaderboard: the file holds one ranked block PER SEASON,
+        //     so file order can't rank across seasons - rank by the caller's
+        //     defaultSort column instead (blanks last, ties keep file order).
+        let allowed = null;
+        // opts.previewRows (topN tables only): show the first few, with a "Show all N" button under the table
+        const previewRows = (topN && Number.isInteger(opts.previewRows) && opts.previewRows < topN) ? opts.previewRows : null;
+        let expanded = false;
+        let moreBtn = null;
+        if (previewRows) {
+            moreBtn = document.createElement("button");
+            moreBtn.type = "button";
+            moreBtn.className = "wca-show-all";
+            container.appendChild(moreBtn);
+            moreBtn.addEventListener("click", () => { expanded = true; applyCustomFilter(); });
+        }
+        const rankCol = (opts.seasonLeaderboard && opts.defaultSort) ? opts.defaultSort.col : null;
+        const rankAsc = !!(opts.defaultSort && opts.defaultSort.dir === "asc");
+        if (topN && opts.seasonLeaderboard && !rankCol) {
+            console.warn("WCA_TABLE: topN + seasonLeaderboard needs opts.defaultSort to rank across seasons");
+        }
+        function refreshAllowed() {
+            if (!topN) return;
+            let idx = [];
+            for (let i = 0; i < rows.length; i++) if (rowPasses(rows[i])) idx.push(i);
+            if (rankCol) {
+                const val = i => sortValue(rankCol, rows[i][rankCol]);
+                idx = idx.map(i => ({ i, v: val(i) })).sort((a, b) => {
+                    const aBlank = typeof a.v !== "number", bBlank = typeof b.v !== "number";
+                    if (aBlank || bBlank) return aBlank && bBlank ? 0 : (aBlank ? 1 : -1);
+                    return rankAsc ? a.v - b.v : b.v - a.v;
+                }).map(o => o.i);
+            }
+            const cap = (previewRows && !expanded) ? Math.min(previewRows, topN) : topN;
+            allowed = new Set(idx.slice(0, cap));
+            if (moreBtn) {
+                const total = Math.min(idx.length, topN);
+                moreBtn.hidden = expanded || total <= cap;
+                moreBtn.textContent = `Show all ${total}`;
+            }
+        }
+
+        const customFilterFn = function (settings, searchData, dataIndex, rowData) {
+            if (settings.nTable !== dt.table().node()) return true; // don't affect other tables on the page
+            return allowed ? allowed.has(dataIndex) : rowPasses(rowData);
         };
         $.fn.dataTable.ext.search.push(customFilterFn);
 
         // The initial draw during $().DataTable() above ran BEFORE this
         // search function existed, so it always showed every row regardless
-        // of any pre-selected filter value (e.g. defaultToOverall). Redraw
+        // of any pre-selected filter default (e.g. OVERALL). Redraw
         // once now that the search function is actually registered.
+        refreshAllowed();
         dt.draw();
 
-        function applyCustomFilter() { dt.draw(); }
+        function applyCustomFilter() { refreshAllowed(); dt.draw(); }
 
         // clean up this table's custom search function when the container is
         // re-rendered (caller calls render() again), otherwise filters from
@@ -517,6 +799,22 @@ const WCA_TABLE = (() => {
             const i = $.fn.dataTable.ext.search.indexOf(customFilterFn);
             if (i !== -1) $.fn.dataTable.ext.search.splice(i, 1);
         });
+
+        // A table wider than the screen scrolls sideways (first column pinned, see site.css); a fade on the
+        // right edge shows there is more, and goes once the last column is in view.
+        const scroller = container.querySelector(".table-responsive");
+        const fade = container.querySelector(".wca-scroll-fade");
+        if (scroller && fade) {
+            const updateFade = () => {
+                const more = scroller.scrollWidth - scroller.clientWidth - scroller.scrollLeft > 4;
+                fade.classList.toggle("on", more);
+            };
+            scroller.addEventListener("scroll", updateFade, { passive: true });
+            window.addEventListener("resize", updateFade);
+            dt.on("draw", updateFade);
+            updateFade();
+        }
+        if (scroller) enableDragScroll(scroller);
 
         containerTables.set(container, dt);
 

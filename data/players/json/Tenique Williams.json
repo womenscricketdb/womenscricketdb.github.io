@@ -836,7 +836,7 @@
       {
         "Date": "2026/03/08",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "1 ct",
         "Match_Slug": "2026-03-08-eastern-storm-limpopo-lillies"
@@ -910,7 +910,7 @@
       {
         "Date": "2026/03/30",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2026-03-30-iinyathi-eastern-storm"
@@ -918,7 +918,7 @@
       {
         "Date": "2025/11/08",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/2",
         "Fielding": "",
         "Match_Slug": "2025-11-08-eastern-storm-rhinos"
@@ -1030,15 +1030,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "7",
-        "Runs": "50",
-        "Average": "10.00",
-        "Strike-Rate": "83.33",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/08",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
@@ -1094,35 +1085,17 @@
       },
       {
         "Innings": "7",
-        "Runs": "109",
-        "Average": "18.17",
-        "Strike-Rate": "48.02",
-        "Opposition": "Rhinos",
-        "Date": "2025/11/08",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
-        "Runs": "109",
-        "Average": "15.57",
-        "Strike-Rate": "48.02",
-        "Opposition": "Iinyathi",
-        "Date": "2026/03/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
         "Runs": "111",
-        "Average": "13.88",
+        "Average": "18.50",
         "Strike-Rate": "48.05",
         "Opposition": "Heat",
         "Date": "2026/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "146",
-        "Average": "16.22",
+        "Average": "20.86",
         "Strike-Rate": "50.69",
         "Opposition": "Kei",
         "Date": "2026/04/03",
@@ -1229,53 +1202,26 @@
       },
       {
         "Innings": "12",
-        "Runs": "150",
-        "Average": "15.00",
-        "Strike-Rate": "53.57",
-        "Opposition": "Rhinos",
-        "Date": "2025/11/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "13",
         "Runs": "159",
-        "Average": "15.90",
+        "Average": "17.67",
         "Strike-Rate": "55.40",
         "Opposition": "Rhinos",
         "Date": "2025/11/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
-        "Runs": "159",
-        "Average": "14.45",
-        "Strike-Rate": "55.40",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "15",
-        "Runs": "159",
-        "Average": "13.25",
-        "Strike-Rate": "55.40",
-        "Opposition": "Iinyathi",
-        "Date": "2026/03/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "16",
+        "Innings": "13",
         "Runs": "161",
-        "Average": "12.38",
+        "Average": "16.10",
         "Strike-Rate": "55.33",
         "Opposition": "Heat",
         "Date": "2026/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "14",
         "Runs": "196",
-        "Average": "14.00",
+        "Average": "17.82",
         "Strike-Rate": "56.32",
         "Opposition": "Kei",
         "Date": "2026/04/03",
@@ -1500,5 +1446,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "22/23",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/10/09",
+      "team": "Eastern Storm",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2022-10-09-limpopo-lillies-eastern-storm",
+      "bat": {
+        "runs": "14*",
+        "balls": 22
+      },
+      "bowl": "0/15",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/04/03",
+      "team": "Eastern Storm",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2026-04-03-kei-eastern-storm",
+      "bat": {
+        "runs": "35",
+        "balls": 57
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 17,
+        "List A": 10,
+        "T20": 7
+      },
+      "runs": {
+        "total": 196,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "41",
+        "format": "List A",
+        "date": "2024/04/04",
+        "slug": "2024-04-04-iinyathi-eastern-storm",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "1/5",
+        "format": "T20",
+        "date": "2025/11/09",
+        "slug": "2025-11-09-eastern-storm-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

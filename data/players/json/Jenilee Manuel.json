@@ -249,7 +249,7 @@
       {
         "Date": "2013/10/13",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-10-13-badgers-boland"
@@ -302,15 +302,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2013/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "1",
         "Average": "-",
         "Strike-Rate": "10.00",
@@ -356,53 +347,44 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2013/10/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "1.00",
+        "Average": "-",
         "Strike-Rate": "10.00",
         "Opposition": "Boland",
         "Date": "2013/11/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "7.69",
         "Opposition": "Boland",
         "Date": "2014/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "6.06",
         "Opposition": "Cobras",
         "Date": "2014/02/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "7",
-        "Average": "2.33",
+        "Average": "3.50",
         "Strike-Rate": "15.91",
         "Opposition": "Kei",
         "Date": "2014/02/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "7",
-        "Average": "1.75",
+        "Average": "2.33",
         "Strike-Rate": "14.89",
         "Opposition": "Iinyathi",
         "Date": "2014/02/22",
@@ -410,5 +392,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "13/14",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/10/13",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2013-10-13-badgers-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/10/13",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2013-10-13-badgers-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/02/22",
+      "team": "Badgers",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2014-02-22-badgers-iinyathi",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 5,
+        "T20": 1
+      },
+      "runs": {
+        "total": 7,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5*",
+        "format": "List A",
+        "date": "2014/02/08",
+        "slug": "2014-02-08-badgers-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

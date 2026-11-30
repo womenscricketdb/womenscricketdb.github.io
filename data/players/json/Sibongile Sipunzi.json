@@ -135,11 +135,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/01/29",
-        "Opposition": "Boland",
-        "Position": "5",
+        "Date": "2011/01/16",
+        "Opposition": "Warriors",
+        "Position": "4",
         "Runs": "0",
-        "Balls": "6",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -784,5 +784,94 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": [
+          "10/11"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "3",
+        "balls": 20
+      },
+      "bowl": "3/77",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "3",
+        "balls": 20
+      },
+      "bowl": "3/77",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/03/26",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2011-03-26-kei-badgers",
+      "bat": {
+        "runs": "1",
+        "balls": 8
+      },
+      "bowl": "0/54",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 10,
+        "List A": 10,
+        "T20": 0
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2011/02/27",
+        "slug": "2011-02-27-warriors-kei",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 12,
+        "List A": 12,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/77",
+        "format": "List A",
+        "date": "2010/10/09",
+        "slug": "2010-10-09-badgers-kei",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

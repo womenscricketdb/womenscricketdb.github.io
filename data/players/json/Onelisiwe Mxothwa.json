@@ -548,7 +548,7 @@
       {
         "Date": "2025/10/31",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
         "Match_Slug": "2025-10-31-boland-iinyathi"
@@ -629,15 +629,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "16.67",
-        "Opposition": "Boland",
-        "Date": "2025/10/31",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "20",
         "Average": "-",
@@ -657,53 +648,44 @@
       },
       {
         "Innings": "3",
-        "Runs": "21",
-        "Average": "21.00",
-        "Strike-Rate": "38.89",
-        "Opposition": "Boland",
-        "Date": "2025/10/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "24",
-        "Average": "12.00",
+        "Average": "24.00",
         "Strike-Rate": "37.50",
         "Opposition": "Boland",
         "Date": "2025/11/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "32",
-        "Average": "10.67",
+        "Average": "16.00",
         "Strike-Rate": "37.65",
         "Opposition": "Limpopo Lillies",
         "Date": "2026/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "36",
-        "Average": "9.00",
+        "Average": "12.00",
         "Strike-Rate": "36.73",
         "Opposition": "Rhinos",
         "Date": "2026/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "42",
-        "Average": "8.40",
+        "Average": "10.50",
         "Strike-Rate": "36.84",
         "Opposition": "Tuskers",
         "Date": "2026/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "43",
-        "Average": "7.17",
+        "Average": "8.60",
         "Strike-Rate": "37.07",
         "Opposition": "Knights",
         "Date": "2026/04/03",
@@ -838,5 +820,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/10/18",
+      "team": "Iinyathi",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2025-10-18-iinyathi-warriors",
+      "bat": {
+        "runs": "20*",
+        "balls": 48
+      },
+      "bowl": "0/28",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/04/03",
+      "team": "Iinyathi",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2026-04-03-knights-iinyathi",
+      "bat": {
+        "runs": "1",
+        "balls": 2
+      },
+      "bowl": "1/6",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 6,
+        "T20": 2
+      },
+      "runs": {
+        "total": 43,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "20*",
+        "format": "List A",
+        "date": "2025/10/18",
+        "slug": "2025-10-18-iinyathi-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/6",
+        "format": "List A",
+        "date": "2026/04/03",
+        "slug": "2026-04-03-knights-iinyathi",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

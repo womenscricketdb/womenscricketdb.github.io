@@ -131,22 +131,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2019/11/23",
-        "Opposition": "Iinyathi",
-        "Position": "10",
+        "Date": "2019/10/19",
+        "Opposition": "Warriors",
+        "Position": "9",
         "Runs": "0",
-        "Balls": "4",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2019/10/19",
-        "Opposition": "Warriors",
-        "Position": "9",
+        "Date": "2019/11/23",
+        "Opposition": "Iinyathi",
+        "Position": "10",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -396,7 +396,7 @@
       {
         "Date": "2017/01/08",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-01-08-iinyathi-badgers"
@@ -404,7 +404,7 @@
       {
         "Date": "2016/10/30",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-10-30-tuskers-badgers"
@@ -451,35 +451,17 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2016/10/30",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2017/01/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "-",
         "Strike-Rate": "50.00",
         "Opposition": "Kei",
         "Date": "2017/11/26",
         "Format": "T20"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "2.00",
         "Strike-Rate": "33.33",
         "Opposition": "Warriors",
         "Date": "2019/10/20",
@@ -496,62 +478,44 @@
       },
       {
         "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "16.67",
-        "Opposition": "Tuskers",
-        "Date": "2016/10/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "7",
-        "Average": "2.33",
+        "Average": "3.50",
         "Strike-Rate": "28.00",
         "Opposition": "Iinyathi",
         "Date": "2017/01/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "7",
-        "Average": "1.75",
-        "Strike-Rate": "28.00",
-        "Opposition": "Iinyathi",
-        "Date": "2017/01/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "4.50",
         "Strike-Rate": "31.03",
         "Opposition": "Kei",
         "Date": "2017/11/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "9",
-        "Average": "1.80",
+        "Average": "3.00",
         "Strike-Rate": "30.00",
         "Opposition": "Warriors",
         "Date": "2019/10/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "9",
-        "Average": "1.50",
+        "Average": "2.25",
         "Strike-Rate": "28.12",
         "Opposition": "Warriors",
         "Date": "2019/10/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "9",
-        "Average": "1.29",
+        "Average": "1.80",
         "Strike-Rate": "25.00",
         "Opposition": "Iinyathi",
         "Date": "2019/11/23",
@@ -559,5 +523,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "16/17",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/10/29",
+      "team": "Badgers",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2016-10-29-tuskers-badgers",
+      "bat": {
+        "runs": "1",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/11/23",
+      "team": "Badgers",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2019-11-23-iinyathi-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 4,
+        "T20": 4
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2017/01/07",
+        "slug": "2017-01-07-iinyathi-badgers",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -126,17 +126,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2022/02/06",
-        "Opposition": "Warriors",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2019/10/27",
         "Opposition": "Iinyathi",
         "Position": "6",
@@ -151,6 +140,17 @@
         "Date": "2020/01/19",
         "Opposition": "Badgers",
         "Position": "6",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2022/02/06",
+        "Opposition": "Warriors",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -410,7 +410,7 @@
       {
         "Date": "2022/02/06",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-02-06-warriors-kei"
@@ -418,7 +418,7 @@
       {
         "Date": "2020/01/19",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-01-19-kei-badgers"
@@ -472,24 +472,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Warriors",
-        "Date": "2022/02/06",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
@@ -518,29 +500,11 @@
       },
       {
         "Innings": "4",
-        "Runs": "9",
-        "Average": "2.25",
-        "Strike-Rate": "75.00",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "10",
-        "Average": "2.00",
+        "Average": "2.50",
         "Strike-Rate": "71.43",
         "Opposition": "Warriors",
         "Date": "2022/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "10",
-        "Average": "1.67",
-        "Strike-Rate": "71.43",
-        "Opposition": "Warriors",
-        "Date": "2022/02/06",
         "Format": "OVERALL"
       }
     ],
@@ -600,5 +564,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "19/20",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/10/26",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2019-10-26-kei-iinyathi",
+      "bat": {
+        "runs": "1",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/02/06",
+      "team": "Kei",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2022-02-06-warriors-kei",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 3,
+        "T20": 3
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2020/01/18",
+        "slug": "2020-01-18-kei-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/7",
+        "format": "T20",
+        "date": "2019/10/27",
+        "slug": "2019-10-27-kei-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -137,14 +137,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2012/01/15",
-        "Opposition": "Kei",
+        "Date": "2011/11/05",
+        "Opposition": "Cobras",
         "Position": "10",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       },
       {
         "Format": "T20",
@@ -410,7 +410,7 @@
       {
         "Date": "2012/01/15",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
         "Match_Slug": "2012-01-15-warriors-kei"
@@ -434,7 +434,7 @@
       {
         "Date": "2011/01/30",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2011-01-30-warriors-badgers"
@@ -442,7 +442,7 @@
       {
         "Date": "2011/01/16",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/1",
         "Fielding": "",
         "Match_Slug": "2011-01-16-kei-warriors"
@@ -452,7 +452,7 @@
       {
         "Date": "2012/10/14",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
         "Match_Slug": "2012-10-14-iinyathi-warriors"
@@ -460,7 +460,7 @@
       {
         "Date": "2012/10/06",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/9",
         "Fielding": "",
         "Match_Slug": "2012-10-06-warriors-kei"
@@ -471,53 +471,26 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2011/01/16",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2011/01/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "7",
-        "Average": "2.33",
+        "Average": "7.00",
         "Strike-Rate": "28.00",
         "Opposition": "Iinyathi",
         "Date": "2011/10/08",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "7",
-        "Average": "1.75",
+        "Average": "3.50",
         "Strike-Rate": "22.58",
         "Opposition": "Cobras",
         "Date": "2011/11/05",
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Runs": "7",
-        "Average": "1.40",
-        "Strike-Rate": "22.58",
-        "Opposition": "Kei",
-        "Date": "2012/01/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "10",
-        "Average": "1.67",
+        "Average": "3.33",
         "Strike-Rate": "23.81",
         "Opposition": "Cobras",
         "Date": "2012/02/11",
@@ -525,92 +498,29 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2012/10/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2012/10/14",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2011/01/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2011/01/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "7",
-        "Average": "2.33",
+        "Average": "7.00",
         "Strike-Rate": "28.00",
         "Opposition": "Iinyathi",
         "Date": "2011/10/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "7",
-        "Average": "1.75",
+        "Average": "3.50",
         "Strike-Rate": "22.58",
         "Opposition": "Cobras",
         "Date": "2011/11/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "7",
-        "Average": "1.40",
-        "Strike-Rate": "22.58",
-        "Opposition": "Kei",
-        "Date": "2012/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "10",
-        "Average": "1.67",
+        "Average": "3.33",
         "Strike-Rate": "23.81",
         "Opposition": "Cobras",
         "Date": "2012/02/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "10",
-        "Average": "1.43",
-        "Strike-Rate": "23.81",
-        "Opposition": "Kei",
-        "Date": "2012/10/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "10",
-        "Average": "1.25",
-        "Strike-Rate": "23.81",
-        "Opposition": "Iinyathi",
-        "Date": "2012/10/14",
         "Format": "OVERALL"
       }
     ],
@@ -724,5 +634,83 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "10/11",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/01/16",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2011-01-16-kei-warriors",
+      "bat": null,
+      "bowl": "0/1",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/01/16",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2011-01-16-kei-warriors",
+      "bat": null,
+      "bowl": "0/1",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/10/14",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2012-10-14-iinyathi-warriors",
+      "bat": null,
+      "bowl": "0/21",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 6,
+        "T20": 2
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2011/10/08",
+        "slug": "2011-10-08-iinyathi-warriors",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/9",
+        "format": "T20",
+        "date": "2012/10/06",
+        "slug": "2012-10-06-warriors-kei",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

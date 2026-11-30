@@ -274,5 +274,77 @@
       "Metric": "Last Match",
       "Value": "2009/10/04"
     }
-  ]
+  ],
+  "page": {
+    "city": "Durban",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Dolphins",
+        "matches": 3,
+        "from": "06/07",
+        "to": "09/10"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 3,
+        "first": "2006/10/07",
+        "last": "2009/10/04",
+        "bf": 2,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2009/10/04",
+        "season": "09/10",
+        "format": "List A",
+        "venue": "UKZN 4 Oval",
+        "winner": "Dolphins",
+        "margin": "246",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2009-10-04-dolphins-heat",
+        "no_scorecard": false,
+        "home_team": "Dolphins",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2006/10/22",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "UKZN 4 Oval",
+        "winner": "Dolphins",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2006-10-22-dolphins-limpopo-lillies",
+        "no_scorecard": false,
+        "home_team": "Dolphins",
+        "away_team": "Limpopo Lillies"
+      },
+      {
+        "date": "2006/10/07",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "UKZN 4 Oval",
+        "winner": "Dolphins",
+        "margin": "76",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2006-10-07-dolphins-tuskers",
+        "no_scorecard": false,
+        "home_team": "Dolphins",
+        "away_team": "Tuskers"
+      }
+    ]
+  }
 }

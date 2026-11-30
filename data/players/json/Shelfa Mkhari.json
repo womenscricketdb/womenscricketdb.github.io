@@ -345,5 +345,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/12/02",
+      "team": "Limpopo Lillies",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2023-12-02-limpopo-lillies-tuskers",
+      "bat": {
+        "runs": "15*",
+        "balls": 23
+      },
+      "bowl": "1/18",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/03/24",
+      "team": "Limpopo Lillies",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2024-03-24-dragons-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/19",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 15,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "15*",
+        "format": "List A",
+        "date": "2023/12/02",
+        "slug": "2023-12-02-limpopo-lillies-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/18",
+        "format": "List A",
+        "date": "2023/12/02",
+        "slug": "2023-12-02-limpopo-lillies-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

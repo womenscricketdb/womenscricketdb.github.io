@@ -70,17 +70,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2005/11/06",
-        "Opposition": "Boland",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "3",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2005/10/30",
         "Opposition": "Heat",
         "Position": "4",
@@ -89,6 +78,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2005/11/06",
+        "Opposition": "Boland",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "3",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       },
       {
         "Format": "List A",
@@ -293,7 +293,7 @@
       {
         "Date": "2005/10/30",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/27",
         "Fielding": "1 ct",
         "Match_Slug": "2005-10-30-heat-cobras"
@@ -306,33 +306,24 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2005/10/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2005/11/06",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "16",
-        "Average": "8.00",
+        "Average": "16.00",
         "Strike-Rate": "80.00",
         "Opposition": "Iinyathi",
         "Date": "2009/10/04",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "5.33",
+        "Average": "8.00",
         "Strike-Rate": "61.54",
         "Opposition": "Badgers",
         "Date": "2009/11/01",
@@ -342,33 +333,24 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2005/10/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2005/11/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "16",
-        "Average": "8.00",
+        "Average": "16.00",
         "Strike-Rate": "80.00",
         "Opposition": "Iinyathi",
         "Date": "2009/10/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "5.33",
+        "Average": "8.00",
         "Strike-Rate": "61.54",
         "Opposition": "Badgers",
         "Date": "2009/11/01",
@@ -421,5 +403,86 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "05/06",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/30",
+      "team": "Cobras",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2005-10-30-heat-cobras",
+      "bat": null,
+      "bowl": "2/27",
+      "field": "1 ct",
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/30",
+      "team": "Cobras",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2005-10-30-heat-cobras",
+      "bat": null,
+      "bowl": "2/27",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2009/11/01",
+      "team": "Cobras",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2009-11-01-cobras-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 16,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "16*",
+        "format": "List A",
+        "date": "2009/10/04",
+        "slug": "2009-10-04-iinyathi-cobras",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/27",
+        "format": "List A",
+        "date": "2005/10/30",
+        "slug": "2005-10-30-heat-cobras",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
+  }
 }

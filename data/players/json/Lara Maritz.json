@@ -27,11 +27,43 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Kei",
+        "Innings": "1",
+        "Runs": "3",
+        "Average": "3.00",
+        "Strike-Rate": "21.43"
+      },
+      {
+        "Format": "List A",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "0.00",
+        "Strike-Rate": "0.00"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Lions",
         "Innings": "0",
         "Runs": "0",
         "Average": "-",
         "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Kei",
+        "Innings": "1",
+        "Runs": "25",
+        "Average": "-",
+        "Strike-Rate": "138.89"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Runs": "15",
+        "Average": "15.00",
+        "Strike-Rate": "187.50"
       },
       {
         "Format": "T20",
@@ -76,6 +108,30 @@
         "Strike-Rate": "45.07"
       },
       {
+        "Format": "List A",
+        "Venue": "Boland Park, Paarl",
+        "Innings": "1",
+        "Runs": "3",
+        "Average": "3.00",
+        "Strike-Rate": "21.43"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Boland Park, Paarl",
+        "Innings": "1",
+        "Runs": "25",
+        "Average": "-",
+        "Strike-Rate": "138.89"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Buffalo Park",
+        "Innings": "1",
+        "Runs": "15",
+        "Average": "15.00",
+        "Strike-Rate": "187.50"
+      },
+      {
         "Format": "T20",
         "Venue": "Bloemfontein Oval",
         "Innings": "1",
@@ -103,23 +159,23 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "4",
-        "Runs": "32",
+        "Innings": "6",
+        "Runs": "35",
         "High Score": "13",
-        "Average": "8.00",
+        "Average": "5.83",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "42.11"
+        "Strike Rate*": "36.84"
       },
       {
         "Format": "T20",
-        "Innings": "3",
-        "Runs": "16",
-        "High Score": "11",
-        "Average": "5.33",
+        "Innings": "5",
+        "Runs": "56",
+        "High Score": "25",
+        "Average": "14.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "76.19"
+        "Strike Rate*": "119.15"
       }
     ],
     "top5": [
@@ -158,6 +214,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2026/11/07",
+        "Opposition": "Kei",
+        "Position": "5",
+        "Runs": "3",
+        "Balls": "14",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "21.43"
+      },
+      {
+        "Format": "List A",
         "Date": "2025/03/01",
         "Opposition": "Lions",
         "Position": "9",
@@ -168,15 +235,26 @@
         "Strike-Rate": ""
       },
       {
-        "Format": "List A",
-        "Date": "2025/03/08",
-        "Opposition": "Cobras",
-        "Position": "8",
-        "Runs": "0",
-        "Balls": "5",
-        "Fours": "0",
+        "Format": "T20",
+        "Date": "2026/11/08",
+        "Opposition": "Kei",
+        "Position": "2",
+        "Runs": "25*",
+        "Balls": "18",
+        "Fours": "5",
         "Sixes": "0",
-        "Strike-Rate": "0"
+        "Strike-Rate": "138.89"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/18",
+        "Opposition": "Iinyathi",
+        "Position": "5",
+        "Runs": "15",
+        "Balls": "8",
+        "Fours": "2",
+        "Sixes": "1",
+        "Strike-Rate": "187.5"
       },
       {
         "Format": "T20",
@@ -210,28 +288,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "33.33"
-      },
-      {
-        "Format": "T20",
-        "Date": "2025/03/02",
-        "Opposition": "Lions",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2024/12/01",
-        "Opposition": "Knights",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -268,11 +324,53 @@
         "6s": "1",
         "Teams": "Badgers",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "0",
+        "Runs": "3",
+        "Highest Score": "3",
+        "Average": "1.50",
+        "Strike-Rate": "15.79",
+        "100s": "0",
+        "50s": "0",
+        "0s": "1",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Boland",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "1",
+        "Runs": "40",
+        "Highest Score": "25*",
+        "Average": "40.00",
+        "Strike-Rate": "153.85",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "7",
+        "6s": "1",
+        "Teams": "Boland",
+        "Format": "T20"
       }
     ]
   },
   "bowling": {
     "byOpposition": [
+      {
+        "Format": "List A",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Wickets": "4",
+        "Average": "4.75",
+        "Economy": "2.33"
+      },
       {
         "Format": "List A",
         "Opposition": "Knights",
@@ -304,6 +402,14 @@
         "Wickets": "0",
         "Average": "-",
         "Economy": "5.33"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "12.00",
+        "Economy": "6.00"
       },
       {
         "Format": "T20",
@@ -341,36 +447,60 @@
     "byVenue": [
       {
         "Format": "List A",
+        "Venue": "Buffalo Park",
+        "Innings": "1",
+        "Wickets": "4",
+        "Average": "4.75",
+        "Economy": "2.33"
+      },
+      {
+        "Format": "List A",
         "Venue": "Recreation Ground",
         "Innings": "4",
         "Wickets": "1",
         "Average": "61.00",
         "Economy": "6.10"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Buffalo Park",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "12.00",
+        "Economy": "6.00"
       }
     ],
     "career": [
       {
         "Format": "List A",
-        "Innings": "5",
-        "Wickets": "1",
-        "Average": "87.00",
-        "Economy": "6.21",
-        "Best Figures": "1/10",
-        "3-fors": "0",
+        "Innings": "6",
+        "Wickets": "5",
+        "Average": "21.20",
+        "Economy": "4.78",
+        "Best Figures": "4/19",
+        "3-fors": "1",
         "5-fors": "0"
       },
       {
         "Format": "T20",
-        "Innings": "5",
-        "Wickets": "0",
-        "Average": "-",
-        "Economy": "8.40",
-        "Best Figures": "0/4",
+        "Innings": "6",
+        "Wickets": "1",
+        "Average": "54.00",
+        "Economy": "7.71",
+        "Best Figures": "1/12",
         "3-fors": "0",
         "5-fors": "0"
       }
     ],
     "top5": [
+      {
+        "Format": "List A",
+        "Date": "2026/10/17",
+        "Opposition": "Iinyathi",
+        "Figures": "4-19",
+        "Overs": "8.1",
+        "Economy": "2.33"
+      },
       {
         "Format": "List A",
         "Date": "2024/11/30",
@@ -404,12 +534,12 @@
         "Economy": "7.67"
       },
       {
-        "Format": "List A",
-        "Date": "2025/03/08",
-        "Opposition": "Cobras",
-        "Figures": "0-26",
-        "Overs": "4",
-        "Economy": "6.5"
+        "Format": "T20",
+        "Date": "2026/10/18",
+        "Opposition": "Iinyathi",
+        "Figures": "1-12",
+        "Overs": "2",
+        "Economy": "6"
       },
       {
         "Format": "T20",
@@ -442,14 +572,6 @@
         "Figures": "0-10",
         "Overs": "1",
         "Economy": "10"
-      },
-      {
-        "Format": "T20",
-        "Date": "2024/12/01",
-        "Opposition": "Knights",
-        "Figures": "0-12",
-        "Overs": "1",
-        "Economy": "12"
       }
     ],
     "bySeason": [
@@ -486,6 +608,40 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Boland",
+        "Matches": "2",
+        "Innings": "1",
+        "Overs": "8.1",
+        "Maidens": "2",
+        "Runs": "19",
+        "Wickets": "4",
+        "BBI": "4/19",
+        "Average": "4.75",
+        "Economy": "2.33",
+        "Strike-Rate": "12.25",
+        "4 Wickets": "1",
+        "5 Wickets": "0",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Boland",
+        "Matches": "2",
+        "Innings": "1",
+        "Overs": "2.0",
+        "Maidens": "0",
+        "Runs": "12",
+        "Wickets": "1",
+        "BBI": "1/12",
+        "Average": "12.00",
+        "Economy": "6.00",
+        "Strike-Rate": "12.00",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -493,14 +649,14 @@
     "career": [
       {
         "Format": "List A",
-        "Catches": "3",
+        "Catches": "4",
         "Stumpings": "0",
         "Matches as Wicketkeeper": "0",
         "Matches as Captain": "0"
       },
       {
         "Format": "T20",
-        "Catches": "1",
+        "Catches": "2",
         "Stumpings": "0",
         "Matches as Wicketkeeper": "0",
         "Matches as Captain": "0"
@@ -509,32 +665,48 @@
     "span": [
       {
         "Format": "List A",
-        "Teams Represented": "Badgers",
-        "Total Matches": "5",
+        "Teams Represented": "Badgers, Boland",
+        "Total Matches": "7",
         "First Match": "2024/11/30",
-        "Last Match": "2025/03/08",
-        "Career Span": "2024 - 2025"
+        "Last Match": "2026/11/07",
+        "Career Span": "2024 - 2026"
       },
       {
         "Format": "T20",
-        "Teams Represented": "Badgers",
-        "Total Matches": "6",
+        "Teams Represented": "Badgers, Boland",
+        "Total Matches": "8",
         "First Match": "2024/12/01",
-        "Last Match": "2025/03/23",
-        "Career Span": "2024 - 2025"
+        "Last Match": "2026/11/08",
+        "Career Span": "2024 - 2026"
       },
       {
         "Format": "Overall",
-        "Teams Represented": "Badgers",
-        "Total Matches": "11",
+        "Teams Represented": "Badgers, Boland",
+        "Total Matches": "15",
         "First Match": "2024/11/30",
-        "Last Match": "2025/03/23",
-        "Career Span": "2024 - 2025"
+        "Last Match": "2026/11/08",
+        "Career Span": "2024 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/11/07",
+        "Opponent": "Kei",
+        "Batting": "3 (14)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-07-boland-kei"
+      },
+      {
+        "Date": "2026/10/17",
+        "Opponent": "Iinyathi",
+        "Batting": "0 (5)",
+        "Bowling": "4/19",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-10-17-iinyathi-boland"
+      },
       {
         "Date": "2025/03/08",
         "Opponent": "Cobras",
@@ -546,7 +718,7 @@
       {
         "Date": "2025/03/01",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/23",
         "Fielding": "1 ct",
         "Match_Slug": "2025-03-01-badgers-lions"
@@ -578,6 +750,22 @@
     ],
     "T20": [
       {
+        "Date": "2026/11/08",
+        "Opponent": "Kei",
+        "Batting": "25* (18)",
+        "Bowling": "–",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-11-08-boland-kei"
+      },
+      {
+        "Date": "2026/10/18",
+        "Opponent": "Iinyathi",
+        "Batting": "15 (8)",
+        "Bowling": "1/12",
+        "Fielding": "",
+        "Match_Slug": "2026-10-18-iinyathi-boland"
+      },
+      {
         "Date": "2025/03/23",
         "Opponent": "Knights",
         "Batting": "11 (8)",
@@ -596,7 +784,7 @@
       {
         "Date": "2025/03/02",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/7",
         "Fielding": "1 ct",
         "Match_Slug": "2025-03-02-badgers-lions"
@@ -604,7 +792,7 @@
       {
         "Date": "2025/02/16",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
         "Match_Slug": "2025-02-16-titans-badgers"
@@ -620,7 +808,7 @@
       {
         "Date": "2024/12/01",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2024-12-01-badgers-knights"
@@ -660,72 +848,72 @@
         "Innings": "4",
         "Runs": "32",
         "Average": "8.00",
-        "Strike-Rate": "45.07",
-        "Opposition": "Lions",
-        "Date": "2025/03/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
-        "Runs": "32",
-        "Average": "6.40",
         "Strike-Rate": "42.11",
         "Opposition": "Cobras",
         "Date": "2025/03/08",
         "Format": "List A"
       },
       {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2024/12/01",
-        "Format": "T20"
+        "Innings": "5",
+        "Runs": "32",
+        "Average": "6.40",
+        "Strike-Rate": "39.51",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
+        "Format": "List A"
       },
       {
-        "Innings": "2",
+        "Innings": "6",
+        "Runs": "35",
+        "Average": "5.83",
+        "Strike-Rate": "36.84",
+        "Opposition": "Kei",
+        "Date": "2026/11/07",
+        "Format": "List A"
+      },
+      {
+        "Innings": "1",
         "Runs": "3",
-        "Average": "1.50",
+        "Average": "3.00",
         "Strike-Rate": "42.86",
         "Opposition": "Cobras",
         "Date": "2024/12/15",
         "Format": "T20"
       },
       {
-        "Innings": "3",
-        "Runs": "3",
-        "Average": "1.00",
-        "Strike-Rate": "42.86",
-        "Opposition": "Titans",
-        "Date": "2025/02/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "3",
-        "Average": "0.75",
-        "Strike-Rate": "42.86",
-        "Opposition": "Lions",
-        "Date": "2025/03/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
+        "Innings": "2",
         "Runs": "5",
-        "Average": "1.00",
+        "Average": "2.50",
         "Strike-Rate": "38.46",
         "Opposition": "Cobras",
         "Date": "2025/03/09",
         "Format": "T20"
       },
       {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "2.67",
+        "Average": "5.33",
         "Strike-Rate": "76.19",
         "Opposition": "Knights",
         "Date": "2025/03/23",
+        "Format": "T20"
+      },
+      {
+        "Innings": "4",
+        "Runs": "31",
+        "Average": "7.75",
+        "Strike-Rate": "106.90",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
+        "Format": "T20"
+      },
+      {
+        "Innings": "5",
+        "Runs": "56",
+        "Average": "14.00",
+        "Strike-Rate": "119.15",
+        "Opposition": "Kei",
+        "Date": "2026/11/08",
         "Format": "T20"
       },
       {
@@ -739,92 +927,92 @@
       },
       {
         "Innings": "2",
-        "Runs": "8",
-        "Average": "4.00",
-        "Strike-Rate": "61.54",
-        "Opposition": "Knights",
-        "Date": "2024/12/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "21",
-        "Average": "7.00",
+        "Average": "10.50",
         "Strike-Rate": "43.75",
         "Opposition": "Cobras",
         "Date": "2024/12/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "24",
-        "Average": "6.00",
+        "Average": "8.00",
         "Strike-Rate": "43.64",
         "Opposition": "Cobras",
         "Date": "2024/12/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "24",
-        "Average": "4.80",
-        "Strike-Rate": "43.64",
-        "Opposition": "Titans",
-        "Date": "2025/02/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "35",
-        "Average": "5.83",
+        "Average": "8.75",
         "Strike-Rate": "44.87",
         "Opposition": "Titans",
         "Date": "2025/02/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "35",
-        "Average": "5.00",
-        "Strike-Rate": "44.87",
-        "Opposition": "Lions",
-        "Date": "2025/03/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "35",
-        "Average": "4.38",
-        "Strike-Rate": "44.87",
-        "Opposition": "Lions",
-        "Date": "2025/03/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "35",
-        "Average": "3.89",
+        "Average": "7.00",
         "Strike-Rate": "42.17",
         "Opposition": "Cobras",
         "Date": "2025/03/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "6",
         "Runs": "37",
-        "Average": "3.70",
+        "Average": "6.17",
         "Strike-Rate": "41.57",
         "Opposition": "Cobras",
         "Date": "2025/03/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "7",
         "Runs": "48",
-        "Average": "4.36",
+        "Average": "6.86",
         "Strike-Rate": "49.48",
         "Opposition": "Knights",
         "Date": "2025/03/23",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "8",
+        "Runs": "48",
+        "Average": "6.00",
+        "Strike-Rate": "47.06",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "9",
+        "Runs": "63",
+        "Average": "7.00",
+        "Strike-Rate": "57.27",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "10",
+        "Runs": "66",
+        "Average": "6.60",
+        "Strike-Rate": "53.23",
+        "Opposition": "Kei",
+        "Date": "2026/11/07",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "11",
+        "Runs": "91",
+        "Average": "9.10",
+        "Strike-Rate": "64.08",
+        "Opposition": "Kei",
+        "Date": "2026/11/08",
         "Format": "OVERALL"
       }
     ],
@@ -875,6 +1063,15 @@
         "Format": "List A"
       },
       {
+        "Innings": "6",
+        "Wickets": "5",
+        "Average": "21.20",
+        "Economy": "4.78",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
@@ -917,6 +1114,15 @@
         "Economy": "8.40",
         "Opposition": "Knights",
         "Date": "2025/03/23",
+        "Format": "T20"
+      },
+      {
+        "Innings": "6",
+        "Wickets": "1",
+        "Average": "54.00",
+        "Economy": "7.71",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
         "Format": "T20"
       },
       {
@@ -1008,7 +1214,118 @@
         "Opposition": "Knights",
         "Date": "2025/03/23",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "11",
+        "Wickets": "5",
+        "Average": "29.60",
+        "Economy": "5.45",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "12",
+        "Wickets": "6",
+        "Average": "26.67",
+        "Economy": "5.49",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
+        "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": []
+      },
+      {
+        "team": "Boland",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/11/30",
+      "team": "Badgers",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2024-11-30-badgers-knights",
+      "bat": {
+        "runs": "8",
+        "balls": 13
+      },
+      "bowl": "1/10",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2024/11/30",
+      "team": "Badgers",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2024-11-30-badgers-knights",
+      "bat": {
+        "runs": "8",
+        "balls": 13
+      },
+      "bowl": "1/10",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/11/08",
+      "team": "Boland",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2026-11-08-boland-kei",
+      "bat": {
+        "runs": "25*",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 15,
+        "List A": 7,
+        "T20": 8
+      },
+      "runs": {
+        "total": 91,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "25*",
+        "format": "T20",
+        "date": "2026/11/08",
+        "slug": "2026-11-08-boland-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 6,
+        "List A": 5,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "4/19",
+        "format": "List A",
+        "date": "2026/10/17",
+        "slug": "2026-10-17-iinyathi-boland",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 6,
+        "caught": 6,
+        "stumped": 0
+      }
+    }
   }
 }

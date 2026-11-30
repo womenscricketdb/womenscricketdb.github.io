@@ -1134,7 +1134,7 @@
       {
         "Date": "2023/02/05",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
         "Match_Slug": "2023-02-05-titans-dragons"
@@ -1776,17 +1776,8 @@
       },
       {
         "Innings": "22",
-        "Runs": "260",
-        "Average": "15.29",
-        "Strike-Rate": "66.67",
-        "Opposition": "Dragons",
-        "Date": "2023/02/05",
-        "Format": "T20"
-      },
-      {
-        "Innings": "23",
         "Runs": "306",
-        "Average": "17.00",
+        "Average": "18.00",
         "Strike-Rate": "68.76",
         "Opposition": "Dragons",
         "Date": "2023/04/02",
@@ -2579,33 +2570,24 @@
         "Innings": "54",
         "Runs": "788",
         "Average": "17.91",
-        "Strike-Rate": "45.26",
-        "Opposition": "Dragons",
-        "Date": "2023/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "55",
-        "Runs": "788",
-        "Average": "17.51",
         "Strike-Rate": "45.18",
         "Opposition": "Dolphins",
         "Date": "2023/03/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "56",
+        "Innings": "55",
         "Runs": "812",
-        "Average": "17.65",
+        "Average": "18.04",
         "Strike-Rate": "45.09",
         "Opposition": "Dragons",
         "Date": "2023/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "57",
+        "Innings": "56",
         "Runs": "858",
-        "Average": "18.26",
+        "Average": "18.65",
         "Strike-Rate": "46.23",
         "Opposition": "Dragons",
         "Date": "2023/04/02",
@@ -2902,5 +2884,106 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "17/18",
+        "last": "20/21",
+        "captain": []
+      },
+      {
+        "team": "Eastern Storm",
+        "first": "21/22",
+        "last": "21/22",
+        "captain": [
+          "21/22"
+        ]
+      },
+      {
+        "team": "Titans",
+        "first": "22/23",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/10/15",
+      "team": "Lions",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2017-10-15-knights-lions",
+      "bat": {
+        "runs": "8",
+        "balls": 24
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2017/10/15",
+      "team": "Lions",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2017-10-15-knights-lions",
+      "bat": {
+        "runs": "8",
+        "balls": 24
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2023/04/02",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2023-04-02-dragons-titans",
+      "bat": {
+        "runs": "46",
+        "balls": 55
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 57,
+        "List A": 34,
+        "T20": 23
+      },
+      "runs": {
+        "total": 858,
+        "hundreds": 0,
+        "fifties": 4
+      },
+      "highest": {
+        "value": "61",
+        "format": "List A",
+        "date": "2018/11/03",
+        "slug": "2018-11-03-lions-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 10,
+        "List A": 6,
+        "T20": 4
+      },
+      "best_bowling": {
+        "value": "2/6",
+        "format": "List A",
+        "date": "2021/10/25",
+        "slug": "2021-10-25-eastern-storm-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 14,
+        "caught": 14,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -1935,5 +1935,83 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "20/21",
+        "last": "24/25",
+        "captain": [
+          "21/22",
+          "24/25"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2021/03/05",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2021-03-05-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "1",
+        "balls": 5
+      },
+      "bowl": "0/9",
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/04/02",
+      "team": "Rhinos",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2025-04-02-boland-rhinos",
+      "bat": {
+        "runs": "13",
+        "balls": 50
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 30,
+        "List A": 22,
+        "T20": 8
+      },
+      "runs": {
+        "total": 271,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "32",
+        "format": "T20",
+        "date": "2022/10/30",
+        "slug": "2022-10-30-heat-rhinos",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 7,
+        "List A": 5,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "4/49",
+        "format": "List A",
+        "date": "2022/03/19",
+        "slug": "2022-03-19-knights-rhinos",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

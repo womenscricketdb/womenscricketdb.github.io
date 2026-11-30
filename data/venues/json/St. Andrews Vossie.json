@@ -10,7 +10,7 @@
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
-      "Average Score": "208"
+      "Average Score": "191"
     },
     {
       "Format": "T20",
@@ -19,16 +19,10 @@
       "Average Score": "72"
     },
     {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "72"
-    },
-    {
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "91.2"
+      "Average Score": "95.5"
     },
     {
       "Format": "List A",
@@ -43,12 +37,6 @@
       "Average Score": "73"
     },
     {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "73"
-    },
-    {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
@@ -58,17 +46,11 @@
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
-      "Average Score": "208.1"
+      "Average Score": "191.1"
     },
     {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average Winning Score",
-      "Average Score": "73"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
       "Average Score": "73"
     }
@@ -536,5 +518,397 @@
       "Metric": "Last Match",
       "Value": "2026/04/03"
     }
-  ]
+  ],
+  "page": {
+    "city": "Bloemfontein",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Knights",
+        "matches": 7,
+        "from": "16/17",
+        "to": "25/26"
+      },
+      {
+        "team": "Iinyathi",
+        "matches": 3,
+        "from": "16/17",
+        "to": "25/26"
+      },
+      {
+        "team": "Boland",
+        "matches": 3,
+        "from": "16/17",
+        "to": "24/25"
+      },
+      {
+        "team": "Warriors",
+        "matches": 3,
+        "from": "24/25",
+        "to": "25/26"
+      },
+      {
+        "team": "Dolphins",
+        "matches": 1,
+        "from": "18/19",
+        "to": "18/19"
+      },
+      {
+        "team": "Lions",
+        "matches": 1,
+        "from": "18/19",
+        "to": "18/19"
+      },
+      {
+        "team": "Dragons",
+        "matches": 1,
+        "from": "18/19",
+        "to": "18/19"
+      },
+      {
+        "team": "Rhinos",
+        "matches": 1,
+        "from": "24/25",
+        "to": "24/25"
+      },
+      {
+        "team": "Eastern Storm",
+        "matches": 1,
+        "from": "24/25",
+        "to": "24/25"
+      },
+      {
+        "team": "Heat",
+        "matches": 1,
+        "from": "25/26",
+        "to": "25/26"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 21,
+        "first": "2017/03/30",
+        "last": "2026/04/03",
+        "bf": 11,
+        "ch": 8
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2022/03/20",
+        "last": "2022/03/20",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2026/04/03",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Warriors",
+        "margin": "119",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-04-03-warriors-limpopo-lillies",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Limpopo Lillies"
+      },
+      {
+        "date": "2026/04/02",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Tuskers",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2026-04-02-iinyathi-tuskers",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Tuskers"
+      },
+      {
+        "date": "2026/04/01",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Heat",
+        "margin": "3",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-04-01-heat-limpopo-lillies",
+        "no_scorecard": false,
+        "home_team": "Heat",
+        "away_team": "Limpopo Lillies"
+      },
+      {
+        "date": "2026/03/31",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Boland",
+        "margin": "165",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-03-31-knights-boland",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Boland"
+      },
+      {
+        "date": "2026/03/30",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Warriors",
+        "margin": "155",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-03-30-warriors-rhinos",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2025/04/02",
+        "season": "24/25",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Eastern Storm",
+        "margin": "131",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2025-04-02-eastern-storm-kei",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Kei"
+      },
+      {
+        "date": "2025/04/01",
+        "season": "24/25",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2025-04-01-rhinos-heat",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2025/03/31",
+        "season": "24/25",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Dragons",
+        "margin": "123",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2025-03-31-warriors-dragons",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2025/03/30",
+        "season": "24/25",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Eastern Storm",
+        "margin": "69",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2025-03-30-boland-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Eastern Storm"
+      },
+      {
+        "date": "2025/03/29",
+        "season": "24/25",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2025-03-29-iinyathi-rhinos",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2022/03/20",
+        "season": "21/22",
+        "format": "T20",
+        "venue": "St. Andrews Vossie",
+        "winner": "Knights",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2022-03-20-knights-rhinos",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2022/03/19",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Knights",
+        "margin": "287",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-03-19-knights-rhinos",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2019/03/29",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Dragons",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-29-dragons-cobras",
+        "no_scorecard": false,
+        "home_team": "Dragons",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2019/03/28",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Dragons",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-28-knights-dragons",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2019/03/27",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Lions",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-27-lions-dolphins",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2019/03/26",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Cobras",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-26-boland-cobras",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2019/03/25",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Dragons",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-25-dolphins-dragons",
+        "no_scorecard": false,
+        "home_team": "Dolphins",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2017/04/03",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Knights",
+        "margin": "2",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2017-04-03-knights-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Iinyathi"
+      },
+      {
+        "date": "2017/04/02",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Knights",
+        "margin": "3",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2017-04-02-knights-warriors",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Warriors"
+      },
+      {
+        "date": "2017/04/01",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Titans",
+        "margin": "73",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2017-04-01-boland-titans",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2017/03/31",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Lions",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2017-03-31-iinyathi-lions",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2017/03/30",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "St. Andrews Vossie",
+        "winner": "Titans",
+        "margin": "187",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2017-03-30-knights-titans",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Titans"
+      }
+    ]
+  }
 }

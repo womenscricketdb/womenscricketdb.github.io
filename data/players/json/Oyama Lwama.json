@@ -58,9 +58,9 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2014/02/15",
-        "Opposition": "Boland",
-        "Position": "8",
+        "Date": "2010/10/09",
+        "Opposition": "Badgers",
+        "Position": "9",
         "Runs": "0",
         "Balls": "2",
         "Fours": "0",
@@ -69,20 +69,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/03/12",
-        "Opposition": "Boland",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "7",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2011/02/26",
-        "Opposition": "Iinyathi",
-        "Position": "9",
+        "Date": "2011/01/16",
+        "Opposition": "Warriors",
+        "Position": "10",
         "Runs": "0",
         "Balls": "2",
         "Fours": "0",
@@ -102,11 +91,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/01/16",
-        "Opposition": "Warriors",
-        "Position": "10",
+        "Date": "2011/02/26",
+        "Opposition": "Iinyathi",
+        "Position": "9",
         "Runs": "0",
         "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2011/03/12",
+        "Opposition": "Boland",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "7",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -492,5 +492,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "10/11",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "1/50",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "1/50",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/02/15",
+      "team": "Kei",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2014-02-15-kei-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2010/10/09",
+        "slug": "2010-10-09-badgers-kei",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/50",
+        "format": "List A",
+        "date": "2010/10/09",
+        "slug": "2010-10-09-badgers-kei",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

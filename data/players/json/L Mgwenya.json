@@ -117,7 +117,7 @@
       {
         "Date": "2018/11/04",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
         "Match_Slug": "2018-11-04-eastern-storm-rhinos"
@@ -125,26 +125,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2018/11/04",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2018/11/04",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -165,5 +146,68 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/04",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2018-11-04-eastern-storm-rhinos",
+      "bat": null,
+      "bowl": "0/18",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2018/11/04",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2018-11-04-eastern-storm-rhinos",
+      "bat": null,
+      "bowl": "0/18",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/18",
+        "format": "T20",
+        "date": "2018/11/04",
+        "slug": "2018-11-04-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -256,11 +256,11 @@
       },
       {
         "Format": "T20",
-        "Date": "2022/03/06",
-        "Opposition": "Warriors",
-        "Position": "1",
+        "Date": "2022/02/20",
+        "Opposition": "Kei",
+        "Position": "3",
         "Runs": "0",
-        "Balls": "4",
+        "Balls": "2",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -482,7 +482,7 @@
       {
         "Date": "2022/03/19",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-03-19-boland-badgers"
@@ -506,7 +506,7 @@
       {
         "Date": "2022/01/22",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-01-22-badgers-iinyathi"
@@ -571,44 +571,26 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2022/01/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "2.00",
+        "Average": "-",
         "Strike-Rate": "66.67",
         "Opposition": "Kei",
         "Date": "2022/02/19",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "8",
-        "Average": "4.00",
+        "Average": "8.00",
         "Strike-Rate": "23.53",
         "Opposition": "Warriors",
         "Date": "2022/03/05",
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "8",
-        "Average": "2.67",
-        "Strike-Rate": "23.53",
-        "Opposition": "Boland",
-        "Date": "2022/03/19",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "17",
-        "Average": "4.25",
+        "Average": "8.50",
         "Strike-Rate": "34.69",
         "Opposition": "Knights",
         "Date": "2022/04/09",
@@ -625,89 +607,71 @@
       },
       {
         "Innings": "2",
-        "Runs": "25",
-        "Average": "12.50",
-        "Strike-Rate": "54.35",
-        "Opposition": "Iinyathi",
-        "Date": "2022/01/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "36",
-        "Average": "12.00",
+        "Average": "18.00",
         "Strike-Rate": "51.43",
         "Opposition": "Iinyathi",
         "Date": "2022/01/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "38",
-        "Average": "12.67",
+        "Average": "19.00",
         "Strike-Rate": "52.05",
         "Opposition": "Kei",
         "Date": "2022/02/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "38",
-        "Average": "9.50",
+        "Average": "12.67",
         "Strike-Rate": "50.67",
         "Opposition": "Kei",
         "Date": "2022/02/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "44",
-        "Average": "8.80",
+        "Average": "11.00",
         "Strike-Rate": "41.51",
         "Opposition": "Warriors",
         "Date": "2022/03/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "44",
-        "Average": "7.33",
+        "Average": "8.80",
         "Strike-Rate": "40.00",
         "Opposition": "Warriors",
         "Date": "2022/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
-        "Runs": "44",
-        "Average": "6.29",
-        "Strike-Rate": "40.00",
-        "Opposition": "Boland",
-        "Date": "2022/03/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "61",
-        "Average": "7.62",
+        "Average": "10.17",
         "Strike-Rate": "44.53",
         "Opposition": "Boland",
         "Date": "2022/03/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "70",
-        "Average": "7.78",
+        "Average": "10.00",
         "Strike-Rate": "46.05",
         "Opposition": "Knights",
         "Date": "2022/04/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "71",
-        "Average": "7.89",
+        "Average": "10.14",
         "Strike-Rate": "46.10",
         "Opposition": "Cobras",
         "Date": "2023/11/19",
@@ -715,5 +679,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "19/20",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2020/02/23",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2020-02-23-badgers-boland",
+      "bat": {
+        "runs": "25",
+        "balls": 46
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2023/11/19",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "T20",
+      "slug": "2023-11-19-cobras-badgers",
+      "bat": {
+        "runs": "1*",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2023/11/19",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "T20",
+      "slug": "2023-11-19-cobras-badgers",
+      "bat": {
+        "runs": "1*",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 5,
+        "T20": 6
+      },
+      "runs": {
+        "total": 71,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "25",
+        "format": "T20",
+        "date": "2020/02/23",
+        "slug": "2020-02-23-badgers-boland",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

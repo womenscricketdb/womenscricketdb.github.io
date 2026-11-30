@@ -88,11 +88,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/03/09",
-        "Opposition": "Eastern Storm",
-        "Position": "7",
+        "Date": "2012/11/24",
+        "Opposition": "Rhinos",
+        "Position": "3",
         "Runs": "0",
-        "Balls": "6",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -110,11 +110,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2012/11/24",
-        "Opposition": "Rhinos",
-        "Position": "3",
+        "Date": "2013/03/09",
+        "Opposition": "Eastern Storm",
+        "Position": "7",
         "Runs": "0",
-        "Balls": "3",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -497,5 +497,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/10/14",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2012-10-14-eastern-storm-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/10/14",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2012-10-14-eastern-storm-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/03/09",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2013-03-09-eastern-storm-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": "0/5",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2012/11/10",
+        "slug": "2012-11-10-lions-limpopo-lillies",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/22",
+        "format": "List A",
+        "date": "2012/11/24",
+        "slug": "2012-11-24-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

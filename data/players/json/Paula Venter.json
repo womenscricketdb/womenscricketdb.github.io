@@ -121,17 +121,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2006/01/14",
-        "Opposition": "Lions",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "1",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2005/11/13",
         "Opposition": "Limpopo Lillies",
         "Position": "7",
@@ -143,14 +132,25 @@
       },
       {
         "Format": "List A",
-        "Date": "2006/03/12",
-        "Opposition": "Dragons",
+        "Date": "2006/01/14",
+        "Opposition": "Lions",
         "Position": "10",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2006/01/22",
+        "Opposition": "Titans",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "7",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -440,7 +440,7 @@
       {
         "Date": "2006/03/12",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/35",
         "Fielding": "",
         "Match_Slug": "2006-03-12-rhinos-dragons"
@@ -505,21 +505,12 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Dragons",
-        "Date": "2006/03/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Warriors",
         "Date": "2008/03/26",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -528,18 +519,18 @@
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "1",
-        "Average": "0.14",
+        "Average": "0.17",
         "Strike-Rate": "2.33",
         "Opposition": "Tuskers",
         "Date": "2008/03/28",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "6",
-        "Average": "0.75",
+        "Average": "0.86",
         "Strike-Rate": "7.79",
         "Opposition": "Badgers",
         "Date": "2008/03/29",
@@ -577,21 +568,12 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Dragons",
-        "Date": "2006/03/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Warriors",
         "Date": "2008/03/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -600,18 +582,18 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "1",
-        "Average": "0.14",
+        "Average": "0.17",
         "Strike-Rate": "2.33",
         "Opposition": "Tuskers",
         "Date": "2008/03/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "6",
-        "Average": "0.75",
+        "Average": "0.86",
         "Strike-Rate": "7.79",
         "Opposition": "Badgers",
         "Date": "2008/03/29",
@@ -746,5 +728,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/13",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2005-11-13-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "2/16",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/13",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2005-11-13-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "2/16",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2008/03/29",
+      "team": "Rhinos",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2008-03-29-rhinos-badgers",
+      "bat": {
+        "runs": "5",
+        "balls": 34
+      },
+      "bowl": "0/23",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2008/03/29",
+        "slug": "2008-03-29-rhinos-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/15",
+        "format": "List A",
+        "date": "2008/03/28",
+        "slug": "2008-03-28-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -556,7 +556,7 @@
       {
         "Date": "2023/10/08",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2023-10-08-dragons-eastern-storm"
@@ -673,26 +673,17 @@
       },
       {
         "Innings": "3",
-        "Runs": "18",
-        "Average": "6.00",
-        "Strike-Rate": "47.37",
-        "Opposition": "Dragons",
-        "Date": "2023/10/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
         "Runs": "43",
-        "Average": "10.75",
+        "Average": "14.33",
         "Strike-Rate": "56.58",
         "Opposition": "Dragons",
         "Date": "2024/11/03",
         "Format": "T20"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "44",
-        "Average": "8.80",
+        "Average": "11.00",
         "Strike-Rate": "55.70",
         "Opposition": "Tuskers",
         "Date": "2025/01/26",
@@ -756,60 +747,51 @@
         "Innings": "7",
         "Runs": "66",
         "Average": "9.43",
-        "Strike-Rate": "47.14",
-        "Opposition": "Dragons",
-        "Date": "2023/10/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "66",
-        "Average": "8.25",
         "Strike-Rate": "46.48",
         "Opposition": "Limpopo Lillies",
         "Date": "2023/11/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "71",
-        "Average": "7.89",
+        "Average": "8.88",
         "Strike-Rate": "48.30",
         "Opposition": "Tuskers",
         "Date": "2023/11/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "73",
-        "Average": "7.30",
+        "Average": "8.11",
         "Strike-Rate": "43.45",
         "Opposition": "Boland",
         "Date": "2024/04/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "74",
-        "Average": "6.73",
+        "Average": "7.40",
         "Strike-Rate": "41.34",
         "Opposition": "Warriors",
         "Date": "2024/04/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "99",
-        "Average": "8.25",
+        "Average": "9.00",
         "Strike-Rate": "45.62",
         "Opposition": "Dragons",
         "Date": "2024/11/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "100",
-        "Average": "7.69",
+        "Average": "8.33",
         "Strike-Rate": "45.45",
         "Opposition": "Tuskers",
         "Date": "2025/01/26",
@@ -836,5 +818,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "22/23",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/10/01",
+      "team": "Eastern Storm",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2022-10-01-eastern-storm-tuskers",
+      "bat": {
+        "runs": "41",
+        "balls": 54
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/01/26",
+      "team": "Eastern Storm",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2025-01-26-eastern-storm-tuskers",
+      "bat": {
+        "runs": "1",
+        "balls": 3
+      },
+      "bowl": "0/20",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 13,
+        "List A": 8,
+        "T20": 5
+      },
+      "runs": {
+        "total": 100,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "41",
+        "format": "List A",
+        "date": "2022/10/01",
+        "slug": "2022-10-01-eastern-storm-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/20",
+        "format": "T20",
+        "date": "2025/01/26",
+        "slug": "2025-01-26-eastern-storm-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

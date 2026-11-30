@@ -218,9 +218,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2012/10/07",
-        "Opposition": "Rhinos",
-        "Position": "11",
+        "Date": "2012/10/06",
+        "Opposition": "Limpopo Lillies",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -229,9 +229,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2012/10/06",
-        "Opposition": "Limpopo Lillies",
-        "Position": "9",
+        "Date": "2012/10/07",
+        "Opposition": "Rhinos",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -618,7 +618,7 @@
       {
         "Date": "2012/10/07",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/8",
         "Fielding": "",
         "Match_Slug": "2012-10-07-lions-rhinos"
@@ -626,7 +626,7 @@
       {
         "Date": "2012/10/06",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2012-10-06-lions-limpopo-lillies"
@@ -700,35 +700,17 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/10/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2012/10/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "1.00",
         "Strike-Rate": "50.00",
         "Opposition": "Dragons",
         "Date": "2012/10/13",
         "Format": "T20"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "5",
-        "Average": "1.25",
+        "Average": "2.50",
         "Strike-Rate": "55.56",
         "Opposition": "Eastern Storm",
         "Date": "2012/10/20",
@@ -799,35 +781,17 @@
       },
       {
         "Innings": "8",
-        "Runs": "129",
-        "Average": "21.50",
-        "Strike-Rate": "50.59",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/10/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "129",
-        "Average": "18.43",
-        "Strike-Rate": "50.59",
-        "Opposition": "Rhinos",
-        "Date": "2012/10/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
         "Runs": "130",
-        "Average": "16.25",
+        "Average": "21.67",
         "Strike-Rate": "50.58",
         "Opposition": "Dragons",
         "Date": "2012/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "134",
-        "Average": "14.89",
+        "Average": "19.14",
         "Strike-Rate": "50.76",
         "Opposition": "Eastern Storm",
         "Date": "2012/10/20",
@@ -1034,5 +998,100 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "11/12",
+        "last": "11/12",
+        "captain": [
+          "11/12"
+        ]
+      },
+      {
+        "team": "Lions",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/01/14",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2012-01-14-dragons-knights",
+      "bat": {
+        "runs": "15*",
+        "balls": 38
+      },
+      "bowl": "3/15",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/01/14",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2012-01-14-dragons-knights",
+      "bat": {
+        "runs": "15*",
+        "balls": 38
+      },
+      "bowl": "3/15",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/10/20",
+      "team": "Lions",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2012-10-20-lions-eastern-storm",
+      "bat": {
+        "runs": "4",
+        "balls": 7
+      },
+      "bowl": "1/4",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 7,
+        "T20": 4
+      },
+      "runs": {
+        "total": 134,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "52*",
+        "format": "List A",
+        "date": "2012/01/28",
+        "slug": "2012-01-28-heat-dragons",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 8,
+        "List A": 5,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "3/15",
+        "format": "List A",
+        "date": "2012/01/14",
+        "slug": "2012-01-14-dragons-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

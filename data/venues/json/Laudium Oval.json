@@ -242,5 +242,49 @@
       "Metric": "Last Match",
       "Value": "2007/01/28"
     }
-  ]
+  ],
+  "page": {
+    "city": "Pretoria",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Titans",
+        "matches": 1,
+        "from": "06/07",
+        "to": "06/07"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2007/01/28",
+        "last": "2007/01/28",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2007/01/28",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Laudium Oval",
+        "winner": "Titans",
+        "margin": "6",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2007-01-28-titans-dragons",
+        "no_scorecard": false,
+        "home_team": "Titans",
+        "away_team": "Dragons"
+      }
+    ]
+  }
 }

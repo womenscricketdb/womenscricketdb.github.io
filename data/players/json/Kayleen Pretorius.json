@@ -208,5 +208,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/03/10",
+      "team": "Badgers",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2013-03-10-warriors-badgers",
+      "bat": {
+        "runs": "2",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/03/10",
+      "team": "Badgers",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2013-03-10-warriors-badgers",
+      "bat": {
+        "runs": "2",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/03/23",
+      "team": "Badgers",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2013-03-23-badgers-kei",
+      "bat": {
+        "runs": "1",
+        "balls": 19
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2013/03/10",
+        "slug": "2013-03-10-warriors-badgers",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

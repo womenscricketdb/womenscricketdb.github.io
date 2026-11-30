@@ -620,7 +620,7 @@
       {
         "Date": "2007/11/24",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/30",
         "Fielding": "",
         "Match_Slug": "2007-11-24-dragons-rhinos"
@@ -852,53 +852,44 @@
       },
       {
         "Innings": "14",
-        "Runs": "100",
-        "Average": "7.14",
-        "Strike-Rate": "28.90",
-        "Opposition": "Rhinos",
-        "Date": "2007/11/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "15",
         "Runs": "106",
-        "Average": "7.07",
+        "Average": "7.57",
         "Strike-Rate": "28.19",
         "Opposition": "Eastern Storm",
         "Date": "2009/01/10",
         "Format": "List A"
       },
       {
-        "Innings": "16",
+        "Innings": "15",
         "Runs": "108",
-        "Average": "6.75",
+        "Average": "7.20",
         "Strike-Rate": "28.42",
         "Opposition": "Rhinos",
         "Date": "2009/01/11",
         "Format": "List A"
       },
       {
-        "Innings": "17",
+        "Innings": "16",
         "Runs": "115",
-        "Average": "6.76",
+        "Average": "7.19",
         "Strike-Rate": "28.47",
         "Opposition": "Tuskers",
         "Date": "2009/01/12",
         "Format": "List A"
       },
       {
-        "Innings": "18",
+        "Innings": "17",
         "Runs": "134",
-        "Average": "7.44",
+        "Average": "7.88",
         "Strike-Rate": "31.09",
         "Opposition": "Heat",
         "Date": "2009/01/13",
         "Format": "List A"
       },
       {
-        "Innings": "19",
+        "Innings": "18",
         "Runs": "188",
-        "Average": "10.44",
+        "Average": "11.06",
         "Strike-Rate": "34.00",
         "Opposition": "Badgers",
         "Date": "2009/01/14",
@@ -1023,53 +1014,44 @@
       },
       {
         "Innings": "14",
-        "Runs": "100",
-        "Average": "7.14",
-        "Strike-Rate": "28.90",
-        "Opposition": "Rhinos",
-        "Date": "2007/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "15",
         "Runs": "106",
-        "Average": "7.07",
+        "Average": "7.57",
         "Strike-Rate": "28.19",
         "Opposition": "Eastern Storm",
         "Date": "2009/01/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "15",
         "Runs": "108",
-        "Average": "6.75",
+        "Average": "7.20",
         "Strike-Rate": "28.42",
         "Opposition": "Rhinos",
         "Date": "2009/01/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "16",
         "Runs": "115",
-        "Average": "6.76",
+        "Average": "7.19",
         "Strike-Rate": "28.47",
         "Opposition": "Tuskers",
         "Date": "2009/01/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
+        "Innings": "17",
         "Runs": "134",
-        "Average": "7.44",
+        "Average": "7.88",
         "Strike-Rate": "31.09",
         "Opposition": "Heat",
         "Date": "2009/01/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "19",
+        "Innings": "18",
         "Runs": "188",
-        "Average": "10.44",
+        "Average": "11.06",
         "Strike-Rate": "34.00",
         "Opposition": "Badgers",
         "Date": "2009/01/14",
@@ -1420,5 +1402,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "05/06",
+        "last": "08/09",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "27",
+        "balls": 117
+      },
+      "bowl": "0/8",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "27",
+        "balls": 117
+      },
+      "bowl": "0/8",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2009/01/14",
+      "team": "Dragons",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2009-01-14-dragons-badgers",
+      "bat": {
+        "runs": "54*",
+        "balls": 122
+      },
+      "bowl": "1/36",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 19,
+        "List A": 19,
+        "T20": 0
+      },
+      "runs": {
+        "total": 188,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "54*",
+        "format": "List A",
+        "date": "2009/01/14",
+        "slug": "2009-01-14-dragons-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 18,
+        "List A": 18,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/1",
+        "format": "List A",
+        "date": "2009/01/10",
+        "slug": "2009-01-10-eastern-storm-dragons",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

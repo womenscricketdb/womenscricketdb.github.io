@@ -475,7 +475,7 @@
       {
         "Date": "2012/10/06",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/20",
         "Fielding": "",
         "Match_Slug": "2012-10-06-lions-limpopo-lillies"
@@ -567,17 +567,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2012/10/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "16.67",
         "Opposition": "Titans",
         "Date": "2012/10/07",
@@ -666,17 +657,8 @@
       },
       {
         "Innings": "10",
-        "Runs": "14",
-        "Average": "1.75",
-        "Strike-Rate": "31.82",
-        "Opposition": "Lions",
-        "Date": "2012/10/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
         "Runs": "15",
-        "Average": "1.67",
+        "Average": "1.88",
         "Strike-Rate": "30.00",
         "Opposition": "Titans",
         "Date": "2012/10/07",
@@ -721,5 +703,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "10/11",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Limpopo Lillies",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2010-10-09-lions-limpopo-lillies",
+      "bat": {
+        "runs": "2",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Limpopo Lillies",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2010-10-09-lions-limpopo-lillies",
+      "bat": {
+        "runs": "2",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/10/07",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2012-10-07-titans-limpopo-lillies",
+      "bat": {
+        "runs": "1",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 9,
+        "T20": 2
+      },
+      "runs": {
+        "total": 15,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2011/10/08",
+        "slug": "2011-10-08-lions-limpopo-lillies",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/15",
+        "format": "List A",
+        "date": "2011/10/08",
+        "slug": "2011-10-08-lions-limpopo-lillies",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

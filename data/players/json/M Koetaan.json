@@ -283,7 +283,7 @@
       {
         "Date": "2006/02/18",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-02-18-heat-warriors"
@@ -307,7 +307,7 @@
       {
         "Date": "2006/01/15",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
         "Match_Slug": "2006-01-15-warriors-heat"
@@ -335,62 +335,44 @@
       },
       {
         "Innings": "2",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "50.00",
-        "Opposition": "Heat",
-        "Date": "2006/01/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "7",
-        "Average": "2.33",
+        "Average": "3.50",
         "Strike-Rate": "25.93",
         "Opposition": "Boland",
         "Date": "2006/01/28",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "7",
-        "Average": "1.75",
+        "Average": "2.33",
         "Strike-Rate": "23.33",
         "Opposition": "Cobras",
         "Date": "2006/01/29",
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Runs": "7",
-        "Average": "1.40",
-        "Strike-Rate": "23.33",
-        "Opposition": "Heat",
-        "Date": "2006/02/18",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "8",
-        "Average": "1.60",
+        "Average": "2.67",
         "Strike-Rate": "25.81",
         "Opposition": "Heat",
         "Date": "2011/01/29",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "10",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "28.57",
         "Opposition": "Dolphins",
         "Date": "2011/02/12",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "19",
-        "Average": "2.71",
+        "Average": "3.80",
         "Strike-Rate": "35.85",
         "Opposition": "Knights",
         "Date": "2011/02/26",
@@ -407,62 +389,44 @@
       },
       {
         "Innings": "2",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "50.00",
-        "Opposition": "Heat",
-        "Date": "2006/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "7",
-        "Average": "2.33",
+        "Average": "3.50",
         "Strike-Rate": "25.93",
         "Opposition": "Boland",
         "Date": "2006/01/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "7",
-        "Average": "1.75",
+        "Average": "2.33",
         "Strike-Rate": "23.33",
         "Opposition": "Cobras",
         "Date": "2006/01/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "7",
-        "Average": "1.40",
-        "Strike-Rate": "23.33",
-        "Opposition": "Heat",
-        "Date": "2006/02/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "8",
-        "Average": "1.60",
+        "Average": "2.67",
         "Strike-Rate": "25.81",
         "Opposition": "Heat",
         "Date": "2011/01/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "10",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "28.57",
         "Opposition": "Dolphins",
         "Date": "2011/02/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "19",
-        "Average": "2.71",
+        "Average": "3.80",
         "Strike-Rate": "35.85",
         "Opposition": "Knights",
         "Date": "2011/02/26",
@@ -470,5 +434,92 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      },
+      {
+        "team": "Dragons",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/12/11",
+      "team": "Warriors",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-12-11-warriors-boland",
+      "bat": {
+        "runs": "5",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/12/11",
+      "team": "Warriors",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-12-11-warriors-boland",
+      "bat": {
+        "runs": "5",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/02/26",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2011-02-26-dragons-knights",
+      "bat": {
+        "runs": "9",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "runs": {
+        "total": 19,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "9",
+        "format": "List A",
+        "date": "2011/02/26",
+        "slug": "2011-02-26-dragons-knights",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

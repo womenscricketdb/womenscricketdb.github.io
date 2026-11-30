@@ -4,10 +4,18 @@
       {
         "Format": "List A",
         "Opposition": "Kei",
-        "Innings": "1",
+        "Innings": "2",
         "Runs": "8",
         "Average": "-",
-        "Strike-Rate": "42.11"
+        "Strike-Rate": "19.05"
+      },
+      {
+        "Format": "List A",
+        "Opposition": "Knights",
+        "Innings": "2",
+        "Runs": "3",
+        "Average": "1.50",
+        "Strike-Rate": "13.04"
       },
       {
         "Format": "List A",
@@ -16,14 +24,6 @@
         "Runs": "2",
         "Average": "2.00",
         "Strike-Rate": "33.33"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Knights",
-        "Innings": "1",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "25.00"
       },
       {
         "Format": "List A",
@@ -75,6 +75,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Knights",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "0.00"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Warriors",
         "Innings": "1",
         "Runs": "0",
@@ -86,10 +94,10 @@
       {
         "Format": "List A",
         "Venue": "Kimberley Oval",
-        "Innings": "1",
-        "Runs": "8",
-        "Average": "-",
-        "Strike-Rate": "42.11"
+        "Innings": "2",
+        "Runs": "10",
+        "Average": "10.00",
+        "Strike-Rate": "26.32"
       },
       {
         "Format": "List A",
@@ -111,23 +119,23 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "5",
-        "Runs": "12",
+        "Innings": "7",
+        "Runs": "14",
         "High Score": "8",
-        "Average": "3.00",
+        "Average": "2.80",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "30.77"
+        "Strike Rate*": "17.28"
       },
       {
         "Format": "T20",
-        "Innings": "2",
+        "Innings": "3",
         "Runs": "1",
         "High Score": "1",
         "Average": "1.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "14.29"
+        "Strike Rate*": "7.14"
       }
     ],
     "top5": [
@@ -155,6 +163,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2026/10/24",
+        "Opposition": "Knights",
+        "Position": "10",
+        "Runs": "2",
+        "Balls": "19",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "10.53"
+      },
+      {
+        "Format": "List A",
         "Date": "2025/03/31",
         "Opposition": "Limpopo Lillies",
         "Position": "9",
@@ -176,17 +195,6 @@
         "Strike-Rate": "25"
       },
       {
-        "Format": "List A",
-        "Date": "2026/03/07",
-        "Opposition": "Iinyathi",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
         "Format": "T20",
         "Date": "2026/02/22",
         "Opposition": "Boland",
@@ -199,9 +207,20 @@
       },
       {
         "Format": "T20",
-        "Date": "2026/03/08",
-        "Opposition": "Iinyathi",
-        "Position": "11",
+        "Date": "2024/10/27",
+        "Opposition": "Warriors",
+        "Position": "10",
+        "Runs": "0*",
+        "Balls": "5",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2024/12/01",
+        "Opposition": "Kei",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -229,17 +248,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2024/10/27",
-        "Opposition": "Warriors",
-        "Position": "10",
-        "Runs": "0*",
-        "Balls": "5",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -310,11 +318,53 @@
         "6s": "0",
         "Teams": "Heat",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "1",
+        "Runs": "2",
+        "Highest Score": "2",
+        "Average": "2.00",
+        "Strike-Rate": "4.76",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Heat",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "1",
+        "Runs": "0",
+        "Highest Score": "0*",
+        "Average": "-",
+        "Strike-Rate": "0.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Heat",
+        "Format": "T20"
       }
     ]
   },
   "bowling": {
     "byOpposition": [
+      {
+        "Format": "List A",
+        "Opposition": "Knights",
+        "Innings": "2",
+        "Wickets": "5",
+        "Average": "6.80",
+        "Economy": "3.78"
+      },
       {
         "Format": "List A",
         "Opposition": "Dragons",
@@ -333,6 +383,14 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Kei",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "23.00",
+        "Economy": "3.29"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Rhinos",
         "Innings": "1",
         "Wickets": "1",
@@ -346,14 +404,6 @@
         "Wickets": "0",
         "Average": "-",
         "Economy": "3.80"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Knights",
-        "Innings": "1",
-        "Wickets": "0",
-        "Average": "-",
-        "Economy": "8.50"
       },
       {
         "Format": "T20",
@@ -381,6 +431,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Knights",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "9.00",
+        "Economy": "3.00"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Iinyathi",
         "Innings": "1",
         "Wickets": "0",
@@ -391,11 +449,27 @@
     "byVenue": [
       {
         "Format": "List A",
+        "Venue": "Kimberley Oval",
+        "Innings": "2",
+        "Wickets": "5",
+        "Average": "7.20",
+        "Economy": "3.00"
+      },
+      {
+        "Format": "List A",
         "Venue": "UFS 4 Oval",
         "Innings": "3",
         "Wickets": "4",
         "Average": "12.75",
         "Economy": "4.25"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Khaya Majola Oval",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "23.00",
+        "Economy": "3.29"
       },
       {
         "Format": "List A",
@@ -408,10 +482,10 @@
       {
         "Format": "T20",
         "Venue": "Kimberley Oval",
-        "Innings": "3",
-        "Wickets": "4",
-        "Average": "17.00",
-        "Economy": "5.67"
+        "Innings": "4",
+        "Wickets": "5",
+        "Average": "15.40",
+        "Economy": "5.13"
       },
       {
         "Format": "T20",
@@ -433,26 +507,34 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "5",
-        "Wickets": "5",
-        "Average": "16.40",
-        "Economy": "4.32",
-        "Best Figures": "2/13",
-        "3-fors": "0",
-        "5-fors": "0"
+        "Innings": "7",
+        "Wickets": "11",
+        "Average": "11.09",
+        "Economy": "3.70",
+        "Best Figures": "5/17",
+        "3-fors": "1",
+        "5-fors": "1"
       },
       {
         "Format": "T20",
-        "Innings": "5",
-        "Wickets": "6",
-        "Average": "15.67",
-        "Economy": "5.88",
+        "Innings": "6",
+        "Wickets": "7",
+        "Average": "14.71",
+        "Economy": "5.42",
         "Best Figures": "",
         "3-fors": "0",
         "5-fors": "0"
       }
     ],
     "top5": [
+      {
+        "Format": "List A",
+        "Date": "2026/10/24",
+        "Opposition": "Knights",
+        "Figures": "5-17",
+        "Overs": "7",
+        "Economy": "2.43"
+      },
       {
         "Format": "List A",
         "Date": "2025/04/02",
@@ -479,19 +561,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/03/30",
-        "Opposition": "Knights",
-        "Figures": "0-17",
-        "Overs": "2",
-        "Economy": "8.5"
-      },
-      {
-        "Format": "List A",
-        "Date": "2026/03/07",
-        "Opposition": "Iinyathi",
-        "Figures": "0-19",
-        "Overs": "5",
-        "Economy": "3.8"
+        "Date": "2026/10/10",
+        "Opposition": "Kei",
+        "Figures": "1-23",
+        "Overs": "7",
+        "Economy": "3.29"
       },
       {
         "Format": "T20",
@@ -511,6 +585,14 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Knights",
+        "Figures": "1-9",
+        "Overs": "3",
+        "Economy": "3"
+      },
+      {
+        "Format": "T20",
         "Date": "2026/02/22",
         "Opposition": "Boland",
         "Figures": "1-11",
@@ -524,14 +606,6 @@
         "Figures": "1-15",
         "Overs": "2",
         "Economy": "7.5"
-      },
-      {
-        "Format": "T20",
-        "Date": "2026/03/08",
-        "Opposition": "Iinyathi",
-        "Figures": "0-18",
-        "Overs": "4",
-        "Economy": "4.5"
       }
     ],
     "bySeason": [
@@ -602,6 +676,40 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Heat",
+        "Matches": "2",
+        "Innings": "2",
+        "Overs": "14.0",
+        "Maidens": "1",
+        "Runs": "40",
+        "Wickets": "6",
+        "BBI": "5/17",
+        "Average": "6.67",
+        "Economy": "2.86",
+        "Strike-Rate": "14.00",
+        "4 Wickets": "1",
+        "5 Wickets": "1",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Heat",
+        "Matches": "1",
+        "Innings": "1",
+        "Overs": "3.0",
+        "Maidens": "0",
+        "Runs": "9",
+        "Wickets": "1",
+        "BBI": "1/9",
+        "Average": "9.00",
+        "Economy": "3.00",
+        "Strike-Rate": "18.00",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -619,25 +727,25 @@
       {
         "Format": "List A",
         "Teams Represented": "Heat",
-        "Total Matches": "6",
+        "Total Matches": "8",
         "First Match": "2025/03/31",
-        "Last Match": "2026/04/02",
+        "Last Match": "2026/10/24",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "T20",
         "Teams Represented": "Heat",
-        "Total Matches": "6",
+        "Total Matches": "7",
         "First Match": "2024/10/27",
-        "Last Match": "2026/03/08",
+        "Last Match": "2026/10/25",
         "Career Span": "2024 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Heat",
-        "Total Matches": "12",
+        "Total Matches": "15",
         "First Match": "2024/10/27",
-        "Last Match": "2026/04/02",
+        "Last Match": "2026/10/25",
         "Career Span": "2024 - 2026"
       }
     ]
@@ -645,9 +753,17 @@
   "matches": {
     "T20": [
       {
+        "Date": "2026/10/25",
+        "Opponent": "Knights",
+        "Batting": "0* (7)",
+        "Bowling": "1/9",
+        "Fielding": "",
+        "Match_Slug": "2026-10-25-heat-knights"
+      },
+      {
         "Date": "2026/03/08",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
         "Match_Slug": "2026-03-08-heat-iinyathi"
@@ -663,7 +779,7 @@
       {
         "Date": "2025/11/09",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/15",
         "Fielding": "",
         "Match_Slug": "2025-11-09-warriors-heat"
@@ -671,7 +787,7 @@
       {
         "Date": "2025/10/26",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/25",
         "Fielding": "",
         "Match_Slug": "2025-10-26-heat-kei"
@@ -679,7 +795,7 @@
       {
         "Date": "2024/12/01",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-12-01-kei-heat"
@@ -694,6 +810,22 @@
       }
     ],
     "List A": [
+      {
+        "Date": "2026/10/24",
+        "Opponent": "Knights",
+        "Batting": "2 (19)",
+        "Bowling": "5/17",
+        "Fielding": "",
+        "Match_Slug": "2026-10-24-heat-knights"
+      },
+      {
+        "Date": "2026/10/10",
+        "Opponent": "Kei",
+        "Batting": "0* (23)",
+        "Bowling": "1/23",
+        "Fielding": "",
+        "Match_Slug": "2026-10-10-kei-heat"
+      },
       {
         "Date": "2026/04/02",
         "Opponent": "Rhinos",
@@ -713,7 +845,7 @@
       {
         "Date": "2026/03/07",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/19",
         "Fielding": "",
         "Match_Slug": "2026-03-07-heat-iinyathi"
@@ -757,47 +889,20 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Kei",
-        "Date": "2024/12/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Kei",
-        "Date": "2025/10/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Warriors",
-        "Date": "2025/11/09",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
         "Runs": "1",
-        "Average": "0.25",
+        "Average": "1.00",
         "Strike-Rate": "14.29",
         "Opposition": "Boland",
         "Date": "2026/02/22",
         "Format": "T20"
       },
       {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.20",
-        "Strike-Rate": "14.29",
-        "Opposition": "Iinyathi",
-        "Date": "2026/03/08",
+        "Average": "1.00",
+        "Strike-Rate": "7.14",
+        "Opposition": "Knights",
+        "Date": "2026/10/25",
         "Format": "T20"
       },
       {
@@ -829,29 +934,38 @@
       },
       {
         "Innings": "4",
-        "Runs": "11",
-        "Average": "3.67",
-        "Strike-Rate": "36.67",
-        "Opposition": "Iinyathi",
-        "Date": "2026/03/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "12",
-        "Average": "3.00",
+        "Average": "4.00",
         "Strike-Rate": "35.29",
         "Opposition": "Knights",
         "Date": "2026/03/30",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "12",
-        "Average": "2.40",
+        "Average": "3.00",
         "Strike-Rate": "30.77",
         "Opposition": "Rhinos",
         "Date": "2026/04/02",
+        "Format": "List A"
+      },
+      {
+        "Innings": "6",
+        "Runs": "12",
+        "Average": "3.00",
+        "Strike-Rate": "19.35",
+        "Opposition": "Kei",
+        "Date": "2026/10/10",
+        "Format": "List A"
+      },
+      {
+        "Innings": "7",
+        "Runs": "14",
+        "Average": "2.80",
+        "Strike-Rate": "17.28",
+        "Opposition": "Knights",
+        "Date": "2026/10/24",
         "Format": "List A"
       },
       {
@@ -865,101 +979,83 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Kei",
-        "Date": "2024/12/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "10.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2025/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "1.00",
+        "Average": "1.50",
         "Strike-Rate": "18.75",
         "Opposition": "Dragons",
         "Date": "2025/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "11",
-        "Average": "3.67",
+        "Average": "5.50",
         "Strike-Rate": "31.43",
         "Opposition": "Kei",
         "Date": "2025/10/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
-        "Runs": "11",
-        "Average": "2.75",
-        "Strike-Rate": "31.43",
-        "Opposition": "Kei",
-        "Date": "2025/10/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "11",
-        "Average": "2.20",
-        "Strike-Rate": "31.43",
-        "Opposition": "Warriors",
-        "Date": "2025/11/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
+        "Innings": "5",
         "Runs": "12",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "32.43",
         "Opposition": "Boland",
         "Date": "2026/02/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
-        "Runs": "12",
-        "Average": "1.71",
-        "Strike-Rate": "32.43",
-        "Opposition": "Iinyathi",
-        "Date": "2026/03/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "12",
-        "Average": "1.50",
-        "Strike-Rate": "32.43",
-        "Opposition": "Iinyathi",
-        "Date": "2026/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
+        "Innings": "6",
         "Runs": "13",
-        "Average": "1.44",
+        "Average": "3.25",
         "Strike-Rate": "31.71",
         "Opposition": "Knights",
         "Date": "2026/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "7",
         "Runs": "13",
-        "Average": "1.30",
+        "Average": "2.60",
         "Strike-Rate": "28.26",
         "Opposition": "Rhinos",
         "Date": "2026/04/02",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "8",
+        "Runs": "13",
+        "Average": "2.60",
+        "Strike-Rate": "18.84",
+        "Opposition": "Kei",
+        "Date": "2026/10/10",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "9",
+        "Runs": "15",
+        "Average": "2.50",
+        "Strike-Rate": "17.05",
+        "Opposition": "Knights",
+        "Date": "2026/10/24",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "10",
+        "Runs": "15",
+        "Average": "2.50",
+        "Strike-Rate": "15.79",
+        "Opposition": "Knights",
+        "Date": "2026/10/25",
         "Format": "OVERALL"
       }
     ],
@@ -1010,6 +1106,15 @@
         "Format": "T20"
       },
       {
+        "Innings": "6",
+        "Wickets": "7",
+        "Average": "14.71",
+        "Economy": "5.42",
+        "Opposition": "Knights",
+        "Date": "2026/10/25",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "2",
         "Average": "10.50",
@@ -1052,6 +1157,24 @@
         "Economy": "4.32",
         "Opposition": "Rhinos",
         "Date": "2026/04/02",
+        "Format": "List A"
+      },
+      {
+        "Innings": "6",
+        "Wickets": "6",
+        "Average": "17.50",
+        "Economy": "4.04",
+        "Opposition": "Kei",
+        "Date": "2026/10/10",
+        "Format": "List A"
+      },
+      {
+        "Innings": "7",
+        "Wickets": "11",
+        "Average": "11.09",
+        "Economy": "3.70",
+        "Opposition": "Knights",
+        "Date": "2026/10/24",
         "Format": "List A"
       },
       {
@@ -1143,7 +1266,109 @@
         "Opposition": "Rhinos",
         "Date": "2026/04/02",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "11",
+        "Wickets": "12",
+        "Average": "16.58",
+        "Economy": "4.74",
+        "Opposition": "Kei",
+        "Date": "2026/10/10",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "12",
+        "Wickets": "17",
+        "Average": "12.71",
+        "Economy": "4.41",
+        "Opposition": "Knights",
+        "Date": "2026/10/24",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "13",
+        "Wickets": "18",
+        "Average": "12.50",
+        "Economy": "4.33",
+        "Opposition": "Knights",
+        "Date": "2026/10/25",
+        "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "24/25",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/10/27",
+      "team": "Heat",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2024-10-27-heat-warriors",
+      "bat": {
+        "runs": "0*",
+        "balls": 5
+      },
+      "bowl": "2/25",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/25",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2026-10-25-heat-knights",
+      "bat": {
+        "runs": "0*",
+        "balls": 7
+      },
+      "bowl": "1/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 15,
+        "List A": 8,
+        "T20": 7
+      },
+      "runs": {
+        "total": 15,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8*",
+        "format": "List A",
+        "date": "2025/10/25",
+        "slug": "2025-10-25-heat-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 18,
+        "List A": 11,
+        "T20": 7
+      },
+      "best_bowling": {
+        "value": "5/17",
+        "format": "List A",
+        "date": "2026/10/24",
+        "slug": "2026-10-24-heat-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

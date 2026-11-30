@@ -219,7 +219,7 @@
       {
         "Date": "2024/04/07",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-04-07-cobras-titans"
@@ -239,29 +239,11 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2024/04/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "23",
         "Average": "23.00",
         "Strike-Rate": "88.46",
         "Opposition": "Titans",
         "Date": "2024/04/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "23",
-        "Average": "11.50",
-        "Strike-Rate": "88.46",
-        "Opposition": "Titans",
-        "Date": "2024/04/07",
         "Format": "OVERALL"
       }
     ],
@@ -293,5 +275,89 @@
       "team": "Cobras",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/04/06",
+      "team": "Cobras",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2024-04-06-cobras-titans",
+      "bat": {
+        "runs": "23",
+        "balls": 26
+      },
+      "bowl": "1/12",
+      "field": "2 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2024/04/06",
+      "team": "Cobras",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2024-04-06-cobras-titans",
+      "bat": {
+        "runs": "23",
+        "balls": 26
+      },
+      "bowl": "1/12",
+      "field": "2 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2024/04/07",
+      "team": "Cobras",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2024-04-07-cobras-titans",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 23,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "23",
+        "format": "List A",
+        "date": "2024/04/06",
+        "slug": "2024-04-06-cobras-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/12",
+        "format": "List A",
+        "date": "2024/04/06",
+        "slug": "2024-04-06-cobras-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
+  }
 }

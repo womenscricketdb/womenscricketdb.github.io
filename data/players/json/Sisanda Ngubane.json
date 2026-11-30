@@ -662,6 +662,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Titans",
+        "Innings": "6",
+        "Wickets": "7",
+        "Average": "14.00",
+        "Economy": "5.03"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Lions",
         "Innings": "5",
         "Wickets": "5",
@@ -679,10 +687,10 @@
       {
         "Format": "T20",
         "Opposition": "Cobras",
-        "Innings": "2",
+        "Innings": "3",
         "Wickets": "3",
-        "Average": "4.67",
-        "Economy": "2.80"
+        "Average": "7.33",
+        "Economy": "3.14"
       },
       {
         "Format": "T20",
@@ -691,14 +699,6 @@
         "Wickets": "3",
         "Average": "5.33",
         "Economy": "4.00"
-      },
-      {
-        "Format": "T20",
-        "Opposition": "Titans",
-        "Innings": "5",
-        "Wickets": "3",
-        "Average": "27.33",
-        "Economy": "5.13"
       },
       {
         "Format": "T20",
@@ -769,10 +769,10 @@
       {
         "Format": "T20",
         "Venue": "Kingsmead stadium",
-        "Innings": "10",
-        "Wickets": "11",
-        "Average": "14.55",
-        "Economy": "4.71"
+        "Innings": "11",
+        "Wickets": "15",
+        "Average": "11.73",
+        "Economy": "4.69"
       },
       {
         "Format": "T20",
@@ -793,10 +793,10 @@
       {
         "Format": "T20",
         "Venue": "Newlands Stadium",
-        "Innings": "1",
+        "Innings": "2",
         "Wickets": "1",
-        "Average": "0.00",
-        "Economy": "0.00"
+        "Average": "8.00",
+        "Economy": "2.67"
       },
       {
         "Format": "T20",
@@ -820,12 +820,12 @@
       },
       {
         "Format": "T20",
-        "Innings": "21",
-        "Wickets": "19",
-        "Average": "16.21",
-        "Economy": "5.31",
+        "Innings": "23",
+        "Wickets": "23",
+        "Average": "14.43",
+        "Economy": "5.23",
         "Best Figures": "4/12",
-        "3-fors": "2",
+        "3-fors": "3",
         "5-fors": "0"
       }
     ],
@@ -880,6 +880,14 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/11/29",
+        "Opposition": "Titans",
+        "Figures": "4-16",
+        "Overs": "3.3",
+        "Economy": "4.57"
+      },
+      {
+        "Format": "T20",
         "Date": "2022/02/27",
         "Opposition": "Eastern Storm",
         "Figures": "3-16",
@@ -901,14 +909,6 @@
         "Figures": "2-25",
         "Overs": "3",
         "Economy": "8.33"
-      },
-      {
-        "Format": "T20",
-        "Date": "2023/03/26",
-        "Opposition": "Cobras",
-        "Figures": "1-0",
-        "Overs": "1",
-        "Economy": "0"
       }
     ],
     "bySeason": [
@@ -1149,6 +1149,23 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Dolphins",
+        "Matches": "2",
+        "Innings": "2",
+        "Overs": "5.3",
+        "Maidens": "0",
+        "Runs": "24",
+        "Wickets": "4",
+        "BBI": "4/16",
+        "Average": "6.00",
+        "Economy": "4.36",
+        "Strike-Rate": "8.25",
+        "4 Wickets": "1",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -1163,7 +1180,7 @@
       },
       {
         "Format": "T20",
-        "Catches": "3",
+        "Catches": "7",
         "Stumpings": "0",
         "Matches as Wicketkeeper": "0",
         "Matches as Captain": "0"
@@ -1181,17 +1198,17 @@
       {
         "Format": "T20",
         "Teams Represented": "Dolphins, Tuskers",
-        "Total Matches": "23",
+        "Total Matches": "25",
         "First Match": "2018/11/11",
-        "Last Match": "2026/02/22",
+        "Last Match": "2026/11/29",
         "Career Span": "2018 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Dolphins, Tuskers",
-        "Total Matches": "48",
+        "Total Matches": "50",
         "First Match": "2018/11/10",
-        "Last Match": "2026/02/22",
+        "Last Match": "2026/11/29",
         "Career Span": "2018 - 2026"
       }
     ]
@@ -1209,7 +1226,7 @@
       {
         "Date": "2025/12/06",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/32",
         "Fielding": "1 ct",
         "Match_Slug": "2025-12-06-dolphins-titans"
@@ -1217,7 +1234,7 @@
       {
         "Date": "2025/11/15",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/34",
         "Fielding": "",
         "Match_Slug": "2025-11-15-cobras-dolphins"
@@ -1225,7 +1242,7 @@
       {
         "Date": "2025/11/08",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/15",
         "Fielding": "",
         "Match_Slug": "2025-11-08-dolphins-dragons"
@@ -1233,7 +1250,7 @@
       {
         "Date": "2025/10/25",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/40",
         "Fielding": "",
         "Match_Slug": "2025-10-25-dolphins-badgers"
@@ -1257,7 +1274,7 @@
       {
         "Date": "2024/10/12",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/29",
         "Fielding": "",
         "Match_Slug": "2024-10-12-badgers-dolphins"
@@ -1265,7 +1282,7 @@
       {
         "Date": "2024/10/05",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/33",
         "Fielding": "",
         "Match_Slug": "2024-10-05-dolphins-titans"
@@ -1273,7 +1290,7 @@
       {
         "Date": "2024/04/13",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "1 ct",
         "Match_Slug": "2024-04-13-lions-dolphins"
@@ -1281,7 +1298,7 @@
       {
         "Date": "2024/03/16",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/32",
         "Fielding": "",
         "Match_Slug": "2024-03-16-dolphins-badgers"
@@ -1297,7 +1314,7 @@
       {
         "Date": "2022/03/12",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/18",
         "Fielding": "",
         "Match_Slug": "2022-03-12-lions-dolphins"
@@ -1305,7 +1322,7 @@
       {
         "Date": "2022/02/26",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/14",
         "Fielding": "",
         "Match_Slug": "2022-02-26-dolphins-eastern-storm"
@@ -1329,7 +1346,7 @@
       {
         "Date": "2021/03/02",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/22",
         "Fielding": "",
         "Match_Slug": "2021-03-02-iinyathi-dolphins"
@@ -1337,7 +1354,7 @@
       {
         "Date": "2021/02/28",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/34",
         "Fielding": "1 ct",
         "Match_Slug": "2021-02-28-dolphins-dragons"
@@ -1345,7 +1362,7 @@
       {
         "Date": "2021/02/24",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/10",
         "Fielding": "1 ct",
         "Match_Slug": "2021-02-24-iinyathi-dolphins"
@@ -1377,7 +1394,7 @@
       {
         "Date": "2019/11/02",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-11-02-lions-dolphins"
@@ -1401,6 +1418,22 @@
     ],
     "T20": [
       {
+        "Date": "2026/11/29",
+        "Opponent": "Titans",
+        "Batting": "–",
+        "Bowling": "4/16",
+        "Fielding": "4 ct",
+        "Match_Slug": "2026-11-29-dolphins-titans"
+      },
+      {
+        "Date": "2026/11/22",
+        "Opponent": "Cobras",
+        "Batting": "–",
+        "Bowling": "0/8",
+        "Fielding": "",
+        "Match_Slug": "2026-11-22-cobras-dolphins"
+      },
+      {
         "Date": "2026/02/22",
         "Opponent": "Titans",
         "Batting": "3* (8)",
@@ -1411,7 +1444,7 @@
       {
         "Date": "2026/02/15",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
         "Match_Slug": "2026-02-15-dragons-dolphins"
@@ -1419,7 +1452,7 @@
       {
         "Date": "2025/12/14",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/27",
         "Fielding": "1 ct",
         "Match_Slug": "2025-12-14-dolphins-lions"
@@ -1427,7 +1460,7 @@
       {
         "Date": "2025/12/07",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
         "Match_Slug": "2025-12-07-dolphins-titans"
@@ -1435,7 +1468,7 @@
       {
         "Date": "2025/11/09",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2025-11-09-dolphins-dragons"
@@ -1443,7 +1476,7 @@
       {
         "Date": "2025/10/26",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
         "Match_Slug": "2025-10-26-dolphins-badgers"
@@ -1459,7 +1492,7 @@
       {
         "Date": "2024/10/13",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
         "Match_Slug": "2024-10-13-badgers-dolphins"
@@ -1467,7 +1500,7 @@
       {
         "Date": "2024/10/04",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "1 ct",
         "Match_Slug": "2024-10-04-dolphins-titans"
@@ -1483,7 +1516,7 @@
       {
         "Date": "2024/03/03",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "",
         "Match_Slug": "2024-03-03-badgers-dolphins"
@@ -1499,7 +1532,7 @@
       {
         "Date": "2023/03/19",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/10",
         "Fielding": "",
         "Match_Slug": "2023-03-19-dolphins-titans"
@@ -1507,7 +1540,7 @@
       {
         "Date": "2022/12/04",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/25",
         "Fielding": "",
         "Match_Slug": "2022-12-04-dolphins-badgers"
@@ -1523,7 +1556,7 @@
       {
         "Date": "2022/02/27",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/16",
         "Fielding": "1 ct",
         "Match_Slug": "2022-02-27-dolphins-eastern-storm"
@@ -1531,7 +1564,7 @@
       {
         "Date": "2022/02/13",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/14",
         "Fielding": "",
         "Match_Slug": "2022-02-13-dolphins-cobras"
@@ -1539,7 +1572,7 @@
       {
         "Date": "2022/01/23",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/13",
         "Fielding": "",
         "Match_Slug": "2022-01-23-dragons-dolphins"
@@ -1555,7 +1588,7 @@
       {
         "Date": "2020/02/02",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "",
         "Match_Slug": "2020-02-02-titans-dolphins"
@@ -1563,7 +1596,7 @@
       {
         "Date": "2019/11/03",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
         "Match_Slug": "2019-11-03-lions-dolphins"
@@ -1608,206 +1641,80 @@
       },
       {
         "Innings": "3",
-        "Runs": "4",
-        "Average": "1.33",
-        "Strike-Rate": "26.67",
-        "Opposition": "Lions",
-        "Date": "2019/11/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "7",
-        "Average": "2.33",
+        "Average": "3.50",
         "Strike-Rate": "25.93",
         "Opposition": "Dragons",
         "Date": "2019/11/09",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "26.47",
         "Opposition": "Dragons",
         "Date": "2020/01/25",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "14",
-        "Average": "2.80",
+        "Average": "3.50",
         "Strike-Rate": "25.93",
         "Opposition": "Dragons",
         "Date": "2021/02/23",
         "Format": "List A"
       },
       {
-        "Innings": "7",
-        "Runs": "14",
-        "Average": "2.33",
-        "Strike-Rate": "25.93",
-        "Opposition": "Iinyathi",
-        "Date": "2021/02/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
-        "Runs": "14",
-        "Average": "2.00",
-        "Strike-Rate": "25.93",
-        "Opposition": "Dragons",
-        "Date": "2021/02/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
-        "Runs": "14",
-        "Average": "1.75",
-        "Strike-Rate": "25.93",
-        "Opposition": "Iinyathi",
-        "Date": "2021/03/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "10",
+        "Innings": "6",
         "Runs": "15",
-        "Average": "1.67",
+        "Average": "3.00",
         "Strike-Rate": "25.42",
         "Opposition": "Dragons",
         "Date": "2022/01/22",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "7",
         "Runs": "16",
-        "Average": "1.60",
+        "Average": "2.67",
         "Strike-Rate": "25.81",
         "Opposition": "Cobras",
         "Date": "2022/02/12",
         "Format": "List A"
       },
       {
-        "Innings": "12",
-        "Runs": "16",
-        "Average": "1.45",
-        "Strike-Rate": "25.81",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/02/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "13",
-        "Runs": "16",
-        "Average": "1.33",
-        "Strike-Rate": "25.81",
-        "Opposition": "Lions",
-        "Date": "2022/03/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "14",
+        "Innings": "8",
         "Runs": "19",
-        "Average": "1.46",
+        "Average": "2.71",
         "Strike-Rate": "24.36",
         "Opposition": "Titans",
         "Date": "2023/03/18",
         "Format": "List A"
       },
       {
-        "Innings": "15",
+        "Innings": "9",
         "Runs": "19",
-        "Average": "1.36",
-        "Strike-Rate": "24.36",
-        "Opposition": "Badgers",
-        "Date": "2024/03/16",
-        "Format": "List A"
-      },
-      {
-        "Innings": "16",
-        "Runs": "19",
-        "Average": "1.27",
-        "Strike-Rate": "24.36",
-        "Opposition": "Lions",
-        "Date": "2024/04/13",
-        "Format": "List A"
-      },
-      {
-        "Innings": "17",
-        "Runs": "19",
-        "Average": "1.19",
-        "Strike-Rate": "24.36",
-        "Opposition": "Titans",
-        "Date": "2024/10/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "18",
-        "Runs": "19",
-        "Average": "1.12",
-        "Strike-Rate": "24.36",
-        "Opposition": "Badgers",
-        "Date": "2024/10/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "19",
-        "Runs": "19",
-        "Average": "1.06",
+        "Average": "2.38",
         "Strike-Rate": "23.46",
         "Opposition": "Titans",
         "Date": "2024/11/23",
         "Format": "List A"
       },
       {
-        "Innings": "20",
+        "Innings": "10",
         "Runs": "21",
-        "Average": "1.11",
+        "Average": "2.33",
         "Strike-Rate": "23.08",
         "Opposition": "Knights",
         "Date": "2025/02/22",
         "Format": "List A"
       },
       {
-        "Innings": "21",
+        "Innings": "11",
         "Runs": "21",
-        "Average": "1.05",
-        "Strike-Rate": "23.08",
-        "Opposition": "Badgers",
-        "Date": "2025/10/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "22",
-        "Runs": "21",
-        "Average": "1.00",
-        "Strike-Rate": "23.08",
-        "Opposition": "Dragons",
-        "Date": "2025/11/08",
-        "Format": "List A"
-      },
-      {
-        "Innings": "23",
-        "Runs": "21",
-        "Average": "0.95",
-        "Strike-Rate": "23.08",
-        "Opposition": "Cobras",
-        "Date": "2025/11/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "24",
-        "Runs": "21",
-        "Average": "0.91",
-        "Strike-Rate": "23.08",
-        "Opposition": "Titans",
-        "Date": "2025/12/06",
-        "Format": "List A"
-      },
-      {
-        "Innings": "25",
-        "Runs": "21",
-        "Average": "0.88",
+        "Average": "2.10",
         "Strike-Rate": "22.83",
         "Opposition": "Lions",
         "Date": "2025/12/13",
@@ -1834,187 +1741,52 @@
       {
         "Innings": "3",
         "Runs": "12",
-        "Average": "4.00",
-        "Strike-Rate": "57.14",
-        "Opposition": "Lions",
-        "Date": "2019/11/03",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "12",
-        "Average": "3.00",
-        "Strike-Rate": "57.14",
-        "Opposition": "Titans",
-        "Date": "2020/02/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "12",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "46.15",
         "Opposition": "Lions",
         "Date": "2020/03/01",
         "Format": "T20"
       },
       {
-        "Innings": "6",
-        "Runs": "12",
-        "Average": "2.40",
-        "Strike-Rate": "46.15",
-        "Opposition": "Dragons",
-        "Date": "2022/01/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "7",
-        "Runs": "12",
-        "Average": "2.00",
-        "Strike-Rate": "46.15",
-        "Opposition": "Cobras",
-        "Date": "2022/02/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "8",
-        "Runs": "12",
-        "Average": "1.71",
-        "Strike-Rate": "46.15",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/02/27",
-        "Format": "T20"
-      },
-      {
-        "Innings": "9",
+        "Innings": "4",
         "Runs": "16",
-        "Average": "2.00",
+        "Average": "5.33",
         "Strike-Rate": "47.06",
         "Opposition": "Lions",
         "Date": "2022/03/13",
         "Format": "T20"
       },
       {
-        "Innings": "10",
+        "Innings": "5",
         "Runs": "16",
-        "Average": "1.78",
-        "Strike-Rate": "47.06",
-        "Opposition": "Badgers",
-        "Date": "2022/12/04",
-        "Format": "T20"
-      },
-      {
-        "Innings": "11",
-        "Runs": "16",
-        "Average": "1.60",
-        "Strike-Rate": "47.06",
-        "Opposition": "Titans",
-        "Date": "2023/03/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "12",
-        "Runs": "16",
-        "Average": "1.45",
+        "Average": "4.00",
         "Strike-Rate": "47.06",
         "Opposition": "Cobras",
         "Date": "2023/03/26",
         "Format": "T20"
       },
       {
-        "Innings": "13",
+        "Innings": "6",
         "Runs": "16",
-        "Average": "1.33",
-        "Strike-Rate": "47.06",
-        "Opposition": "Badgers",
-        "Date": "2024/03/03",
-        "Format": "T20"
-      },
-      {
-        "Innings": "14",
-        "Runs": "16",
-        "Average": "1.33",
+        "Average": "4.00",
         "Strike-Rate": "47.06",
         "Opposition": "Badgers",
         "Date": "2024/03/17",
         "Format": "T20"
       },
       {
-        "Innings": "15",
-        "Runs": "16",
-        "Average": "1.23",
-        "Strike-Rate": "47.06",
-        "Opposition": "Titans",
-        "Date": "2024/10/04",
-        "Format": "T20"
-      },
-      {
-        "Innings": "16",
-        "Runs": "16",
-        "Average": "1.14",
-        "Strike-Rate": "47.06",
-        "Opposition": "Badgers",
-        "Date": "2024/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "17",
+        "Innings": "7",
         "Runs": "17",
-        "Average": "1.21",
+        "Average": "4.25",
         "Strike-Rate": "48.57",
         "Opposition": "Lions",
         "Date": "2025/10/05",
         "Format": "T20"
       },
       {
-        "Innings": "18",
-        "Runs": "17",
-        "Average": "1.13",
-        "Strike-Rate": "48.57",
-        "Opposition": "Badgers",
-        "Date": "2025/10/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "19",
-        "Runs": "17",
-        "Average": "1.06",
-        "Strike-Rate": "48.57",
-        "Opposition": "Dragons",
-        "Date": "2025/11/09",
-        "Format": "T20"
-      },
-      {
-        "Innings": "20",
-        "Runs": "17",
-        "Average": "1.00",
-        "Strike-Rate": "48.57",
-        "Opposition": "Titans",
-        "Date": "2025/12/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "21",
-        "Runs": "17",
-        "Average": "0.94",
-        "Strike-Rate": "48.57",
-        "Opposition": "Lions",
-        "Date": "2025/12/14",
-        "Format": "T20"
-      },
-      {
-        "Innings": "22",
-        "Runs": "17",
-        "Average": "0.89",
-        "Strike-Rate": "48.57",
-        "Opposition": "Dragons",
-        "Date": "2026/02/15",
-        "Format": "T20"
-      },
-      {
-        "Innings": "23",
+        "Innings": "8",
         "Runs": "20",
-        "Average": "1.05",
+        "Average": "5.00",
         "Strike-Rate": "46.51",
         "Opposition": "Titans",
         "Date": "2026/02/22",
@@ -2058,395 +1830,134 @@
       },
       {
         "Innings": "5",
-        "Runs": "16",
-        "Average": "3.20",
-        "Strike-Rate": "44.44",
-        "Opposition": "Lions",
-        "Date": "2019/11/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "16",
-        "Average": "2.67",
-        "Strike-Rate": "44.44",
-        "Opposition": "Lions",
-        "Date": "2019/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
         "Runs": "19",
-        "Average": "3.17",
+        "Average": "4.75",
         "Strike-Rate": "39.58",
         "Opposition": "Dragons",
         "Date": "2019/11/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "21",
-        "Average": "3.00",
+        "Average": "4.20",
         "Strike-Rate": "38.18",
         "Opposition": "Dragons",
         "Date": "2020/01/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "21",
-        "Average": "2.62",
-        "Strike-Rate": "38.18",
-        "Opposition": "Titans",
-        "Date": "2020/02/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "21",
-        "Average": "2.62",
+        "Average": "4.20",
         "Strike-Rate": "35.00",
         "Opposition": "Lions",
         "Date": "2020/03/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "8",
         "Runs": "26",
-        "Average": "2.89",
+        "Average": "4.33",
         "Strike-Rate": "32.50",
         "Opposition": "Dragons",
         "Date": "2021/02/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
-        "Runs": "26",
-        "Average": "2.60",
-        "Strike-Rate": "32.50",
-        "Opposition": "Iinyathi",
-        "Date": "2021/02/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "13",
-        "Runs": "26",
-        "Average": "2.36",
-        "Strike-Rate": "32.50",
-        "Opposition": "Dragons",
-        "Date": "2021/02/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "14",
-        "Runs": "26",
-        "Average": "2.17",
-        "Strike-Rate": "32.50",
-        "Opposition": "Iinyathi",
-        "Date": "2021/03/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "15",
+        "Innings": "9",
         "Runs": "27",
-        "Average": "2.08",
+        "Average": "3.86",
         "Strike-Rate": "31.76",
         "Opposition": "Dragons",
         "Date": "2022/01/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
-        "Runs": "27",
-        "Average": "1.93",
-        "Strike-Rate": "31.76",
-        "Opposition": "Dragons",
-        "Date": "2022/01/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "17",
+        "Innings": "10",
         "Runs": "28",
-        "Average": "1.87",
+        "Average": "3.50",
         "Strike-Rate": "31.82",
         "Opposition": "Cobras",
         "Date": "2022/02/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
-        "Runs": "28",
-        "Average": "1.75",
-        "Strike-Rate": "31.82",
-        "Opposition": "Cobras",
-        "Date": "2022/02/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "19",
-        "Runs": "28",
-        "Average": "1.65",
-        "Strike-Rate": "31.82",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/02/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "20",
-        "Runs": "28",
-        "Average": "1.56",
-        "Strike-Rate": "31.82",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/02/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "21",
-        "Runs": "28",
-        "Average": "1.47",
-        "Strike-Rate": "31.82",
-        "Opposition": "Lions",
-        "Date": "2022/03/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "22",
+        "Innings": "11",
         "Runs": "32",
-        "Average": "1.60",
+        "Average": "3.56",
         "Strike-Rate": "33.33",
         "Opposition": "Lions",
         "Date": "2022/03/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "23",
-        "Runs": "32",
-        "Average": "1.52",
-        "Strike-Rate": "33.33",
-        "Opposition": "Badgers",
-        "Date": "2022/12/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "24",
+        "Innings": "12",
         "Runs": "35",
-        "Average": "1.59",
+        "Average": "3.50",
         "Strike-Rate": "31.25",
         "Opposition": "Titans",
         "Date": "2023/03/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "25",
+        "Innings": "13",
         "Runs": "35",
-        "Average": "1.52",
-        "Strike-Rate": "31.25",
-        "Opposition": "Titans",
-        "Date": "2023/03/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "26",
-        "Runs": "35",
-        "Average": "1.46",
+        "Average": "3.18",
         "Strike-Rate": "31.25",
         "Opposition": "Cobras",
         "Date": "2023/03/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "27",
+        "Innings": "14",
         "Runs": "35",
-        "Average": "1.40",
-        "Strike-Rate": "31.25",
-        "Opposition": "Badgers",
-        "Date": "2024/03/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "28",
-        "Runs": "35",
-        "Average": "1.35",
-        "Strike-Rate": "31.25",
-        "Opposition": "Badgers",
-        "Date": "2024/03/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "29",
-        "Runs": "35",
-        "Average": "1.35",
+        "Average": "3.18",
         "Strike-Rate": "31.25",
         "Opposition": "Badgers",
         "Date": "2024/03/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "30",
+        "Innings": "15",
         "Runs": "35",
-        "Average": "1.30",
-        "Strike-Rate": "31.25",
-        "Opposition": "Lions",
-        "Date": "2024/04/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "31",
-        "Runs": "35",
-        "Average": "1.25",
-        "Strike-Rate": "31.25",
-        "Opposition": "Titans",
-        "Date": "2024/10/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "32",
-        "Runs": "35",
-        "Average": "1.21",
-        "Strike-Rate": "31.25",
-        "Opposition": "Titans",
-        "Date": "2024/10/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "33",
-        "Runs": "35",
-        "Average": "1.17",
-        "Strike-Rate": "31.25",
-        "Opposition": "Badgers",
-        "Date": "2024/10/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "34",
-        "Runs": "35",
-        "Average": "1.13",
-        "Strike-Rate": "31.25",
-        "Opposition": "Badgers",
-        "Date": "2024/10/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "35",
-        "Runs": "35",
-        "Average": "1.09",
+        "Average": "2.92",
         "Strike-Rate": "30.43",
         "Opposition": "Titans",
         "Date": "2024/11/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "36",
+        "Innings": "16",
         "Runs": "37",
-        "Average": "1.12",
+        "Average": "2.85",
         "Strike-Rate": "29.60",
         "Opposition": "Knights",
         "Date": "2025/02/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "37",
+        "Innings": "17",
         "Runs": "38",
-        "Average": "1.15",
+        "Average": "2.92",
         "Strike-Rate": "30.16",
         "Opposition": "Lions",
         "Date": "2025/10/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "38",
+        "Innings": "18",
         "Runs": "38",
-        "Average": "1.12",
-        "Strike-Rate": "30.16",
-        "Opposition": "Badgers",
-        "Date": "2025/10/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "39",
-        "Runs": "38",
-        "Average": "1.09",
-        "Strike-Rate": "30.16",
-        "Opposition": "Badgers",
-        "Date": "2025/10/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "40",
-        "Runs": "38",
-        "Average": "1.06",
-        "Strike-Rate": "30.16",
-        "Opposition": "Dragons",
-        "Date": "2025/11/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "41",
-        "Runs": "38",
-        "Average": "1.03",
-        "Strike-Rate": "30.16",
-        "Opposition": "Dragons",
-        "Date": "2025/11/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "42",
-        "Runs": "38",
-        "Average": "1.00",
-        "Strike-Rate": "30.16",
-        "Opposition": "Cobras",
-        "Date": "2025/11/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "43",
-        "Runs": "38",
-        "Average": "0.97",
-        "Strike-Rate": "30.16",
-        "Opposition": "Titans",
-        "Date": "2025/12/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "44",
-        "Runs": "38",
-        "Average": "0.95",
-        "Strike-Rate": "30.16",
-        "Opposition": "Titans",
-        "Date": "2025/12/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "45",
-        "Runs": "38",
-        "Average": "0.93",
+        "Average": "2.71",
         "Strike-Rate": "29.92",
         "Opposition": "Lions",
         "Date": "2025/12/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "46",
-        "Runs": "38",
-        "Average": "0.90",
-        "Strike-Rate": "29.92",
-        "Opposition": "Lions",
-        "Date": "2025/12/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "47",
-        "Runs": "38",
-        "Average": "0.88",
-        "Strike-Rate": "29.92",
-        "Opposition": "Dragons",
-        "Date": "2026/02/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "48",
+        "Innings": "19",
         "Runs": "41",
-        "Average": "0.95",
+        "Average": "2.93",
         "Strike-Rate": "30.37",
         "Opposition": "Titans",
         "Date": "2026/02/22",
@@ -2842,6 +2353,24 @@
         "Format": "T20"
       },
       {
+        "Innings": "22",
+        "Wickets": "19",
+        "Average": "16.63",
+        "Economy": "5.27",
+        "Opposition": "Cobras",
+        "Date": "2026/11/22",
+        "Format": "T20"
+      },
+      {
+        "Innings": "23",
+        "Wickets": "23",
+        "Average": "14.43",
+        "Economy": "5.23",
+        "Opposition": "Titans",
+        "Date": "2026/11/29",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
@@ -3227,6 +2756,24 @@
         "Opposition": "Titans",
         "Date": "2026/02/22",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "44",
+        "Wickets": "46",
+        "Average": "20.48",
+        "Economy": "4.21",
+        "Opposition": "Cobras",
+        "Date": "2026/11/22",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "45",
+        "Wickets": "50",
+        "Average": "19.16",
+        "Economy": "4.22",
+        "Opposition": "Titans",
+        "Date": "2026/11/29",
+        "Format": "OVERALL"
       }
     ]
   },
@@ -3237,5 +2784,92 @@
       "team": "Dolphins",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      },
+      {
+        "team": "Dolphins",
+        "first": "19/20",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/10",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2018-11-10-limpopo-lillies-tuskers",
+      "bat": {
+        "runs": "4",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/11/02",
+      "team": "Dolphins",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2019-11-02-lions-dolphins",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2026/11/29",
+      "team": "Dolphins",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2026-11-29-dolphins-titans",
+      "bat": null,
+      "bowl": "4/16",
+      "field": "4 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 50,
+        "List A": 25,
+        "T20": 25
+      },
+      "runs": {
+        "total": 41,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "T20",
+        "date": "2018/11/11",
+        "slug": "2018-11-11-limpopo-lillies-tuskers",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 50,
+        "List A": 27,
+        "T20": 23
+      },
+      "best_bowling": {
+        "value": "4/12",
+        "format": "T20",
+        "date": "2022/03/13",
+        "slug": "2022-03-13-lions-dolphins",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 13,
+        "caught": 13,
+        "stumped": 0
+      }
+    }
+  }
 }

@@ -126,7 +126,7 @@
       {
         "Date": "2017/02/26",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2017-02-26-kei-tuskers"
@@ -134,26 +134,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2017/02/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2017/02/26",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -174,5 +155,68 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "16/17",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/02/26",
+      "team": "Tuskers",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2017-02-26-kei-tuskers",
+      "bat": null,
+      "bowl": "1/14",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/02/26",
+      "team": "Tuskers",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2017-02-26-kei-tuskers",
+      "bat": null,
+      "bowl": "1/14",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/14",
+        "format": "T20",
+        "date": "2017/02/26",
+        "slug": "2017-02-26-kei-tuskers",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

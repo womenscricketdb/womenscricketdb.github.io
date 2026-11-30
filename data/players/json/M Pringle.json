@@ -639,7 +639,7 @@
       {
         "Date": "2018/04/07",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-04-07-knights-iinyathi"
@@ -655,7 +655,7 @@
       {
         "Date": "2018/04/05",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-04-05-knights-dragons"
@@ -663,7 +663,7 @@
       {
         "Date": "2018/04/04",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2018-04-04-knights-cobras"
@@ -839,38 +839,11 @@
       },
       {
         "Innings": "7",
-        "Runs": "41",
-        "Average": "5.86",
-        "Strike-Rate": "40.20",
-        "Opposition": "Cobras",
-        "Date": "2018/04/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
-        "Runs": "41",
-        "Average": "5.12",
-        "Strike-Rate": "40.20",
-        "Opposition": "Dragons",
-        "Date": "2018/04/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
         "Runs": "44",
-        "Average": "4.89",
+        "Average": "6.29",
         "Strike-Rate": "41.12",
         "Opposition": "Boland",
         "Date": "2018/04/06",
-        "Format": "List A"
-      },
-      {
-        "Innings": "10",
-        "Runs": "44",
-        "Average": "4.40",
-        "Strike-Rate": "41.12",
-        "Opposition": "Iinyathi",
-        "Date": "2018/04/07",
         "Format": "List A"
       },
       {
@@ -992,38 +965,11 @@
       },
       {
         "Innings": "14",
-        "Runs": "92",
-        "Average": "7.67",
-        "Strike-Rate": "55.09",
-        "Opposition": "Cobras",
-        "Date": "2018/04/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "15",
-        "Runs": "92",
-        "Average": "7.08",
-        "Strike-Rate": "55.09",
-        "Opposition": "Dragons",
-        "Date": "2018/04/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "16",
         "Runs": "95",
-        "Average": "6.79",
+        "Average": "7.92",
         "Strike-Rate": "55.23",
         "Opposition": "Boland",
         "Date": "2018/04/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "17",
-        "Runs": "95",
-        "Average": "6.33",
-        "Strike-Rate": "55.23",
-        "Opposition": "Iinyathi",
-        "Date": "2018/04/07",
         "Format": "OVERALL"
       }
     ],
@@ -1119,5 +1065,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "14/15",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/11/16",
+      "team": "Knights",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2014-11-16-knights-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/19",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2014/11/16",
+      "team": "Knights",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2014-11-16-knights-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/19",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/04/07",
+      "team": "Knights",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2018-04-07-knights-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 17,
+        "List A": 10,
+        "T20": 7
+      },
+      "runs": {
+        "total": 95,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "26",
+        "format": "List A",
+        "date": "2017/10/14",
+        "slug": "2017-10-14-knights-lions",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/6",
+        "format": "List A",
+        "date": "2016/10/22",
+        "slug": "2016-10-22-knights-boland",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

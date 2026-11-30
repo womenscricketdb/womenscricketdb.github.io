@@ -348,6 +348,38 @@
         "Strike-Rate": "67.39"
       },
       {
+        "Format": "List A",
+        "Venue": "St. Andrews Hickling",
+        "Innings": "1",
+        "Runs": "30",
+        "Average": "30.00",
+        "Strike-Rate": "40.54"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Pullens Hope Ground",
+        "Innings": "1",
+        "Runs": "20",
+        "Average": "20.00",
+        "Strike-Rate": "76.92"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Mohadin Oval",
+        "Innings": "1",
+        "Runs": "17",
+        "Average": "17.00",
+        "Strike-Rate": "47.22"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Newlands Stadium",
+        "Innings": "1",
+        "Runs": "16",
+        "Average": "16.00",
+        "Strike-Rate": "66.67"
+      },
+      {
         "Format": "T20",
         "Venue": "Joburg Cricket Club Ground",
         "Innings": "4",
@@ -903,7 +935,24 @@
         "Economy": "18.00"
       }
     ],
-    "byVenue": [],
+    "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "Willowmoore Park A Field",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "27.00",
+        "Economy": "5.40"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Aberdare Sports Ground",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "26.00",
+        "Economy": "6.50"
+      }
+    ],
     "career": [
       {
         "Format": "List A",
@@ -1154,7 +1203,7 @@
       {
         "Date": "2015/11/28",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2015-11-28-lions-boland"
@@ -1162,7 +1211,7 @@
       {
         "Date": "2015/11/21",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-11-21-lions-titans"
@@ -1226,7 +1275,7 @@
       {
         "Date": "2014/02/15",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2014-02-15-eastern-storm-lions"
@@ -1306,7 +1355,7 @@
       {
         "Date": "2012/11/10",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-11-10-lions-limpopo-lillies"
@@ -1322,7 +1371,7 @@
       {
         "Date": "2012/02/26",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-02-26-rhinos-lions"
@@ -1330,7 +1379,7 @@
       {
         "Date": "2012/02/25",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-02-25-eastern-storm-lions"
@@ -1362,7 +1411,7 @@
       {
         "Date": "2011/01/15",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2011-01-15-lions-eastern-storm"
@@ -1450,7 +1499,7 @@
       {
         "Date": "2008/11/01",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/26",
         "Fielding": "",
         "Match_Slug": "2008-11-01-warriors-lions"
@@ -1956,368 +2005,296 @@
       },
       {
         "Innings": "22",
-        "Runs": "1062",
-        "Average": "53.10",
-        "Strike-Rate": "82.65",
-        "Opposition": "Warriors",
-        "Date": "2008/11/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "23",
         "Runs": "1081",
-        "Average": "51.48",
+        "Average": "54.05",
         "Strike-Rate": "82.39",
         "Opposition": "Knights",
         "Date": "2008/11/29",
         "Format": "List A"
       },
       {
-        "Innings": "24",
+        "Innings": "23",
         "Runs": "1128",
-        "Average": "51.27",
+        "Average": "53.71",
         "Strike-Rate": "83.06",
         "Opposition": "Iinyathi",
         "Date": "2009/01/10",
         "Format": "List A"
       },
       {
-        "Innings": "25",
+        "Innings": "24",
         "Runs": "1173",
-        "Average": "51.00",
+        "Average": "53.32",
         "Strike-Rate": "81.80",
         "Opposition": "Boland",
         "Date": "2009/01/17",
         "Format": "List A"
       },
       {
-        "Innings": "26",
+        "Innings": "25",
         "Runs": "1179",
-        "Average": "49.12",
+        "Average": "51.26",
         "Strike-Rate": "81.70",
         "Opposition": "Dolphins",
         "Date": "2009/01/31",
         "Format": "List A"
       },
       {
-        "Innings": "27",
+        "Innings": "26",
         "Runs": "1279",
-        "Average": "53.29",
+        "Average": "55.61",
         "Strike-Rate": "81.62",
         "Opposition": "Titans",
         "Date": "2009/02/07",
         "Format": "List A"
       },
       {
-        "Innings": "28",
+        "Innings": "27",
         "Runs": "1294",
-        "Average": "53.92",
+        "Average": "56.26",
         "Strike-Rate": "82.05",
         "Opposition": "Eastern Storm",
         "Date": "2009/10/03",
         "Format": "List A"
       },
       {
-        "Innings": "29",
+        "Innings": "28",
         "Runs": "1312",
-        "Average": "54.67",
+        "Average": "57.04",
         "Strike-Rate": "82.15",
         "Opposition": "Titans",
         "Date": "2009/11/22",
         "Format": "List A"
       },
       {
-        "Innings": "30",
+        "Innings": "29",
         "Runs": "1313",
-        "Average": "52.52",
+        "Average": "54.71",
         "Strike-Rate": "81.76",
         "Opposition": "Titans",
         "Date": "2010/02/13",
         "Format": "List A"
       },
       {
-        "Innings": "31",
+        "Innings": "30",
         "Runs": "1332",
-        "Average": "51.23",
+        "Average": "53.28",
         "Strike-Rate": "81.27",
         "Opposition": "Dolphins",
         "Date": "2010/03/06",
         "Format": "List A"
       },
       {
-        "Innings": "32",
+        "Innings": "31",
         "Runs": "1378",
-        "Average": "51.04",
+        "Average": "53.00",
         "Strike-Rate": "82.07",
         "Opposition": "Limpopo Lillies",
         "Date": "2010/11/07",
         "Format": "List A"
       },
       {
-        "Innings": "33",
-        "Runs": "1378",
-        "Average": "49.21",
-        "Strike-Rate": "82.07",
-        "Opposition": "Eastern Storm",
-        "Date": "2011/01/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "34",
+        "Innings": "32",
         "Runs": "1386",
-        "Average": "47.79",
+        "Average": "51.33",
         "Strike-Rate": "81.67",
         "Opposition": "Titans",
         "Date": "2011/03/26",
         "Format": "List A"
       },
       {
-        "Innings": "35",
+        "Innings": "33",
         "Runs": "1455",
-        "Average": "48.50",
+        "Average": "51.96",
         "Strike-Rate": "80.34",
         "Opposition": "Dolphins",
         "Date": "2011/04/02",
         "Format": "List A"
       },
       {
-        "Innings": "36",
+        "Innings": "34",
         "Runs": "1524",
-        "Average": "49.16",
+        "Average": "52.55",
         "Strike-Rate": "81.67",
         "Opposition": "Eastern Storm",
         "Date": "2012/01/14",
         "Format": "List A"
       },
       {
-        "Innings": "37",
-        "Runs": "1524",
-        "Average": "47.62",
-        "Strike-Rate": "81.67",
-        "Opposition": "Eastern Storm",
-        "Date": "2012/02/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "38",
-        "Runs": "1524",
-        "Average": "46.18",
-        "Strike-Rate": "81.67",
-        "Opposition": "Rhinos",
-        "Date": "2012/02/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "39",
+        "Innings": "35",
         "Runs": "1551",
-        "Average": "45.62",
+        "Average": "51.70",
         "Strike-Rate": "81.50",
         "Opposition": "Titans",
         "Date": "2012/03/24",
         "Format": "List A"
       },
       {
-        "Innings": "40",
-        "Runs": "1551",
-        "Average": "44.31",
-        "Strike-Rate": "81.50",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/11/10",
-        "Format": "List A"
-      },
-      {
-        "Innings": "41",
+        "Innings": "36",
         "Runs": "1581",
-        "Average": "43.92",
+        "Average": "51.00",
         "Strike-Rate": "81.37",
         "Opposition": "Titans",
         "Date": "2012/11/11",
         "Format": "List A"
       },
       {
-        "Innings": "42",
+        "Innings": "37",
         "Runs": "1653",
-        "Average": "44.68",
+        "Average": "51.66",
         "Strike-Rate": "82.65",
         "Opposition": "Titans",
         "Date": "2013/03/23",
         "Format": "List A"
       },
       {
-        "Innings": "43",
+        "Innings": "38",
         "Runs": "1684",
-        "Average": "45.51",
+        "Average": "52.62",
         "Strike-Rate": "82.83",
         "Opposition": "Dolphins",
         "Date": "2013/04/06",
         "Format": "List A"
       },
       {
-        "Innings": "44",
+        "Innings": "39",
         "Runs": "1696",
-        "Average": "44.63",
+        "Average": "51.39",
         "Strike-Rate": "81.73",
         "Opposition": "Cobras",
         "Date": "2013/04/13",
         "Format": "List A"
       },
       {
-        "Innings": "45",
+        "Innings": "40",
         "Runs": "1713",
-        "Average": "43.92",
+        "Average": "50.38",
         "Strike-Rate": "81.61",
         "Opposition": "Titans",
         "Date": "2013/11/17",
         "Format": "List A"
       },
       {
-        "Innings": "46",
+        "Innings": "41",
         "Runs": "1727",
-        "Average": "43.17",
+        "Average": "49.34",
         "Strike-Rate": "81.62",
         "Opposition": "Limpopo Lillies",
         "Date": "2014/01/11",
         "Format": "List A"
       },
       {
-        "Innings": "47",
+        "Innings": "42",
         "Runs": "1783",
-        "Average": "43.49",
+        "Average": "49.53",
         "Strike-Rate": "81.30",
         "Opposition": "Rhinos",
         "Date": "2014/01/12",
         "Format": "List A"
       },
       {
-        "Innings": "48",
+        "Innings": "43",
         "Runs": "1801",
-        "Average": "42.88",
+        "Average": "48.68",
         "Strike-Rate": "81.13",
         "Opposition": "Eastern Storm",
         "Date": "2014/01/18",
         "Format": "List A"
       },
       {
-        "Innings": "49",
+        "Innings": "44",
         "Runs": "1805",
-        "Average": "41.98",
+        "Average": "47.50",
         "Strike-Rate": "81.16",
         "Opposition": "Titans",
         "Date": "2014/02/01",
         "Format": "List A"
       },
       {
-        "Innings": "50",
-        "Runs": "1805",
-        "Average": "41.02",
-        "Strike-Rate": "81.16",
-        "Opposition": "Eastern Storm",
-        "Date": "2014/02/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "51",
+        "Innings": "45",
         "Runs": "1867",
-        "Average": "41.49",
+        "Average": "47.87",
         "Strike-Rate": "80.34",
         "Opposition": "Dolphins",
         "Date": "2014/03/08",
         "Format": "List A"
       },
       {
-        "Innings": "52",
+        "Innings": "46",
         "Runs": "1889",
-        "Average": "41.07",
+        "Average": "47.23",
         "Strike-Rate": "79.87",
         "Opposition": "Knights",
         "Date": "2015/03/14",
         "Format": "List A"
       },
       {
-        "Innings": "53",
+        "Innings": "47",
         "Runs": "1919",
-        "Average": "40.83",
+        "Average": "46.80",
         "Strike-Rate": "78.68",
         "Opposition": "Dolphins",
         "Date": "2015/04/07",
         "Format": "List A"
       },
       {
-        "Innings": "54",
+        "Innings": "48",
         "Runs": "1934",
-        "Average": "40.29",
+        "Average": "46.05",
         "Strike-Rate": "78.71",
         "Opposition": "Boland",
         "Date": "2015/04/08",
         "Format": "List A"
       },
       {
-        "Innings": "55",
+        "Innings": "49",
         "Runs": "2060",
-        "Average": "42.92",
+        "Average": "49.05",
         "Strike-Rate": "78.54",
         "Opposition": "Dragons",
         "Date": "2015/04/09",
         "Format": "List A"
       },
       {
-        "Innings": "56",
+        "Innings": "50",
         "Runs": "2075",
-        "Average": "42.35",
+        "Average": "48.26",
         "Strike-Rate": "77.34",
         "Opposition": "Titans",
         "Date": "2015/04/10",
         "Format": "List A"
       },
       {
-        "Innings": "57",
+        "Innings": "51",
         "Runs": "2075",
-        "Average": "41.50",
+        "Average": "47.16",
         "Strike-Rate": "77.25",
         "Opposition": "Boland",
         "Date": "2015/04/11",
         "Format": "List A"
       },
       {
-        "Innings": "58",
-        "Runs": "2075",
-        "Average": "40.69",
-        "Strike-Rate": "77.25",
-        "Opposition": "Titans",
-        "Date": "2015/11/21",
-        "Format": "List A"
-      },
-      {
-        "Innings": "59",
-        "Runs": "2075",
-        "Average": "39.90",
-        "Strike-Rate": "77.25",
-        "Opposition": "Boland",
-        "Date": "2015/11/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "60",
+        "Innings": "52",
         "Runs": "2177",
-        "Average": "41.08",
+        "Average": "48.38",
         "Strike-Rate": "77.39",
         "Opposition": "Knights",
         "Date": "2016/01/16",
         "Format": "List A"
       },
       {
-        "Innings": "61",
+        "Innings": "53",
         "Runs": "2193",
-        "Average": "40.61",
+        "Average": "47.67",
         "Strike-Rate": "77.30",
         "Opposition": "Cobras",
         "Date": "2016/01/30",
         "Format": "List A"
       },
       {
-        "Innings": "62",
+        "Innings": "54",
         "Runs": "2236",
-        "Average": "40.65",
+        "Average": "47.57",
         "Strike-Rate": "77.26",
         "Opposition": "Dragons",
         "Date": "2016/02/27",
@@ -2667,521 +2644,449 @@
       },
       {
         "Innings": "22",
-        "Runs": "1062",
-        "Average": "53.10",
-        "Strike-Rate": "82.65",
-        "Opposition": "Warriors",
-        "Date": "2008/11/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "23",
         "Runs": "1081",
-        "Average": "51.48",
+        "Average": "54.05",
         "Strike-Rate": "82.39",
         "Opposition": "Knights",
         "Date": "2008/11/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "24",
+        "Innings": "23",
         "Runs": "1128",
-        "Average": "51.27",
+        "Average": "53.71",
         "Strike-Rate": "83.06",
         "Opposition": "Iinyathi",
         "Date": "2009/01/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "25",
+        "Innings": "24",
         "Runs": "1173",
-        "Average": "51.00",
+        "Average": "53.32",
         "Strike-Rate": "81.80",
         "Opposition": "Boland",
         "Date": "2009/01/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "26",
+        "Innings": "25",
         "Runs": "1179",
-        "Average": "49.12",
+        "Average": "51.26",
         "Strike-Rate": "81.70",
         "Opposition": "Dolphins",
         "Date": "2009/01/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "27",
+        "Innings": "26",
         "Runs": "1279",
-        "Average": "53.29",
+        "Average": "55.61",
         "Strike-Rate": "81.62",
         "Opposition": "Titans",
         "Date": "2009/02/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "28",
+        "Innings": "27",
         "Runs": "1294",
-        "Average": "53.92",
+        "Average": "56.26",
         "Strike-Rate": "82.05",
         "Opposition": "Eastern Storm",
         "Date": "2009/10/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "29",
+        "Innings": "28",
         "Runs": "1312",
-        "Average": "54.67",
+        "Average": "57.04",
         "Strike-Rate": "82.15",
         "Opposition": "Titans",
         "Date": "2009/11/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "30",
+        "Innings": "29",
         "Runs": "1313",
-        "Average": "52.52",
+        "Average": "54.71",
         "Strike-Rate": "81.76",
         "Opposition": "Titans",
         "Date": "2010/02/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "31",
+        "Innings": "30",
         "Runs": "1332",
-        "Average": "51.23",
+        "Average": "53.28",
         "Strike-Rate": "81.27",
         "Opposition": "Dolphins",
         "Date": "2010/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "32",
+        "Innings": "31",
         "Runs": "1378",
-        "Average": "51.04",
+        "Average": "53.00",
         "Strike-Rate": "82.07",
         "Opposition": "Limpopo Lillies",
         "Date": "2010/11/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "33",
-        "Runs": "1378",
-        "Average": "49.21",
-        "Strike-Rate": "82.07",
-        "Opposition": "Eastern Storm",
-        "Date": "2011/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "34",
+        "Innings": "32",
         "Runs": "1386",
-        "Average": "47.79",
+        "Average": "51.33",
         "Strike-Rate": "81.67",
         "Opposition": "Titans",
         "Date": "2011/03/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "35",
+        "Innings": "33",
         "Runs": "1455",
-        "Average": "48.50",
+        "Average": "51.96",
         "Strike-Rate": "80.34",
         "Opposition": "Dolphins",
         "Date": "2011/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "36",
+        "Innings": "34",
         "Runs": "1524",
-        "Average": "49.16",
+        "Average": "52.55",
         "Strike-Rate": "81.67",
         "Opposition": "Eastern Storm",
         "Date": "2012/01/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "37",
-        "Runs": "1524",
-        "Average": "47.62",
-        "Strike-Rate": "81.67",
-        "Opposition": "Eastern Storm",
-        "Date": "2012/02/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "38",
-        "Runs": "1524",
-        "Average": "46.18",
-        "Strike-Rate": "81.67",
-        "Opposition": "Rhinos",
-        "Date": "2012/02/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "39",
+        "Innings": "35",
         "Runs": "1551",
-        "Average": "45.62",
+        "Average": "51.70",
         "Strike-Rate": "81.50",
         "Opposition": "Titans",
         "Date": "2012/03/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "40",
+        "Innings": "36",
         "Runs": "1596",
-        "Average": "46.94",
+        "Average": "53.20",
         "Strike-Rate": "82.27",
         "Opposition": "Limpopo Lillies",
         "Date": "2012/10/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "41",
+        "Innings": "37",
         "Runs": "1682",
-        "Average": "49.47",
+        "Average": "56.07",
         "Strike-Rate": "84.10",
         "Opposition": "Rhinos",
         "Date": "2012/10/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "42",
+        "Innings": "38",
         "Runs": "1723",
-        "Average": "50.68",
+        "Average": "57.43",
         "Strike-Rate": "84.46",
         "Opposition": "Dragons",
         "Date": "2012/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "43",
+        "Innings": "39",
         "Runs": "1742",
-        "Average": "51.24",
+        "Average": "58.07",
         "Strike-Rate": "84.44",
         "Opposition": "Titans",
         "Date": "2012/10/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "44",
+        "Innings": "40",
         "Runs": "1755",
-        "Average": "50.14",
+        "Average": "56.61",
         "Strike-Rate": "84.42",
         "Opposition": "Eastern Storm",
         "Date": "2012/10/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "45",
+        "Innings": "41",
         "Runs": "1766",
-        "Average": "50.46",
+        "Average": "56.97",
         "Strike-Rate": "84.46",
         "Opposition": "Knights",
         "Date": "2012/10/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "46",
+        "Innings": "42",
         "Runs": "1804",
-        "Average": "51.54",
+        "Average": "58.19",
         "Strike-Rate": "84.02",
         "Opposition": "Cobras",
         "Date": "2012/10/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "47",
-        "Runs": "1804",
-        "Average": "50.11",
-        "Strike-Rate": "84.02",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/11/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "48",
+        "Innings": "43",
         "Runs": "1834",
-        "Average": "49.57",
+        "Average": "57.31",
         "Strike-Rate": "83.86",
         "Opposition": "Titans",
         "Date": "2012/11/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "49",
+        "Innings": "44",
         "Runs": "1906",
-        "Average": "50.16",
+        "Average": "57.76",
         "Strike-Rate": "84.94",
         "Opposition": "Titans",
         "Date": "2013/03/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "50",
+        "Innings": "45",
         "Runs": "1937",
-        "Average": "50.97",
+        "Average": "58.70",
         "Strike-Rate": "85.07",
         "Opposition": "Dolphins",
         "Date": "2013/04/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "51",
+        "Innings": "46",
         "Runs": "1949",
-        "Average": "49.97",
+        "Average": "57.32",
         "Strike-Rate": "84.04",
         "Opposition": "Cobras",
         "Date": "2013/04/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "52",
+        "Innings": "47",
         "Runs": "2053",
-        "Average": "52.64",
+        "Average": "60.38",
         "Strike-Rate": "85.97",
         "Opposition": "Rhinos",
         "Date": "2013/09/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "53",
+        "Innings": "48",
         "Runs": "2062",
-        "Average": "51.55",
+        "Average": "58.91",
         "Strike-Rate": "85.45",
         "Opposition": "Eastern Storm",
         "Date": "2013/10/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "54",
+        "Innings": "49",
         "Runs": "2092",
-        "Average": "51.02",
+        "Average": "58.11",
         "Strike-Rate": "85.84",
         "Opposition": "Titans",
         "Date": "2013/10/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "55",
+        "Innings": "50",
         "Runs": "2135",
-        "Average": "52.07",
+        "Average": "59.31",
         "Strike-Rate": "86.02",
         "Opposition": "Dragons",
         "Date": "2013/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "56",
+        "Innings": "51",
         "Runs": "2164",
-        "Average": "51.52",
+        "Average": "58.49",
         "Strike-Rate": "86.32",
         "Opposition": "Limpopo Lillies",
         "Date": "2013/10/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "57",
+        "Innings": "52",
         "Runs": "2181",
-        "Average": "50.72",
+        "Average": "57.39",
         "Strike-Rate": "86.17",
         "Opposition": "Titans",
         "Date": "2013/11/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "58",
+        "Innings": "53",
         "Runs": "2195",
-        "Average": "49.89",
+        "Average": "56.28",
         "Strike-Rate": "86.15",
         "Opposition": "Limpopo Lillies",
         "Date": "2014/01/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "59",
+        "Innings": "54",
         "Runs": "2251",
-        "Average": "50.02",
+        "Average": "56.27",
         "Strike-Rate": "85.75",
         "Opposition": "Rhinos",
         "Date": "2014/01/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "60",
+        "Innings": "55",
         "Runs": "2269",
-        "Average": "49.33",
+        "Average": "55.34",
         "Strike-Rate": "85.56",
         "Opposition": "Eastern Storm",
         "Date": "2014/01/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "61",
+        "Innings": "56",
         "Runs": "2273",
-        "Average": "48.36",
+        "Average": "54.12",
         "Strike-Rate": "85.58",
         "Opposition": "Titans",
         "Date": "2014/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "62",
-        "Runs": "2273",
-        "Average": "47.35",
-        "Strike-Rate": "85.58",
-        "Opposition": "Eastern Storm",
-        "Date": "2014/02/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "63",
+        "Innings": "57",
         "Runs": "2335",
-        "Average": "47.65",
+        "Average": "54.30",
         "Strike-Rate": "84.72",
         "Opposition": "Dolphins",
         "Date": "2014/03/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "64",
+        "Innings": "58",
         "Runs": "2357",
-        "Average": "47.14",
+        "Average": "53.57",
         "Strike-Rate": "84.27",
         "Opposition": "Knights",
         "Date": "2015/03/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "65",
+        "Innings": "59",
         "Runs": "2367",
-        "Average": "46.41",
+        "Average": "52.60",
         "Strike-Rate": "84.23",
         "Opposition": "Knights",
         "Date": "2015/03/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "66",
+        "Innings": "60",
         "Runs": "2397",
-        "Average": "46.10",
+        "Average": "52.11",
         "Strike-Rate": "83.11",
         "Opposition": "Dolphins",
         "Date": "2015/04/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "67",
+        "Innings": "61",
         "Runs": "2412",
-        "Average": "45.51",
+        "Average": "51.32",
         "Strike-Rate": "83.12",
         "Opposition": "Boland",
         "Date": "2015/04/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "68",
+        "Innings": "62",
         "Runs": "2538",
-        "Average": "47.89",
+        "Average": "54.00",
         "Strike-Rate": "82.72",
         "Opposition": "Dragons",
         "Date": "2015/04/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "69",
+        "Innings": "63",
         "Runs": "2553",
-        "Average": "47.28",
+        "Average": "53.19",
         "Strike-Rate": "81.62",
         "Opposition": "Titans",
         "Date": "2015/04/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "70",
+        "Innings": "64",
         "Runs": "2553",
-        "Average": "46.42",
+        "Average": "52.10",
         "Strike-Rate": "81.54",
         "Opposition": "Boland",
         "Date": "2015/04/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "71",
-        "Runs": "2553",
-        "Average": "45.59",
-        "Strike-Rate": "81.54",
-        "Opposition": "Titans",
-        "Date": "2015/11/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "72",
+        "Innings": "65",
         "Runs": "2605",
-        "Average": "45.70",
+        "Average": "52.10",
         "Strike-Rate": "81.84",
         "Opposition": "Titans",
         "Date": "2015/11/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "73",
-        "Runs": "2605",
-        "Average": "44.91",
-        "Strike-Rate": "81.84",
-        "Opposition": "Boland",
-        "Date": "2015/11/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "74",
+        "Innings": "66",
         "Runs": "2627",
-        "Average": "44.53",
+        "Average": "51.51",
         "Strike-Rate": "81.91",
         "Opposition": "Boland",
         "Date": "2015/11/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "75",
+        "Innings": "67",
         "Runs": "2729",
-        "Average": "45.48",
+        "Average": "52.48",
         "Strike-Rate": "81.85",
         "Opposition": "Knights",
         "Date": "2016/01/16",
         "Format": "OVERALL"
       },
       {
-        "Innings": "76",
+        "Innings": "68",
         "Runs": "2745",
-        "Average": "45.00",
+        "Average": "51.79",
         "Strike-Rate": "81.75",
         "Opposition": "Cobras",
         "Date": "2016/01/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "77",
+        "Innings": "69",
         "Runs": "2774",
-        "Average": "44.74",
+        "Average": "51.37",
         "Strike-Rate": "81.61",
         "Opposition": "Cobras",
         "Date": "2016/01/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "78",
+        "Innings": "70",
         "Runs": "2817",
-        "Average": "44.71",
+        "Average": "51.22",
         "Strike-Rate": "81.51",
         "Opposition": "Dragons",
         "Date": "2016/02/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "79",
+        "Innings": "71",
         "Runs": "2868",
-        "Average": "44.81",
+        "Average": "51.21",
         "Strike-Rate": "81.69",
         "Opposition": "Dragons",
         "Date": "2016/02/28",
@@ -3406,5 +3311,114 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": [
+          "05/06",
+          "06/07",
+          "07/08"
+        ]
+      },
+      {
+        "team": "Knights",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      },
+      {
+        "team": "Lions",
+        "first": "08/09",
+        "last": "15/16",
+        "captain": [
+          "09/10",
+          "10/11",
+          "11/12",
+          "12/13",
+          "13/14"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2006/01/29",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2006-01-29-dragons-lions",
+      "bat": {
+        "runs": "17",
+        "balls": 36
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/01/29",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2006-01-29-dragons-lions",
+      "bat": {
+        "runs": "17",
+        "balls": 36
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2016/02/28",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2016-02-28-dragons-lions",
+      "bat": {
+        "runs": "51",
+        "balls": 55
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 79,
+        "List A": 62,
+        "T20": 17
+      },
+      "runs": {
+        "total": 2868,
+        "hundreds": 7,
+        "fifties": 15
+      },
+      "highest": {
+        "value": "126*",
+        "format": "List A",
+        "date": "2015/04/09",
+        "slug": "2015-04-09-lions-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/26",
+        "format": "List A",
+        "date": "2008/11/01",
+        "slug": "2008-11-01-warriors-lions",
+        "opposition": "Warriors"
+      },
+      "dismissals": {
+        "total": 54,
+        "caught": 49,
+        "stumped": 5
+      }
+    }
   }
 }

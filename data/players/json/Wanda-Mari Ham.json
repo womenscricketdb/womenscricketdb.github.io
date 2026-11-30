@@ -188,7 +188,7 @@
       {
         "Date": "2024/10/13",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-10-13-iinyathi-boland"
@@ -209,15 +209,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2024/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "6",
         "Average": "6.00",
         "Strike-Rate": "46.15",
@@ -227,17 +218,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2024/10/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "46.15",
         "Opposition": "Iinyathi",
         "Date": "2025/11/01",
@@ -245,5 +227,71 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "24/25",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/10/13",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2024-10-13-iinyathi-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/11/01",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2025-11-01-boland-iinyathi",
+      "bat": {
+        "runs": "6",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2025/11/01",
+        "slug": "2025-11-01-boland-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

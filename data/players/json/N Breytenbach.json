@@ -464,7 +464,7 @@
       {
         "Date": "2008/03/29",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-03-29-warriors-dragons"
@@ -488,7 +488,7 @@
       {
         "Date": "2008/03/26",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2008-03-26-dragons-badgers"
@@ -535,78 +535,60 @@
         "Innings": "3",
         "Runs": "17",
         "Average": "5.67",
-        "Strike-Rate": "62.96",
-        "Opposition": "Badgers",
-        "Date": "2008/03/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "17",
-        "Average": "4.25",
         "Strike-Rate": "58.62",
         "Opposition": "Tuskers",
         "Date": "2008/03/27",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "22",
-        "Average": "4.40",
+        "Average": "5.50",
         "Strike-Rate": "53.66",
         "Opposition": "Cobras",
         "Date": "2008/03/28",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "22",
-        "Average": "3.67",
-        "Strike-Rate": "53.66",
-        "Opposition": "Warriors",
-        "Date": "2008/03/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "22",
-        "Average": "3.14",
+        "Average": "4.40",
         "Strike-Rate": "47.83",
         "Opposition": "Knights",
         "Date": "2009/10/31",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "34",
-        "Average": "4.86",
+        "Average": "6.80",
         "Strike-Rate": "55.74",
         "Opposition": "Heat",
         "Date": "2009/11/01",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "47",
-        "Average": "5.88",
+        "Average": "7.83",
         "Strike-Rate": "47.00",
         "Opposition": "Tuskers",
         "Date": "2009/11/22",
         "Format": "List A"
       },
       {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "47",
-        "Average": "5.22",
+        "Average": "6.71",
         "Strike-Rate": "45.63",
         "Opposition": "Heat",
         "Date": "2010/01/24",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "52",
-        "Average": "5.20",
+        "Average": "6.50",
         "Strike-Rate": "46.02",
         "Opposition": "Dolphins",
         "Date": "2010/02/13",
@@ -634,78 +616,60 @@
         "Innings": "3",
         "Runs": "17",
         "Average": "5.67",
-        "Strike-Rate": "62.96",
-        "Opposition": "Badgers",
-        "Date": "2008/03/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "17",
-        "Average": "4.25",
         "Strike-Rate": "58.62",
         "Opposition": "Tuskers",
         "Date": "2008/03/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "22",
-        "Average": "4.40",
+        "Average": "5.50",
         "Strike-Rate": "53.66",
         "Opposition": "Cobras",
         "Date": "2008/03/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "22",
-        "Average": "3.67",
-        "Strike-Rate": "53.66",
-        "Opposition": "Warriors",
-        "Date": "2008/03/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "22",
-        "Average": "3.14",
+        "Average": "4.40",
         "Strike-Rate": "47.83",
         "Opposition": "Knights",
         "Date": "2009/10/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "34",
-        "Average": "4.86",
+        "Average": "6.80",
         "Strike-Rate": "55.74",
         "Opposition": "Heat",
         "Date": "2009/11/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "47",
-        "Average": "5.88",
+        "Average": "7.83",
         "Strike-Rate": "47.00",
         "Opposition": "Tuskers",
         "Date": "2009/11/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "47",
-        "Average": "5.22",
+        "Average": "6.71",
         "Strike-Rate": "45.63",
         "Opposition": "Heat",
         "Date": "2010/01/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "52",
-        "Average": "5.20",
+        "Average": "6.50",
         "Strike-Rate": "46.02",
         "Opposition": "Dolphins",
         "Date": "2010/02/13",
@@ -876,5 +840,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "07/08",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2007-10-13-dragons-heat",
+      "bat": {
+        "runs": "16",
+        "balls": 22
+      },
+      "bowl": "2/31",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2009/10/31",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2009-10-31-knights-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": "1/21",
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2010/02/13",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2010-02-13-dolphins-dragons",
+      "bat": {
+        "runs": "5",
+        "balls": 10
+      },
+      "bowl": "0/5",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 11,
+        "T20": 0
+      },
+      "runs": {
+        "total": 52,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "16",
+        "format": "List A",
+        "date": "2007/10/13",
+        "slug": "2007-10-13-dragons-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/17",
+        "format": "List A",
+        "date": "2010/01/24",
+        "slug": "2010-01-24-dragons-heat",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -715,7 +715,7 @@
       {
         "Date": "2018/04/05",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-04-05-knights-dragons"
@@ -739,7 +739,7 @@
       {
         "Date": "2017/04/02",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
         "Match_Slug": "2017-04-02-dragons-cobras"
@@ -928,44 +928,26 @@
       },
       {
         "Innings": "9",
-        "Runs": "172",
-        "Average": "28.67",
-        "Strike-Rate": "77.83",
-        "Opposition": "Cobras",
-        "Date": "2017/04/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "10",
         "Runs": "204",
-        "Average": "29.14",
+        "Average": "34.00",
         "Strike-Rate": "79.38",
         "Opposition": "Lions",
         "Date": "2017/04/03",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "217",
-        "Average": "27.12",
+        "Average": "31.00",
         "Strike-Rate": "75.35",
         "Opposition": "Boland",
         "Date": "2018/04/04",
         "Format": "List A"
       },
       {
-        "Innings": "12",
-        "Runs": "217",
-        "Average": "24.11",
-        "Strike-Rate": "75.35",
-        "Opposition": "Knights",
-        "Date": "2018/04/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "232",
-        "Average": "25.78",
+        "Average": "33.14",
         "Strike-Rate": "75.32",
         "Opposition": "Cobras",
         "Date": "2018/04/06",
@@ -1135,44 +1117,26 @@
       },
       {
         "Innings": "14",
-        "Runs": "274",
-        "Average": "27.40",
-        "Strike-Rate": "86.44",
-        "Opposition": "Cobras",
-        "Date": "2017/04/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "15",
         "Runs": "306",
-        "Average": "27.82",
+        "Average": "30.60",
         "Strike-Rate": "86.69",
         "Opposition": "Lions",
         "Date": "2017/04/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "15",
         "Runs": "319",
-        "Average": "26.58",
+        "Average": "29.00",
         "Strike-Rate": "83.07",
         "Opposition": "Boland",
         "Date": "2018/04/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
-        "Runs": "319",
-        "Average": "24.54",
-        "Strike-Rate": "83.07",
-        "Opposition": "Knights",
-        "Date": "2018/04/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "18",
+        "Innings": "16",
         "Runs": "334",
-        "Average": "25.69",
+        "Average": "30.36",
         "Strike-Rate": "82.67",
         "Opposition": "Cobras",
         "Date": "2018/04/06",
@@ -1459,5 +1423,92 @@
       "team": "Dragons",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "16/17",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/10/15",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2016-10-15-cobras-dragons",
+      "bat": {
+        "runs": "12",
+        "balls": 31
+      },
+      "bowl": "0/16",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2016/10/15",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2016-10-15-cobras-dragons",
+      "bat": {
+        "runs": "12",
+        "balls": 31
+      },
+      "bowl": "0/16",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/04/06",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2018-04-06-dragons-cobras",
+      "bat": {
+        "runs": "15*",
+        "balls": 20
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 18,
+        "List A": 13,
+        "T20": 5
+      },
+      "runs": {
+        "total": 334,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "86",
+        "format": "List A",
+        "date": "2017/04/01",
+        "slug": "2017-04-01-knights-dragons",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 17,
+        "List A": 14,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "5/28",
+        "format": "List A",
+        "date": "2017/03/31",
+        "slug": "2017-03-31-dragons-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 9,
+        "caught": 9,
+        "stumped": 0
+      }
+    }
+  }
 }

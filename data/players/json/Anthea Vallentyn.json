@@ -210,7 +210,7 @@
       {
         "Date": "2015/11/01",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-11-01-badgers-kei"
@@ -239,15 +239,6 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2015/11/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "13",
         "Average": "13.00",
         "Strike-Rate": "41.94",
@@ -257,17 +248,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "13",
-        "Average": "6.50",
-        "Strike-Rate": "41.94",
-        "Opposition": "Kei",
-        "Date": "2015/11/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "14",
-        "Average": "4.67",
+        "Average": "7.00",
         "Strike-Rate": "30.43",
         "Opposition": "Iinyathi",
         "Date": "2015/11/21",
@@ -275,5 +257,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "15/16",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/10/31",
+      "team": "Badgers",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2015-10-31-badgers-kei",
+      "bat": {
+        "runs": "13",
+        "balls": 31
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2015/11/21",
+      "team": "Badgers",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2015-11-21-badgers-iinyathi",
+      "bat": {
+        "runs": "1",
+        "balls": 15
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 14,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2015/10/31",
+        "slug": "2015-10-31-badgers-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

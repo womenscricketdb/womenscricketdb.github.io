@@ -108,22 +108,22 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/11/24",
-        "Opposition": "Limpopo Lillies",
+        "Date": "2019/11/03",
+        "Opposition": "Tuskers",
         "Position": "6",
         "Runs": "0",
-        "Balls": "3",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "T20",
-        "Date": "2019/11/03",
-        "Opposition": "Tuskers",
+        "Date": "2019/11/24",
+        "Opposition": "Limpopo Lillies",
         "Position": "6",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -406,5 +406,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "18/19",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/02/03",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2019-02-03-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "4",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/03/15",
+      "team": "Rhinos",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2020-03-15-heat-rhinos",
+      "bat": {
+        "runs": "1",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 0,
+        "T20": 5
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "T20",
+        "date": "2019/02/03",
+        "slug": "2019-02-03-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/8",
+        "format": "T20",
+        "date": "2019/11/03",
+        "slug": "2019-11-03-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -258,5 +258,49 @@
       "Metric": "Last Match",
       "Value": "2011/03/26"
     }
-  ]
+  ],
+  "page": {
+    "city": "Stellenbosch",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Boland",
+        "matches": 1,
+        "from": "10/11",
+        "to": "10/11"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2011/03/26",
+        "last": "2011/03/26",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2011/03/26",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "Oude Libertas Ground",
+        "winner": "Boland",
+        "margin": "1",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2011-03-26-boland-cobras",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Cobras"
+      }
+    ]
+  }
 }

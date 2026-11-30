@@ -18,6 +18,14 @@
         "Strike-Rate": "0.00"
       },
       {
+        "Format": "List A",
+        "Opposition": "Rhinos",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "0.00",
+        "Strike-Rate": "0.00"
+      },
+      {
         "Format": "T20",
         "Opposition": "Rhinos",
         "Innings": "2",
@@ -63,7 +71,7 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "2",
+        "Innings": "3",
         "Runs": "0",
         "High Score": "0",
         "Average": "0.00",
@@ -101,6 +109,17 @@
         "Position": "5",
         "Runs": "0",
         "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2019/02/02",
+        "Opposition": "Rhinos",
+        "Position": "1",
+        "Runs": "0",
+        "Balls": "11",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -204,6 +223,23 @@
       },
       {
         "Season": "18/19",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "0",
+        "Highest Score": "0",
+        "Average": "0.00",
+        "Strike-Rate": "0.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "1",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Limpopo Lillies",
+        "Format": "List A"
+      },
+      {
+        "Season": "18/19",
         "Matches": "2",
         "Innings": "2",
         "Not Out": "0",
@@ -269,6 +305,13 @@
   "misc": {
     "career": [
       {
+        "Format": "List A",
+        "Catches": "1",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "0",
+        "Matches as Captain": "0"
+      },
+      {
         "Format": "T20",
         "Catches": "1",
         "Stumpings": "0",
@@ -280,10 +323,10 @@
       {
         "Format": "List A",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "2",
+        "Total Matches": "3",
         "First Match": "2017/10/21",
-        "Last Match": "2017/11/11",
-        "Career Span": "2017 - 2017"
+        "Last Match": "2019/02/02",
+        "Career Span": "2017 - 2019"
       },
       {
         "Format": "T20",
@@ -296,7 +339,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "6",
+        "Total Matches": "7",
         "First Match": "2017/03/12",
         "Last Match": "2019/02/03",
         "Career Span": "2017 - 2019"
@@ -339,6 +382,14 @@
       }
     ],
     "List A": [
+      {
+        "Date": "2019/02/02",
+        "Opponent": "Rhinos",
+        "Batting": "0 (11)",
+        "Bowling": "–",
+        "Fielding": "1 ct",
+        "Match_Slug": "2019-02-02-limpopo-lillies-rhinos"
+      },
       {
         "Date": "2017/11/11",
         "Opponent": "Dolphins",
@@ -414,6 +465,15 @@
         "Format": "List A"
       },
       {
+        "Innings": "3",
+        "Runs": "0",
+        "Average": "0.00",
+        "Strike-Rate": "0.00",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Runs": "0",
         "Average": "-",
@@ -460,14 +520,92 @@
       },
       {
         "Innings": "6",
+        "Runs": "1",
+        "Average": "0.20",
+        "Strike-Rate": "2.44",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "7",
         "Runs": "5",
-        "Average": "1.00",
-        "Strike-Rate": "13.89",
+        "Average": "0.83",
+        "Strike-Rate": "10.64",
         "Opposition": "Rhinos",
         "Date": "2019/02/03",
         "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "16/17",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/03/12",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2017-03-12-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "0*",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/02/03",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2019-02-03-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "4",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "T20",
+        "date": "2019/02/03",
+        "slug": "2019-02-03-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

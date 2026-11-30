@@ -258,17 +258,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/02/03",
-        "Opposition": "Boland",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2018/11/04",
         "Opposition": "Iinyathi",
         "Position": "8",
@@ -280,8 +269,19 @@
       },
       {
         "Format": "T20",
-        "Date": "2020/03/15",
-        "Opposition": "Titans",
+        "Date": "2019/02/03",
+        "Opposition": "Boland",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2019/10/13",
+        "Opposition": "Lions",
         "Position": "9",
         "Runs": "0",
         "Balls": "0",
@@ -693,7 +693,7 @@
       {
         "Date": "2020/02/15",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-02-15-knights-dragons"
@@ -725,7 +725,7 @@
       {
         "Date": "2019/10/26",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2019-10-26-titans-dragons"
@@ -733,7 +733,7 @@
       {
         "Date": "2019/10/12",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/12",
         "Fielding": "",
         "Match_Slug": "2019-10-12-dragons-lions"
@@ -741,7 +741,7 @@
       {
         "Date": "2019/03/28",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
         "Match_Slug": "2019-03-28-knights-dragons"
@@ -749,7 +749,7 @@
       {
         "Date": "2019/03/27",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/37",
         "Fielding": "",
         "Match_Slug": "2019-03-27-dragons-titans"
@@ -757,7 +757,7 @@
       {
         "Date": "2019/03/26",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2019-03-26-lions-dragons"
@@ -765,7 +765,7 @@
       {
         "Date": "2019/03/25",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2019-03-25-dolphins-dragons"
@@ -781,7 +781,7 @@
       {
         "Date": "2019/02/02",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
         "Match_Slug": "2019-02-02-dragons-boland"
@@ -789,7 +789,7 @@
       {
         "Date": "2018/04/05",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-04-05-knights-dragons"
@@ -799,7 +799,7 @@
       {
         "Date": "2020/03/15",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
         "Match_Slug": "2020-03-15-dragons-titans"
@@ -807,7 +807,7 @@
       {
         "Date": "2020/03/01",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/22",
         "Fielding": "",
         "Match_Slug": "2020-03-01-dragons-cobras"
@@ -815,7 +815,7 @@
       {
         "Date": "2020/02/16",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2020-02-16-knights-dragons"
@@ -839,7 +839,7 @@
       {
         "Date": "2019/10/27",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-10-27-titans-dragons"
@@ -847,7 +847,7 @@
       {
         "Date": "2019/10/13",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-10-13-dragons-lions"
@@ -855,7 +855,7 @@
       {
         "Date": "2019/02/03",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/0",
         "Fielding": "2 ct",
         "Match_Slug": "2019-02-03-dragons-boland"
@@ -863,7 +863,7 @@
       {
         "Date": "2018/11/04",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "",
         "Match_Slug": "2018-11-04-iinyathi-dragons"
@@ -874,134 +874,53 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2018/04/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2019/02/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "2.00",
         "Strike-Rate": "18.18",
         "Opposition": "Titans",
         "Date": "2019/02/23",
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "0.50",
-        "Strike-Rate": "18.18",
-        "Opposition": "Dolphins",
-        "Date": "2019/03/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
-        "Runs": "2",
-        "Average": "0.40",
-        "Strike-Rate": "18.18",
-        "Opposition": "Lions",
-        "Date": "2019/03/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "2",
-        "Average": "0.33",
-        "Strike-Rate": "18.18",
-        "Opposition": "Titans",
-        "Date": "2019/03/27",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "2",
-        "Average": "0.29",
-        "Strike-Rate": "18.18",
-        "Opposition": "Knights",
-        "Date": "2019/03/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
-        "Runs": "2",
-        "Average": "0.25",
-        "Strike-Rate": "18.18",
-        "Opposition": "Lions",
-        "Date": "2019/10/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
-        "Runs": "2",
-        "Average": "0.22",
-        "Strike-Rate": "18.18",
-        "Opposition": "Titans",
-        "Date": "2019/10/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "10",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "0.40",
+        "Average": "2.00",
         "Strike-Rate": "20.00",
         "Opposition": "Cobras",
         "Date": "2019/11/02",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "1.45",
+        "Average": "5.33",
         "Strike-Rate": "29.09",
         "Opposition": "Dolphins",
         "Date": "2019/11/09",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "4",
         "Runs": "18",
-        "Average": "1.64",
+        "Average": "6.00",
         "Strike-Rate": "30.00",
         "Opposition": "Dolphins",
         "Date": "2020/01/25",
         "Format": "List A"
       },
       {
-        "Innings": "13",
+        "Innings": "5",
         "Runs": "18",
-        "Average": "1.50",
-        "Strike-Rate": "30.00",
-        "Opposition": "Knights",
-        "Date": "2020/02/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "14",
-        "Runs": "18",
-        "Average": "1.38",
+        "Average": "4.50",
         "Strike-Rate": "27.27",
         "Opposition": "Cobras",
         "Date": "2020/02/29",
         "Format": "List A"
       },
       {
-        "Innings": "15",
+        "Innings": "6",
         "Runs": "35",
-        "Average": "2.50",
+        "Average": "7.00",
         "Strike-Rate": "38.89",
         "Opposition": "Titans",
         "Date": "2020/03/14",
@@ -1009,299 +928,92 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2018/11/04",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2019/02/03",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2019/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2019/10/27",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
         "Runs": "1",
-        "Average": "0.25",
+        "Average": "-",
         "Strike-Rate": "100.00",
         "Opposition": "Dolphins",
         "Date": "2019/11/10",
         "Format": "T20"
       },
       {
-        "Innings": "6",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "0.80",
+        "Average": "4.00",
         "Strike-Rate": "40.00",
         "Opposition": "Dolphins",
         "Date": "2020/01/26",
         "Format": "T20"
       },
       {
-        "Innings": "7",
-        "Runs": "4",
-        "Average": "0.67",
-        "Strike-Rate": "40.00",
-        "Opposition": "Knights",
-        "Date": "2020/02/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "8",
-        "Runs": "4",
-        "Average": "0.57",
-        "Strike-Rate": "40.00",
-        "Opposition": "Cobras",
-        "Date": "2020/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "9",
-        "Runs": "4",
-        "Average": "0.50",
-        "Strike-Rate": "40.00",
-        "Opposition": "Titans",
-        "Date": "2020/03/15",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2018/04/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2018/11/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2019/02/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2019/02/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "2",
-        "Average": "0.40",
+        "Average": "2.00",
         "Strike-Rate": "18.18",
         "Opposition": "Titans",
         "Date": "2019/02/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
-        "Runs": "2",
-        "Average": "0.33",
-        "Strike-Rate": "18.18",
-        "Opposition": "Dolphins",
-        "Date": "2019/03/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "2",
-        "Average": "0.29",
-        "Strike-Rate": "18.18",
-        "Opposition": "Lions",
-        "Date": "2019/03/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "2",
-        "Average": "0.25",
-        "Strike-Rate": "18.18",
-        "Opposition": "Titans",
-        "Date": "2019/03/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "2",
-        "Average": "0.22",
-        "Strike-Rate": "18.18",
-        "Opposition": "Knights",
-        "Date": "2019/03/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "2",
-        "Average": "0.20",
-        "Strike-Rate": "18.18",
-        "Opposition": "Lions",
-        "Date": "2019/10/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
-        "Runs": "2",
-        "Average": "0.18",
-        "Strike-Rate": "18.18",
-        "Opposition": "Lions",
-        "Date": "2019/10/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "2",
-        "Average": "0.17",
-        "Strike-Rate": "18.18",
-        "Opposition": "Titans",
-        "Date": "2019/10/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "13",
-        "Runs": "2",
-        "Average": "0.15",
-        "Strike-Rate": "18.18",
-        "Opposition": "Titans",
-        "Date": "2019/10/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "14",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "0.29",
+        "Average": "2.00",
         "Strike-Rate": "20.00",
         "Opposition": "Cobras",
         "Date": "2019/11/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "1.07",
+        "Average": "5.33",
         "Strike-Rate": "29.09",
         "Opposition": "Dolphins",
         "Date": "2019/11/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "4",
         "Runs": "17",
-        "Average": "1.13",
+        "Average": "5.67",
         "Strike-Rate": "30.36",
         "Opposition": "Dolphins",
         "Date": "2019/11/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "5",
         "Runs": "19",
-        "Average": "1.27",
+        "Average": "6.33",
         "Strike-Rate": "31.15",
         "Opposition": "Dolphins",
         "Date": "2020/01/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
+        "Innings": "6",
         "Runs": "22",
-        "Average": "1.38",
+        "Average": "5.50",
         "Strike-Rate": "31.43",
         "Opposition": "Dolphins",
         "Date": "2020/01/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "19",
+        "Innings": "7",
         "Runs": "22",
-        "Average": "1.29",
-        "Strike-Rate": "31.43",
-        "Opposition": "Knights",
-        "Date": "2020/02/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "20",
-        "Runs": "22",
-        "Average": "1.22",
-        "Strike-Rate": "31.43",
-        "Opposition": "Knights",
-        "Date": "2020/02/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "21",
-        "Runs": "22",
-        "Average": "1.16",
+        "Average": "4.40",
         "Strike-Rate": "28.95",
         "Opposition": "Cobras",
         "Date": "2020/02/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "22",
-        "Runs": "22",
-        "Average": "1.10",
-        "Strike-Rate": "28.95",
-        "Opposition": "Cobras",
-        "Date": "2020/03/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "23",
+        "Innings": "8",
         "Runs": "39",
-        "Average": "1.86",
+        "Average": "6.50",
         "Strike-Rate": "39.00",
         "Opposition": "Titans",
         "Date": "2020/03/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "24",
-        "Runs": "39",
-        "Average": "1.77",
-        "Strike-Rate": "39.00",
-        "Opposition": "Titans",
-        "Date": "2020/03/15",
         "Format": "OVERALL"
       }
     ],
@@ -1527,6 +1239,12 @@
   "titles": [
     {
       "season": "18/19",
+      "format": "List A",
+      "team": "Dragons",
+      "finish_type": "CHAMPION"
+    },
+    {
+      "season": "18/19",
       "format": "T20",
       "team": "Dragons",
       "finish_type": "LEAGUE_WINNER"
@@ -1537,5 +1255,83 @@
       "team": "Dragons",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "17/18",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/04/05",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2018-04-05-knights-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/04/05",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2018-04-05-knights-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2020/03/15",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2020-03-15-dragons-titans",
+      "bat": null,
+      "bowl": "0/18",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 24,
+        "List A": 15,
+        "T20": 9
+      },
+      "runs": {
+        "total": 39,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "17",
+        "format": "List A",
+        "date": "2020/03/14",
+        "slug": "2020-03-14-dragons-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 8,
+        "List A": 4,
+        "T20": 4
+      },
+      "best_bowling": {
+        "value": "2/12",
+        "format": "List A",
+        "date": "2019/10/12",
+        "slug": "2019-10-12-dragons-lions",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 10,
+        "caught": 10,
+        "stumped": 0
+      }
+    }
+  }
 }

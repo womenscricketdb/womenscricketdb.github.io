@@ -115,22 +115,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2024/03/23",
-        "Opposition": "Heat",
-        "Position": "9",
+        "Date": "2023/11/18",
+        "Opposition": "Kei",
+        "Position": "1",
         "Runs": "0",
-        "Balls": "6",
+        "Balls": "5",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2023/11/18",
-        "Opposition": "Kei",
-        "Position": "1",
+        "Date": "2024/03/23",
+        "Opposition": "Heat",
+        "Position": "9",
         "Runs": "0",
-        "Balls": "5",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -445,5 +445,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/10/07",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2023-10-07-boland-iinyathi",
+      "bat": {
+        "runs": "5",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/03/23",
+      "team": "Boland",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2024-03-23-boland-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "runs": {
+        "total": 15,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2024/03/02",
+        "slug": "2024-03-02-warriors-boland",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/13",
+        "format": "List A",
+        "date": "2024/03/02",
+        "slug": "2024-03-02-warriors-boland",
+        "opposition": "Warriors"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

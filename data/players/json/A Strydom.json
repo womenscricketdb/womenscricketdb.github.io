@@ -424,7 +424,7 @@
       {
         "Date": "2007/01/28",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/20",
         "Fielding": "",
         "Match_Slug": "2007-01-28-titans-dragons"
@@ -432,7 +432,7 @@
       {
         "Date": "2007/01/14",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "1 ct",
         "Match_Slug": "2007-01-14-titans-rhinos"
@@ -477,62 +477,44 @@
       },
       {
         "Innings": "3",
-        "Runs": "14",
-        "Average": "7.00",
-        "Strike-Rate": "31.11",
-        "Opposition": "Rhinos",
-        "Date": "2007/01/14",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "14",
-        "Average": "4.67",
-        "Strike-Rate": "31.11",
-        "Opposition": "Dragons",
-        "Date": "2007/01/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "18",
-        "Average": "4.50",
+        "Average": "9.00",
         "Strike-Rate": "29.03",
         "Opposition": "Lions",
         "Date": "2007/02/04",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "20",
-        "Average": "4.00",
+        "Average": "6.67",
         "Strike-Rate": "27.03",
         "Opposition": "Dolphins",
         "Date": "2007/02/10",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "23",
-        "Average": "3.83",
+        "Average": "5.75",
         "Strike-Rate": "23.00",
         "Opposition": "Lions",
         "Date": "2010/10/10",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "26",
-        "Average": "4.33",
+        "Average": "6.50",
         "Strike-Rate": "19.85",
         "Opposition": "Eastern Storm",
         "Date": "2010/11/06",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "45",
-        "Average": "6.43",
+        "Average": "9.00",
         "Strike-Rate": "23.81",
         "Opposition": "Eastern Storm",
         "Date": "2011/02/13",
@@ -558,62 +540,44 @@
       },
       {
         "Innings": "3",
-        "Runs": "14",
-        "Average": "7.00",
-        "Strike-Rate": "31.11",
-        "Opposition": "Rhinos",
-        "Date": "2007/01/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "14",
-        "Average": "4.67",
-        "Strike-Rate": "31.11",
-        "Opposition": "Dragons",
-        "Date": "2007/01/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "18",
-        "Average": "4.50",
+        "Average": "9.00",
         "Strike-Rate": "29.03",
         "Opposition": "Lions",
         "Date": "2007/02/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "20",
-        "Average": "4.00",
+        "Average": "6.67",
         "Strike-Rate": "27.03",
         "Opposition": "Dolphins",
         "Date": "2007/02/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "23",
-        "Average": "3.83",
+        "Average": "5.75",
         "Strike-Rate": "23.00",
         "Opposition": "Lions",
         "Date": "2010/10/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "26",
-        "Average": "4.33",
+        "Average": "6.50",
         "Strike-Rate": "19.85",
         "Opposition": "Eastern Storm",
         "Date": "2010/11/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "45",
-        "Average": "6.43",
+        "Average": "9.00",
         "Strike-Rate": "23.81",
         "Opposition": "Eastern Storm",
         "Date": "2011/02/13",
@@ -774,5 +738,92 @@
       "team": "Titans",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "06/07",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/11/05",
+      "team": "Titans",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2006-11-05-titans-tuskers",
+      "bat": {
+        "runs": "14*",
+        "balls": 35
+      },
+      "bowl": "1/32",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2006/11/05",
+      "team": "Titans",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2006-11-05-titans-tuskers",
+      "bat": {
+        "runs": "14*",
+        "balls": 35
+      },
+      "bowl": "1/32",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/02/13",
+      "team": "Titans",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2011-02-13-titans-eastern-storm",
+      "bat": {
+        "runs": "19",
+        "balls": 58
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "runs": {
+        "total": 45,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "19",
+        "format": "List A",
+        "date": "2011/02/13",
+        "slug": "2011-02-13-titans-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "5/4",
+        "format": "List A",
+        "date": "2006/11/18",
+        "slug": "2006-11-18-dragons-titans",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
+  }
 }

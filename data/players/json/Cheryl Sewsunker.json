@@ -200,7 +200,7 @@
       {
         "Date": "2007/11/10",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-11-10-dolphins-cobras"
@@ -208,7 +208,7 @@
       {
         "Date": "2007/11/03",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-11-03-warriors-cobras"
@@ -239,24 +239,6 @@
         "Runs": "11",
         "Average": "5.50",
         "Strike-Rate": "110.00",
-        "Opposition": "Warriors",
-        "Date": "2007/11/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "11",
-        "Average": "3.67",
-        "Strike-Rate": "110.00",
-        "Opposition": "Dolphins",
-        "Date": "2007/11/10",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "11",
-        "Average": "2.75",
-        "Strike-Rate": "110.00",
         "Opposition": "Boland",
         "Date": "2007/11/17",
         "Format": "List A"
@@ -275,24 +257,6 @@
         "Runs": "11",
         "Average": "5.50",
         "Strike-Rate": "110.00",
-        "Opposition": "Warriors",
-        "Date": "2007/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "11",
-        "Average": "3.67",
-        "Strike-Rate": "110.00",
-        "Opposition": "Dolphins",
-        "Date": "2007/11/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "11",
-        "Average": "2.75",
-        "Strike-Rate": "110.00",
         "Opposition": "Boland",
         "Date": "2007/11/17",
         "Format": "OVERALL"
@@ -307,5 +271,86 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/03/12",
+      "team": "Cobras",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2006-03-12-boland-cobras",
+      "bat": {
+        "runs": "11",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/03/12",
+      "team": "Cobras",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2006-03-12-boland-cobras",
+      "bat": {
+        "runs": "11",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/11/17",
+      "team": "Cobras",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2007-11-17-cobras-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 11,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "11",
+        "format": "List A",
+        "date": "2006/03/12",
+        "slug": "2006-03-12-boland-cobras",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

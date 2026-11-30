@@ -43,6 +43,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Dragons",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "0.00",
+        "Strike-Rate": "0.00"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Heat",
         "Innings": "0",
         "Runs": "0",
@@ -70,10 +78,10 @@
       {
         "Format": "T20",
         "Venue": "Polokwane Oval",
-        "Innings": "2",
+        "Innings": "3",
         "Runs": "4",
-        "Average": "4.00",
-        "Strike-Rate": "23.53"
+        "Average": "2.00",
+        "Strike-Rate": "22.22"
       }
     ],
     "career": [
@@ -89,13 +97,13 @@
       },
       {
         "Format": "T20",
-        "Innings": "2",
+        "Innings": "3",
         "Runs": "4",
         "High Score": "3",
-        "Average": "4.00",
+        "Average": "2.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "23.53"
+        "Strike Rate*": "22.22"
       }
     ],
     "top5": [
@@ -175,6 +183,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Dragons",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -245,6 +264,23 @@
         "6s": "0",
         "Teams": "Limpopo Lillies",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "0",
+        "Highest Score": "0",
+        "Average": "0.00",
+        "Strike-Rate": "0.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "1",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Limpopo Lillies",
+        "Format": "T20"
       }
     ]
   },
@@ -265,9 +301,26 @@
         "Wickets": "0",
         "Average": "-",
         "Economy": "4.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Dragons",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "13.00",
+        "Economy": "6.50"
       }
     ],
-    "byVenue": [],
+    "byVenue": [
+      {
+        "Format": "T20",
+        "Venue": "Polokwane Oval",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "13.00",
+        "Economy": "6.50"
+      }
+    ],
     "career": [
       {
         "Format": "List A",
@@ -281,11 +334,11 @@
       },
       {
         "Format": "T20",
-        "Innings": "0",
-        "Wickets": "0",
-        "Average": "-",
-        "Economy": "-",
-        "Best Figures": "",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "13.00",
+        "Economy": "6.50",
+        "Best Figures": "1/13",
         "3-fors": "0",
         "5-fors": "0"
       }
@@ -306,6 +359,14 @@
         "Figures": "0-9",
         "Overs": "2",
         "Economy": "4.5"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Dragons",
+        "Figures": "1-13",
+        "Overs": "2",
+        "Economy": "6.5"
       }
     ],
     "bySeason": [
@@ -325,6 +386,23 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Limpopo Lillies",
+        "Matches": "1",
+        "Innings": "1",
+        "Overs": "2.0",
+        "Maidens": "0",
+        "Runs": "13",
+        "Wickets": "1",
+        "BBI": "1/13",
+        "Average": "13.00",
+        "Economy": "6.50",
+        "Strike-Rate": "12.00",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -342,18 +420,18 @@
       {
         "Format": "T20",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "3",
+        "Total Matches": "4",
         "First Match": "2022/02/20",
-        "Last Match": "2022/10/09",
-        "Career Span": "2022 - 2022"
+        "Last Match": "2026/10/25",
+        "Career Span": "2022 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "7",
+        "Total Matches": "8",
         "First Match": "2021/03/06",
-        "Last Match": "2022/10/09",
-        "Career Span": "2021 - 2022"
+        "Last Match": "2026/10/25",
+        "Career Span": "2021 - 2026"
       }
     ]
   },
@@ -386,13 +464,21 @@
       {
         "Date": "2021/03/06",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
         "Match_Slug": "2021-03-06-eastern-storm-limpopo-lillies"
       }
     ],
     "T20": [
+      {
+        "Date": "2026/10/25",
+        "Opponent": "Dragons",
+        "Batting": "0 (1)",
+        "Bowling": "1/13",
+        "Fielding": "",
+        "Match_Slug": "2026-10-25-limpopo-lillies-dragons"
+      },
       {
         "Date": "2022/10/09",
         "Opponent": "Eastern Storm",
@@ -412,7 +498,7 @@
       {
         "Date": "2022/02/20",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-02-20-heat-limpopo-lillies"
@@ -425,33 +511,24 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2021/03/06",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Heat",
         "Date": "2021/03/07",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "8.33",
         "Opposition": "Rhinos",
         "Date": "2022/10/01",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "14",
-        "Average": "3.50",
+        "Average": "4.67",
         "Strike-Rate": "26.92",
         "Opposition": "Eastern Storm",
         "Date": "2022/10/08",
@@ -459,42 +536,33 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2022/02/20",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "14.29",
         "Opposition": "Tuskers",
         "Date": "2022/03/13",
         "Format": "T20"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "23.53",
         "Opposition": "Eastern Storm",
         "Date": "2022/10/09",
         "Format": "T20"
       },
       {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2021/03/06",
-        "Format": "OVERALL"
+        "Innings": "3",
+        "Runs": "4",
+        "Average": "2.00",
+        "Strike-Rate": "22.22",
+        "Opposition": "Dragons",
+        "Date": "2026/10/25",
+        "Format": "T20"
       },
       {
-        "Innings": "2",
+        "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -503,48 +571,48 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Heat",
-        "Date": "2022/02/20",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.25",
+        "Average": "0.50",
         "Strike-Rate": "10.00",
         "Opposition": "Tuskers",
         "Date": "2022/03/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "2",
-        "Average": "0.40",
+        "Average": "0.67",
         "Strike-Rate": "10.53",
         "Opposition": "Rhinos",
         "Date": "2022/10/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "15",
-        "Average": "2.50",
+        "Average": "3.75",
         "Strike-Rate": "25.42",
         "Opposition": "Eastern Storm",
         "Date": "2022/10/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "18",
-        "Average": "3.00",
+        "Average": "4.50",
         "Strike-Rate": "26.09",
         "Opposition": "Eastern Storm",
         "Date": "2022/10/09",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "6",
+        "Runs": "18",
+        "Average": "3.60",
+        "Strike-Rate": "25.71",
+        "Opposition": "Dragons",
+        "Date": "2026/10/25",
         "Format": "OVERALL"
       }
     ],
@@ -569,6 +637,15 @@
       },
       {
         "Innings": "1",
+        "Wickets": "1",
+        "Average": "13.00",
+        "Economy": "6.50",
+        "Opposition": "Dragons",
+        "Date": "2026/10/25",
+        "Format": "T20"
+      },
+      {
+        "Innings": "1",
         "Wickets": "0",
         "Average": "-",
         "Economy": "4.50",
@@ -584,7 +661,88 @@
         "Opposition": "Heat",
         "Date": "2021/03/07",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "3",
+        "Wickets": "1",
+        "Average": "30.00",
+        "Economy": "5.00",
+        "Opposition": "Dragons",
+        "Date": "2026/10/25",
+        "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "20/21",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/06",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2021-03-06-eastern-storm-limpopo-lillies",
+      "bat": null,
+      "bowl": "0/9",
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/25",
+      "team": "Limpopo Lillies",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2026-10-25-limpopo-lillies-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "1/13",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 4,
+        "T20": 4
+      },
+      "runs": {
+        "total": 18,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2022/10/08",
+        "slug": "2022-10-08-limpopo-lillies-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/13",
+        "format": "T20",
+        "date": "2026/10/25",
+        "slug": "2026-10-25-limpopo-lillies-dragons",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

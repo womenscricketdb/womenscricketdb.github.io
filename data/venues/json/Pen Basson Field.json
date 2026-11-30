@@ -545,5 +545,77 @@
       "Metric": "Last Match",
       "Value": "2026/02/22"
     }
-  ]
+  ],
+  "page": {
+    "city": "Wellington",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Boland",
+        "matches": 3,
+        "from": "11/12",
+        "to": "25/26"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2011/10/08",
+        "last": "2026/02/21",
+        "bf": 2,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2026/02/22",
+        "last": "2026/02/22",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2026/02/22",
+        "season": "25/26",
+        "format": "T20",
+        "venue": "Pen Basson Field",
+        "winner": "Boland",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2026-02-22-boland-heat",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2026/02/21",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "Pen Basson Field",
+        "winner": "Boland",
+        "margin": "204",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-02-21-boland-heat",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2011/10/08",
+        "season": "11/12",
+        "format": "List A",
+        "venue": "Pen Basson Field",
+        "winner": "Cobras",
+        "margin": "40",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2011-10-08-boland-cobras",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Cobras"
+      }
+    ]
+  }
 }

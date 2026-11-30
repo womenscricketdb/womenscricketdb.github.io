@@ -98,34 +98,68 @@
       {
         "Date": "2023/10/08",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2023-10-08-boland-iinyathi"
       }
     ]
   },
-  "progression": {
-    "batting": [
+  "profile": {
+    "teams": [
       {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2023/10/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2023/10/08",
-        "Format": "OVERALL"
+        "team": "Boland",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
       }
     ],
-    "bowling": []
+    "debut": {
+      "date": "2023/10/08",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2023-10-08-boland-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2023/10/08",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2023-10-08-boland-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

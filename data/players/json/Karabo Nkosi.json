@@ -594,7 +594,7 @@
       {
         "Date": "2025/02/16",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/7",
         "Fielding": "",
         "Match_Slug": "2025-02-16-dragons-rhinos"
@@ -695,15 +695,6 @@
         "Innings": "3",
         "Runs": "11",
         "Average": "3.67",
-        "Strike-Rate": "100.00",
-        "Opposition": "Dragons",
-        "Date": "2025/02/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "11",
-        "Average": "2.75",
         "Strike-Rate": "68.75",
         "Opposition": "Eastern Storm",
         "Date": "2025/03/02",
@@ -756,44 +747,35 @@
       },
       {
         "Innings": "6",
-        "Runs": "23",
-        "Average": "4.60",
-        "Strike-Rate": "92.00",
-        "Opposition": "Dragons",
-        "Date": "2025/02/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
         "Runs": "25",
-        "Average": "4.17",
+        "Average": "5.00",
         "Strike-Rate": "89.29",
         "Opposition": "Eastern Storm",
         "Date": "2025/03/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "25",
-        "Average": "3.57",
+        "Average": "4.17",
         "Strike-Rate": "75.76",
         "Opposition": "Eastern Storm",
         "Date": "2025/03/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "26",
-        "Average": "3.25",
+        "Average": "3.71",
         "Strike-Rate": "72.22",
         "Opposition": "Kei",
         "Date": "2025/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "31",
-        "Average": "3.44",
+        "Average": "3.88",
         "Strike-Rate": "63.27",
         "Opposition": "Boland",
         "Date": "2025/04/02",
@@ -928,5 +910,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/10/26",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2024-10-26-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "10*",
+        "balls": 9
+      },
+      "bowl": "1/19",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/04/02",
+      "team": "Rhinos",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2025-04-02-boland-rhinos",
+      "bat": {
+        "runs": "5",
+        "balls": 13
+      },
+      "bowl": "0/6",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 10,
+        "List A": 6,
+        "T20": 4
+      },
+      "runs": {
+        "total": 31,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "10*",
+        "format": "List A",
+        "date": "2024/10/26",
+        "slug": "2024-10-26-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "2/13",
+        "format": "T20",
+        "date": "2024/11/17",
+        "slug": "2024-11-17-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

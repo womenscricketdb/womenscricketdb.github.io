@@ -182,7 +182,7 @@
       {
         "Date": "2020/02/02",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-02-02-tuskers-limpopo-lillies"
@@ -204,30 +204,78 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2020/02/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2020/02/01",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2020/02/02",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2020/02/01",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2020-02-01-tuskers-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 30
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/02/02",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2020-02-02-tuskers-limpopo-lillies",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2020/02/01",
+        "slug": "2020-02-01-tuskers-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

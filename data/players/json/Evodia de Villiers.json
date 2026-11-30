@@ -34,17 +34,6 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2016/04/02",
-        "Opposition": "Boland",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2016/03/30",
         "Opposition": "Knights",
         "Position": "7",
@@ -53,6 +42,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2016/04/02",
+        "Opposition": "Boland",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -172,7 +172,7 @@
       {
         "Date": "2016/03/30",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-03-30-knights-dragons"
@@ -186,30 +186,12 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2016/03/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
         "Opposition": "Boland",
         "Date": "2016/04/02",
         "Format": "List A"
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2016/03/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "-",
@@ -238,5 +220,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "15/16",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/03/30",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2016-03-30-knights-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2016/03/30",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2016-03-30-knights-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2016/04/02",
+      "team": "Dragons",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2016-04-02-boland-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 0
+      },
+      "bowl": "1/46",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2016/04/02",
+        "slug": "2016-04-02-boland-dragons",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/46",
+        "format": "List A",
+        "date": "2016/04/02",
+        "slug": "2016-04-02-boland-dragons",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

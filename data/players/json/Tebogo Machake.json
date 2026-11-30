@@ -452,7 +452,7 @@
       {
         "Date": "2021/03/06",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/25",
         "Fielding": "",
         "Match_Slug": "2021-03-06-eastern-storm-limpopo-lillies"
@@ -460,7 +460,7 @@
       {
         "Date": "2021/03/05",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/29",
         "Fielding": "",
         "Match_Slug": "2021-03-05-limpopo-lillies-rhinos"
@@ -499,60 +499,42 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2021/03/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2021/03/06",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Heat",
         "Date": "2021/03/07",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "37",
-        "Average": "9.25",
+        "Average": "18.50",
         "Strike-Rate": "59.68",
         "Opposition": "Knights",
         "Date": "2022/01/22",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "42",
-        "Average": "8.40",
+        "Average": "14.00",
         "Strike-Rate": "58.33",
         "Opposition": "Rhinos",
         "Date": "2022/02/05",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "117",
-        "Average": "19.50",
+        "Average": "29.25",
         "Strike-Rate": "75.00",
         "Opposition": "Heat",
         "Date": "2022/02/19",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "152",
-        "Average": "21.71",
+        "Average": "30.40",
         "Strike-Rate": "80.00",
         "Opposition": "Tuskers",
         "Date": "2022/03/12",
@@ -589,87 +571,69 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2021/03/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2021/03/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Heat",
         "Date": "2021/03/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "37",
-        "Average": "9.25",
+        "Average": "18.50",
         "Strike-Rate": "59.68",
         "Opposition": "Knights",
         "Date": "2022/01/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "42",
-        "Average": "8.40",
+        "Average": "14.00",
         "Strike-Rate": "58.33",
         "Opposition": "Rhinos",
         "Date": "2022/02/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "84",
-        "Average": "16.80",
+        "Average": "28.00",
         "Strike-Rate": "74.34",
         "Opposition": "Rhinos",
         "Date": "2022/02/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "159",
-        "Average": "26.50",
+        "Average": "39.75",
         "Strike-Rate": "80.71",
         "Opposition": "Heat",
         "Date": "2022/02/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "216",
-        "Average": "36.00",
+        "Average": "54.00",
         "Strike-Rate": "86.40",
         "Opposition": "Heat",
         "Date": "2022/02/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "251",
-        "Average": "35.86",
+        "Average": "50.20",
         "Strike-Rate": "88.38",
         "Opposition": "Tuskers",
         "Date": "2022/03/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "261",
-        "Average": "32.62",
+        "Average": "43.50",
         "Strike-Rate": "88.78",
         "Opposition": "Tuskers",
         "Date": "2022/03/13",
@@ -714,5 +678,79 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "20/21",
+        "last": "21/22",
+        "captain": [
+          "21/22"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2021/03/05",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2021-03-05-limpopo-lillies-rhinos",
+      "bat": null,
+      "bowl": "1/29",
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/03/13",
+      "team": "Limpopo Lillies",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2022-03-13-limpopo-lillies-tuskers",
+      "bat": {
+        "runs": "10",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": "2 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 10,
+        "List A": 7,
+        "T20": 3
+      },
+      "runs": {
+        "total": 261,
+        "hundreds": 0,
+        "fifties": 2
+      },
+      "highest": {
+        "value": "75",
+        "format": "List A",
+        "date": "2022/02/19",
+        "slug": "2022-02-19-heat-limpopo-lillies",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/29",
+        "format": "List A",
+        "date": "2021/03/05",
+        "slug": "2021-03-05-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 11,
+        "caught": 7,
+        "stumped": 4
+      }
+    }
   }
 }

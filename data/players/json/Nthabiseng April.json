@@ -166,14 +166,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2021/03/05",
-        "Opposition": "Warriors",
+        "Date": "2019/11/09",
+        "Opposition": "Lions",
         "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
+        "Runs": "0*",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       },
       {
         "Format": "List A",
@@ -199,20 +199,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2023/03/26",
-        "Opposition": "Iinyathi",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2023/02/05",
-        "Opposition": "Warriors",
-        "Position": "10",
+        "Date": "2019/11/24",
+        "Opposition": "Dragons",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -232,9 +221,20 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/11/24",
-        "Opposition": "Dragons",
-        "Position": "9",
+        "Date": "2023/02/05",
+        "Opposition": "Warriors",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2023/03/26",
+        "Opposition": "Iinyathi",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -590,7 +590,7 @@
       {
         "Date": "2021/03/05",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2021-03-05-warriors-knights"
@@ -616,7 +616,7 @@
       {
         "Date": "2023/03/26",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/4",
         "Fielding": "",
         "Match_Slug": "2023-03-26-iinyathi-knights"
@@ -624,7 +624,7 @@
       {
         "Date": "2023/02/05",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2023-02-05-knights-warriors"
@@ -640,7 +640,7 @@
       {
         "Date": "2020/03/08",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-03-08-knights-titans"
@@ -648,7 +648,7 @@
       {
         "Date": "2019/11/24",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/19",
         "Fielding": "",
         "Match_Slug": "2019-11-24-dragons-knights"
@@ -677,35 +677,26 @@
       },
       {
         "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Warriors",
-        "Date": "2021/03/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "14.29",
         "Opposition": "Badgers",
         "Date": "2021/03/06",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "6",
-        "Average": "1.50",
+        "Average": "2.00",
         "Strike-Rate": "35.29",
         "Opposition": "Warriors",
         "Date": "2023/02/04",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "13",
-        "Average": "3.25",
+        "Average": "4.33",
         "Strike-Rate": "40.62",
         "Opposition": "Iinyathi",
         "Date": "2023/03/25",
@@ -713,47 +704,11 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2019/11/24",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2020/03/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "-",
         "Strike-Rate": "16.67",
         "Opposition": "Boland",
         "Date": "2022/09/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "16.67",
-        "Opposition": "Warriors",
-        "Date": "2023/02/05",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "16.67",
-        "Opposition": "Iinyathi",
-        "Date": "2023/03/26",
         "Format": "T20"
       },
       {
@@ -770,89 +725,44 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Dragons",
-        "Date": "2019/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Lions",
         "Date": "2020/01/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Titans",
-        "Date": "2020/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Warriors",
-        "Date": "2021/03/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.20",
+        "Average": "0.50",
         "Strike-Rate": "14.29",
         "Opposition": "Badgers",
         "Date": "2021/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "4",
         "Runs": "2",
-        "Average": "0.40",
+        "Average": "1.00",
         "Strike-Rate": "15.38",
         "Opposition": "Boland",
         "Date": "2022/09/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "5",
         "Runs": "7",
-        "Average": "1.17",
+        "Average": "2.33",
         "Strike-Rate": "30.43",
         "Opposition": "Warriors",
         "Date": "2023/02/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
-        "Runs": "7",
-        "Average": "1.00",
-        "Strike-Rate": "30.43",
-        "Opposition": "Warriors",
-        "Date": "2023/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
+        "Innings": "6",
         "Runs": "14",
-        "Average": "2.00",
+        "Average": "4.67",
         "Strike-Rate": "36.84",
         "Opposition": "Iinyathi",
         "Date": "2023/03/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
-        "Runs": "14",
-        "Average": "1.75",
-        "Strike-Rate": "36.84",
-        "Opposition": "Iinyathi",
-        "Date": "2023/03/26",
         "Format": "OVERALL"
       }
     ],
@@ -984,5 +894,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "19/20",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/11/09",
+      "team": "Knights",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2019-11-09-lions-knights",
+      "bat": {
+        "runs": "0*",
+        "balls": 3
+      },
+      "bowl": "0/7",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/11/09",
+      "team": "Knights",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2019-11-09-lions-knights",
+      "bat": {
+        "runs": "0*",
+        "balls": 3
+      },
+      "bowl": "0/7",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2023/03/26",
+      "team": "Knights",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2023-03-26-iinyathi-knights",
+      "bat": null,
+      "bowl": "0/4",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 6,
+        "T20": 5
+      },
+      "runs": {
+        "total": 14,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7*",
+        "format": "List A",
+        "date": "2023/03/25",
+        "slug": "2023-03-25-iinyathi-knights",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/4",
+        "format": "T20",
+        "date": "2023/03/26",
+        "slug": "2023-03-26-iinyathi-knights",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

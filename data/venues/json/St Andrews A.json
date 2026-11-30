@@ -309,5 +309,211 @@
       "Metric": "Last Match",
       "Value": "2023/10/21"
     }
-  ]
+  ],
+  "page": {
+    "city": "Bloemfontein",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Boland",
+        "matches": 3,
+        "from": "14/15",
+        "to": "17/18"
+      },
+      {
+        "team": "Titans",
+        "matches": 2,
+        "from": "14/15",
+        "to": "17/18"
+      },
+      {
+        "team": "Warriors",
+        "matches": 1,
+        "from": "14/15",
+        "to": "14/15"
+      },
+      {
+        "team": "Eastern Storm",
+        "matches": 1,
+        "from": "17/18",
+        "to": "17/18"
+      },
+      {
+        "team": "Iinyathi",
+        "matches": 1,
+        "from": "17/18",
+        "to": "17/18"
+      },
+      {
+        "team": "Lions",
+        "matches": 1,
+        "from": "17/18",
+        "to": "17/18"
+      },
+      {
+        "team": "Knights",
+        "matches": 1,
+        "from": "23/24",
+        "to": "23/24"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 10,
+        "first": "2015/04/07",
+        "last": "2023/10/21",
+        "bf": 2,
+        "ch": 7
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2023/10/21",
+        "season": "23/24",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Lions",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2023-10-21-knights-lions",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2018/04/08",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Cobras",
+        "margin": "38",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-04-08-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2018/04/07",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "No Result",
+        "slug": "2018-04-07-titans-cobras",
+        "no_scorecard": false,
+        "home_team": "Titans",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2018/04/06",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Iinyathi",
+        "margin": "33",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-04-06-iinyathi-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Eastern Storm"
+      },
+      {
+        "date": "2018/04/05",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Cobras",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2018-04-05-boland-cobras",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2018/04/04",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Titans",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2018-04-04-eastern-storm-titans",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2015/04/11",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Boland",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-04-11-boland-lions",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2015/04/09",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Cobras",
+        "margin": "3",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-04-09-titans-cobras",
+        "no_scorecard": false,
+        "home_team": "Titans",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2015/04/08",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Titans",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-04-08-warriors-titans",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2015/04/07",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Boland",
+        "margin": "4",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-04-07-boland-dragons",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Dragons"
+      }
+    ]
+  }
 }

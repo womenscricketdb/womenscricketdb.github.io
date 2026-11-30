@@ -60,17 +60,6 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2015/02/21",
-        "Opposition": "Kei",
-        "Position": "8",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2014/11/22",
         "Opposition": "Heat",
         "Position": "10",
@@ -81,9 +70,9 @@
         "Strike-Rate": ""
       },
       {
-        "Format": "T20",
-        "Date": "2015/03/01",
-        "Opposition": "Badgers",
+        "Format": "List A",
+        "Date": "2015/02/21",
+        "Opposition": "Kei",
         "Position": "8",
         "Runs": "0",
         "Balls": "0",
@@ -95,6 +84,17 @@
         "Format": "T20",
         "Date": "2015/02/22",
         "Opposition": "Kei",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2015/03/01",
+        "Opposition": "Badgers",
         "Position": "8",
         "Runs": "0",
         "Balls": "0",
@@ -295,7 +295,7 @@
       {
         "Date": "2015/02/21",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/8",
         "Fielding": "",
         "Match_Slug": "2015-02-21-kei-iinyathi"
@@ -303,7 +303,7 @@
       {
         "Date": "2014/11/22",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "",
         "Match_Slug": "2014-11-22-iinyathi-heat"
@@ -313,7 +313,7 @@
       {
         "Date": "2015/11/22",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-11-22-badgers-iinyathi"
@@ -321,7 +321,7 @@
       {
         "Date": "2015/03/01",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2015-03-01-iinyathi-badgers"
@@ -329,7 +329,7 @@
       {
         "Date": "2015/02/22",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/4",
         "Fielding": "",
         "Match_Slug": "2015-02-22-kei-iinyathi"
@@ -337,98 +337,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2014/11/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2015/02/21",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2015/02/22",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2015/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2015/11/22",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2014/11/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2015/02/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2015/02/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2015/03/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2015/11/22",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -503,5 +412,68 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "14/15",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/11/22",
+      "team": "Iinyathi",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2014-11-22-iinyathi-heat",
+      "bat": null,
+      "bowl": "1/11",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2015/11/22",
+      "team": "Iinyathi",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2015-11-22-badgers-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/8",
+        "format": "List A",
+        "date": "2015/02/21",
+        "slug": "2015-02-21-kei-iinyathi",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -26,6 +26,14 @@
         "Strike-Rate": "62.50"
       },
       {
+        "Format": "List A",
+        "Opposition": "Heat",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "22.22"
+      },
+      {
         "Format": "T20",
         "Opposition": "Limpopo Lillies",
         "Innings": "1",
@@ -40,6 +48,14 @@
         "Runs": "14",
         "Average": "14.00",
         "Strike-Rate": "56.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Heat",
+        "Innings": "1",
+        "Runs": "11",
+        "Average": "11.00",
+        "Strike-Rate": "47.83"
       },
       {
         "Format": "T20",
@@ -76,6 +92,14 @@
         "Strike-Rate": "62.50"
       },
       {
+        "Format": "List A",
+        "Venue": "Kimberley Oval",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "22.22"
+      },
+      {
         "Format": "T20",
         "Venue": "Bloemfontein Oval",
         "Innings": "2",
@@ -90,28 +114,36 @@
         "Runs": "14",
         "Average": "14.00",
         "Strike-Rate": "56.00"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Kimberley Oval",
+        "Innings": "1",
+        "Runs": "11",
+        "Average": "11.00",
+        "Strike-Rate": "47.83"
       }
     ],
     "career": [
       {
         "Format": "List A",
-        "Innings": "3",
-        "Runs": "91",
+        "Innings": "4",
+        "Runs": "93",
         "High Score": "54",
-        "Average": "30.33",
+        "Average": "23.25",
         "50s": "1",
         "100s": "0",
-        "Strike Rate*": "61.90"
+        "Strike Rate*": "59.62"
       },
       {
         "Format": "T20",
-        "Innings": "3",
-        "Runs": "80",
+        "Innings": "4",
+        "Runs": "91",
         "High Score": "59",
-        "Average": "40.00",
+        "Average": "30.33",
         "50s": "1",
         "100s": "0",
-        "Strike Rate*": "76.92"
+        "Strike Rate*": "71.65"
       }
     ],
     "top5": [
@@ -149,6 +181,17 @@
         "Strike-Rate": "62.5"
       },
       {
+        "Format": "List A",
+        "Date": "2026/10/24",
+        "Opposition": "Heat",
+        "Position": "4",
+        "Runs": "2",
+        "Balls": "9",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "22.22"
+      },
+      {
         "Format": "T20",
         "Date": "2025/11/02",
         "Opposition": "Limpopo Lillies",
@@ -169,6 +212,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "56"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Heat",
+        "Position": "3",
+        "Runs": "11",
+        "Balls": "23",
+        "Fours": "2",
+        "Sixes": "0",
+        "Strike-Rate": "47.83"
       },
       {
         "Format": "T20",
@@ -225,6 +279,40 @@
         "0s": "0",
         "4s": "9",
         "6s": "1",
+        "Teams": "Knights",
+        "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "2",
+        "Highest Score": "2",
+        "Average": "2.00",
+        "Strike-Rate": "22.22",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Knights",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "11",
+        "Highest Score": "11",
+        "Average": "11.00",
+        "Strike-Rate": "47.83",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "2",
+        "6s": "0",
         "Teams": "Knights",
         "Format": "T20"
       }
@@ -341,31 +429,39 @@
       {
         "Format": "List A",
         "Teams Represented": "Knights",
-        "Total Matches": "4",
+        "Total Matches": "5",
         "First Match": "2025/10/18",
-        "Last Match": "2026/02/14",
+        "Last Match": "2026/10/24",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "T20",
         "Teams Represented": "Knights",
-        "Total Matches": "4",
+        "Total Matches": "5",
         "First Match": "2025/10/19",
-        "Last Match": "2026/02/15",
+        "Last Match": "2026/10/25",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Knights",
-        "Total Matches": "8",
+        "Total Matches": "10",
         "First Match": "2025/10/18",
-        "Last Match": "2026/02/15",
+        "Last Match": "2026/10/25",
         "Career Span": "2025 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/10/24",
+        "Opponent": "Heat",
+        "Batting": "2 (9)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-24-heat-knights"
+      },
       {
         "Date": "2026/02/14",
         "Opponent": "Eastern Storm",
@@ -401,6 +497,14 @@
     ],
     "T20": [
       {
+        "Date": "2026/10/25",
+        "Opponent": "Heat",
+        "Batting": "11 (23)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-25-heat-knights"
+      },
+      {
         "Date": "2026/02/15",
         "Opponent": "Eastern Storm",
         "Batting": "7 (15)",
@@ -427,7 +531,7 @@
       {
         "Date": "2025/10/19",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2025-10-19-rhinos-knights"
@@ -436,42 +540,6 @@
   },
   "progression": {
     "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2025/10/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "59",
-        "Average": "59.00",
-        "Strike-Rate": "92.19",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2025/11/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "73",
-        "Average": "36.50",
-        "Strike-Rate": "82.02",
-        "Opposition": "Tuskers",
-        "Date": "2026/02/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "80",
-        "Average": "26.67",
-        "Strike-Rate": "76.92",
-        "Opposition": "Eastern Storm",
-        "Date": "2026/02/15",
-        "Format": "T20"
-      },
       {
         "Innings": "1",
         "Runs": "54",
@@ -500,66 +568,120 @@
         "Format": "List A"
       },
       {
+        "Innings": "4",
+        "Runs": "93",
+        "Average": "23.25",
+        "Strike-Rate": "59.62",
+        "Opposition": "Heat",
+        "Date": "2026/10/24",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2025/10/19",
-        "Format": "OVERALL"
+        "Runs": "59",
+        "Average": "-",
+        "Strike-Rate": "92.19",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2025/11/02",
+        "Format": "T20"
       },
       {
         "Innings": "2",
+        "Runs": "73",
+        "Average": "73.00",
+        "Strike-Rate": "82.02",
+        "Opposition": "Tuskers",
+        "Date": "2026/02/08",
+        "Format": "T20"
+      },
+      {
+        "Innings": "3",
+        "Runs": "80",
+        "Average": "40.00",
+        "Strike-Rate": "76.92",
+        "Opposition": "Eastern Storm",
+        "Date": "2026/02/15",
+        "Format": "T20"
+      },
+      {
+        "Innings": "4",
+        "Runs": "91",
+        "Average": "30.33",
+        "Strike-Rate": "71.65",
+        "Opposition": "Heat",
+        "Date": "2026/10/25",
+        "Format": "T20"
+      },
+      {
+        "Innings": "1",
         "Runs": "54",
-        "Average": "27.00",
+        "Average": "54.00",
         "Strike-Rate": "73.97",
         "Opposition": "Limpopo Lillies",
         "Date": "2025/11/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "113",
-        "Average": "56.50",
+        "Average": "113.00",
         "Strike-Rate": "82.48",
         "Opposition": "Limpopo Lillies",
         "Date": "2025/11/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "128",
-        "Average": "42.67",
+        "Average": "64.00",
         "Strike-Rate": "79.50",
         "Opposition": "Tuskers",
         "Date": "2026/02/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "142",
-        "Average": "35.50",
+        "Average": "47.33",
         "Strike-Rate": "76.34",
         "Opposition": "Tuskers",
         "Date": "2026/02/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "164",
-        "Average": "32.80",
+        "Average": "41.00",
         "Strike-Rate": "69.49",
         "Opposition": "Eastern Storm",
         "Date": "2026/02/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "171",
-        "Average": "28.50",
+        "Average": "34.20",
         "Strike-Rate": "68.13",
         "Opposition": "Eastern Storm",
         "Date": "2026/02/15",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "7",
+        "Runs": "173",
+        "Average": "28.83",
+        "Strike-Rate": "66.54",
+        "Opposition": "Heat",
+        "Date": "2026/10/24",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "8",
+        "Runs": "184",
+        "Average": "26.29",
+        "Strike-Rate": "65.02",
+        "Opposition": "Heat",
+        "Date": "2026/10/25",
         "Format": "OVERALL"
       }
     ],
@@ -601,5 +723,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "25/26",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/10/19",
+      "team": "Knights",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2025-10-19-rhinos-knights",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/25",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2026-10-25-heat-knights",
+      "bat": {
+        "runs": "11",
+        "balls": 23
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 4,
+        "T20": 5
+      },
+      "runs": {
+        "total": 184,
+        "hundreds": 0,
+        "fifties": 2
+      },
+      "highest": {
+        "value": "59*",
+        "format": "T20",
+        "date": "2025/11/02",
+        "slug": "2025-11-02-knights-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/9",
+        "format": "List A",
+        "date": "2025/11/01",
+        "slug": "2025-11-01-knights-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

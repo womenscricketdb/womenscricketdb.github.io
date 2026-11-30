@@ -672,7 +672,7 @@
       {
         "Date": "2015/03/15",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-03-15-tuskers-rhinos"
@@ -780,44 +780,35 @@
       },
       {
         "Innings": "3",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "62.50",
-        "Opposition": "Tuskers",
-        "Date": "2015/03/15",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
         "Runs": "6",
-        "Average": "1.50",
+        "Average": "2.00",
         "Strike-Rate": "37.50",
         "Opposition": "Limpopo Lillies",
         "Date": "2015/10/11",
         "Format": "T20"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "22",
-        "Average": "4.40",
+        "Average": "5.50",
         "Strike-Rate": "40.00",
         "Opposition": "Tuskers",
         "Date": "2016/02/28",
         "Format": "T20"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "24",
-        "Average": "4.00",
+        "Average": "4.80",
         "Strike-Rate": "37.50",
         "Opposition": "Titans",
         "Date": "2017/01/15",
         "Format": "T20"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "28",
-        "Average": "4.67",
+        "Average": "5.60",
         "Strike-Rate": "37.84",
         "Opposition": "Heat",
         "Date": "2017/02/05",
@@ -870,80 +861,71 @@
       },
       {
         "Innings": "6",
-        "Runs": "16",
-        "Average": "2.67",
-        "Strike-Rate": "25.40",
-        "Opposition": "Tuskers",
-        "Date": "2015/03/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
         "Runs": "25",
-        "Average": "3.57",
+        "Average": "4.17",
         "Strike-Rate": "31.65",
         "Opposition": "Limpopo Lillies",
         "Date": "2015/10/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "26",
-        "Average": "3.25",
+        "Average": "3.71",
         "Strike-Rate": "29.89",
         "Opposition": "Limpopo Lillies",
         "Date": "2015/10/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "28",
-        "Average": "3.11",
+        "Average": "3.50",
         "Strike-Rate": "27.18",
         "Opposition": "Eastern Storm",
         "Date": "2016/01/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "49",
-        "Average": "5.44",
+        "Average": "6.12",
         "Strike-Rate": "30.06",
         "Opposition": "Tuskers",
         "Date": "2016/02/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "65",
-        "Average": "6.50",
+        "Average": "7.22",
         "Strike-Rate": "32.18",
         "Opposition": "Tuskers",
         "Date": "2016/02/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "68",
-        "Average": "6.18",
+        "Average": "6.80",
         "Strike-Rate": "29.57",
         "Opposition": "Titans",
         "Date": "2017/01/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "70",
-        "Average": "5.83",
+        "Average": "6.36",
         "Strike-Rate": "29.29",
         "Opposition": "Titans",
         "Date": "2017/01/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "74",
-        "Average": "6.17",
+        "Average": "6.73",
         "Strike-Rate": "29.72",
         "Opposition": "Heat",
         "Date": "2017/02/05",
@@ -1006,5 +988,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "14/15",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/01/17",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2015-01-17-rhinos-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/02/05",
+      "team": "Rhinos",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2017-02-05-heat-rhinos",
+      "bat": {
+        "runs": "4*",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 14,
+        "List A": 7,
+        "T20": 7
+      },
+      "runs": {
+        "total": 74,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "21*",
+        "format": "List A",
+        "date": "2016/02/27",
+        "slug": "2016-02-27-rhinos-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/10",
+        "format": "List A",
+        "date": "2015/03/14",
+        "slug": "2015-03-14-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

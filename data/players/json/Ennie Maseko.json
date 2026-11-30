@@ -161,22 +161,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2024/04/06",
-        "Opposition": "Boland",
-        "Position": "9",
-        "Runs": "0*",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "T20",
-        "Date": "2023/10/15",
+        "Date": "2021/03/06",
         "Opposition": "Tuskers",
-        "Position": "4",
+        "Position": "6",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "7",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -191,6 +180,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2023/10/15",
+        "Opposition": "Tuskers",
+        "Position": "4",
+        "Runs": "0",
+        "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -465,7 +465,7 @@
       {
         "Date": "2022/10/30",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-10-30-heat-rhinos"
@@ -568,15 +568,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2022/10/30",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Tuskers",
         "Date": "2023/10/15",
@@ -611,80 +602,71 @@
       },
       {
         "Innings": "4",
-        "Runs": "3",
-        "Average": "0.75",
-        "Strike-Rate": "7.69",
-        "Opposition": "Heat",
-        "Date": "2022/10/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "11",
-        "Average": "2.20",
+        "Average": "2.75",
         "Strike-Rate": "18.33",
         "Opposition": "Tuskers",
         "Date": "2022/11/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "11",
-        "Average": "1.83",
+        "Average": "2.20",
         "Strike-Rate": "18.03",
         "Opposition": "Tuskers",
         "Date": "2023/10/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "11",
-        "Average": "1.57",
+        "Average": "1.83",
         "Strike-Rate": "17.74",
         "Opposition": "Tuskers",
         "Date": "2023/10/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "11",
-        "Average": "1.38",
+        "Average": "1.57",
         "Strike-Rate": "17.19",
         "Opposition": "Limpopo Lillies",
         "Date": "2023/10/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "11",
-        "Average": "1.22",
+        "Average": "1.38",
         "Strike-Rate": "16.92",
         "Opposition": "Warriors",
         "Date": "2024/04/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "20",
-        "Average": "2.00",
+        "Average": "2.22",
         "Strike-Rate": "25.97",
         "Opposition": "Heat",
         "Date": "2024/04/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "20",
-        "Average": "2.00",
+        "Average": "2.22",
         "Strike-Rate": "25.97",
         "Opposition": "Boland",
         "Date": "2024/04/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "21",
-        "Average": "2.10",
+        "Average": "2.33",
         "Strike-Rate": "25.93",
         "Opposition": "Warriors",
         "Date": "2025/03/30",
@@ -692,5 +674,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "20/21",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/06",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2021-03-06-tuskers-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/03/30",
+      "team": "Rhinos",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2025-03-30-warriors-rhinos",
+      "bat": {
+        "runs": "1*",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 12,
+        "List A": 10,
+        "T20": 2
+      },
+      "runs": {
+        "total": 21,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "9",
+        "format": "List A",
+        "date": "2024/04/05",
+        "slug": "2024-04-05-rhinos-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

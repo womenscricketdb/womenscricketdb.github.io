@@ -28,10 +28,10 @@
       {
         "Format": "List A",
         "Opposition": "Rhinos",
-        "Innings": "1",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "50.00"
+        "Average": "0.50",
+        "Strike-Rate": "25.00"
       },
       {
         "Format": "T20",
@@ -78,10 +78,10 @@
       {
         "Format": "List A",
         "Venue": "Polokwane Oval",
-        "Innings": "3",
+        "Innings": "4",
         "Runs": "6",
-        "Average": "2.00",
-        "Strike-Rate": "33.33"
+        "Average": "1.50",
+        "Strike-Rate": "30.00"
       },
       {
         "Format": "List A",
@@ -119,13 +119,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "6",
+        "Innings": "7",
         "Runs": "26",
         "High Score": "18",
-        "Average": "5.20",
+        "Average": "4.33",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "60.47"
+        "Strike Rate*": "57.78"
       },
       {
         "Format": "T20",
@@ -218,11 +218,22 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/02/03",
-        "Opposition": "Rhinos",
-        "Position": "10",
+        "Date": "2017/11/12",
+        "Opposition": "Dolphins",
+        "Position": "7",
         "Runs": "0",
-        "Balls": "7",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2018/01/28",
+        "Opposition": "Rhinos",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -237,17 +248,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
-      },
-      {
-        "Format": "T20",
-        "Date": "2018/11/11",
-        "Opposition": "Tuskers",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -287,16 +287,16 @@
       },
       {
         "Season": "18/19",
-        "Matches": "2",
-        "Innings": "2",
+        "Matches": "3",
+        "Innings": "3",
         "Not Out": "0",
         "Runs": "6",
         "Highest Score": "5",
-        "Average": "3.00",
-        "Strike-Rate": "50.00",
+        "Average": "2.00",
+        "Strike-Rate": "42.86",
         "100s": "0",
         "50s": "0",
-        "0s": "0",
+        "0s": "1",
         "4s": "1",
         "6s": "0",
         "Teams": "Limpopo Lillies",
@@ -325,6 +325,14 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Rhinos",
+        "Innings": "2",
+        "Wickets": "2",
+        "Average": "21.00",
+        "Economy": "4.20"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Dolphins",
         "Innings": "2",
         "Wickets": "1",
@@ -338,14 +346,6 @@
         "Wickets": "1",
         "Average": "55.00",
         "Economy": "5.50"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Rhinos",
-        "Innings": "1",
-        "Wickets": "1",
-        "Average": "10.00",
-        "Economy": "5.00"
       },
       {
         "Format": "List A",
@@ -392,10 +392,10 @@
       {
         "Format": "List A",
         "Venue": "Polokwane Oval",
-        "Innings": "3",
-        "Wickets": "2",
-        "Average": "75.00",
-        "Economy": "5.77"
+        "Innings": "4",
+        "Wickets": "3",
+        "Average": "60.67",
+        "Economy": "5.35"
       },
       {
         "Format": "List A",
@@ -433,10 +433,10 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "6",
-        "Wickets": "3",
-        "Average": "68.00",
-        "Economy": "5.83",
+        "Innings": "7",
+        "Wickets": "4",
+        "Average": "59.00",
+        "Economy": "5.49",
         "Best Figures": "1/10",
         "3-fors": "0",
         "5-fors": "0"
@@ -463,6 +463,14 @@
       },
       {
         "Format": "List A",
+        "Date": "2019/02/02",
+        "Opposition": "Rhinos",
+        "Figures": "1-32",
+        "Overs": "8",
+        "Economy": "4"
+      },
+      {
+        "Format": "List A",
         "Date": "2017/10/21",
         "Opposition": "Eastern Storm",
         "Figures": "1-55",
@@ -484,14 +492,6 @@
         "Figures": "0-17",
         "Overs": "4",
         "Economy": "4.25"
-      },
-      {
-        "Format": "List A",
-        "Date": "2018/11/10",
-        "Opposition": "Tuskers",
-        "Figures": "0-26",
-        "Overs": "6",
-        "Economy": "4.33"
       },
       {
         "Format": "T20",
@@ -572,16 +572,16 @@
       {
         "Season": "18/19",
         "Teams": "Limpopo Lillies",
-        "Matches": "2",
-        "Innings": "2",
-        "Overs": "9.0",
+        "Matches": "3",
+        "Innings": "3",
+        "Overs": "17.0",
         "Maidens": "0",
-        "Runs": "53",
-        "Wickets": "0",
-        "BBI": "0/26",
-        "Average": "-",
-        "Economy": "5.89",
-        "Strike-Rate": "-",
+        "Runs": "85",
+        "Wickets": "1",
+        "BBI": "1/32",
+        "Average": "85.00",
+        "Economy": "5.00",
+        "Strike-Rate": "102.00",
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "List A"
@@ -619,10 +619,10 @@
       {
         "Format": "List A",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "6",
+        "Total Matches": "7",
         "First Match": "2017/10/21",
-        "Last Match": "2018/11/10",
-        "Career Span": "2017 - 2018"
+        "Last Match": "2019/02/02",
+        "Career Span": "2017 - 2019"
       },
       {
         "Format": "T20",
@@ -635,7 +635,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "13",
+        "Total Matches": "14",
         "First Match": "2017/10/21",
         "Last Match": "2019/02/03",
         "Career Span": "2017 - 2019"
@@ -644,6 +644,14 @@
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2019/02/02",
+        "Opponent": "Rhinos",
+        "Batting": "0 (2)",
+        "Bowling": "1/32",
+        "Fielding": "",
+        "Match_Slug": "2019-02-02-limpopo-lillies-rhinos"
+      },
       {
         "Date": "2018/11/10",
         "Opponent": "Tuskers",
@@ -705,7 +713,7 @@
       {
         "Date": "2018/11/11",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/8",
         "Fielding": "",
         "Match_Slug": "2018-11-11-limpopo-lillies-tuskers"
@@ -809,6 +817,15 @@
         "Format": "List A"
       },
       {
+        "Innings": "7",
+        "Runs": "26",
+        "Average": "4.33",
+        "Strike-Rate": "57.78",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
@@ -857,15 +874,6 @@
         "Innings": "6",
         "Runs": "12",
         "Average": "2.40",
-        "Strike-Rate": "40.00",
-        "Opposition": "Tuskers",
-        "Date": "2018/11/11",
-        "Format": "T20"
-      },
-      {
-        "Innings": "7",
-        "Runs": "12",
-        "Average": "2.00",
         "Strike-Rate": "32.43",
         "Opposition": "Rhinos",
         "Date": "2019/02/03",
@@ -974,16 +982,16 @@
         "Innings": "12",
         "Runs": "38",
         "Average": "3.80",
-        "Strike-Rate": "52.05",
-        "Opposition": "Tuskers",
-        "Date": "2018/11/11",
+        "Strike-Rate": "50.67",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
         "Format": "OVERALL"
       },
       {
         "Innings": "13",
         "Runs": "38",
         "Average": "3.45",
-        "Strike-Rate": "47.50",
+        "Strike-Rate": "46.34",
         "Opposition": "Rhinos",
         "Date": "2019/02/03",
         "Format": "OVERALL"
@@ -1042,6 +1050,15 @@
         "Economy": "5.83",
         "Opposition": "Tuskers",
         "Date": "2018/11/10",
+        "Format": "List A"
+      },
+      {
+        "Innings": "7",
+        "Wickets": "4",
+        "Average": "59.00",
+        "Economy": "5.49",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
         "Format": "List A"
       },
       {
@@ -1217,13 +1234,97 @@
       },
       {
         "Innings": "13",
-        "Wickets": "11",
-        "Average": "26.64",
-        "Economy": "5.36",
+        "Wickets": "10",
+        "Average": "31.30",
+        "Economy": "5.16",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "14",
+        "Wickets": "12",
+        "Average": "27.08",
+        "Economy": "5.19",
         "Opposition": "Rhinos",
         "Date": "2019/02/03",
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "17/18",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/10/21",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2017-10-21-limpopo-lillies-eastern-storm",
+      "bat": {
+        "runs": "1",
+        "balls": 9
+      },
+      "bowl": "1/55",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/02/03",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2019-02-03-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": "2/12",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 14,
+        "List A": 7,
+        "T20": 7
+      },
+      "runs": {
+        "total": 38,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "18*",
+        "format": "List A",
+        "date": "2018/02/24",
+        "slug": "2018-02-24-tuskers-limpopo-lillies",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 12,
+        "List A": 4,
+        "T20": 8
+      },
+      "best_bowling": {
+        "value": "2/12",
+        "format": "T20",
+        "date": "2019/02/03",
+        "slug": "2019-02-03-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

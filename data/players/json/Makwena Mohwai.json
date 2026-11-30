@@ -172,7 +172,7 @@
       {
         "Date": "2023/10/28",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/23",
         "Fielding": "",
         "Match_Slug": "2023-10-28-limpopo-lillies-rhinos"
@@ -183,17 +183,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2023/10/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "13",
-        "Average": "6.50",
+        "Average": "13.00",
         "Strike-Rate": "41.94",
         "Opposition": "Eastern Storm",
         "Date": "2024/02/24",
@@ -201,17 +192,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2023/10/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "13",
-        "Average": "6.50",
+        "Average": "13.00",
         "Strike-Rate": "41.94",
         "Opposition": "Eastern Storm",
         "Date": "2024/02/24",
@@ -238,5 +220,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/10/28",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2023-10-28-limpopo-lillies-rhinos",
+      "bat": null,
+      "bowl": "0/23",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/02/24",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2024-02-24-eastern-storm-rhinos",
+      "bat": {
+        "runs": "13",
+        "balls": 31
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 13,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2024/02/24",
+        "slug": "2024-02-24-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/23",
+        "format": "List A",
+        "date": "2023/10/28",
+        "slug": "2023-10-28-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

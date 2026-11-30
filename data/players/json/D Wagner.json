@@ -164,22 +164,22 @@
       },
       {
         "Format": "T20",
-        "Date": "2016/10/16",
-        "Opposition": "Iinyathi",
-        "Position": "9",
+        "Date": "2015/11/15",
+        "Opposition": "Eastern Storm",
+        "Position": "6",
         "Runs": "0",
-        "Balls": "3",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "T20",
-        "Date": "2015/11/15",
-        "Opposition": "Eastern Storm",
-        "Position": "6",
+        "Date": "2016/10/16",
+        "Opposition": "Iinyathi",
+        "Position": "9",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -577,5 +577,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "13/14",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/11/02",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2013-11-02-dolphins-tuskers",
+      "bat": {
+        "runs": "3",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/11/02",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2013-11-02-dolphins-tuskers",
+      "bat": {
+        "runs": "3",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2016/10/16",
+      "team": "Tuskers",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2016-10-16-iinyathi-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "runs": {
+        "total": 17,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2016/01/16",
+        "slug": "2016-01-16-tuskers-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/48",
+        "format": "List A",
+        "date": "2016/10/15",
+        "slug": "2016-10-15-iinyathi-tuskers",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -109,8 +109,8 @@ function renderUnionMap(container, options = {}) {
     .style("position", "absolute")
     .style("pointer-events", "none")
     .style("opacity", 0)
-    .style("background", "rgba(20, 20, 20, 0.92)")
-    .style("color", "#fff")
+    .style("background", "rgba(43, 36, 32, 0.94)")
+    .style("color", "#F4EFE2")
     .style("padding", "5px 10px")
     .style("border-radius", "4px")
     .style("font-size", "13px")
@@ -276,7 +276,7 @@ function renderUnionHighlight(container, unionName, options = {}) {
       .attr("fill", (d) =>
         d.properties.Union === resolvedUnion
           ? UNION_COLORS[resolvedUnion] || "#333"
-          : "#e4e4e4"
+          : "#D9D0BC"
       )
       .attr("stroke", "#fff")
       .attr("stroke-width", (d) => (d.properties.Union === resolvedUnion ? 1.5 : 1));
@@ -346,7 +346,7 @@ function renderVenueHighlight(container, point, options = {}) {
       .attr("fill", (d) =>
         d.properties.Union === resolvedUnion
           ? UNION_COLORS[resolvedUnion] || "#333"
-          : "#e4e4e4"
+          : "#D9D0BC"
       )
       .attr("stroke", "#fff")
       .attr("stroke-width", (d) => (d.properties.Union === resolvedUnion ? 1.5 : 1));
@@ -361,8 +361,8 @@ function renderVenueHighlight(container, point, options = {}) {
         .attr("cx", x)
         .attr("cy", y)
         .attr("r", 5)
-        .attr("fill", "#ffc107")
-        .attr("stroke", "#101010")
+        .attr("fill", "#E5B853")
+        .attr("stroke", "#2B2420")
         .attr("stroke-width", 1.25);
     }
   });

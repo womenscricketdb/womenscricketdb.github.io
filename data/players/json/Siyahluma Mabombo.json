@@ -264,14 +264,14 @@
       },
       {
         "Format": "T20",
-        "Date": "2023/11/05",
-        "Opposition": "Warriors",
-        "Position": "10",
-        "Runs": "0",
+        "Date": "2018/11/18",
+        "Opposition": "Boland",
+        "Position": "6",
+        "Runs": "0*",
         "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -490,7 +490,7 @@
       {
         "Date": "2023/11/05",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2023-11-05-iinyathi-warriors"
@@ -580,7 +580,7 @@
       {
         "Date": "2022/10/01",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-10-01-warriors-iinyathi"
@@ -685,15 +685,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "8",
-        "Runs": "40",
-        "Average": "5.71",
-        "Strike-Rate": "49.38",
-        "Opposition": "Warriors",
-        "Date": "2023/11/05",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "4",
         "Average": "4.00",
@@ -731,35 +722,26 @@
       },
       {
         "Innings": "5",
-        "Runs": "64",
-        "Average": "16.00",
-        "Strike-Rate": "71.91",
-        "Opposition": "Warriors",
-        "Date": "2022/10/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
         "Runs": "68",
-        "Average": "13.60",
+        "Average": "17.00",
         "Strike-Rate": "63.55",
         "Opposition": "Knights",
         "Date": "2023/03/25",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "70",
-        "Average": "11.67",
+        "Average": "14.00",
         "Strike-Rate": "59.32",
         "Opposition": "Boland",
         "Date": "2023/10/07",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "71",
-        "Average": "10.14",
+        "Average": "11.83",
         "Strike-Rate": "55.91",
         "Opposition": "Warriors",
         "Date": "2023/11/04",
@@ -839,77 +821,137 @@
       },
       {
         "Innings": "9",
-        "Runs": "73",
-        "Average": "10.43",
-        "Strike-Rate": "66.97",
-        "Opposition": "Warriors",
-        "Date": "2022/10/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
         "Runs": "91",
-        "Average": "11.38",
+        "Average": "13.00",
         "Strike-Rate": "69.47",
         "Opposition": "Warriors",
         "Date": "2022/10/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "100",
-        "Average": "11.11",
+        "Average": "12.50",
         "Strike-Rate": "65.36",
         "Opposition": "Kei",
         "Date": "2022/10/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "104",
-        "Average": "10.40",
+        "Average": "11.56",
         "Strike-Rate": "60.82",
         "Opposition": "Knights",
         "Date": "2023/03/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "106",
-        "Average": "9.64",
+        "Average": "10.60",
         "Strike-Rate": "58.24",
         "Opposition": "Boland",
         "Date": "2023/10/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "110",
-        "Average": "9.17",
+        "Average": "10.00",
         "Strike-Rate": "55.28",
         "Opposition": "Boland",
         "Date": "2023/10/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "14",
         "Runs": "111",
-        "Average": "8.54",
+        "Average": "9.25",
         "Strike-Rate": "53.37",
         "Opposition": "Warriors",
         "Date": "2023/11/04",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "16",
-        "Runs": "111",
-        "Average": "7.93",
-        "Strike-Rate": "53.37",
-        "Opposition": "Warriors",
-        "Date": "2023/11/05",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "18/19",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/18",
+      "team": "Iinyathi",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2018-11-18-boland-iinyathi",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/11/18",
+      "team": "Iinyathi",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2018-11-18-boland-iinyathi",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2023/11/05",
+      "team": "Iinyathi",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2023-11-05-iinyathi-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 16,
+        "List A": 8,
+        "T20": 8
+      },
+      "runs": {
+        "total": 111,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "59*",
+        "format": "List A",
+        "date": "2022/02/12",
+        "slug": "2022-02-12-iinyathi-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

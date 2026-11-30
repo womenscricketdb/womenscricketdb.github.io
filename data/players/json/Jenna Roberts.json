@@ -744,5 +744,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/02/15",
+      "team": "Iinyathi",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2025-02-15-kei-iinyathi",
+      "bat": {
+        "runs": "27",
+        "balls": 65
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/04/02",
+      "team": "Iinyathi",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2025-04-02-iinyathi-limpopo-lillies",
+      "bat": {
+        "runs": "15",
+        "balls": 47
+      },
+      "bowl": "3/2",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 6,
+        "T20": 2
+      },
+      "runs": {
+        "total": 60,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "27",
+        "format": "List A",
+        "date": "2025/02/15",
+        "slug": "2025-02-15-kei-iinyathi",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "3/2",
+        "format": "List A",
+        "date": "2025/04/02",
+        "slug": "2025-04-02-iinyathi-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

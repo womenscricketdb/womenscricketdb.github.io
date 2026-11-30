@@ -538,7 +538,7 @@
       {
         "Date": "2015/04/08",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/21",
         "Fielding": "",
         "Match_Slug": "2015-04-08-boland-lions"
@@ -618,35 +618,26 @@
       },
       {
         "Innings": "4",
-        "Runs": "35",
-        "Average": "11.67",
-        "Strike-Rate": "62.50",
-        "Opposition": "Boland",
-        "Date": "2015/04/08",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "56",
-        "Average": "14.00",
+        "Average": "18.67",
         "Strike-Rate": "81.16",
         "Opposition": "Dragons",
         "Date": "2015/04/09",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "56",
-        "Average": "11.20",
+        "Average": "14.00",
         "Strike-Rate": "80.00",
         "Opposition": "Titans",
         "Date": "2015/04/10",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "58",
-        "Average": "9.67",
+        "Average": "11.60",
         "Strike-Rate": "73.42",
         "Opposition": "Boland",
         "Date": "2015/04/11",
@@ -717,35 +708,26 @@
       },
       {
         "Innings": "6",
-        "Runs": "42",
-        "Average": "10.50",
-        "Strike-Rate": "65.62",
-        "Opposition": "Boland",
-        "Date": "2015/04/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
         "Runs": "63",
-        "Average": "12.60",
+        "Average": "15.75",
         "Strike-Rate": "81.82",
         "Opposition": "Dragons",
         "Date": "2015/04/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "63",
-        "Average": "10.50",
+        "Average": "12.60",
         "Strike-Rate": "80.77",
         "Opposition": "Titans",
         "Date": "2015/04/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "65",
-        "Average": "9.29",
+        "Average": "10.83",
         "Strike-Rate": "74.71",
         "Opposition": "Boland",
         "Date": "2015/04/11",
@@ -916,5 +898,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "14/15",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/03/14",
+      "team": "Lions",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2015-03-14-lions-knights",
+      "bat": {
+        "runs": "12*",
+        "balls": 12
+      },
+      "bowl": "2/28",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2015/03/14",
+      "team": "Lions",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2015-03-14-lions-knights",
+      "bat": {
+        "runs": "12*",
+        "balls": 12
+      },
+      "bowl": "2/28",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/04/11",
+      "team": "Lions",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2015-04-11-boland-lions",
+      "bat": {
+        "runs": "2",
+        "balls": 9
+      },
+      "bowl": "0/36",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 7,
+        "T20": 2
+      },
+      "runs": {
+        "total": 65,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "21",
+        "format": "List A",
+        "date": "2015/04/09",
+        "slug": "2015-04-09-lions-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 13,
+        "List A": 10,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "3/23",
+        "format": "T20",
+        "date": "2015/03/29",
+        "slug": "2015-03-29-boland-lions",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

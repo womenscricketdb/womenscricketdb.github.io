@@ -341,11 +341,19 @@
       },
       {
         "Format": "List A",
-        "Venue": "West End Cricket Club Ground",
+        "Venue": "UP 3 Oval",
         "Innings": "1",
         "Runs": "18",
-        "Average": "18.00",
-        "Strike-Rate": "75.00"
+        "Average": "-",
+        "Strike-Rate": "64.29"
+      },
+      {
+        "Format": "List A",
+        "Venue": "United CC Ground",
+        "Innings": "2",
+        "Runs": "5",
+        "Average": "2.50",
+        "Strike-Rate": "26.32"
       },
       {
         "Format": "T20",
@@ -761,7 +769,40 @@
         "Economy": "6.40"
       }
     ],
-    "byVenue": [],
+    "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "Kimberley Oval",
+        "Innings": "1",
+        "Wickets": "3",
+        "Average": "13.33",
+        "Economy": "5.71"
+      },
+      {
+        "Format": "List A",
+        "Venue": "UCT Bowl",
+        "Innings": "1",
+        "Wickets": "2",
+        "Average": "7.00",
+        "Economy": "2.33"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Country Club B Field",
+        "Innings": "2",
+        "Wickets": "2",
+        "Average": "19.00",
+        "Economy": "3.45"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Despatch Oval",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "41.00",
+        "Economy": "8.20"
+      }
+    ],
     "career": [
       {
         "Format": "List A",
@@ -3135,5 +3176,116 @@
       "team": "Cobras",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      },
+      {
+        "team": "Warriors",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      },
+      {
+        "team": "Badgers",
+        "first": "08/09",
+        "last": "12/13",
+        "captain": []
+      },
+      {
+        "team": "Boland",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      },
+      {
+        "team": "Cobras",
+        "first": "13/14",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/30",
+      "team": "Heat",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2005-10-30-heat-cobras",
+      "bat": {
+        "runs": "10",
+        "balls": 22
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/30",
+      "team": "Heat",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2005-10-30-heat-cobras",
+      "bat": {
+        "runs": "10",
+        "balls": 22
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/04/10",
+      "team": "Cobras",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2015-04-10-boland-cobras",
+      "bat": {
+        "runs": "3",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 79,
+        "List A": 75,
+        "T20": 4
+      },
+      "runs": {
+        "total": 1850,
+        "hundreds": 1,
+        "fifties": 7
+      },
+      "highest": {
+        "value": "128",
+        "format": "List A",
+        "date": "2014/02/01",
+        "slug": "2014-02-01-cobras-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/40",
+        "format": "List A",
+        "date": "2007/03/25",
+        "slug": "2007-03-25-heat-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 56,
+        "caught": 37,
+        "stumped": 19
+      }
+    }
+  }
 }

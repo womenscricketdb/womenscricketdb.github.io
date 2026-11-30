@@ -180,7 +180,7 @@
       {
         "Date": "2013/02/23",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2013-02-23-badgers-cobras"
@@ -208,17 +208,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "12.50",
-        "Opposition": "Badgers",
-        "Date": "2013/02/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "10",
-        "Average": "3.33",
+        "Average": "5.00",
         "Strike-Rate": "76.92",
         "Opposition": "Kei",
         "Date": "2013/03/10",
@@ -235,17 +226,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "12.50",
-        "Opposition": "Badgers",
-        "Date": "2013/02/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "10",
-        "Average": "3.33",
+        "Average": "5.00",
         "Strike-Rate": "76.92",
         "Opposition": "Kei",
         "Date": "2013/03/10",
@@ -261,5 +243,86 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/01/27",
+      "team": "Cobras",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2013-01-27-kei-cobras",
+      "bat": {
+        "runs": "1",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/01/27",
+      "team": "Cobras",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2013-01-27-kei-cobras",
+      "bat": {
+        "runs": "1",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/03/10",
+      "team": "Cobras",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2013-03-10-cobras-kei",
+      "bat": {
+        "runs": "9",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "9",
+        "format": "List A",
+        "date": "2013/03/10",
+        "slug": "2013-03-10-cobras-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
+  }
 }

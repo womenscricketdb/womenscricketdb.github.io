@@ -35,19 +35,19 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Dragons",
+        "Innings": "2",
+        "Runs": "12",
+        "Average": "6.00",
+        "Strike-Rate": "29.27"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Eastern Storm",
         "Innings": "1",
         "Runs": "11",
         "Average": "11.00",
         "Strike-Rate": "37.93"
-      },
-      {
-        "Format": "T20",
-        "Opposition": "Dragons",
-        "Innings": "1",
-        "Runs": "9",
-        "Average": "9.00",
-        "Strike-Rate": "25.71"
       },
       {
         "Format": "T20",
@@ -78,10 +78,10 @@
       {
         "Format": "T20",
         "Venue": "Polokwane Oval",
-        "Innings": "2",
-        "Runs": "13",
-        "Average": "6.50",
-        "Strike-Rate": "28.26"
+        "Innings": "3",
+        "Runs": "16",
+        "Average": "5.33",
+        "Strike-Rate": "30.77"
       },
       {
         "Format": "T20",
@@ -105,13 +105,13 @@
       },
       {
         "Format": "T20",
-        "Innings": "3",
-        "Runs": "24",
+        "Innings": "4",
+        "Runs": "27",
         "High Score": "11",
-        "Average": "8.00",
+        "Average": "6.75",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "32.00"
+        "Strike Rate*": "33.33"
       }
     ],
     "top5": [
@@ -202,6 +202,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "36.36"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Dragons",
+        "Position": "6",
+        "Runs": "3",
+        "Balls": "6",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "50"
       }
     ],
     "bySeason": [
@@ -289,6 +300,23 @@
         "6s": "0",
         "Teams": "Limpopo Lillies",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "3",
+        "Highest Score": "3",
+        "Average": "3.00",
+        "Strike-Rate": "50.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Limpopo Lillies",
+        "Format": "T20"
       }
     ]
   },
@@ -345,6 +373,13 @@
         "Stumpings": "0",
         "Matches as Wicketkeeper": "0",
         "Matches as Captain": "0"
+      },
+      {
+        "Format": "T20",
+        "Catches": "1",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "0",
+        "Matches as Captain": "0"
       }
     ],
     "span": [
@@ -359,17 +394,17 @@
       {
         "Format": "T20",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "3",
+        "Total Matches": "4",
         "First Match": "2025/03/09",
-        "Last Match": "2026/03/08",
+        "Last Match": "2026/10/25",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "8",
+        "Total Matches": "9",
         "First Match": "2024/04/06",
-        "Last Match": "2026/04/03",
+        "Last Match": "2026/10/25",
         "Career Span": "2024 - 2026"
       }
     ]
@@ -418,6 +453,14 @@
       }
     ],
     "T20": [
+      {
+        "Date": "2026/10/25",
+        "Opponent": "Dragons",
+        "Batting": "3 (6)",
+        "Bowling": "–",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-10-25-limpopo-lillies-dragons"
+      },
       {
         "Date": "2026/03/08",
         "Opponent": "Eastern Storm",
@@ -519,6 +562,15 @@
         "Format": "T20"
       },
       {
+        "Innings": "4",
+        "Runs": "27",
+        "Average": "6.75",
+        "Strike-Rate": "33.33",
+        "Opposition": "Dragons",
+        "Date": "2026/10/25",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
@@ -589,8 +641,86 @@
         "Opposition": "Warriors",
         "Date": "2026/04/03",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "9",
+        "Runs": "34",
+        "Average": "3.78",
+        "Strike-Rate": "30.36",
+        "Opposition": "Dragons",
+        "Date": "2026/10/25",
+        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "23/24",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/04/06",
+      "team": "Limpopo Lillies",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2024-04-06-iinyathi-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/25",
+      "team": "Limpopo Lillies",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2026-10-25-limpopo-lillies-dragons",
+      "bat": {
+        "runs": "3",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 5,
+        "T20": 4
+      },
+      "runs": {
+        "total": 34,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "11",
+        "format": "T20",
+        "date": "2026/03/08",
+        "slug": "2026-03-08-eastern-storm-limpopo-lillies",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

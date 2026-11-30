@@ -341,7 +341,7 @@
       {
         "Date": "2016/10/29",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-10-29-tuskers-badgers"
@@ -403,17 +403,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Badgers",
-        "Date": "2016/10/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "4.76",
         "Opposition": "Dolphins",
         "Date": "2016/11/12",
@@ -477,27 +468,27 @@
         "Innings": "3",
         "Runs": "2",
         "Average": "0.67",
-        "Strike-Rate": "5.13",
-        "Opposition": "Badgers",
-        "Date": "2016/10/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "0.50",
         "Strike-Rate": "4.88",
         "Opposition": "Badgers",
         "Date": "2016/10/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "3",
-        "Average": "0.60",
+        "Average": "0.75",
         "Strike-Rate": "5.88",
         "Opposition": "Dolphins",
         "Date": "2016/11/12",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "5",
+        "Runs": "8",
+        "Average": "1.60",
+        "Strike-Rate": "11.76",
+        "Opposition": "Rhinos",
+        "Date": "2017/10/15",
         "Format": "OVERALL"
       },
       {
@@ -505,20 +496,80 @@
         "Runs": "8",
         "Average": "1.33",
         "Strike-Rate": "11.76",
-        "Opposition": "Rhinos",
-        "Date": "2017/10/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "8",
-        "Average": "1.14",
-        "Strike-Rate": "11.76",
         "Opposition": "Eastern Storm",
         "Date": "2018/01/21",
         "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "16/17",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/10/15",
+      "team": "Tuskers",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2016-10-15-iinyathi-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2018/01/21",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2018-01-21-eastern-storm-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 8,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "T20",
+        "date": "2017/10/15",
+        "slug": "2017-10-15-tuskers-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

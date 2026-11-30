@@ -117,7 +117,7 @@
       {
         "Date": "2026/03/01",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
         "Match_Slug": "2026-03-01-badgers-dolphins"
@@ -125,26 +125,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2026/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2026/03/01",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -165,5 +146,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/03/01",
+      "team": "Dolphins",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2026-03-01-badgers-dolphins",
+      "bat": null,
+      "bowl": "0/6",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2026/03/01",
+      "team": "Dolphins",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2026-03-01-badgers-dolphins",
+      "bat": null,
+      "bowl": "0/6",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/03/01",
+      "team": "Dolphins",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2026-03-01-badgers-dolphins",
+      "bat": null,
+      "bowl": "0/6",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/6",
+        "format": "T20",
+        "date": "2026/03/01",
+        "slug": "2026-03-01-badgers-dolphins",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -8,31 +8,13 @@
     },
     {
       "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "199.6"
-    },
-    {
-      "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 2nd Innings Score",
       "Average Score": "143.4"
     },
     {
       "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "143.4"
-    },
-    {
-      "Format": "List A",
       "Timeframe": "Overall",
-      "Record": "Average Winning Score",
-      "Average Score": "199.6"
-    },
-    {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
       "Average Score": "199.6"
     }
@@ -276,5 +258,111 @@
       "Metric": "Last Match",
       "Value": "2021/10/28"
     }
-  ]
+  ],
+  "page": {
+    "city": "Johannesburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 4,
+        "from": "21/22",
+        "to": "21/22"
+      },
+      {
+        "team": "Dolphins",
+        "matches": 1,
+        "from": "21/22",
+        "to": "21/22"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 5,
+        "first": "2021/10/23",
+        "last": "2021/10/28",
+        "bf": 5,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2021/10/28",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "St. Stithians Dlamini",
+        "winner": "Lions",
+        "margin": "50",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2021-10-28-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2021/10/27",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "St. Stithians Dlamini",
+        "winner": "Dolphins",
+        "margin": "84",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2021-10-27-dolphins-titans",
+        "no_scorecard": false,
+        "home_team": "Dolphins",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2021/10/25",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "St. Stithians Dlamini",
+        "winner": "Dolphins",
+        "margin": "9",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2021-10-25-lions-dolphins",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2021/10/24",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "St. Stithians Dlamini",
+        "winner": "Titans",
+        "margin": "23",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2021-10-24-lions-titans",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2021/10/23",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "St. Stithians Dlamini",
+        "winner": "Lions",
+        "margin": "85",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2021-10-23-lions-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Eastern Storm"
+      }
+    ]
+  }
 }

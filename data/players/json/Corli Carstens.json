@@ -34,17 +34,6 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2022/10/01",
-        "Opposition": "Iinyathi",
-        "Position": "2",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2014/11/15",
         "Opposition": "Kei",
         "Position": "7",
@@ -53,6 +42,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2022/10/01",
+        "Opposition": "Iinyathi",
+        "Position": "2",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -144,7 +144,7 @@
       {
         "Date": "2014/11/15",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2014-11-15-warriors-kei"
@@ -158,15 +158,6 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2014/11/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
         "Opposition": "Iinyathi",
         "Date": "2022/10/01",
         "Format": "List A"
@@ -176,20 +167,77 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2014/11/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
         "Opposition": "Iinyathi",
         "Date": "2022/10/01",
         "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "14/15",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/11/15",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2014-11-15-warriors-kei",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/10/01",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2022-10-01-warriors-iinyathi",
+      "bat": {
+        "runs": "0",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2022/10/01",
+        "slug": "2022-10-01-warriors-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

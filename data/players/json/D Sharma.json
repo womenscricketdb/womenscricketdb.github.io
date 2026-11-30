@@ -282,5 +282,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "20/21",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/18",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2021-03-18-lions-titans",
+      "bat": {
+        "runs": "5",
+        "balls": 43
+      },
+      "bowl": null,
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2021/03/23",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2021-03-23-cobras-titans",
+      "bat": {
+        "runs": "26",
+        "balls": 60
+      },
+      "bowl": null,
+      "field": "2 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 48,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "26",
+        "format": "List A",
+        "date": "2021/03/23",
+        "slug": "2021-03-23-cobras-titans",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

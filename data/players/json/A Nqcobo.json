@@ -353,5 +353,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "21/22",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/01/22",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2022-01-22-rhinos-tuskers",
+      "bat": {
+        "runs": "5",
+        "balls": 14
+      },
+      "bowl": "1/14",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/01/23",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2022-01-23-rhinos-tuskers",
+      "bat": {
+        "runs": "0*",
+        "balls": 3
+      },
+      "bowl": "2/15",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2022/01/22",
+        "slug": "2022-01-22-rhinos-tuskers",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/15",
+        "format": "T20",
+        "date": "2022/01/23",
+        "slug": "2022-01-23-rhinos-tuskers",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

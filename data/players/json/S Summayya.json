@@ -426,7 +426,7 @@
       {
         "Date": "2018/02/25",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-02-25-badgers-heat"
@@ -498,17 +498,8 @@
       },
       {
         "Innings": "3",
-        "Runs": "7",
-        "Average": "3.50",
-        "Strike-Rate": "53.85",
-        "Opposition": "Badgers",
-        "Date": "2018/02/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
         "Runs": "14",
-        "Average": "4.67",
+        "Average": "7.00",
         "Strike-Rate": "63.64",
         "Opposition": "Kei",
         "Date": "2019/01/20",
@@ -552,26 +543,17 @@
       },
       {
         "Innings": "5",
-        "Runs": "21",
-        "Average": "5.25",
-        "Strike-Rate": "43.75",
-        "Opposition": "Badgers",
-        "Date": "2018/02/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
         "Runs": "64",
-        "Average": "12.80",
+        "Average": "16.00",
         "Strike-Rate": "59.26",
         "Opposition": "Kei",
         "Date": "2019/01/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "71",
-        "Average": "11.83",
+        "Average": "14.20",
         "Strike-Rate": "60.68",
         "Opposition": "Kei",
         "Date": "2019/01/20",
@@ -579,5 +561,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "16/17",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/10/15",
+      "team": "Heat",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2016-10-15-limpopo-lillies-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/01/20",
+      "team": "Heat",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2019-01-20-kei-heat",
+      "bat": {
+        "runs": "7",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 71,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "43",
+        "format": "List A",
+        "date": "2019/01/19",
+        "slug": "2019-01-19-kei-heat",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

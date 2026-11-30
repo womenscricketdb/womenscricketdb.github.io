@@ -99,17 +99,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2025/12/07",
-        "Opposition": "Lions",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2025/11/02",
         "Opposition": "Cobras",
         "Position": "9",
@@ -124,6 +113,17 @@
         "Date": "2025/11/09",
         "Opposition": "Dolphins",
         "Position": "9",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2025/12/07",
+        "Opposition": "Lions",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -373,7 +373,7 @@
       {
         "Date": "2025/12/07",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "",
         "Match_Slug": "2025-12-07-dragons-lions"
@@ -381,7 +381,7 @@
       {
         "Date": "2025/11/09",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/21",
         "Fielding": "",
         "Match_Slug": "2025-11-09-dolphins-dragons"
@@ -389,7 +389,7 @@
       {
         "Date": "2025/11/02",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/31",
         "Fielding": "",
         "Match_Slug": "2025-11-02-dragons-cobras"
@@ -418,33 +418,6 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2025/11/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2025/11/09",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2025/12/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "8",
         "Average": "8.00",
         "Strike-Rate": "61.54",
@@ -456,36 +429,9 @@
         "Innings": "2",
         "Runs": "8",
         "Average": "4.00",
-        "Strike-Rate": "61.54",
-        "Opposition": "Cobras",
-        "Date": "2025/11/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "8",
-        "Average": "2.67",
         "Strike-Rate": "53.33",
         "Opposition": "Dolphins",
         "Date": "2025/11/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "8",
-        "Average": "2.00",
-        "Strike-Rate": "53.33",
-        "Opposition": "Dolphins",
-        "Date": "2025/11/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "8",
-        "Average": "1.60",
-        "Strike-Rate": "53.33",
-        "Opposition": "Lions",
-        "Date": "2025/12/07",
         "Format": "OVERALL"
       }
     ],
@@ -581,5 +527,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/11/01",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2025-11-01-dragons-cobras",
+      "bat": {
+        "runs": "8",
+        "balls": 13
+      },
+      "bowl": "3/58",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2025/11/01",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2025-11-01-dragons-cobras",
+      "bat": {
+        "runs": "8",
+        "balls": 13
+      },
+      "bowl": "3/58",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2025/12/07",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2025-12-07-dragons-lions",
+      "bat": null,
+      "bowl": "0/24",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "runs": {
+        "total": 8,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2025/11/01",
+        "slug": "2025-11-01-dragons-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 3,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "3/58",
+        "format": "List A",
+        "date": "2025/11/01",
+        "slug": "2025-11-01-dragons-cobras",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

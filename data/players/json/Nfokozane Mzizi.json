@@ -404,7 +404,7 @@
       {
         "Date": "2022/10/29",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "1 ct",
         "Match_Slug": "2022-10-29-tuskers-limpopo-lillies"
@@ -412,7 +412,7 @@
       {
         "Date": "2022/10/01",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/56",
         "Fielding": "",
         "Match_Slug": "2022-10-01-eastern-storm-tuskers"
@@ -422,7 +422,7 @@
       {
         "Date": "2022/10/30",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/16",
         "Fielding": "",
         "Match_Slug": "2022-10-30-tuskers-limpopo-lillies"
@@ -441,26 +441,17 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/10/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/10/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "-",
+        "Strike-Rate": "7.69",
+        "Opposition": "Eastern Storm",
+        "Date": "2022/10/02",
+        "Format": "T20"
+      },
+      {
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "1.00",
         "Strike-Rate": "33.33",
         "Opposition": "Rhinos",
         "Date": "2022/11/12",
@@ -473,57 +464,12 @@
         "Strike-Rate": "7.69",
         "Opposition": "Eastern Storm",
         "Date": "2022/10/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "7.69",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/10/30",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/10/01",
         "Format": "OVERALL"
       },
       {
         "Innings": "2",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "7.69",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/10/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "7.69",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/10/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "7.69",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/10/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "2",
-        "Average": "0.50",
+        "Average": "2.00",
         "Strike-Rate": "12.50",
         "Opposition": "Rhinos",
         "Date": "2022/11/12",
@@ -622,5 +568,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "22/23",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/10/01",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2022-10-01-eastern-storm-tuskers",
+      "bat": null,
+      "bowl": "2/56",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/11/12",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2022-11-12-tuskers-rhinos",
+      "bat": {
+        "runs": "1",
+        "balls": 3
+      },
+      "bowl": "0/22",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1*",
+        "format": "T20",
+        "date": "2022/10/02",
+        "slug": "2022-10-02-eastern-storm-tuskers",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/56",
+        "format": "List A",
+        "date": "2022/10/01",
+        "slug": "2022-10-01-eastern-storm-tuskers",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

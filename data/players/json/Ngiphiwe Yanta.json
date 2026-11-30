@@ -153,9 +153,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2016/10/30",
-        "Opposition": "Warriors",
-        "Position": "11",
+        "Date": "2014/11/30",
+        "Opposition": "Dolphins",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -175,9 +175,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2014/11/30",
-        "Opposition": "Dolphins",
-        "Position": "10",
+        "Date": "2016/10/30",
+        "Opposition": "Warriors",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -326,7 +326,7 @@
       {
         "Date": "2016/10/30",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-10-30-warriors-lions"
@@ -334,7 +334,7 @@
       {
         "Date": "2016/01/31",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-01-31-cobras-lions"
@@ -342,7 +342,7 @@
       {
         "Date": "2014/11/30",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2014-11-30-dolphins-lions"
@@ -379,42 +379,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2014/11/30",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2016/01/31",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Warriors",
-        "Date": "2016/10/30",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "5",
-        "Average": "1.25",
-        "Strike-Rate": "83.33",
-        "Opposition": "Dragons",
-        "Date": "2018/02/18",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "5",
         "Average": "5.00",
         "Strike-Rate": "45.45",
@@ -442,62 +406,44 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2014/11/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2016/01/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "5",
-        "Average": "1.67",
+        "Average": "5.00",
+        "Strike-Rate": "83.33",
+        "Opposition": "Dragons",
+        "Date": "2018/02/18",
+        "Format": "T20"
+      },
+      {
+        "Innings": "1",
+        "Runs": "5",
+        "Average": "5.00",
         "Strike-Rate": "45.45",
         "Opposition": "Dragons",
         "Date": "2016/02/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "10",
-        "Average": "2.50",
+        "Average": "5.00",
         "Strike-Rate": "41.67",
         "Opposition": "Cobras",
         "Date": "2016/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "10",
-        "Average": "2.00",
-        "Strike-Rate": "41.67",
-        "Opposition": "Warriors",
-        "Date": "2016/10/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "12",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "36.36",
         "Opposition": "Dragons",
         "Date": "2018/02/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "4",
         "Runs": "17",
-        "Average": "2.43",
+        "Average": "4.25",
         "Strike-Rate": "43.59",
         "Opposition": "Dragons",
         "Date": "2018/02/18",
@@ -505,5 +451,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "14/15",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/11/30",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2014-11-30-dolphins-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2014/11/30",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2014-11-30-dolphins-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/02/18",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2018-02-18-lions-dragons",
+      "bat": {
+        "runs": "5",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 17,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2016/02/27",
+        "slug": "2016-02-27-dragons-lions",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

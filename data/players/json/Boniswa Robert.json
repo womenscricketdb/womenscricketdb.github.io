@@ -91,19 +91,19 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Boland",
+        "Innings": "2",
+        "Runs": "8",
+        "Average": "4.00",
+        "Strike-Rate": "42.11"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Knights",
         "Innings": "1",
         "Runs": "6",
         "Average": "6.00",
         "Strike-Rate": "28.57"
-      },
-      {
-        "Format": "T20",
-        "Opposition": "Boland",
-        "Innings": "1",
-        "Runs": "5",
-        "Average": "5.00",
-        "Strike-Rate": "41.67"
       },
       {
         "Format": "T20",
@@ -182,10 +182,10 @@
       {
         "Format": "T20",
         "Venue": "Boland Park, Paarl",
-        "Innings": "1",
-        "Runs": "5",
-        "Average": "5.00",
-        "Strike-Rate": "41.67"
+        "Innings": "2",
+        "Runs": "8",
+        "Average": "4.00",
+        "Strike-Rate": "42.11"
       }
     ],
     "career": [
@@ -201,13 +201,13 @@
       },
       {
         "Format": "T20",
-        "Innings": "4",
-        "Runs": "28",
+        "Innings": "5",
+        "Runs": "31",
         "High Score": "17",
-        "Average": "7.00",
+        "Average": "6.20",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "36.84"
+        "Strike Rate*": "37.35"
       }
     ],
     "top5": [
@@ -301,20 +301,20 @@
       },
       {
         "Format": "T20",
-        "Date": "2025/10/19",
-        "Opposition": "Warriors",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "0",
+        "Date": "2026/11/08",
+        "Opposition": "Boland",
+        "Position": "7",
+        "Runs": "3",
+        "Balls": "7",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "42.86"
       },
       {
         "Format": "T20",
-        "Date": "2025/10/31",
+        "Date": "2024/11/24",
         "Opposition": "Boland",
-        "Position": "6",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -407,6 +407,23 @@
         "6s": "0",
         "Teams": "Iinyathi",
         "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "3",
+        "Highest Score": "3",
+        "Average": "3.00",
+        "Strike-Rate": "42.86",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Kei",
+        "Format": "T20"
       }
     ]
   },
@@ -484,18 +501,18 @@
       {
         "Format": "T20",
         "Teams Represented": "Iinyathi, Kei",
-        "Total Matches": "8",
+        "Total Matches": "9",
         "First Match": "2022/10/02",
-        "Last Match": "2025/10/31",
-        "Career Span": "2022 - 2025"
+        "Last Match": "2026/11/08",
+        "Career Span": "2022 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Iinyathi, Kei",
-        "Total Matches": "21",
+        "Total Matches": "22",
         "First Match": "2022/10/01",
-        "Last Match": "2025/11/01",
-        "Career Span": "2022 - 2025"
+        "Last Match": "2026/11/08",
+        "Career Span": "2022 - 2026"
       }
     ]
   },
@@ -608,9 +625,17 @@
     ],
     "T20": [
       {
+        "Date": "2026/11/08",
+        "Opponent": "Boland",
+        "Batting": "3 (7)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-08-boland-kei"
+      },
+      {
         "Date": "2025/10/31",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-10-31-boland-iinyathi"
@@ -618,7 +643,7 @@
       {
         "Date": "2025/10/19",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2025-10-19-iinyathi-warriors"
@@ -634,7 +659,7 @@
       {
         "Date": "2025/02/16",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-02-16-kei-iinyathi"
@@ -642,7 +667,7 @@
       {
         "Date": "2024/11/24",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-11-24-boland-kei"
@@ -823,45 +848,18 @@
         "Innings": "4",
         "Runs": "28",
         "Average": "7.00",
-        "Strike-Rate": "37.33",
-        "Opposition": "Boland",
-        "Date": "2024/11/24",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "28",
-        "Average": "5.60",
-        "Strike-Rate": "37.33",
-        "Opposition": "Iinyathi",
-        "Date": "2025/02/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "6",
-        "Runs": "28",
-        "Average": "4.67",
         "Strike-Rate": "36.84",
         "Opposition": "Warriors",
         "Date": "2025/03/02",
         "Format": "T20"
       },
       {
-        "Innings": "7",
-        "Runs": "28",
-        "Average": "4.00",
-        "Strike-Rate": "36.84",
-        "Opposition": "Warriors",
-        "Date": "2025/10/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "8",
-        "Runs": "28",
-        "Average": "3.50",
-        "Strike-Rate": "36.84",
+        "Innings": "5",
+        "Runs": "31",
+        "Average": "6.20",
+        "Strike-Rate": "37.35",
         "Opposition": "Boland",
-        "Date": "2025/10/31",
+        "Date": "2026/11/08",
         "Format": "T20"
       },
       {
@@ -920,140 +918,188 @@
       },
       {
         "Innings": "7",
-        "Runs": "43",
-        "Average": "7.17",
-        "Strike-Rate": "25.75",
-        "Opposition": "Boland",
-        "Date": "2024/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
         "Runs": "45",
-        "Average": "6.43",
+        "Average": "7.50",
         "Strike-Rate": "25.28",
         "Opposition": "Heat",
         "Date": "2024/11/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "47",
-        "Average": "5.88",
+        "Average": "6.71",
         "Strike-Rate": "23.04",
         "Opposition": "Iinyathi",
         "Date": "2025/02/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
-        "Runs": "47",
-        "Average": "5.22",
-        "Strike-Rate": "23.04",
-        "Opposition": "Iinyathi",
-        "Date": "2025/02/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "48",
-        "Average": "4.80",
+        "Average": "6.00",
         "Strike-Rate": "20.69",
         "Opposition": "Warriors",
         "Date": "2025/03/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "48",
-        "Average": "4.36",
+        "Average": "5.33",
         "Strike-Rate": "20.60",
         "Opposition": "Warriors",
         "Date": "2025/03/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "50",
-        "Average": "4.17",
+        "Average": "5.00",
         "Strike-Rate": "21.01",
         "Opposition": "Tuskers",
         "Date": "2025/03/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "12",
         "Runs": "52",
-        "Average": "4.00",
+        "Average": "4.73",
         "Strike-Rate": "21.14",
         "Opposition": "Limpopo Lillies",
         "Date": "2025/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "13",
         "Runs": "53",
-        "Average": "3.79",
+        "Average": "4.42",
         "Strike-Rate": "20.87",
         "Opposition": "Rhinos",
         "Date": "2025/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "14",
         "Runs": "58",
-        "Average": "3.87",
+        "Average": "4.46",
         "Strike-Rate": "21.80",
         "Opposition": "Dragons",
         "Date": "2025/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "15",
         "Runs": "58",
-        "Average": "3.62",
+        "Average": "4.14",
         "Strike-Rate": "21.56",
         "Opposition": "Eastern Storm",
         "Date": "2025/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
+        "Innings": "16",
         "Runs": "58",
-        "Average": "3.41",
+        "Average": "3.87",
         "Strike-Rate": "21.32",
         "Opposition": "Warriors",
         "Date": "2025/10/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "19",
-        "Runs": "58",
-        "Average": "3.22",
-        "Strike-Rate": "21.32",
-        "Opposition": "Warriors",
-        "Date": "2025/10/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "20",
-        "Runs": "58",
-        "Average": "3.05",
-        "Strike-Rate": "21.32",
-        "Opposition": "Boland",
-        "Date": "2025/10/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "21",
+        "Innings": "17",
         "Runs": "62",
-        "Average": "3.10",
+        "Average": "3.88",
         "Strike-Rate": "21.68",
         "Opposition": "Boland",
         "Date": "2025/11/01",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "18",
+        "Runs": "65",
+        "Average": "3.82",
+        "Strike-Rate": "22.18",
+        "Opposition": "Boland",
+        "Date": "2026/11/08",
+        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "22/23",
+        "last": "26/27",
+        "captain": []
+      },
+      {
+        "team": "Iinyathi",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/10/01",
+      "team": "Kei",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2022-10-01-boland-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/11/08",
+      "team": "Kei",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2026-11-08-boland-kei",
+      "bat": {
+        "runs": "3",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 22,
+        "List A": 13,
+        "T20": 9
+      },
+      "runs": {
+        "total": 65,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "17",
+        "format": "T20",
+        "date": "2022/10/23",
+        "slug": "2022-10-23-kei-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 8,
+        "caught": 7,
+        "stumped": 1
+      }
+    }
   }
 }

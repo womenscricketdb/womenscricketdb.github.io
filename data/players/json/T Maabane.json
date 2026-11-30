@@ -292,5 +292,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/11/02",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2019-11-02-tuskers-rhinos",
+      "bat": {
+        "runs": "15",
+        "balls": 58
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/03/15",
+      "team": "Rhinos",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2020-03-15-heat-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 15,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "15",
+        "format": "List A",
+        "date": "2019/11/02",
+        "slug": "2019-11-02-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -452,5 +452,63 @@
       "Metric": "Last Match",
       "Value": "2020/02/02"
     }
-  ]
+  ],
+  "page": {
+    "city": "Port Elizabeth",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Warriors",
+        "matches": 2,
+        "from": "19/20",
+        "to": "19/20"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2020/02/01",
+        "last": "2020/02/01",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2020/02/02",
+        "last": "2020/02/02",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2020/02/02",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "St Dominic's Priory School",
+        "winner": "Warriors",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2020-02-02-warriors-kei",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Kei"
+      },
+      {
+        "date": "2020/02/01",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "St Dominic's Priory School",
+        "winner": "Warriors",
+        "margin": "328",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2020-02-01-warriors-kei",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Kei"
+      }
+    ]
+  }
 }

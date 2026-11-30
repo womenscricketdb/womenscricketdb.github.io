@@ -267,5 +267,49 @@
       "Metric": "Last Match",
       "Value": "2011/01/15"
     }
-  ]
+  ],
+  "page": {
+    "city": "Alice",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Iinyathi",
+        "matches": 1,
+        "from": "10/11",
+        "to": "10/11"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2011/01/15",
+        "last": "2011/01/15",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2011/01/15",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "Fort Hare University",
+        "winner": "Iinyathi",
+        "margin": "223",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2011-01-15-iinyathi-kei",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Kei"
+      }
+    ]
+  }
 }

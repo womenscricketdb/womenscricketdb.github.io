@@ -293,5 +293,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "16/17",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/02/25",
+      "team": "Tuskers",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2017-02-25-kei-tuskers",
+      "bat": {
+        "runs": "3",
+        "balls": 7
+      },
+      "bowl": "0/15",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/02/26",
+      "team": "Tuskers",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2017-02-26-kei-tuskers",
+      "bat": {
+        "runs": "26*",
+        "balls": 37
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 29,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "26*",
+        "format": "T20",
+        "date": "2017/02/26",
+        "slug": "2017-02-26-kei-tuskers",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/15",
+        "format": "List A",
+        "date": "2017/02/25",
+        "slug": "2017-02-25-kei-tuskers",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

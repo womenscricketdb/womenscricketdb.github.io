@@ -11,6 +11,14 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Tuskers",
+        "Innings": "2",
+        "Runs": "23",
+        "Average": "11.50",
+        "Strike-Rate": "44.23"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Knights",
         "Innings": "1",
         "Runs": "20",
@@ -28,10 +36,10 @@
       {
         "Format": "List A",
         "Opposition": "Eastern Storm",
-        "Innings": "1",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "50.00"
+        "Innings": "2",
+        "Runs": "6",
+        "Average": "3.00",
+        "Strike-Rate": "46.15"
       },
       {
         "Format": "List A",
@@ -50,14 +58,6 @@
         "Strike-Rate": "25.00"
       },
       {
-        "Format": "List A",
-        "Opposition": "Tuskers",
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00"
-      },
-      {
         "Format": "T20",
         "Opposition": "Knights",
         "Innings": "1",
@@ -68,10 +68,10 @@
       {
         "Format": "T20",
         "Opposition": "Eastern Storm",
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00"
+        "Innings": "2",
+        "Runs": "5",
+        "Average": "5.00",
+        "Strike-Rate": "35.71"
       },
       {
         "Format": "T20",
@@ -93,6 +93,14 @@
     "byVenue": [
       {
         "Format": "List A",
+        "Venue": "SASOL Club",
+        "Innings": "3",
+        "Runs": "25",
+        "Average": "8.33",
+        "Strike-Rate": "65.79"
+      },
+      {
+        "Format": "List A",
         "Venue": "St. Andrews Vossie",
         "Innings": "1",
         "Runs": "25",
@@ -101,11 +109,11 @@
       },
       {
         "Format": "List A",
-        "Venue": "SASOL Club",
-        "Innings": "2",
-        "Runs": "20",
-        "Average": "10.00",
-        "Strike-Rate": "74.07"
+        "Venue": "City Oval",
+        "Innings": "1",
+        "Runs": "23",
+        "Average": "23.00",
+        "Strike-Rate": "50.00"
       },
       {
         "Format": "List A",
@@ -142,32 +150,32 @@
       {
         "Format": "T20",
         "Venue": "SASOL Club",
-        "Innings": "1",
-        "Runs": "12",
-        "Average": "12.00",
-        "Strike-Rate": "120.00"
+        "Innings": "2",
+        "Runs": "17",
+        "Average": "17.00",
+        "Strike-Rate": "85.00"
       }
     ],
     "career": [
       {
         "Format": "List A",
-        "Innings": "8",
-        "Runs": "66",
+        "Innings": "10",
+        "Runs": "94",
         "High Score": "25",
-        "Average": "8.25",
+        "Average": "9.40",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "61.68"
+        "Strike Rate*": "57.32"
       },
       {
         "Format": "T20",
-        "Innings": "3",
-        "Runs": "12",
+        "Innings": "4",
+        "Runs": "17",
         "High Score": "12",
-        "Average": "4.00",
+        "Average": "5.67",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "80.00"
+        "Strike Rate*": "68.00"
       }
     ],
     "top5": [
@@ -181,6 +189,17 @@
         "Fours": "4",
         "Sixes": "0",
         "Strike-Rate": "69.44"
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/10/17",
+        "Opposition": "Tuskers",
+        "Position": "8",
+        "Runs": "23",
+        "Balls": "46",
+        "Fours": "0",
+        "Sixes": "1",
+        "Strike-Rate": "50"
       },
       {
         "Format": "List A",
@@ -206,25 +225,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2025/11/08",
+        "Date": "2026/11/07",
         "Opposition": "Eastern Storm",
         "Position": "8",
-        "Runs": "1",
-        "Balls": "2",
+        "Runs": "5",
+        "Balls": "11",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": "50"
-      },
-      {
-        "Format": "List A",
-        "Date": "2026/02/28",
-        "Opposition": "Limpopo Lillies",
-        "Position": "7",
-        "Runs": "1",
-        "Balls": "4",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "25"
+        "Strike-Rate": "45.45"
       },
       {
         "Format": "T20",
@@ -239,11 +247,33 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/11/08",
+        "Opposition": "Eastern Storm",
+        "Position": "7",
+        "Runs": "5*",
+        "Balls": "10",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "50"
+      },
+      {
+        "Format": "T20",
         "Date": "2022/10/30",
         "Opposition": "Heat",
         "Position": "2",
         "Runs": "0",
         "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2025/11/09",
+        "Opposition": "Eastern Storm",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -258,17 +288,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2025/11/09",
-        "Opposition": "Eastern Storm",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "4",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -336,6 +355,40 @@
         "50s": "0",
         "0s": "1",
         "4s": "2",
+        "6s": "0",
+        "Teams": "Rhinos",
+        "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "0",
+        "Runs": "28",
+        "Highest Score": "23",
+        "Average": "14.00",
+        "Strike-Rate": "49.12",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "1",
+        "Teams": "Rhinos",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "1",
+        "Runs": "5",
+        "Highest Score": "5*",
+        "Average": "-",
+        "Strike-Rate": "50.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
         "6s": "0",
         "Teams": "Rhinos",
         "Format": "T20"
@@ -469,31 +522,47 @@
       {
         "Format": "List A",
         "Teams Represented": "Rhinos",
-        "Total Matches": "8",
+        "Total Matches": "10",
         "First Match": "2022/10/29",
-        "Last Match": "2026/04/02",
+        "Last Match": "2026/11/07",
         "Career Span": "2022 - 2026"
       },
       {
         "Format": "T20",
         "Teams Represented": "Rhinos",
-        "Total Matches": "4",
+        "Total Matches": "5",
         "First Match": "2022/10/30",
-        "Last Match": "2026/03/01",
+        "Last Match": "2026/11/08",
         "Career Span": "2022 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Rhinos",
-        "Total Matches": "12",
+        "Total Matches": "15",
         "First Match": "2022/10/29",
-        "Last Match": "2026/04/02",
+        "Last Match": "2026/11/08",
         "Career Span": "2022 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/11/07",
+        "Opponent": "Eastern Storm",
+        "Batting": "5 (11)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-07-rhinos-eastern-storm"
+      },
+      {
+        "Date": "2026/10/17",
+        "Opponent": "Tuskers",
+        "Batting": "23 (46)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-17-tuskers-rhinos"
+      },
       {
         "Date": "2026/04/02",
         "Opponent": "Heat",
@@ -561,9 +630,17 @@
     ],
     "T20": [
       {
+        "Date": "2026/11/08",
+        "Opponent": "Eastern Storm",
+        "Batting": "5* (10)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-08-rhinos-eastern-storm"
+      },
+      {
         "Date": "2026/03/01",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2026-03-01-limpopo-lillies-rhinos"
@@ -669,6 +746,24 @@
         "Format": "List A"
       },
       {
+        "Innings": "9",
+        "Runs": "89",
+        "Average": "9.89",
+        "Strike-Rate": "58.17",
+        "Opposition": "Tuskers",
+        "Date": "2026/10/17",
+        "Format": "List A"
+      },
+      {
+        "Innings": "10",
+        "Runs": "94",
+        "Average": "9.40",
+        "Strike-Rate": "57.32",
+        "Opposition": "Eastern Storm",
+        "Date": "2026/11/07",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
@@ -697,11 +792,11 @@
       },
       {
         "Innings": "4",
-        "Runs": "12",
-        "Average": "3.00",
-        "Strike-Rate": "80.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/01",
+        "Runs": "17",
+        "Average": "5.67",
+        "Strike-Rate": "68.00",
+        "Opposition": "Eastern Storm",
+        "Date": "2026/11/08",
         "Format": "T20"
       },
       {
@@ -778,38 +873,56 @@
       },
       {
         "Innings": "9",
-        "Runs": "34",
-        "Average": "3.78",
-        "Strike-Rate": "68.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
         "Runs": "59",
-        "Average": "5.90",
+        "Average": "6.56",
         "Strike-Rate": "68.60",
         "Opposition": "Warriors",
         "Date": "2026/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "60",
-        "Average": "5.45",
+        "Average": "6.00",
         "Strike-Rate": "68.18",
         "Opposition": "Kei",
         "Date": "2026/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "78",
-        "Average": "6.50",
+        "Average": "7.09",
         "Strike-Rate": "63.93",
         "Opposition": "Heat",
         "Date": "2026/04/02",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "12",
+        "Runs": "101",
+        "Average": "8.42",
+        "Strike-Rate": "60.12",
+        "Opposition": "Tuskers",
+        "Date": "2026/10/17",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "13",
+        "Runs": "106",
+        "Average": "8.15",
+        "Strike-Rate": "59.22",
+        "Opposition": "Eastern Storm",
+        "Date": "2026/11/07",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "14",
+        "Runs": "111",
+        "Average": "8.54",
+        "Strike-Rate": "58.73",
+        "Opposition": "Eastern Storm",
+        "Date": "2026/11/08",
         "Format": "OVERALL"
       }
     ],
@@ -851,5 +964,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "22/23",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/10/29",
+      "team": "Rhinos",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2022-10-29-heat-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/11",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/11/08",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2026-11-08-rhinos-eastern-storm",
+      "bat": {
+        "runs": "5*",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 15,
+        "List A": 10,
+        "T20": 5
+      },
+      "runs": {
+        "total": 111,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "25",
+        "format": "List A",
+        "date": "2026/03/30",
+        "slug": "2026-03-30-warriors-rhinos",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/18",
+        "format": "T20",
+        "date": "2022/10/30",
+        "slug": "2022-10-30-heat-rhinos",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

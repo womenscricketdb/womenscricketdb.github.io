@@ -78,6 +78,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2005/12/11",
+        "Opposition": "Boland",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
         "Date": "2007/11/03",
         "Opposition": "Cobras",
         "Position": "11",
@@ -103,17 +114,6 @@
         "Date": "2007/11/17",
         "Opposition": "Badgers",
         "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
-        "Date": "2005/12/11",
-        "Opposition": "Boland",
-        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -210,7 +210,7 @@
       {
         "Date": "2007/11/17",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-11-17-warriors-badgers"
@@ -242,7 +242,7 @@
       {
         "Date": "2005/12/11",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2005-12-11-warriors-boland"
@@ -253,95 +253,131 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2005/12/11",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "33.33",
         "Opposition": "Iinyathi",
         "Date": "2007/10/27",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "22.22",
         "Opposition": "Cobras",
         "Date": "2007/11/03",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "15.38",
         "Opposition": "Tuskers",
         "Date": "2007/11/10",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
-        "Runs": "2",
-        "Average": "0.50",
-        "Strike-Rate": "15.38",
-        "Opposition": "Badgers",
-        "Date": "2007/11/17",
         "Format": "List A"
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2005/12/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "33.33",
         "Opposition": "Iinyathi",
         "Date": "2007/10/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "22.22",
         "Opposition": "Cobras",
         "Date": "2007/11/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "15.38",
         "Opposition": "Tuskers",
         "Date": "2007/11/10",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "2",
-        "Average": "0.50",
-        "Strike-Rate": "15.38",
-        "Opposition": "Badgers",
-        "Date": "2007/11/17",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/12/11",
+      "team": "Warriors",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-12-11-warriors-boland",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct",
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/12/11",
+      "team": "Warriors",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-12-11-warriors-boland",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/11/17",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2007-11-17-warriors-badgers",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2007/10/27",
+        "slug": "2007-10-27-iinyathi-warriors",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

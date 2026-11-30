@@ -282,7 +282,7 @@
       {
         "Date": "2013/10/19",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-10-19-warriors-kei"
@@ -319,17 +319,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2013/10/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "50.00",
         "Opposition": "Dolphins",
         "Date": "2013/10/27",
@@ -364,44 +355,35 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2013/10/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "50.00",
         "Opposition": "Dolphins",
         "Date": "2013/10/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "26.67",
         "Opposition": "Iinyathi",
         "Date": "2013/11/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "26.67",
         "Opposition": "Boland",
         "Date": "2013/11/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "1.33",
         "Strike-Rate": "25.00",
         "Opposition": "Cobras",
         "Date": "2013/11/24",
@@ -428,5 +410,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "13/14",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/10/19",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2013-10-19-warriors-kei",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/10/19",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2013-10-19-warriors-kei",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/11/24",
+      "team": "Warriors",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2013-11-24-warriors-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "T20",
+        "date": "2013/10/27",
+        "slug": "2013-10-27-warriors-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/9",
+        "format": "List A",
+        "date": "2013/11/09",
+        "slug": "2013-11-09-iinyathi-warriors",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

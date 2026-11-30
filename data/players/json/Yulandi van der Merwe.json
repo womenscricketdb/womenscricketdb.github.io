@@ -81,9 +81,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2006/01/15",
-        "Opposition": "Dragons",
-        "Position": "11",
+        "Date": "2005/10/23",
+        "Opposition": "Limpopo Lillies",
+        "Position": "5",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -92,9 +92,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2005/10/23",
-        "Opposition": "Limpopo Lillies",
-        "Position": "5",
+        "Date": "2006/01/15",
+        "Opposition": "Dragons",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -251,7 +251,7 @@
       {
         "Date": "2006/01/15",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/10",
         "Fielding": "",
         "Match_Slug": "2006-01-15-titans-dragons"
@@ -259,7 +259,7 @@
       {
         "Date": "2005/10/23",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2005-10-23-titans-limpopo-lillies"
@@ -303,24 +303,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "125.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2005/10/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "125.00",
-        "Opposition": "Dragons",
-        "Date": "2006/01/15",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "3",
         "Average": "3.00",
@@ -336,24 +318,6 @@
         "Strike-Rate": "125.00",
         "Opposition": "Rhinos",
         "Date": "2005/10/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "125.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2005/10/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "125.00",
-        "Opposition": "Dragons",
-        "Date": "2006/01/15",
         "Format": "OVERALL"
       }
     ],
@@ -413,5 +377,91 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": [
+          "05/06"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "3",
+        "balls": 2
+      },
+      "bowl": "1/15",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "3",
+        "balls": 2
+      },
+      "bowl": "1/15",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/01/15",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-01-15-titans-dragons",
+      "bat": null,
+      "bowl": "1/10",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2005/10/02",
+        "slug": "2005-10-02-dragons-titans",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/10",
+        "format": "List A",
+        "date": "2006/01/15",
+        "slug": "2006-01-15-titans-dragons",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

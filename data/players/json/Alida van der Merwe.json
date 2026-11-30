@@ -362,7 +362,7 @@
       {
         "Date": "2019/03/27",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-03-27-iinyathi-cobras"
@@ -451,17 +451,8 @@
       },
       {
         "Innings": "4",
-        "Runs": "34",
-        "Average": "8.50",
-        "Strike-Rate": "45.95",
-        "Opposition": "Iinyathi",
-        "Date": "2019/03/27",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "45",
-        "Average": "9.00",
+        "Average": "11.25",
         "Strike-Rate": "51.72",
         "Opposition": "Titans",
         "Date": "2019/03/28",
@@ -523,17 +514,8 @@
       },
       {
         "Innings": "7",
-        "Runs": "72",
-        "Average": "12.00",
-        "Strike-Rate": "49.66",
-        "Opposition": "Iinyathi",
-        "Date": "2019/03/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
         "Runs": "83",
-        "Average": "11.86",
+        "Average": "13.83",
         "Strike-Rate": "52.53",
         "Opposition": "Titans",
         "Date": "2019/03/28",
@@ -541,5 +523,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/10/28",
+      "team": "Cobras",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2018-10-28-dragons-cobras",
+      "bat": {
+        "runs": "1",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/10/28",
+      "team": "Cobras",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2018-10-28-dragons-cobras",
+      "bat": {
+        "runs": "1",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2019/03/28",
+      "team": "Cobras",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2019-03-28-titans-cobras",
+      "bat": {
+        "runs": "11",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 5,
+        "T20": 3
+      },
+      "runs": {
+        "total": 83,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "34",
+        "format": "List A",
+        "date": "2019/02/16",
+        "slug": "2019-02-16-cobras-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

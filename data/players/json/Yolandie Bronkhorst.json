@@ -1022,5 +1022,100 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      },
+      {
+        "team": "Eastern Storm",
+        "first": "09/10",
+        "last": "09/10",
+        "captain": [
+          "09/10"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "19",
+        "balls": 29
+      },
+      "bowl": "3/13",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "19",
+        "balls": 29
+      },
+      "bowl": "3/13",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2010/01/24",
+      "team": "Eastern Storm",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2010-01-24-titans-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 0
+      },
+      "bowl": "0/21",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 13,
+        "List A": 13,
+        "T20": 0
+      },
+      "runs": {
+        "total": 399,
+        "hundreds": 0,
+        "fifties": 2
+      },
+      "highest": {
+        "value": "79",
+        "format": "List A",
+        "date": "2005/11/13",
+        "slug": "2005-11-13-titans-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 21,
+        "List A": 21,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "7/19",
+        "format": "List A",
+        "date": "2006/03/12",
+        "slug": "2006-03-12-titans-lions",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

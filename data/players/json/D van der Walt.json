@@ -399,7 +399,7 @@
       {
         "Date": "2008/03/29",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/30",
         "Fielding": "1 ct",
         "Match_Slug": "2008-03-29-eastern-storm-tuskers"
@@ -529,26 +529,17 @@
       },
       {
         "Innings": "8",
-        "Runs": "25",
-        "Average": "3.12",
-        "Strike-Rate": "25.51",
-        "Opposition": "Tuskers",
-        "Date": "2008/03/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
         "Runs": "34",
-        "Average": "3.78",
+        "Average": "4.25",
         "Strike-Rate": "30.09",
         "Opposition": "Lions",
         "Date": "2009/10/03",
         "Format": "List A"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "34",
-        "Average": "3.40",
+        "Average": "3.78",
         "Strike-Rate": "28.57",
         "Opposition": "Titans",
         "Date": "2009/11/01",
@@ -619,26 +610,17 @@
       },
       {
         "Innings": "8",
-        "Runs": "25",
-        "Average": "3.12",
-        "Strike-Rate": "25.51",
-        "Opposition": "Tuskers",
-        "Date": "2008/03/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
         "Runs": "34",
-        "Average": "3.78",
+        "Average": "4.25",
         "Strike-Rate": "30.09",
         "Opposition": "Lions",
         "Date": "2009/10/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "34",
-        "Average": "3.40",
+        "Average": "3.78",
         "Strike-Rate": "28.57",
         "Opposition": "Titans",
         "Date": "2009/11/01",
@@ -773,5 +755,94 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "07/08",
+        "last": "09/10",
+        "captain": [
+          "07/08"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Eastern Storm",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2007-10-13-lions-eastern-storm",
+      "bat": {
+        "runs": "8",
+        "balls": 20
+      },
+      "bowl": "0/19",
+      "field": "2 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2009/10/03",
+      "team": "Eastern Storm",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2009-10-03-lions-eastern-storm",
+      "bat": {
+        "runs": "9",
+        "balls": 15
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2009/11/01",
+      "team": "Eastern Storm",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2009-11-01-eastern-storm-titans",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 10,
+        "List A": 10,
+        "T20": 0
+      },
+      "runs": {
+        "total": 34,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "11",
+        "format": "List A",
+        "date": "2007/11/03",
+        "slug": "2007-11-03-eastern-storm-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/18",
+        "format": "List A",
+        "date": "2007/10/20",
+        "slug": "2007-10-20-eastern-storm-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

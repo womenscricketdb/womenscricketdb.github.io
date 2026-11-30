@@ -500,5 +500,77 @@
       "Metric": "Last Match",
       "Value": "2018/12/02"
     }
-  ]
+  ],
+  "page": {
+    "city": "Uitenhage",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Warriors",
+        "matches": 3,
+        "from": "17/18",
+        "to": "18/19"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2018/12/01",
+        "last": "2018/12/01",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 2,
+        "first": "2018/02/04",
+        "last": "2018/12/02",
+        "bf": 1,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2018/12/02",
+        "season": "18/19",
+        "format": "T20",
+        "venue": "Muir Old Boys Club Ground",
+        "winner": "Warriors",
+        "margin": "4",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2018-12-02-warriors-heat",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2018/12/01",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "Muir Old Boys Club Ground",
+        "winner": "Warriors",
+        "margin": "235",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-12-01-warriors-heat",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2018/02/04",
+        "season": "17/18",
+        "format": "T20",
+        "venue": "Muir Old Boys Club Ground",
+        "winner": "Warriors",
+        "margin": "16",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-02-04-warriors-boland",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Boland"
+      }
+    ]
+  }
 }

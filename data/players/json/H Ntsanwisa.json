@@ -62,17 +62,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/02/03",
-        "Opposition": "Lions",
-        "Position": "3",
-        "Runs": "0",
-        "Balls": "7",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2006/10/22",
         "Opposition": "Dolphins",
         "Position": "11",
@@ -89,6 +78,17 @@
         "Position": "11",
         "Runs": "0*",
         "Balls": "6",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/02/03",
+        "Opposition": "Lions",
+        "Position": "3",
+        "Runs": "0",
+        "Balls": "7",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -282,5 +282,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/10/21",
+      "team": "Limpopo Lillies",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2006-10-21-tuskers-limpopo-lillies",
+      "bat": {
+        "runs": "5",
+        "balls": 19
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2006/10/21",
+      "team": "Limpopo Lillies",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2006-10-21-tuskers-limpopo-lillies",
+      "bat": {
+        "runs": "5",
+        "balls": 19
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/02/03",
+      "team": "Limpopo Lillies",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2007-02-03-limpopo-lillies-lions",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2006/10/21",
+        "slug": "2006-10-21-tuskers-limpopo-lillies",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

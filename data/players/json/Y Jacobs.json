@@ -189,7 +189,7 @@
       {
         "Date": "2013/01/26",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/5",
         "Fielding": "",
         "Match_Slug": "2013-01-26-lions-rhinos"
@@ -200,17 +200,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2013/01/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "-",
         "Opposition": "Rhinos",
         "Date": "2013/02/24",
@@ -218,17 +209,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2013/01/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "-",
         "Opposition": "Rhinos",
         "Date": "2013/02/24",
@@ -273,5 +255,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/01/26",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2013-01-26-lions-rhinos",
+      "bat": null,
+      "bowl": "2/5",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/01/26",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2013-01-26-lions-rhinos",
+      "bat": null,
+      "bowl": "2/5",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/02/24",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2013-02-24-rhinos-lions",
+      "bat": {
+        "runs": "4",
+        "balls": 0
+      },
+      "bowl": "2/17",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2013/02/24",
+        "slug": "2013-02-24-rhinos-lions",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/5",
+        "format": "List A",
+        "date": "2013/01/26",
+        "slug": "2013-01-26-lions-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="pageTitle">Player Comparison - Women's Provincial Cricket Database</title>
+    <title id="pageTitle">Compare Players - Women's Provincial Cricket Database</title>
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/compare.html">
     <meta name="description" content="Head-to-head batting and bowling comparison between any two players in South African women's provincial cricket.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Women's Provincial Cricket Database">
-    <meta property="og:title" content="Player Comparison - Women's Provincial Cricket Database">
+    <meta property="og:title" content="Compare Players - Women's Provincial Cricket Database">
     <meta property="og:description" content="Head-to-head batting and bowling comparison between any two players in South African women's provincial cricket.">
     <meta property="og:url" content="https://womenscricketdb.github.io/compare.html">
     <meta property="og:image" content="https://womenscricketdb.github.io/assets/images/share-card.png">
@@ -21,7 +22,7 @@
     <meta property="og:image:height" content="630">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Player Comparison - Women's Provincial Cricket Database">
+    <meta name="twitter:title" content="Compare Players - Women's Provincial Cricket Database">
     <meta name="twitter:description" content="Head-to-head batting and bowling comparison between any two players in South African women's provincial cricket.">
     <meta name="twitter:image" content="https://womenscricketdb.github.io/assets/images/share-card.png">
 
@@ -44,9 +45,10 @@
         }
         .wca-picker-line {
             display: flex;
-            align-items: stretch;
+            align-items: center;
             gap: 1rem;
         }
+        .wca-picker-line + .wca-picker-line { justify-content: space-between; }
         @media (max-width: 700px) {
             .wca-picker-line { flex-wrap: wrap; }
         }
@@ -62,16 +64,16 @@
         .wca-picker-input-wrap input {
             width: 100%;
             font-family: var(--wca-font-body);
-            background: var(--wca-surface-raised);
+            background: var(--wca-surface);
             border: 1px solid var(--wca-border);
             color: var(--wca-text);
-            border-radius: 8px;
-            padding: 0.6rem 2.2rem 0.6rem 0.9rem;
-            font-size: 0.95rem;
+            border-radius: var(--wca-radius-sm);
+            padding: 0.45rem 2.2rem 0.45rem 0.7rem;
+            font-size: 0.9rem;
         }
         .wca-picker-input-wrap input:focus {
-            outline: none;
-            border-color: var(--wca-gold);
+            outline: 2px solid var(--wca-link);
+            border-color: var(--wca-link);
         }
         .wca-picker-input-wrap .wca-picker-clear {
             position: absolute;
@@ -93,11 +95,11 @@
             right: 0;
             max-height: 260px;
             overflow-y: auto;
-            background: var(--wca-surface-raised);
+            background: var(--wca-surface);
             border: 1px solid var(--wca-border);
-            border-radius: 8px;
+            border-radius: var(--wca-radius-sm);
             display: none;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+            box-shadow: 0 8px 24px rgba(43, 36, 32, 0.18);
         }
         .wca-picker-dropdown.open { display: block; }
         .wca-picker-dropdown button {
@@ -114,7 +116,7 @@
         .wca-picker-dropdown button:hover,
         .wca-picker-dropdown button.active {
             background: var(--wca-header);
-            color: var(--wca-gold);
+            color: var(--wca-on-header);
         }
         .wca-picker-dropdown .wca-picker-empty {
             padding: 0.6rem 0.85rem;
@@ -122,16 +124,8 @@
             font-size: 0.85rem;
             font-style: italic;
         }
-        .wca-season-select {
-            font-family: var(--wca-font-body);
-            background: var(--wca-surface-raised);
-            color: var(--wca-text);
-            border: 1px solid var(--wca-border);
-            border-radius: 6px;
-            padding: 0.3rem 0.5rem;
-            font-size: 0.85rem;
-        }
-        .wca-season-select:disabled { opacity: 0.5; }
+        .wca-season-select { flex: 1; min-width: 0; max-width: max-content; }
+        .wca-season-select:disabled { visibility: hidden; }
         .wca-swap-btn {
             background: var(--wca-surface-raised);
             border: 1px solid var(--wca-border);
@@ -143,22 +137,22 @@
             align-items: center;
             justify-content: center;
         }
-        .wca-swap-btn:hover { color: var(--wca-gold); border-color: var(--wca-gold); }
+        .wca-swap-btn:hover { color: var(--wca-link); border-color: var(--wca-link); }
         .wca-match-season-btn {
             background: var(--wca-surface-raised);
             border: 1px solid var(--wca-border);
             color: var(--wca-text-dim);
-            border-radius: 6px;
+            border-radius: var(--wca-radius-sm);
             width: 34px;
+            height: 30px;
             padding: 0;
             line-height: 1;
-            align-self: stretch;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             font-size: 0.8rem;
         }
-        .wca-match-season-btn:hover { color: var(--wca-gold); border-color: var(--wca-gold); }
+        .wca-match-season-btn:hover { color: var(--wca-link); border-color: var(--wca-link); }
 
         /* ---------------------------------------------------------------
            Identity cards (name / teams / span) shown once both are picked
@@ -182,11 +176,11 @@
         .wca-compare-identity h2 {
             font-size: 1.2rem;
             font-weight: 700;
-            color: #fff;
+            color: var(--wca-text);
             margin: 0;
         }
-        .wca-compare-identity h2 a { color: inherit; text-decoration: none; }
-        .wca-compare-identity h2 a:hover { color: var(--wca-gold); }
+        .wca-compare-identity h2 a { color: var(--wca-link); text-decoration: none; }
+        .wca-compare-identity h2 a:hover { color: var(--wca-link-hover); text-decoration: underline; }
         .wca-compare-identity .wca-compare-sub {
             font-family: var(--wca-font-body);
             font-size: 0.82rem;
@@ -196,7 +190,7 @@
         .wca-compare-vs-mark {
             font-family: var(--wca-font-display);
             font-weight: 700;
-            color: var(--wca-gold);
+            color: var(--wca-accent);
             font-size: 1.1rem;
             padding-top: 0.4rem;
         }
@@ -214,11 +208,9 @@
         }
         .wca-vs-label {
             font-family: var(--wca-font-body);
-            font-size: 0.78rem;
+            font-size: 0.85rem;
             font-weight: 600;
             color: var(--wca-text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
             text-align: center;
         }
         .wca-vs-value {
@@ -228,7 +220,7 @@
             font-size: 1.05rem;
             color: var(--wca-text);
             padding: 0.35rem 0.7rem;
-            border-radius: 6px;
+            border-radius: var(--wca-radius-sm);
             overflow: hidden;
         }
         .wca-vs-value.left { text-align: right; }
@@ -239,10 +231,10 @@
             opacity: 0.22;
             z-index: 0;
         }
-        .wca-vs-value.left .wca-bar { right: 0; background: #5b9bb0; }
-        .wca-vs-value.right .wca-bar { left: 0; background: var(--wca-gold); }
+        .wca-vs-value.left .wca-bar { right: 0; background: var(--wca-link); }
+        .wca-vs-value.right .wca-bar { left: 0; background: var(--wca-orange); }
         .wca-vs-value .wca-num { position: relative; z-index: 1; }
-        .wca-vs-value.winner { color: var(--wca-gold); }
+        .wca-vs-value.winner { color: var(--wca-accent); }
         .wca-vs-value.winner.left .wca-bar,
         .wca-vs-value.winner.right .wca-bar { opacity: 0.32; }
 
@@ -260,8 +252,9 @@
 <div id="wca-header-root"></div>
 
 <main class="container py-4">
-    <div class="wca-breadcrumb"><a href="index.html">Home</a> / Compare</div>
-    <h1 class="wca-section-title">Player Comparison</h1>
+    <div class="wca-breadcrumb"><a href="index.html">Home</a> / <a href="players.html">Players</a> / Compare</div>
+    <h1 class="wca-section-title">Compare Players</h1>
+    <p class="wca-intro">Two players side by side: whole careers, or any season each.</p>
 
     <div class="wca-picker-row">
         <div class="wca-picker-line">
@@ -278,13 +271,13 @@
             </div>
         </div>
         <div class="wca-picker-line">
-            <select class="wca-season-select" id="season1" disabled></select>
+            <select class="wca-inline-select wca-season-select" id="season1" aria-label="Player 1 season" disabled></select>
             <button class="wca-match-season-btn" id="matchSeasonBtn" type="button" title="Match player 2's season to player 1's">
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M2 8H14M14 8L9 3M14 8L9 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
             </button>
-            <select class="wca-season-select" id="season2" disabled></select>
+            <select class="wca-inline-select wca-season-select" id="season2" aria-label="Player 2 season" disabled></select>
         </div>
     </div>
 
@@ -310,8 +303,8 @@
         { key: "Highest Score", label: "High Score",   better: "high" },
         { key: "Average",       label: "Average",      better: "high" },
         { key: "Strike-Rate",   label: "Strike Rate",  better: "high" },
-        { key: "100s",          label: "100s",         better: "high" },
-        { key: "50s",           label: "50s",          better: "high" },
+        { key: "100s",          label: "100+",         better: "high" },
+        { key: "50s",           label: "50+",          better: "high" },
         { key: "4s",            label: "Fours",        better: "high" },
         { key: "6s",            label: "Sixes",        better: "high" },
     ];
@@ -326,12 +319,11 @@
         { key: "5 Wickets", label: "5-Wicket Hauls",   better: "high" },
     ];
 
-    // Format toggle mirrors the Archive Viewer's own convention exactly:
-    // "Overall" (all formats combined), then the individual formats.
+    // Same choice as the Archive Viewer: List A (the default), T20, Both.
     const FORMATS = [
-        { label: "Overall", file: "OVERALL" },
         { label: "List A",  file: "List_A" },
         { label: "T20",     file: "T20" },
+        { label: "Both",    file: "OVERALL" },
     ];
 
     const TIER_KEY = { batting: "Batting_Opposition_Tier", bowling: "Bowling_Opposition_Tier" };
@@ -342,7 +334,7 @@
 
     const state = {
         tab: "batting",
-        formatLabel: "Overall",
+        formatLabel: "List A",
         sides: {
             1: { name: null, season: "OVERALL", playerData: null },
             2: { name: null, season: "OVERALL", playerData: null },
@@ -500,7 +492,7 @@
             return;
         }
         const seasons = seasonsForPlayer(rows, side.name);
-        const options = [`<option value="OVERALL">Career (all seasons)</option>`]
+        const options = [`<option value="OVERALL">Career</option>`]
             .concat(seasons.map(s => `<option value="${s}">${s} season</option>`));
         selectEl.innerHTML = options.join("");
         selectEl.disabled = false;
@@ -562,8 +554,11 @@
             const total = n1 + n2;
             const pct1 = v1 !== null && total > 0 ? (n1 / total) * 100 : 0;
             const pct2 = v2 !== null && total > 0 ? (n2 / total) * 100 : 0;
-            const display1 = raw1 === null || raw1 === undefined || raw1 === "" ? "-" : raw1;
-            const display2 = raw2 === null || raw2 === undefined || raw2 === "" ? "-" : raw2;
+            // Whole numbers of four or more digits get thousands separators,
+            // matching the data tables ("6400" -> "6,400"); display only.
+            const fmt = v => /^\d{4,}$/.test(String(v)) ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ",") : v;
+            const display1 = raw1 === null || raw1 === undefined || raw1 === "" ? "-" : fmt(raw1);
+            const display2 = raw2 === null || raw2 === undefined || raw2 === "" ? "-" : fmt(raw2);
 
             return `
                 <div class="wca-vs-row">
@@ -677,6 +672,7 @@
         const s1 = qs("s1"), s2 = qs("s2");
         if (tab === "batting" || tab === "bowling") state.tab = tab;
         if (fmt && FORMATS.some(f => f.label === fmt)) state.formatLabel = fmt;
+        else if (fmt === "Overall") state.formatLabel = "Both";
 
         if (p1 && allNames.includes(p1)) { await selectPlayer(1, p1); if (s1) state.sides[1].season = s1; }
         if (p2 && allNames.includes(p2)) { await selectPlayer(2, p2); if (s2) state.sides[2].season = s2; }

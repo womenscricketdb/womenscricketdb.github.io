@@ -93,9 +93,9 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2026/02/28",
-        "Opposition": "Cobras",
-        "Position": "8",
+        "Date": "2026/02/21",
+        "Opposition": "Badgers",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -104,9 +104,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/02/21",
-        "Opposition": "Badgers",
-        "Position": "9",
+        "Date": "2026/02/28",
+        "Opposition": "Cobras",
+        "Position": "8",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -273,7 +273,7 @@
       {
         "Date": "2026/03/01",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-03-01-cobras-dragons"
@@ -281,7 +281,7 @@
       {
         "Date": "2026/02/22",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2026-02-22-dragons-badgers"
@@ -299,7 +299,7 @@
       {
         "Date": "2026/02/28",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-28-cobras-dragons"
@@ -307,7 +307,7 @@
       {
         "Date": "2026/02/21",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-21-dragons-badgers"
@@ -327,48 +327,12 @@
       },
       {
         "Innings": "2",
-        "Runs": "15",
-        "Average": "7.50",
-        "Strike-Rate": "187.50",
-        "Opposition": "Badgers",
-        "Date": "2026/02/22",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "15",
-        "Average": "5.00",
-        "Strike-Rate": "187.50",
-        "Opposition": "Cobras",
-        "Date": "2026/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
         "Runs": "16",
-        "Average": "5.33",
+        "Average": "16.00",
         "Strike-Rate": "177.78",
         "Opposition": "Lions",
         "Date": "2026/03/08",
         "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2026/02/21",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2026/02/28",
-        "Format": "List A"
       },
       {
         "Innings": "1",
@@ -381,44 +345,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "15",
-        "Average": "7.50",
-        "Strike-Rate": "187.50",
-        "Opposition": "Badgers",
-        "Date": "2026/02/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "15",
-        "Average": "5.00",
-        "Strike-Rate": "187.50",
-        "Opposition": "Badgers",
-        "Date": "2026/02/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "15",
-        "Average": "3.75",
-        "Strike-Rate": "187.50",
-        "Opposition": "Cobras",
-        "Date": "2026/02/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "15",
-        "Average": "3.00",
-        "Strike-Rate": "187.50",
-        "Opposition": "Cobras",
-        "Date": "2026/03/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
         "Runs": "16",
-        "Average": "3.20",
+        "Average": "16.00",
         "Strike-Rate": "177.78",
         "Opposition": "Lions",
         "Date": "2026/03/08",
@@ -426,5 +354,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/02/15",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2026-02-15-dragons-dolphins",
+      "bat": {
+        "runs": "15",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2026/02/15",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2026-02-15-dragons-dolphins",
+      "bat": {
+        "runs": "15",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/03/08",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2026-03-08-lions-dragons",
+      "bat": {
+        "runs": "1*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 2,
+        "T20": 4
+      },
+      "runs": {
+        "total": 16,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "15",
+        "format": "T20",
+        "date": "2026/02/15",
+        "slug": "2026-02-15-dragons-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

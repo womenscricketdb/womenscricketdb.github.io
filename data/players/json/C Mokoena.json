@@ -135,14 +135,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/02/03",
-        "Opposition": "Warriors",
-        "Position": "9",
+        "Date": "2006/10/21",
+        "Opposition": "Badgers",
+        "Position": "10",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "12",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -266,7 +266,7 @@
       {
         "Date": "2007/02/25",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2007-02-25-knights-cobras"
@@ -282,7 +282,7 @@
       {
         "Date": "2007/02/03",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-02-03-warriors-knights"
@@ -327,62 +327,44 @@
       },
       {
         "Innings": "3",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "4.17",
-        "Opposition": "Warriors",
-        "Date": "2007/02/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "1.33",
         "Strike-Rate": "11.11",
         "Opposition": "Iinyathi",
         "Date": "2007/02/04",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "4",
-        "Average": "0.80",
-        "Strike-Rate": "11.11",
-        "Opposition": "Cobras",
-        "Date": "2007/02/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "4",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "10.53",
         "Opposition": "Cobras",
         "Date": "2007/03/10",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "4",
-        "Average": "0.57",
+        "Average": "0.80",
         "Strike-Rate": "9.09",
         "Opposition": "Boland",
         "Date": "2007/03/11",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "10",
-        "Average": "1.43",
+        "Average": "2.00",
         "Strike-Rate": "17.24",
         "Opposition": "Badgers",
         "Date": "2007/03/18",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "14",
-        "Average": "1.75",
+        "Average": "2.33",
         "Strike-Rate": "22.22",
         "Opposition": "Heat",
         "Date": "2007/03/25",
@@ -408,62 +390,44 @@
       },
       {
         "Innings": "3",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "4.17",
-        "Opposition": "Warriors",
-        "Date": "2007/02/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "1.33",
         "Strike-Rate": "11.11",
         "Opposition": "Iinyathi",
         "Date": "2007/02/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "4",
-        "Average": "0.80",
-        "Strike-Rate": "11.11",
-        "Opposition": "Cobras",
-        "Date": "2007/02/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "4",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "10.53",
         "Opposition": "Cobras",
         "Date": "2007/03/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "4",
-        "Average": "0.57",
+        "Average": "0.80",
         "Strike-Rate": "9.09",
         "Opposition": "Boland",
         "Date": "2007/03/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "10",
-        "Average": "1.43",
+        "Average": "2.00",
         "Strike-Rate": "17.24",
         "Opposition": "Badgers",
         "Date": "2007/03/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "14",
-        "Average": "1.75",
+        "Average": "2.33",
         "Strike-Rate": "22.22",
         "Opposition": "Heat",
         "Date": "2007/03/25",
@@ -471,5 +435,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/10/21",
+      "team": "Knights",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2006-10-21-badgers-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2006/10/21",
+      "team": "Knights",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2006-10-21-badgers-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/03/25",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2007-03-25-heat-knights",
+      "bat": {
+        "runs": "4",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "runs": {
+        "total": 14,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6*",
+        "format": "List A",
+        "date": "2007/03/18",
+        "slug": "2007-03-18-knights-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

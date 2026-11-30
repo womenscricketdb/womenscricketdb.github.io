@@ -81,17 +81,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/11/03",
-        "Opposition": "Eastern Storm",
-        "Position": "4",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2007/10/13",
         "Opposition": "Heat",
         "Position": "9",
@@ -100,6 +89,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/11/03",
+        "Opposition": "Eastern Storm",
+        "Position": "4",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -235,7 +235,7 @@
       {
         "Date": "2007/11/03",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/34",
         "Fielding": "",
         "Match_Slug": "2007-11-03-eastern-storm-dragons"
@@ -263,26 +263,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2007/11/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "6.67",
         "Opposition": "Heat",
         "Date": "2010/01/24",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "0.75",
+        "Average": "1.00",
         "Strike-Rate": "9.38",
         "Opposition": "Tuskers",
         "Date": "2010/02/14",
@@ -299,26 +290,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2007/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "6.67",
         "Opposition": "Heat",
         "Date": "2010/01/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "0.75",
+        "Average": "1.00",
         "Strike-Rate": "9.38",
         "Opposition": "Tuskers",
         "Date": "2010/02/14",
@@ -345,5 +327,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "07/08",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2007-10-13-dragons-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2010/01/24",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2010-01-24-dragons-heat",
+      "bat": {
+        "runs": "1",
+        "balls": 14
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2010/02/14",
+      "team": "Dragons",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2010-02-14-tuskers-dragons",
+      "bat": {
+        "runs": "2",
+        "balls": 17
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2010/02/14",
+        "slug": "2010-02-14-tuskers-dragons",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/34",
+        "format": "List A",
+        "date": "2007/11/03",
+        "slug": "2007-11-03-eastern-storm-dragons",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -636,7 +636,7 @@
       {
         "Date": "2009/11/22",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
         "Match_Slug": "2009-11-22-titans-lions"
@@ -652,7 +652,7 @@
       {
         "Date": "2009/10/03",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2009-10-03-lions-eastern-storm"
@@ -1071,35 +1071,17 @@
       },
       {
         "Innings": "25",
-        "Runs": "331",
-        "Average": "15.05",
-        "Strike-Rate": "49.77",
-        "Opposition": "Eastern Storm",
-        "Date": "2009/10/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "26",
         "Runs": "339",
-        "Average": "15.41",
+        "Average": "16.14",
         "Strike-Rate": "50.52",
         "Opposition": "Rhinos",
         "Date": "2009/11/01",
         "Format": "List A"
       },
       {
-        "Innings": "27",
+        "Innings": "26",
         "Runs": "339",
-        "Average": "14.74",
-        "Strike-Rate": "50.52",
-        "Opposition": "Titans",
-        "Date": "2009/11/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "28",
-        "Runs": "339",
-        "Average": "14.12",
+        "Average": "15.41",
         "Strike-Rate": "49.71",
         "Opposition": "Titans",
         "Date": "2010/02/13",
@@ -1323,35 +1305,17 @@
       },
       {
         "Innings": "25",
-        "Runs": "331",
-        "Average": "15.05",
-        "Strike-Rate": "49.77",
-        "Opposition": "Eastern Storm",
-        "Date": "2009/10/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "26",
         "Runs": "339",
-        "Average": "15.41",
+        "Average": "16.14",
         "Strike-Rate": "50.52",
         "Opposition": "Rhinos",
         "Date": "2009/11/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "27",
+        "Innings": "26",
         "Runs": "339",
-        "Average": "14.74",
-        "Strike-Rate": "50.52",
-        "Opposition": "Titans",
-        "Date": "2009/11/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "28",
-        "Runs": "339",
-        "Average": "14.12",
+        "Average": "15.41",
         "Strike-Rate": "49.71",
         "Opposition": "Titans",
         "Date": "2010/02/13",
@@ -1738,5 +1702,100 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": [
+          "07/08"
+        ]
+      },
+      {
+        "team": "Lions",
+        "first": "09/10",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "72*",
+        "balls": 83
+      },
+      "bowl": "6/28",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-02-dragons-titans",
+      "bat": {
+        "runs": "72*",
+        "balls": 83
+      },
+      "bowl": "6/28",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2010/02/13",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2010-02-13-lions-titans",
+      "bat": {
+        "runs": "0",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 28,
+        "List A": 28,
+        "T20": 0
+      },
+      "runs": {
+        "total": 339,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "72*",
+        "format": "List A",
+        "date": "2005/10/02",
+        "slug": "2005-10-02-dragons-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 37,
+        "List A": 37,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "6/28",
+        "format": "List A",
+        "date": "2005/10/02",
+        "slug": "2005-10-02-dragons-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 8,
+        "caught": 8,
+        "stumped": 0
+      }
+    }
   }
 }

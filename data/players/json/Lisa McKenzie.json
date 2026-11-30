@@ -498,7 +498,7 @@
       {
         "Date": "2016/11/13",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/29",
         "Fielding": "",
         "Match_Slug": "2016-11-13-tuskers-dolphins"
@@ -562,26 +562,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "6",
-        "Average": "6.00",
-        "Strike-Rate": "35.29",
-        "Opposition": "Dolphins",
-        "Date": "2016/11/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "13",
-        "Average": "6.50",
+        "Average": "13.00",
         "Strike-Rate": "37.14",
         "Opposition": "Rhinos",
         "Date": "2018/11/25",
         "Format": "T20"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "17",
-        "Average": "5.67",
+        "Average": "8.50",
         "Strike-Rate": "43.59",
         "Opposition": "Dolphins",
         "Date": "2019/01/20",
@@ -616,44 +607,35 @@
       },
       {
         "Innings": "4",
-        "Runs": "15",
-        "Average": "5.00",
-        "Strike-Rate": "41.67",
-        "Opposition": "Dolphins",
-        "Date": "2016/11/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "28",
-        "Average": "7.00",
+        "Average": "9.33",
         "Strike-Rate": "52.83",
         "Opposition": "Rhinos",
         "Date": "2018/11/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "35",
-        "Average": "7.00",
+        "Average": "8.75",
         "Strike-Rate": "49.30",
         "Opposition": "Rhinos",
         "Date": "2018/11/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "57",
-        "Average": "9.50",
+        "Average": "11.40",
         "Strike-Rate": "46.72",
         "Opposition": "Dolphins",
         "Date": "2019/01/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "61",
-        "Average": "8.71",
+        "Average": "10.17",
         "Strike-Rate": "48.41",
         "Opposition": "Dolphins",
         "Date": "2019/01/20",
@@ -716,5 +698,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "15/16",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/01/16",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2016-01-16-tuskers-dolphins",
+      "bat": {
+        "runs": "4",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/01/20",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2019-01-20-tuskers-dolphins",
+      "bat": {
+        "runs": "4",
+        "balls": 4
+      },
+      "bowl": "0/10",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 4,
+        "T20": 4
+      },
+      "runs": {
+        "total": 61,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "22",
+        "format": "List A",
+        "date": "2019/01/19",
+        "slug": "2019-01-19-tuskers-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/29",
+        "format": "T20",
+        "date": "2016/11/13",
+        "slug": "2016-11-13-tuskers-dolphins",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

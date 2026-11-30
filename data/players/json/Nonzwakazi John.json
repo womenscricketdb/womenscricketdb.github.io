@@ -96,6 +96,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2022/01/22",
+        "Opposition": "Limpopo Lillies",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
         "Date": "2022/02/26",
         "Opposition": "Tuskers",
         "Position": "11",
@@ -115,17 +126,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2022/01/22",
-        "Opposition": "Limpopo Lillies",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
       },
       {
         "Format": "T20",
@@ -292,7 +292,7 @@
       {
         "Date": "2022/02/26",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-02-26-tuskers-knights"
@@ -300,7 +300,7 @@
       {
         "Date": "2022/01/22",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "1 ct",
         "Match_Slug": "2022-01-22-knights-limpopo-lillies"
@@ -310,7 +310,7 @@
       {
         "Date": "2022/02/27",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-02-27-tuskers-knights"
@@ -318,7 +318,7 @@
       {
         "Date": "2022/01/23",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-01-23-knights-limpopo-lillies"
@@ -329,35 +329,17 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2022/02/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "3",
-        "Average": "1.00",
+        "Average": "3.00",
         "Strike-Rate": "50.00",
         "Opposition": "Rhinos",
         "Date": "2022/03/19",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "3",
-        "Average": "0.75",
+        "Average": "1.50",
         "Strike-Rate": "37.50",
         "Opposition": "Badgers",
         "Date": "2022/04/09",
@@ -365,71 +347,17 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2022/02/27",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2022/02/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2022/02/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "3",
-        "Average": "0.60",
+        "Average": "3.00",
         "Strike-Rate": "50.00",
         "Opposition": "Rhinos",
         "Date": "2022/03/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "2",
         "Runs": "3",
-        "Average": "0.50",
+        "Average": "1.50",
         "Strike-Rate": "37.50",
         "Opposition": "Badgers",
         "Date": "2022/04/09",
@@ -456,5 +384,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "21/22",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/01/22",
+      "team": "Knights",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2022-01-22-knights-limpopo-lillies",
+      "bat": null,
+      "bowl": "0/9",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/04/09",
+      "team": "Knights",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2022-04-09-knights-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 4,
+        "T20": 2
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2022/03/19",
+        "slug": "2022-03-19-knights-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/9",
+        "format": "List A",
+        "date": "2022/01/22",
+        "slug": "2022-01-22-knights-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

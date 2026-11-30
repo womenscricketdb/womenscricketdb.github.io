@@ -88,17 +88,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/04/01",
-        "Opposition": "Iinyathi",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2026/03/30",
         "Opposition": "Warriors",
         "Position": "11",
@@ -107,6 +96,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/04/01",
+        "Opposition": "Iinyathi",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       },
       {
         "Format": "T20",
@@ -339,7 +339,7 @@
       {
         "Date": "2026/03/01",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/6",
         "Fielding": "",
         "Match_Slug": "2026-03-01-limpopo-lillies-rhinos"
@@ -347,7 +347,7 @@
       {
         "Date": "2026/02/22",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2026-02-22-rhinos-tuskers"
@@ -365,7 +365,7 @@
       {
         "Date": "2026/04/01",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/17",
         "Fielding": "",
         "Match_Slug": "2026-04-01-iinyathi-rhinos"
@@ -386,24 +386,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2026/02/22",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Warriors",
         "Date": "2026/03/30",
@@ -411,17 +393,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Iinyathi",
-        "Date": "2026/04/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "40.00",
         "Opposition": "Boland",
         "Date": "2026/04/03",
@@ -431,42 +404,15 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2026/02/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Warriors",
         "Date": "2026/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Iinyathi",
-        "Date": "2026/04/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "0.80",
+        "Average": "2.00",
         "Strike-Rate": "40.00",
         "Opposition": "Boland",
         "Date": "2026/04/03",
@@ -547,5 +493,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/02/22",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2026-02-22-rhinos-tuskers",
+      "bat": null,
+      "bowl": "0/10",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/04/03",
+      "team": "Rhinos",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2026-04-03-boland-rhinos",
+      "bat": {
+        "runs": "4",
+        "balls": 7
+      },
+      "bowl": "1/11",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2026/04/03",
+        "slug": "2026-04-03-boland-rhinos",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/6",
+        "format": "T20",
+        "date": "2026/03/01",
+        "slug": "2026-03-01-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

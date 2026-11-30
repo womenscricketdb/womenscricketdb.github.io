@@ -199,22 +199,22 @@
       },
       {
         "Format": "T20",
-        "Date": "2020/03/08",
-        "Opposition": "Eastern Storm",
-        "Position": "6",
+        "Date": "2020/02/02",
+        "Opposition": "Limpopo Lillies",
+        "Position": "4",
         "Runs": "0",
-        "Balls": "4",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "T20",
-        "Date": "2020/02/02",
-        "Opposition": "Limpopo Lillies",
-        "Position": "4",
+        "Date": "2020/03/08",
+        "Opposition": "Eastern Storm",
+        "Position": "6",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -891,5 +891,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/11/02",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2019-11-02-tuskers-rhinos",
+      "bat": {
+        "runs": "14",
+        "balls": 28
+      },
+      "bowl": "2/31",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/03/08",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2020-03-08-eastern-storm-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "0/24",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 4,
+        "T20": 4
+      },
+      "runs": {
+        "total": 43,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "14",
+        "format": "List A",
+        "date": "2019/11/02",
+        "slug": "2019-11-02-tuskers-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 12,
+        "List A": 10,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "4/44",
+        "format": "List A",
+        "date": "2019/11/16",
+        "slug": "2019-11-16-heat-tuskers",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -62,22 +62,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/10/20",
-        "Opposition": "Titans",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "1",
+        "Date": "2007/10/13",
+        "Opposition": "Lions",
+        "Position": "11",
+        "Runs": "0*",
+        "Balls": "5",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2007/10/13",
-        "Opposition": "Lions",
-        "Position": "11",
-        "Runs": "0*",
-        "Balls": "5",
+        "Date": "2007/10/20",
+        "Opposition": "Titans",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -291,5 +291,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Eastern Storm",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2007-10-13-lions-eastern-storm",
+      "bat": {
+        "runs": "0*",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2007/11/10",
+      "team": "Eastern Storm",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2007-11-10-heat-eastern-storm",
+      "bat": {
+        "runs": "5",
+        "balls": 23
+      },
+      "bowl": "0/22",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2007/11/10",
+        "slug": "2007-11-10-heat-eastern-storm",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/22",
+        "format": "List A",
+        "date": "2007/11/10",
+        "slug": "2007-11-10-heat-eastern-storm",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

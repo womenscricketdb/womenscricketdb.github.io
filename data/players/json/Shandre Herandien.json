@@ -97,14 +97,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/01/15",
-        "Opposition": "Badgers",
-        "Position": "10",
+        "Date": "2008/10/18",
+        "Opposition": "Lions",
+        "Position": "8",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       },
       {
         "Format": "List A",
@@ -119,14 +119,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2008/10/18",
-        "Opposition": "Lions",
-        "Position": "8",
+        "Date": "2009/10/03",
+        "Opposition": "Warriors",
+        "Position": "11",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": "0"
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -312,7 +312,7 @@
       {
         "Date": "2011/01/15",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2011-01-15-badgers-cobras"
@@ -328,7 +328,7 @@
       {
         "Date": "2009/10/03",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/14",
         "Fielding": "",
         "Match_Slug": "2009-10-03-warriors-cobras"
@@ -336,7 +336,7 @@
       {
         "Date": "2009/01/17",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2009-01-17-cobras-iinyathi"
@@ -381,38 +381,11 @@
       },
       {
         "Innings": "3",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "50.00",
-        "Opposition": "Iinyathi",
-        "Date": "2009/01/17",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "50.00",
-        "Opposition": "Warriors",
-        "Date": "2009/10/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "17",
-        "Average": "5.67",
+        "Average": "17.00",
         "Strike-Rate": "70.83",
         "Opposition": "Boland",
         "Date": "2010/10/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "17",
-        "Average": "4.25",
-        "Strike-Rate": "70.83",
-        "Opposition": "Badgers",
-        "Date": "2011/01/15",
         "Format": "List A"
       },
       {
@@ -435,38 +408,11 @@
       },
       {
         "Innings": "3",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "50.00",
-        "Opposition": "Iinyathi",
-        "Date": "2009/01/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "50.00",
-        "Opposition": "Warriors",
-        "Date": "2009/10/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "17",
-        "Average": "5.67",
+        "Average": "17.00",
         "Strike-Rate": "70.83",
         "Opposition": "Boland",
         "Date": "2010/10/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "17",
-        "Average": "4.25",
-        "Strike-Rate": "70.83",
-        "Opposition": "Badgers",
-        "Date": "2011/01/15",
         "Format": "OVERALL"
       }
     ],
@@ -534,5 +480,89 @@
       "team": "Cobras",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "08/09",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/10/18",
+      "team": "Cobras",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2008-10-18-lions-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "0/23",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2008/10/18",
+      "team": "Cobras",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2008-10-18-lions-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "0/23",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/01/15",
+      "team": "Cobras",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2011-01-15-badgers-cobras",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 17,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "12*",
+        "format": "List A",
+        "date": "2010/10/09",
+        "slug": "2010-10-09-cobras-boland",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/14",
+        "format": "List A",
+        "date": "2009/10/03",
+        "slug": "2009-10-03-warriors-cobras",
+        "opposition": "Warriors"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

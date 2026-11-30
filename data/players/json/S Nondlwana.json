@@ -91,9 +91,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2017/11/26",
-        "Opposition": "Heat",
-        "Position": "7",
+        "Date": "2017/10/22",
+        "Opposition": "Badgers",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -102,9 +102,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2017/10/22",
-        "Opposition": "Badgers",
-        "Position": "11",
+        "Date": "2017/11/26",
+        "Opposition": "Heat",
+        "Position": "7",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -239,7 +239,7 @@
       {
         "Date": "2017/11/25",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-11-25-heat-warriors"
@@ -257,7 +257,7 @@
       {
         "Date": "2017/11/26",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-11-26-heat-warriors"
@@ -265,7 +265,7 @@
       {
         "Date": "2017/10/22",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-10-22-badgers-warriors"
@@ -284,66 +284,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "13",
-        "Average": "6.50",
-        "Strike-Rate": "59.09",
-        "Opposition": "Heat",
-        "Date": "2017/11/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2017/10/22",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2017/11/26",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "13",
         "Average": "13.00",
         "Strike-Rate": "59.09",
         "Opposition": "Badgers",
         "Date": "2017/10/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "13",
-        "Average": "6.50",
-        "Strike-Rate": "59.09",
-        "Opposition": "Badgers",
-        "Date": "2017/10/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "13",
-        "Average": "4.33",
-        "Strike-Rate": "59.09",
-        "Opposition": "Heat",
-        "Date": "2017/11/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "13",
-        "Average": "3.25",
-        "Strike-Rate": "59.09",
-        "Opposition": "Heat",
-        "Date": "2017/11/26",
         "Format": "OVERALL"
       }
     ],
@@ -367,5 +313,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "17/18",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/10/21",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2017-10-21-badgers-warriors",
+      "bat": {
+        "runs": "13",
+        "balls": 22
+      },
+      "bowl": "1/22",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/11/26",
+      "team": "Warriors",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2017-11-26-heat-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 13,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2017/10/21",
+        "slug": "2017-10-21-badgers-warriors",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/22",
+        "format": "List A",
+        "date": "2017/10/21",
+        "slug": "2017-10-21-badgers-warriors",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

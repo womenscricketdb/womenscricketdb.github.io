@@ -500,5 +500,63 @@
       "Metric": "Last Match",
       "Value": "2017/02/12"
     }
-  ]
+  ],
+  "page": {
+    "city": "Potchefstroom",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Dragons",
+        "matches": 2,
+        "from": "16/17",
+        "to": "16/17"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2017/02/11",
+        "last": "2017/02/11",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2017/02/12",
+        "last": "2017/02/12",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2017/02/12",
+        "season": "16/17",
+        "format": "T20",
+        "venue": "NWU Main Oval",
+        "winner": "Knights",
+        "margin": "5",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2017-02-12-dragons-knights",
+        "no_scorecard": false,
+        "home_team": "Dragons",
+        "away_team": "Knights"
+      },
+      {
+        "date": "2017/02/11",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "NWU Main Oval",
+        "winner": "Knights",
+        "margin": "3",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2017-02-11-dragons-knights",
+        "no_scorecard": false,
+        "home_team": "Dragons",
+        "away_team": "Knights"
+      }
+    ]
+  }
 }

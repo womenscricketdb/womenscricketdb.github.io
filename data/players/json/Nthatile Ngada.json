@@ -153,19 +153,8 @@
       },
       {
         "Format": "T20",
-        "Date": "2026/02/08",
-        "Opposition": "Warriors",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2026/02/22",
-        "Opposition": "Heat",
+        "Date": "2025/10/31",
+        "Opposition": "Iinyathi",
         "Position": "6",
         "Runs": "0",
         "Balls": "0",
@@ -186,8 +175,19 @@
       },
       {
         "Format": "T20",
-        "Date": "2025/10/31",
-        "Opposition": "Iinyathi",
+        "Date": "2026/02/08",
+        "Opposition": "Warriors",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/02/22",
+        "Opposition": "Heat",
         "Position": "6",
         "Runs": "0",
         "Balls": "0",
@@ -295,7 +295,7 @@
       {
         "Date": "2026/02/22",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-22-boland-heat"
@@ -303,7 +303,7 @@
       {
         "Date": "2026/02/08",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-08-warriors-boland"
@@ -311,7 +311,7 @@
       {
         "Date": "2025/11/16",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-11-16-kei-boland"
@@ -319,7 +319,7 @@
       {
         "Date": "2025/10/31",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-10-31-boland-iinyathi"
@@ -364,42 +364,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2025/10/31",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2025/11/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Warriors",
-        "Date": "2026/02/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2026/02/22",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "4",
         "Average": "4.00",
         "Strike-Rate": "23.53",
@@ -436,77 +400,104 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2025/10/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "23.53",
         "Opposition": "Iinyathi",
         "Date": "2025/11/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "22.22",
         "Opposition": "Kei",
         "Date": "2025/11/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "1.00",
-        "Strike-Rate": "22.22",
-        "Opposition": "Kei",
-        "Date": "2025/11/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "10",
-        "Average": "2.00",
+        "Average": "3.33",
         "Strike-Rate": "22.22",
         "Opposition": "Warriors",
         "Date": "2026/02/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "10",
-        "Average": "1.67",
-        "Strike-Rate": "22.22",
-        "Opposition": "Warriors",
-        "Date": "2026/02/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "10",
-        "Average": "1.43",
+        "Average": "2.50",
         "Strike-Rate": "21.28",
         "Opposition": "Heat",
         "Date": "2026/02/21",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "10",
-        "Average": "1.25",
-        "Strike-Rate": "21.28",
-        "Opposition": "Heat",
-        "Date": "2026/02/22",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/10/31",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2025-10-31-boland-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/02/22",
+      "team": "Boland",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2026-02-22-boland-heat",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 4,
+        "T20": 4
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2026/02/07",
+        "slug": "2026-02-07-warriors-boland",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

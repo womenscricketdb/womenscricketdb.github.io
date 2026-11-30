@@ -99,6 +99,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2022/03/27",
+        "Opposition": "Heat",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "6",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
         "Date": "2023/10/15",
         "Opposition": "Tuskers",
         "Position": "2",
@@ -118,17 +129,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2022/03/27",
-        "Opposition": "Heat",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "6",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -299,7 +299,7 @@
       {
         "Date": "2023/10/29",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2023-10-29-limpopo-lillies-rhinos"
@@ -361,15 +361,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2023/10/29",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "5",
         "Average": "5.00",
@@ -404,17 +395,74 @@
         "Opposition": "Tuskers",
         "Date": "2023/10/15",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "5",
-        "Average": "1.00",
-        "Strike-Rate": "12.82",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2023/10/29",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "21/22",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/03/19",
+      "team": "Rhinos",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2022-03-19-knights-rhinos",
+      "bat": {
+        "runs": "5",
+        "balls": 31
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2023/10/29",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2023-10-29-limpopo-lillies-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2022/03/19",
+        "slug": "2022-03-19-knights-rhinos",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

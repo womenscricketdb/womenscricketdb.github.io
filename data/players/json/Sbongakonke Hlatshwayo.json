@@ -69,9 +69,9 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2022/03/19",
-        "Opposition": "Knights",
-        "Position": "10",
+        "Date": "2021/03/07",
+        "Opposition": "Eastern Storm",
+        "Position": "4",
         "Runs": "0",
         "Balls": "1",
         "Fours": "0",
@@ -80,9 +80,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2021/03/07",
-        "Opposition": "Eastern Storm",
-        "Position": "4",
+        "Date": "2022/03/19",
+        "Opposition": "Knights",
+        "Position": "10",
         "Runs": "0",
         "Balls": "1",
         "Fours": "0",
@@ -460,5 +460,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "20/21",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/07",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2021-03-07-eastern-storm-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/03/27",
+      "team": "Rhinos",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2022-03-27-rhinos-heat",
+      "bat": {
+        "runs": "5*",
+        "balls": 18
+      },
+      "bowl": "1/16",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5*",
+        "format": "T20",
+        "date": "2022/03/27",
+        "slug": "2022-03-27-rhinos-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "2/91",
+        "format": "List A",
+        "date": "2022/03/19",
+        "slug": "2022-03-19-knights-rhinos",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

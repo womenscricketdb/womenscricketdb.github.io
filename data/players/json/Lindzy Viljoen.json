@@ -88,22 +88,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2014/02/09",
-        "Opposition": "Lions",
-        "Position": "2",
+        "Date": "2013/11/23",
+        "Opposition": "Titans",
+        "Position": "5",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "5",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2013/11/23",
-        "Opposition": "Titans",
-        "Position": "5",
+        "Date": "2014/02/09",
+        "Opposition": "Lions",
+        "Position": "2",
         "Runs": "0",
-        "Balls": "5",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -391,5 +391,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "13/14",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/10/12",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2013-10-12-limpopo-lillies-eastern-storm",
+      "bat": {
+        "runs": "2",
+        "balls": 13
+      },
+      "bowl": "0/18",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/10/12",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2013-10-12-limpopo-lillies-eastern-storm",
+      "bat": {
+        "runs": "2",
+        "balls": 13
+      },
+      "bowl": "0/18",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/02/09",
+      "team": "Limpopo Lillies",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2014-02-09-limpopo-lillies-lions",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 3,
+        "T20": 1
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "T20",
+        "date": "2013/10/12",
+        "slug": "2013-10-12-limpopo-lillies-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/18",
+        "format": "T20",
+        "date": "2013/10/12",
+        "slug": "2013-10-12-limpopo-lillies-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

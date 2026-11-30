@@ -336,7 +336,7 @@
       {
         "Date": "2024/03/24",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "",
         "Match_Slug": "2024-03-24-cobras-lions"
@@ -373,15 +373,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2024/03/24",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "5",
         "Average": "5.00",
         "Strike-Rate": "83.33",
@@ -409,35 +400,26 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2024/03/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "5",
-        "Average": "2.50",
+        "Average": "5.00",
         "Strike-Rate": "83.33",
         "Opposition": "Kei",
         "Date": "2024/11/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "8",
-        "Average": "2.67",
+        "Average": "4.00",
         "Strike-Rate": "47.06",
         "Opposition": "Dragons",
         "Date": "2025/03/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "32.14",
         "Opposition": "Rhinos",
         "Date": "2025/04/02",
@@ -526,5 +508,92 @@
       "team": "Cobras",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      },
+      {
+        "team": "Boland",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/03/24",
+      "team": "Cobras",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2024-03-24-cobras-lions",
+      "bat": null,
+      "bowl": "1/11",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2024/03/24",
+      "team": "Cobras",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2024-03-24-cobras-lions",
+      "bat": null,
+      "bowl": "1/11",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2025/04/02",
+      "team": "Boland",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2025-04-02-boland-rhinos",
+      "bat": {
+        "runs": "1",
+        "balls": 11
+      },
+      "bowl": "1/24",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 3,
+        "T20": 1
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2024/11/23",
+        "slug": "2024-11-23-boland-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/10",
+        "format": "List A",
+        "date": "2024/11/23",
+        "slug": "2024-11-23-boland-kei",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
+  }
 }

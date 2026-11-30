@@ -374,7 +374,7 @@
       {
         "Date": "2007/11/03",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2007-11-03-heat-lions"
@@ -419,53 +419,44 @@
       },
       {
         "Innings": "3",
-        "Runs": "17",
-        "Average": "8.50",
-        "Strike-Rate": "70.83",
-        "Opposition": "Heat",
-        "Date": "2007/11/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "43",
-        "Average": "21.50",
+        "Average": "43.00",
         "Strike-Rate": "84.31",
         "Opposition": "Dragons",
         "Date": "2007/11/10",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "49",
-        "Average": "16.33",
+        "Average": "24.50",
         "Strike-Rate": "80.33",
         "Opposition": "Titans",
         "Date": "2007/11/25",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "49",
-        "Average": "12.25",
+        "Average": "16.33",
         "Strike-Rate": "79.03",
         "Opposition": "Knights",
         "Date": "2008/01/19",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "49",
-        "Average": "9.80",
+        "Average": "12.25",
         "Strike-Rate": "73.13",
         "Opposition": "Dolphins",
         "Date": "2008/01/26",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "59",
-        "Average": "9.83",
+        "Average": "11.80",
         "Strike-Rate": "77.63",
         "Opposition": "Titans",
         "Date": "2008/02/02",
@@ -491,53 +482,44 @@
       },
       {
         "Innings": "3",
-        "Runs": "17",
-        "Average": "8.50",
-        "Strike-Rate": "70.83",
-        "Opposition": "Heat",
-        "Date": "2007/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "43",
-        "Average": "21.50",
+        "Average": "43.00",
         "Strike-Rate": "84.31",
         "Opposition": "Dragons",
         "Date": "2007/11/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "49",
-        "Average": "16.33",
+        "Average": "24.50",
         "Strike-Rate": "80.33",
         "Opposition": "Titans",
         "Date": "2007/11/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "49",
-        "Average": "12.25",
+        "Average": "16.33",
         "Strike-Rate": "79.03",
         "Opposition": "Knights",
         "Date": "2008/01/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "49",
-        "Average": "9.80",
+        "Average": "12.25",
         "Strike-Rate": "73.13",
         "Opposition": "Dolphins",
         "Date": "2008/01/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "59",
-        "Average": "9.83",
+        "Average": "11.80",
         "Strike-Rate": "77.63",
         "Opposition": "Titans",
         "Date": "2008/02/02",
@@ -690,5 +672,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Lions",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2007-10-13-lions-eastern-storm",
+      "bat": {
+        "runs": "9",
+        "balls": 17
+      },
+      "bowl": "1/15",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2007/10/27",
+      "team": "Lions",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2007-10-27-lions-knights",
+      "bat": {
+        "runs": "8*",
+        "balls": 7
+      },
+      "bowl": "3/32",
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2008/02/02",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2008-02-02-lions-titans",
+      "bat": {
+        "runs": "10",
+        "balls": 9
+      },
+      "bowl": "0/18",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "runs": {
+        "total": 59,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "26*",
+        "format": "List A",
+        "date": "2007/11/10",
+        "slug": "2007-11-10-lions-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/32",
+        "format": "List A",
+        "date": "2007/10/27",
+        "slug": "2007-10-27-lions-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

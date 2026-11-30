@@ -229,7 +229,7 @@
       {
         "Date": "2018/10/28",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-10-28-dragons-cobras"
@@ -259,15 +259,6 @@
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2018/10/28",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
         "Average": "-",
         "Strike-Rate": "0.00",
         "Opposition": "Cobras",
@@ -276,17 +267,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Cobras",
-        "Date": "2018/10/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "2",
-        "Average": "2.00",
+        "Average": "-",
         "Strike-Rate": "50.00",
         "Opposition": "Iinyathi",
         "Date": "2018/11/03",
@@ -317,9 +299,102 @@
   "titles": [
     {
       "season": "18/19",
+      "format": "List A",
+      "team": "Dragons",
+      "finish_type": "CHAMPION"
+    },
+    {
+      "season": "18/19",
       "format": "T20",
       "team": "Dragons",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/10/27",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2018-10-27-dragons-cobras",
+      "bat": {
+        "runs": "0*",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/10/27",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2018-10-27-dragons-cobras",
+      "bat": {
+        "runs": "0*",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/11/03",
+      "team": "Dragons",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2018-11-03-iinyathi-dragons",
+      "bat": {
+        "runs": "2*",
+        "balls": 2
+      },
+      "bowl": "0/6",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2*",
+        "format": "List A",
+        "date": "2018/11/03",
+        "slug": "2018-11-03-iinyathi-dragons",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/6",
+        "format": "List A",
+        "date": "2018/11/03",
+        "slug": "2018-11-03-iinyathi-dragons",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

@@ -60,7 +60,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "3",
       "Value": "1",
-      "Player": "A Klingenberg"
+      "Player": "Angel Mgwenya"
     },
     {
       "Format": "List A",
@@ -68,7 +68,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "4",
       "Value": "1",
-      "Player": "Angel Mgwenya"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "List A",
@@ -84,7 +84,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "1",
       "Value": "1",
-      "Player": "A Klingenberg"
+      "Player": "Alacia Giles"
     },
     {
       "Format": "List A",
@@ -92,7 +92,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "2",
       "Value": "1",
-      "Player": "Alacia Giles"
+      "Player": "Angel Mgwenya"
     },
     {
       "Format": "List A",
@@ -100,7 +100,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "3",
       "Value": "1",
-      "Player": "Angel Mgwenya"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "List A",
@@ -236,7 +236,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "1",
       "Value": "1",
-      "Player": "A Klingenberg"
+      "Player": "Alacia Giles"
     },
     {
       "Format": "T20",
@@ -244,7 +244,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "2",
       "Value": "1",
-      "Player": "Alacia Giles"
+      "Player": "Angel Mgwenya"
     },
     {
       "Format": "T20",
@@ -252,7 +252,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "3",
       "Value": "1",
-      "Player": "Angel Mgwenya"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "T20",
@@ -316,7 +316,7 @@
       "Career Span": "2020 - 2020",
       "Rank": "1",
       "Value": "2",
-      "Player": "A Klingenberg"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "T20",
@@ -391,7 +391,7 @@
     {
       "Format": "T20",
       "Record": "Best Bowling Figures",
-      "Player": "A Klingenberg",
+      "Player": "Angelic Klingenberg",
       "Value": "2/6",
       "Detail": "",
       "Opposition": "Eastern Storm",
@@ -400,7 +400,7 @@
     {
       "Format": "T20",
       "Record": "Best Economy",
-      "Player": "A Klingenberg",
+      "Player": "Angelic Klingenberg",
       "Value": "1.5",
       "Detail": "2/6 off 4 overs",
       "Opposition": "Eastern Storm",
@@ -492,5 +492,63 @@
       "Metric": "Last Match",
       "Value": "2020/02/09"
     }
-  ]
+  ],
+  "page": {
+    "city": "White River",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Rhinos",
+        "matches": 2,
+        "from": "19/20",
+        "to": "19/20"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2020/02/08",
+        "last": "2020/02/08",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2020/02/09",
+        "last": "2020/02/09",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2020/02/09",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "White River Country Club",
+        "winner": "Rhinos",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2020-02-09-rhinos-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Eastern Storm"
+      },
+      {
+        "date": "2020/02/08",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "White River Country Club",
+        "winner": "Rhinos",
+        "margin": "72",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2020-02-08-rhinos-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Eastern Storm"
+      }
+    ]
+  }
 }

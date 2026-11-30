@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/archive.html">
     <meta name="description" content="Full, unfiltered career figures across every season, format and opposition tier in South African women's domestic cricket.">
@@ -32,35 +33,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/site.css">
-
     <style>
-        .wca-section-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-            margin-bottom: 1.25rem;
-            font-family: var(--wca-font-body);
-        }
-        .wca-section-pills a {
-            padding: 0.5rem 0.9rem;
-            border-radius: 20px;
-            background: var(--wca-surface);
-            border: 1px solid var(--wca-border);
-            color: var(--wca-text);
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-        .wca-section-pills a:hover { border-color: var(--wca-gold); text-decoration:none; }
-        .wca-section-pills a.active {
-            background: var(--wca-gold);
-            color: #101010;
-            border-color: var(--wca-gold);
+        .wca-archive-format { display: flex; align-items: baseline; gap: 1rem; margin: 0 0 1rem; font-family: var(--wca-font-body); }
+        .wca-archive-format .lbl { font-size: 0.85rem; color: var(--wca-text-dim); }
+        /* phones: no length menu or search box (as on Records); the category's own figure sits next to the name */
+        @media (max-width: 767px) {
+            #archiveTableRoot .dataTables_length, #archiveTableRoot .dataTables_filter { display: none; }
         }
     </style>
+
 </head>
 <body>
 
@@ -69,13 +50,10 @@
 <main class="container py-4">
     <div class="wca-breadcrumb"><a href="index.html">Home</a> / Archive Viewer</div>
     <h1 class="wca-section-title">Archive Viewer</h1>
-    <p class="text-secondary" style="font-family: var(--wca-font-body); font-size:0.9rem;">
-        Full career figures, unfiltered by qualification thresholds. Use the Season/Format/Opposition-Tier filters
-        below, or set a minimum value on any numeric column.
-    </p>
+    <p class="wca-intro">Every player's full figures, with no qualifying minimum.</p>
 
     <div class="wca-section-pills" id="typePills"></div>
-    <div class="wca-section-pills" id="formatPills"></div>
+    <div class="wca-archive-format"><span class="lbl">Format</span><span id="formatToggle"></span></div>
 
     <div id="archiveTableRoot">
         <div class="wca-loading"><div class="wca-spinner"></div> Loading archive…</div>
@@ -94,98 +72,86 @@
 <script src="assets/js/nav.js"></script>
 <script src="assets/js/data-loader.js"></script>
 <script src="assets/js/table-render.js"></script>
+<script src="assets/js/entity-page.js"></script>
 <script>
     WCA_NAV.render("archive");
     WCA_NAV.renderFooter();
 
-    // Each Stat Type maps to data/summaries/json/Archive_{file}_{format}.json
-    // (see consolidate.py's convert_records_folder split_by_format) and
-    // carries its own default sort + which numeric columns are "lower is
-    // better" for the threshold-filter and default sort direction.
+    // Each category maps to data/summaries/json/Archive_{file}_{format}.json (consolidate.py splits them by format, so
+    // the format choice fetches another file rather than filtering). lead = the category's own figure: the default
+    // sort, and on phones the column moved next to the name. rename: clearer column names, the same words as the
+    // player and records pages.
     const STAT_TYPES = [
-        { key: "Batting", file: "Archive_Batting", label: "Batting",
-          defaultSort: { col: "Runs", dir: "desc" }, lowerIsBetterCols: [] },
-        { key: "Bowling", file: "Archive_Bowling", label: "Bowling",
-          defaultSort: { col: "Wickets", dir: "desc" }, lowerIsBetterCols: ["Economy", "Average", "Strike-Rate"] },
-        { key: "Fielding", file: "Archive_Fielding", label: "Fielding",
-          defaultSort: { col: "Matches", dir: "desc" }, lowerIsBetterCols: [] },
-        { key: "Partnerships", file: "Archive_Partnerships", label: "Partnerships",
-          defaultSort: { col: "Runs", dir: "desc" }, lowerIsBetterCols: [] },
-        { key: "Misc", file: "Archive_Misc", label: "Miscellaneous",
-          defaultSort: { col: "Matches", dir: "desc" }, lowerIsBetterCols: [] },
+        { key: "Batting", file: "Archive_Batting", label: "Batting", lead: "Runs", lowerIsBetterCols: [],
+          rename: { "50s": "50+", "0s": "Ducks" } },
+        { key: "Bowling", file: "Archive_Bowling", label: "Bowling", lead: "Wickets", lowerIsBetterCols: ["Economy", "Average", "Strike-Rate"],
+          rename: { BBI: "Best" } },
+        { key: "Fielding", file: "Archive_Fielding", label: "Fielding", lead: "Catches", lowerIsBetterCols: [],
+          rename: { "Fielder Catches": "Catches", "WK DIsmissals": "WK Dismissals" } },
+        { key: "Partnerships", file: "Archive_Partnerships", label: "Partnerships", lead: "Runs", lowerIsBetterCols: [],
+          rename: { "Highest Score": "Highest" } },
+        { key: "Misc", file: "Archive_Misc", label: "Other", lead: "Matches", lowerIsBetterCols: [], rename: {} },
     ];
-
-    // Archive files are split by Format on disk (each one carries every
-    // player x every season x every tier, uncapped, which made the
-    // combined file multiple MB - most people only look at one Format at
-    // a time). Format is therefore a page-level selector that changes
-    // which file gets fetched, not a client-side filter on already-loaded
-    // data the way Season/Tier still are within table-render.js.
-    const FORMATS = [
-        { key: "OVERALL", label: "Overall" },
-        { key: "List A", label: "List A" },
-        { key: "T20", label: "T20" },
-    ];
-    function formatSuffix(formatKey) { return formatKey.replace(" ", "_"); }
+    const FORMATS = [["List A", "List A"], ["T20", "T20"], ["OVERALL", "Both"]];
 
     const params = new URLSearchParams(location.search);
     let currentType = STAT_TYPES.find(t => t.key === params.get("type")) ? params.get("type") : STAT_TYPES[0].key;
-    let currentFormat = FORMATS.find(f => f.key === params.get("format")) ? params.get("format") : FORMATS[0].key;
+    let currentFormat = FORMATS.find(f => f[0] === params.get("format")) ? params.get("format") : "List A";
 
-    function setUrl(type, format) {
+    function setUrl() {
         const p = new URLSearchParams();
-        p.set("type", type);
-        p.set("format", format);
+        p.set("type", currentType);
+        p.set("format", currentFormat);
         history.replaceState(null, "", `archive.html?${p.toString()}`);
     }
 
     function renderPills() {
         const root = document.getElementById("typePills");
-        root.innerHTML = STAT_TYPES.map(t => {
-            const cls = t.key === currentType ? "active" : "";
-            return `<a href="#" data-type="${t.key}" class="${cls}">${t.label}</a>`;
-        }).join("");
-        root.querySelectorAll("a").forEach(a => {
-            a.addEventListener("click", (e) => {
-                e.preventDefault();
-                currentType = a.dataset.type;
-                loadAndRender();
-            });
-        });
+        root.innerHTML = STAT_TYPES.map(t => `<a href="#" data-type="${t.key}" class="${t.key === currentType ? "active" : ""}">${t.label}</a>`).join("");
+        root.querySelectorAll("a").forEach(a => a.addEventListener("click", e => {
+            e.preventDefault();
+            currentType = a.dataset.type;
+            loadAndRender();
+        }));
+    }
 
-        const formatRoot = document.getElementById("formatPills");
-        formatRoot.innerHTML = FORMATS.map(f => {
-            const cls = f.key === currentFormat ? "active" : "";
-            return `<a href="#" data-format="${f.key}" class="${cls}">${f.label}</a>`;
-        }).join("");
-        formatRoot.querySelectorAll("a").forEach(a => {
-            a.addEventListener("click", (e) => {
-                e.preventDefault();
-                currentFormat = a.dataset.format;
-                loadAndRender();
-            });
+    /** Column order: name, (on phones) the lead figure, the rest, Teams last; renamed columns. */
+    function shape(rows, meta) {
+        const phone = window.matchMedia("(max-width: 767px)").matches;
+        return rows.map(r => {
+            const o = {};
+            Object.keys(r).forEach(k => { o[meta.rename[k] || k] = r[k]; });
+            const keys = Object.keys(o);
+            const first = keys[0];
+            const order = [first];
+            if (phone && meta.lead in o) order.push(meta.lead);
+            keys.forEach(k => { if (!order.includes(k) && k !== "Teams") order.push(k); });
+            if ("Teams" in o) order.push("Teams");
+            const out = {};
+            order.forEach(k => { out[k] = o[k]; });
+            return out;
         });
     }
 
     async function loadAndRender() {
-        setUrl(currentType, currentFormat);
+        setUrl();
         renderPills();
-
         const meta = STAT_TYPES.find(t => t.key === currentType);
         const root = document.getElementById("archiveTableRoot");
         root.innerHTML = `<div class="wca-loading"><div class="wca-spinner"></div> Loading ${meta.label.toLowerCase()}…</div>`;
-
-        const rows = await WCA.fetchSummary(`${meta.file}_${formatSuffix(currentFormat)}`);
-        WCA_TABLE.render(root, rows, {
+        const rows = await WCA.fetchSummary(`${meta.file}_${currentFormat.replace(" ", "_")}`);
+        WCA_TABLE.render(root, shape(rows || [], meta), {
             emptyMessage: `No ${meta.label.toLowerCase()} data available.`,
-            defaultSort: meta.defaultSort,
+            defaultSort: { col: meta.lead, dir: "desc" },
             lowerIsBetterCols: meta.lowerIsBetterCols,
             enableThresholdFilter: true,
-            defaultToOverall: true,
+            filterButtons: true,
             pageLength: 50,
         });
     }
 
+    document.getElementById("formatToggle").appendChild(WCA_ENTITY.textOptions(FORMATS.map(f => f[0]), currentFormat,
+        f => { currentFormat = f; loadAndRender(); }, { label: "Format", labelOf: v => (FORMATS.find(f => f[0] === v) || [v, v])[1] }));
     loadAndRender();
 
     const backBtn = document.getElementById("wcaBackToTop");

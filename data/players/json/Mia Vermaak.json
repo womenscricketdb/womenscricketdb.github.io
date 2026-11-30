@@ -1,0 +1,228 @@
+{
+  "batting": {
+    "byOpposition": [
+      {
+        "Format": "List A",
+        "Opposition": "Heat",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "11.76"
+      }
+    ],
+    "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "Kimberley Oval",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "11.76"
+      }
+    ],
+    "career": [
+      {
+        "Format": "List A",
+        "Innings": "1",
+        "Runs": "2",
+        "High Score": "2",
+        "Average": "2.00",
+        "50s": "0",
+        "100s": "0",
+        "Strike Rate*": "11.76"
+      }
+    ],
+    "top5": [
+      {
+        "Format": "List A",
+        "Date": "2026/10/24",
+        "Opposition": "Heat",
+        "Position": "1",
+        "Runs": "2",
+        "Balls": "17",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "11.76"
+      }
+    ],
+    "bySeason": [
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "2",
+        "Highest Score": "2",
+        "Average": "2.00",
+        "Strike-Rate": "11.76",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Knights",
+        "Format": "List A"
+      }
+    ]
+  },
+  "bowling": {
+    "byOpposition": [
+      {
+        "Format": "",
+        "Opposition": "",
+        "Innings": "0",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "-"
+      }
+    ],
+    "byVenue": [],
+    "career": [
+      {
+        "Format": "List A",
+        "Innings": "0",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "-",
+        "Best Figures": "",
+        "3-fors": "0",
+        "5-fors": "0"
+      }
+    ],
+    "top5": [
+      {
+        "Format": "",
+        "Date": "",
+        "Opposition": "",
+        "Figures": "-",
+        "Overs": "",
+        "Economy": ""
+      }
+    ]
+  },
+  "misc": {
+    "career": [],
+    "span": [
+      {
+        "Format": "List A",
+        "Teams Represented": "Knights",
+        "Total Matches": "1",
+        "First Match": "2026/10/24",
+        "Last Match": "2026/10/24",
+        "Career Span": "2026 - 2026"
+      },
+      {
+        "Format": "Overall",
+        "Teams Represented": "Knights",
+        "Total Matches": "1",
+        "First Match": "2026/10/24",
+        "Last Match": "2026/10/24",
+        "Career Span": "2026 - 2026"
+      }
+    ]
+  },
+  "matches": {
+    "List A": [
+      {
+        "Date": "2026/10/24",
+        "Opponent": "Heat",
+        "Batting": "2 (17)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-24-heat-knights"
+      }
+    ]
+  },
+  "progression": {
+    "batting": [
+      {
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "11.76",
+        "Opposition": "Heat",
+        "Date": "2026/10/24",
+        "Format": "List A"
+      },
+      {
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "11.76",
+        "Opposition": "Heat",
+        "Date": "2026/10/24",
+        "Format": "OVERALL"
+      }
+    ],
+    "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/10/24",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2026-10-24-heat-knights",
+      "bat": {
+        "runs": "2",
+        "balls": 17
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/24",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2026-10-24-heat-knights",
+      "bat": {
+        "runs": "2",
+        "balls": 17
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2026/10/24",
+        "slug": "2026-10-24-heat-knights",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
+}

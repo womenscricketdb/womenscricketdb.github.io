@@ -252,9 +252,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/02/10",
-        "Opposition": "Kei",
-        "Position": "6",
+        "Date": "2017/11/26",
+        "Opposition": "Heat",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -274,9 +274,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2017/11/26",
-        "Opposition": "Heat",
-        "Position": "10",
+        "Date": "2019/02/10",
+        "Opposition": "Kei",
+        "Position": "6",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -754,7 +754,7 @@
       {
         "Date": "2019/02/09",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/14",
         "Fielding": "",
         "Match_Slug": "2019-02-09-kei-warriors"
@@ -900,7 +900,7 @@
       {
         "Date": "2019/02/10",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/7",
         "Fielding": "",
         "Match_Slug": "2019-02-10-kei-warriors"
@@ -908,7 +908,7 @@
       {
         "Date": "2018/10/21",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/9",
         "Fielding": "1 ct",
         "Match_Slug": "2018-10-21-warriors-badgers"
@@ -916,7 +916,7 @@
       {
         "Date": "2017/11/26",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2017-11-26-heat-warriors"
@@ -1079,42 +1079,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "18",
-        "Runs": "65",
-        "Average": "4.06",
-        "Strike-Rate": "22.57",
-        "Opposition": "Kei",
-        "Date": "2019/02/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2017/11/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2018/10/21",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2019/02/10",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "13",
         "Average": "13.00",
@@ -1242,65 +1206,29 @@
       },
       {
         "Innings": "15",
-        "Runs": "55",
-        "Average": "4.23",
-        "Strike-Rate": "23.50",
-        "Opposition": "Heat",
-        "Date": "2017/11/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "16",
         "Runs": "58",
-        "Average": "4.14",
+        "Average": "4.46",
         "Strike-Rate": "23.29",
         "Opposition": "Kei",
         "Date": "2018/01/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "16",
         "Runs": "65",
-        "Average": "4.33",
+        "Average": "4.64",
         "Strike-Rate": "22.97",
         "Opposition": "Badgers",
         "Date": "2018/10/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
+        "Innings": "17",
         "Runs": "65",
-        "Average": "4.06",
-        "Strike-Rate": "22.97",
-        "Opposition": "Badgers",
-        "Date": "2018/10/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "19",
-        "Runs": "65",
-        "Average": "3.82",
+        "Average": "4.33",
         "Strike-Rate": "22.57",
         "Opposition": "Heat",
         "Date": "2018/12/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "20",
-        "Runs": "65",
-        "Average": "3.61",
-        "Strike-Rate": "22.57",
-        "Opposition": "Kei",
-        "Date": "2019/02/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "21",
-        "Runs": "65",
-        "Average": "3.42",
-        "Strike-Rate": "22.57",
-        "Opposition": "Kei",
-        "Date": "2019/02/10",
         "Format": "OVERALL"
       }
     ],
@@ -1540,5 +1468,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "13/14",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/11/09",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2013-11-09-iinyathi-warriors",
+      "bat": {
+        "runs": "13",
+        "balls": 57
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2013/11/09",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2013-11-09-iinyathi-warriors",
+      "bat": {
+        "runs": "13",
+        "balls": 57
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2019/02/10",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2019-02-10-kei-warriors",
+      "bat": null,
+      "bowl": "2/7",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 21,
+        "List A": 18,
+        "T20": 3
+      },
+      "runs": {
+        "total": 65,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "15*",
+        "format": "List A",
+        "date": "2017/11/25",
+        "slug": "2017-11-25-heat-warriors",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 15,
+        "List A": 11,
+        "T20": 4
+      },
+      "best_bowling": {
+        "value": "3/14",
+        "format": "List A",
+        "date": "2019/02/09",
+        "slug": "2019-02-09-kei-warriors",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

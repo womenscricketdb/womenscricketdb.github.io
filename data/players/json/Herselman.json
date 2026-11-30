@@ -125,7 +125,7 @@
       {
         "Date": "2016/10/30",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/23",
         "Fielding": "1 ct",
         "Match_Slug": "2016-10-30-heat-titans"
@@ -133,26 +133,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2016/10/30",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2016/10/30",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -173,5 +154,68 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "16/17",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/10/30",
+      "team": "Heat",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2016-10-30-heat-titans",
+      "bat": null,
+      "bowl": "0/23",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2016/10/30",
+      "team": "Heat",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2016-10-30-heat-titans",
+      "bat": null,
+      "bowl": "0/23",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/23",
+        "format": "T20",
+        "date": "2016/10/30",
+        "slug": "2016-10-30-heat-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

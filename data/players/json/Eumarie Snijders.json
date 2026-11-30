@@ -117,7 +117,7 @@
       {
         "Date": "2018/02/11",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
         "Match_Slug": "2018-02-11-titans-lions"
@@ -125,26 +125,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2018/02/11",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2018/02/11",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -165,5 +146,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "17/18",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/02/11",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2018-02-11-titans-lions",
+      "bat": null,
+      "bowl": "0/17",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/02/11",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2018-02-11-titans-lions",
+      "bat": null,
+      "bowl": "0/17",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/02/11",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2018-02-11-titans-lions",
+      "bat": null,
+      "bowl": "0/17",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/17",
+        "format": "T20",
+        "date": "2018/02/11",
+        "slug": "2018-02-11-titans-lions",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

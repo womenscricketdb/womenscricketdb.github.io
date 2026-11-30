@@ -126,7 +126,7 @@
       {
         "Date": "2015/11/29",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/12",
         "Fielding": "",
         "Match_Slug": "2015-11-29-limpopo-lillies-tuskers"
@@ -134,26 +134,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2015/11/29",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2015/11/29",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -174,5 +155,68 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "15/16",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/11/29",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2015-11-29-limpopo-lillies-tuskers",
+      "bat": null,
+      "bowl": "1/12",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2015/11/29",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2015-11-29-limpopo-lillies-tuskers",
+      "bat": null,
+      "bowl": "1/12",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/12",
+        "format": "T20",
+        "date": "2015/11/29",
+        "slug": "2015-11-29-limpopo-lillies-tuskers",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

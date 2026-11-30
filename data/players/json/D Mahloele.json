@@ -99,10 +99,10 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/03/23",
-        "Opposition": "Eastern Storm",
-        "Position": "10",
-        "Runs": "0",
+        "Date": "2013/01/13",
+        "Opposition": "Titans",
+        "Position": "11",
+        "Runs": "0*",
         "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
@@ -121,8 +121,19 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/01/13",
-        "Opposition": "Titans",
+        "Date": "2013/03/23",
+        "Opposition": "Eastern Storm",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2012/10/14",
+        "Opposition": "Dragons",
         "Position": "11",
         "Runs": "0*",
         "Balls": "0",
@@ -136,17 +147,6 @@
         "Opposition": "Titans",
         "Position": "11",
         "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2012/10/14",
-        "Opposition": "Dragons",
-        "Position": "11",
-        "Runs": "0*",
         "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
@@ -473,5 +473,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "11/12",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/03/24",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2012-03-24-rhinos-eastern-storm",
+      "bat": {
+        "runs": "2",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/03/24",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2012-03-24-rhinos-eastern-storm",
+      "bat": {
+        "runs": "2",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/03/23",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2013-03-23-rhinos-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 5,
+        "T20": 2
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2012/03/24",
+        "slug": "2012-03-24-rhinos-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -220,14 +220,14 @@
       },
       {
         "Format": "T20",
-        "Date": "2024/12/01",
-        "Opposition": "Heat",
+        "Date": "2020/01/19",
+        "Opposition": "Badgers",
         "Position": "9",
         "Runs": "0",
-        "Balls": "2",
+        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": "0"
+        "Strike-Rate": ""
       },
       {
         "Format": "T20",
@@ -242,14 +242,14 @@
       },
       {
         "Format": "T20",
-        "Date": "2020/01/19",
-        "Opposition": "Badgers",
+        "Date": "2024/12/01",
+        "Opposition": "Heat",
         "Position": "9",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "2",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -756,7 +756,7 @@
       {
         "Date": "2022/02/13",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/35",
         "Fielding": "",
         "Match_Slug": "2022-02-13-iinyathi-kei"
@@ -764,7 +764,7 @@
       {
         "Date": "2020/01/19",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-01-19-kei-badgers"
@@ -858,24 +858,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2022/02/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Heat",
         "Date": "2024/12/01",
@@ -892,98 +874,80 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "3",
-        "Average": "1.00",
+        "Average": "1.50",
         "Strike-Rate": "15.00",
         "Opposition": "Warriors",
         "Date": "2020/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "0.75",
+        "Average": "1.00",
         "Strike-Rate": "12.00",
         "Opposition": "Iinyathi",
         "Date": "2022/02/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "3",
-        "Average": "0.60",
-        "Strike-Rate": "12.00",
-        "Opposition": "Iinyathi",
-        "Date": "2022/02/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "3",
-        "Average": "0.50",
+        "Average": "0.75",
         "Strike-Rate": "8.82",
         "Opposition": "Heat",
         "Date": "2024/11/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "3",
-        "Average": "0.43",
+        "Average": "0.60",
         "Strike-Rate": "8.33",
         "Opposition": "Heat",
         "Date": "2024/12/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "3",
-        "Average": "0.38",
+        "Average": "0.50",
         "Strike-Rate": "7.89",
         "Opposition": "Tuskers",
         "Date": "2025/03/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "6",
-        "Average": "0.67",
+        "Average": "0.86",
         "Strike-Rate": "14.29",
         "Opposition": "Limpopo Lillies",
         "Date": "2025/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "7",
-        "Average": "0.70",
+        "Average": "0.88",
         "Strike-Rate": "15.56",
         "Opposition": "Rhinos",
         "Date": "2025/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "8",
-        "Average": "0.73",
+        "Average": "0.89",
         "Strike-Rate": "16.67",
         "Opposition": "Dragons",
         "Date": "2025/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "9",
-        "Average": "0.75",
+        "Average": "0.90",
         "Strike-Rate": "17.65",
         "Opposition": "Eastern Storm",
         "Date": "2025/04/02",
@@ -1190,5 +1154,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "19/20",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2020/01/18",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2020-01-18-kei-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": "2/30",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/04/02",
+      "team": "Kei",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2025-04-02-eastern-storm-kei",
+      "bat": {
+        "runs": "1",
+        "balls": 3
+      },
+      "bowl": "2/40",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 12,
+        "List A": 9,
+        "T20": 3
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2020/02/01",
+        "slug": "2020-02-01-warriors-kei",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 10,
+        "List A": 9,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "2/20",
+        "format": "List A",
+        "date": "2024/11/30",
+        "slug": "2024-11-30-kei-heat",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

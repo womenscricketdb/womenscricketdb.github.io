@@ -150,9 +150,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2025/03/29",
-        "Opposition": "Tuskers",
-        "Position": "8",
+        "Date": "2024/04/05",
+        "Opposition": "Dragons",
+        "Position": "3",
         "Runs": "0",
         "Balls": "1",
         "Fours": "0",
@@ -161,9 +161,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2024/04/05",
-        "Opposition": "Dragons",
-        "Position": "3",
+        "Date": "2025/03/29",
+        "Opposition": "Tuskers",
+        "Position": "8",
         "Runs": "0",
         "Balls": "1",
         "Fours": "0",
@@ -656,5 +656,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "23/24",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/03/16",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2024-03-16-iinyathi-kei",
+      "bat": {
+        "runs": "2",
+        "balls": 9
+      },
+      "bowl": "0/20",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/03/29",
+      "team": "Kei",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2025-03-29-kei-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "0/11",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 5,
+        "T20": 3
+      },
+      "runs": {
+        "total": 27,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "14",
+        "format": "List A",
+        "date": "2024/04/02",
+        "slug": "2024-04-02-kei-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/11",
+        "format": "List A",
+        "date": "2025/03/29",
+        "slug": "2025-03-29-kei-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

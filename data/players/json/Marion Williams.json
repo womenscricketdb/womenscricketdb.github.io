@@ -375,7 +375,7 @@
       {
         "Date": "2020/02/23",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/14",
         "Fielding": "",
         "Match_Slug": "2020-02-23-badgers-boland"
@@ -383,7 +383,7 @@
       {
         "Date": "2020/01/19",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/4",
         "Fielding": "",
         "Match_Slug": "2020-01-19-kei-badgers"
@@ -391,7 +391,7 @@
       {
         "Date": "2017/02/05",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/5",
         "Fielding": "",
         "Match_Slug": "2017-02-05-badgers-kei"
@@ -399,7 +399,7 @@
       {
         "Date": "2017/01/08",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/26",
         "Fielding": "",
         "Match_Slug": "2017-01-08-iinyathi-badgers"
@@ -428,42 +428,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2017/01/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2017/02/05",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2020/01/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2020/02/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "10.00",
@@ -482,56 +446,20 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2017/01/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "10.00",
         "Opposition": "Kei",
         "Date": "2017/02/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "10.00",
-        "Opposition": "Kei",
-        "Date": "2017/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.25",
+        "Average": "0.50",
         "Strike-Rate": "9.09",
         "Opposition": "Dolphins",
         "Date": "2017/02/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "1",
-        "Average": "0.20",
-        "Strike-Rate": "9.09",
-        "Opposition": "Kei",
-        "Date": "2020/01/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "1",
-        "Average": "0.17",
-        "Strike-Rate": "9.09",
-        "Opposition": "Boland",
-        "Date": "2020/02/23",
         "Format": "OVERALL"
       }
     ],
@@ -627,5 +555,74 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "16/17",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/01/08",
+      "team": "Badgers",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2017-01-08-iinyathi-badgers",
+      "bat": null,
+      "bowl": "0/26",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/02/23",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2020-02-23-badgers-boland",
+      "bat": null,
+      "bowl": "2/14",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 2,
+        "T20": 4
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2017/02/04",
+        "slug": "2017-02-04-badgers-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "2/11",
+        "format": "List A",
+        "date": "2017/02/04",
+        "slug": "2017-02-04-badgers-kei",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

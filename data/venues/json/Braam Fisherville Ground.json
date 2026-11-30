@@ -528,5 +528,105 @@
       "Metric": "Last Match",
       "Value": "2026/02/15"
     }
-  ]
+  ],
+  "page": {
+    "city": "Johannesburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 5,
+        "from": "06/07",
+        "to": "25/26"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 4,
+        "first": "2006/10/07",
+        "last": "2026/02/14",
+        "bf": 2,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2026/02/15",
+        "last": "2026/02/15",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2026/02/15",
+        "season": "25/26",
+        "format": "T20",
+        "venue": "Braam Fisherville Ground",
+        "winner": "Lions",
+        "margin": "4",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2026-02-15-lions-badgers",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2026/02/14",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "Braam Fisherville Ground",
+        "winner": "Lions",
+        "margin": "42",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-02-14-lions-badgers",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2007/03/17",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Braam Fisherville Ground",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Tied",
+        "slug": "2007-03-17-lions-rhinos",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2007/02/25",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Braam Fisherville Ground",
+        "winner": "Lions",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2007-02-25-lions-tuskers",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Tuskers"
+      },
+      {
+        "date": "2006/10/07",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Braam Fisherville Ground",
+        "winner": "Dragons",
+        "margin": "38",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2006-10-07-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      }
+    ]
+  }
 }

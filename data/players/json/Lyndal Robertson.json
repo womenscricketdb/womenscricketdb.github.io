@@ -348,7 +348,7 @@
       {
         "Date": "2012/02/11",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-02-11-tuskers-knights"
@@ -410,15 +410,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Runs": "8",
-        "Average": "2.67",
-        "Strike-Rate": "36.36",
-        "Opposition": "Knights",
-        "Date": "2012/02/11",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "3",
         "Average": "3.00",
@@ -456,26 +447,17 @@
       },
       {
         "Innings": "3",
-        "Runs": "8",
-        "Average": "2.67",
-        "Strike-Rate": "36.36",
-        "Opposition": "Knights",
-        "Date": "2012/02/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "11",
-        "Average": "2.75",
+        "Average": "3.67",
         "Strike-Rate": "39.29",
         "Opposition": "Knights",
         "Date": "2012/10/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "12",
-        "Average": "2.40",
+        "Average": "3.00",
         "Strike-Rate": "40.00",
         "Opposition": "Heat",
         "Date": "2012/10/07",
@@ -538,5 +520,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "11/12",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/01/15",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2012-01-15-tuskers-heat",
+      "bat": {
+        "runs": "5",
+        "balls": 12
+      },
+      "bowl": "4/31",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/01/15",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2012-01-15-tuskers-heat",
+      "bat": {
+        "runs": "5",
+        "balls": 12
+      },
+      "bowl": "4/31",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/10/07",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2012-10-07-tuskers-heat",
+      "bat": {
+        "runs": "1",
+        "balls": 2
+      },
+      "bowl": "0/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 12,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2012/01/15",
+        "slug": "2012-01-15-tuskers-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "4/31",
+        "format": "List A",
+        "date": "2012/01/15",
+        "slug": "2012-01-15-tuskers-heat",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

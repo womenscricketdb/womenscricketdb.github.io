@@ -275,5 +275,49 @@
       "Metric": "Last Match",
       "Value": "2015/01/17"
     }
-  ]
+  ],
+  "page": {
+    "city": "Johannesburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 1,
+        "from": "14/15",
+        "to": "14/15"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2015/01/17",
+        "last": "2015/01/17",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2015/01/17",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "Randburg Cricket Club",
+        "winner": "Cobras",
+        "margin": "1",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-01-17-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      }
+    ]
+  }
 }

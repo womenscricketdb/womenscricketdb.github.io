@@ -77,20 +77,9 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2008/03/30",
-        "Opposition": "Cobras",
+        "Date": "2008/03/27",
+        "Opposition": "Eastern Storm",
         "Position": "11",
-        "Runs": "0",
-        "Balls": "1",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2008/03/29",
-        "Opposition": "Dragons",
-        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -110,14 +99,25 @@
       },
       {
         "Format": "List A",
-        "Date": "2008/03/27",
-        "Opposition": "Eastern Storm",
-        "Position": "11",
+        "Date": "2008/03/29",
+        "Opposition": "Dragons",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2008/03/30",
+        "Opposition": "Cobras",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       },
       {
         "Format": "T20",
@@ -282,7 +282,7 @@
       {
         "Date": "2008/03/29",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-03-29-warriors-dragons"
@@ -290,7 +290,7 @@
       {
         "Date": "2008/03/28",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2008-03-28-warriors-heat"
@@ -298,7 +298,7 @@
       {
         "Date": "2008/03/27",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-03-27-warriors-eastern-storm"
@@ -321,33 +321,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2008/03/27",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2008/03/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2008/03/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Cobras",
         "Date": "2008/03/30",
@@ -366,42 +339,15 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2008/03/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2008/03/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2008/03/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Cobras",
         "Date": "2008/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.20",
+        "Average": "0.50",
         "Strike-Rate": "16.67",
         "Opposition": "Dragons",
         "Date": "2012/10/13",
@@ -428,5 +374,95 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      },
+      {
+        "team": "Lions",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/03/27",
+      "team": "Warriors",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2008-03-27-warriors-eastern-storm",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/10/13",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2012-10-13-lions-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2012/10/13",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2012-10-13-lions-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "T20",
+        "date": "2012/10/13",
+        "slug": "2012-10-13-lions-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/12",
+        "format": "List A",
+        "date": "2008/03/30",
+        "slug": "2008-03-30-warriors-cobras",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

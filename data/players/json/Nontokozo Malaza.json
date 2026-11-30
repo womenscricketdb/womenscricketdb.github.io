@@ -415,5 +415,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "15/16",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/11/07",
+      "team": "Rhinos",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2015-11-07-rhinos-dolphins",
+      "bat": {
+        "runs": "7",
+        "balls": 19
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/01/15",
+      "team": "Rhinos",
+      "opposition": "Titans",
+      "format": "T20",
+      "slug": "2017-01-15-titans-rhinos",
+      "bat": {
+        "runs": "1*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 8,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2015/11/07",
+        "slug": "2015-11-07-rhinos-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

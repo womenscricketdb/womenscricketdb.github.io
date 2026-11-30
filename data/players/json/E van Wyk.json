@@ -34,17 +34,6 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2011/02/26",
-        "Opposition": "Dragons",
-        "Position": "8",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2011/02/12",
         "Opposition": "Tuskers",
         "Position": "11",
@@ -53,6 +42,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2011/02/26",
+        "Opposition": "Dragons",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -164,7 +164,7 @@
       {
         "Date": "2011/02/26",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/26",
         "Fielding": "",
         "Match_Slug": "2011-02-26-dragons-knights"
@@ -191,30 +191,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Dragons",
-        "Date": "2011/02/26",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Tuskers",
         "Date": "2011/02/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Dragons",
-        "Date": "2011/02/26",
         "Format": "OVERALL"
       }
     ],
@@ -238,5 +220,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/02/12",
+      "team": "Knights",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2011-02-12-knights-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/02/12",
+      "team": "Knights",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2011-02-12-knights-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/02/26",
+      "team": "Knights",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2011-02-26-dragons-knights",
+      "bat": null,
+      "bowl": "2/26",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2011/02/12",
+        "slug": "2011-02-12-knights-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/26",
+        "format": "List A",
+        "date": "2011/02/26",
+        "slug": "2011-02-26-dragons-knights",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

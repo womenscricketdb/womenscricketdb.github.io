@@ -123,17 +123,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/02/28",
-        "Opposition": "Limpopo Lillies",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "3",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2026/02/21",
         "Opposition": "Tuskers",
         "Position": "11",
@@ -145,11 +134,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/04/02",
-        "Opposition": "Heat",
-        "Position": "10",
-        "Runs": "0*",
-        "Balls": "18",
+        "Date": "2026/02/28",
+        "Opposition": "Limpopo Lillies",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "3",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/03/30",
+        "Opposition": "Warriors",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -422,7 +422,7 @@
       {
         "Date": "2026/02/21",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/15",
         "Fielding": "",
         "Match_Slug": "2026-02-21-rhinos-tuskers"
@@ -432,7 +432,7 @@
       {
         "Date": "2026/03/01",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/13",
         "Fielding": "",
         "Match_Slug": "2026-03-01-limpopo-lillies-rhinos"
@@ -445,22 +445,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2026/02/21",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2026/02/28",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -469,27 +460,27 @@
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "1.00",
+        "Average": "1.50",
         "Strike-Rate": "33.33",
         "Opposition": "Kei",
         "Date": "2026/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "3",
-        "Average": "1.00",
+        "Average": "1.50",
         "Strike-Rate": "11.11",
         "Opposition": "Heat",
         "Date": "2026/04/02",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "5",
-        "Average": "1.25",
+        "Average": "1.67",
         "Strike-Rate": "12.82",
         "Opposition": "Boland",
         "Date": "2026/04/03",
@@ -499,40 +490,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2026/02/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2026/02/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2026/03/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -541,27 +505,27 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "0.75",
+        "Average": "1.50",
         "Strike-Rate": "33.33",
         "Opposition": "Kei",
         "Date": "2026/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "3",
-        "Average": "0.75",
+        "Average": "1.50",
         "Strike-Rate": "11.11",
         "Opposition": "Heat",
         "Date": "2026/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "5",
-        "Average": "1.00",
+        "Average": "1.67",
         "Strike-Rate": "12.82",
         "Opposition": "Boland",
         "Date": "2026/04/03",
@@ -660,5 +624,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/02/21",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2026-02-21-rhinos-tuskers",
+      "bat": null,
+      "bowl": "2/15",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/04/03",
+      "team": "Rhinos",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2026-04-03-boland-rhinos",
+      "bat": {
+        "runs": "2",
+        "balls": 12
+      },
+      "bowl": "0/25",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 6,
+        "T20": 1
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3*",
+        "format": "List A",
+        "date": "2026/03/31",
+        "slug": "2026-03-31-kei-rhinos",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/15",
+        "format": "List A",
+        "date": "2026/02/21",
+        "slug": "2026-02-21-rhinos-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

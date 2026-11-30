@@ -419,7 +419,7 @@
       {
         "Date": "2011/10/08",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2011-10-08-heat-knights"
@@ -427,7 +427,7 @@
       {
         "Date": "2011/03/12",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/1",
         "Fielding": "",
         "Match_Slug": "2011-03-12-heat-dragons"
@@ -608,35 +608,17 @@
       },
       {
         "Innings": "11",
-        "Runs": "112",
-        "Average": "10.18",
-        "Strike-Rate": "36.01",
-        "Opposition": "Dragons",
-        "Date": "2011/03/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "12",
-        "Runs": "112",
-        "Average": "9.33",
-        "Strike-Rate": "36.01",
-        "Opposition": "Knights",
-        "Date": "2011/10/08",
-        "Format": "List A"
-      },
-      {
-        "Innings": "13",
         "Runs": "122",
-        "Average": "9.38",
+        "Average": "11.09",
         "Strike-Rate": "38.73",
         "Opposition": "Tuskers",
         "Date": "2011/11/13",
         "Format": "List A"
       },
       {
-        "Innings": "14",
+        "Innings": "12",
         "Runs": "123",
-        "Average": "8.79",
+        "Average": "10.25",
         "Strike-Rate": "36.07",
         "Opposition": "Knights",
         "Date": "2013/01/12",
@@ -734,35 +716,17 @@
       },
       {
         "Innings": "11",
-        "Runs": "112",
-        "Average": "10.18",
-        "Strike-Rate": "36.01",
-        "Opposition": "Dragons",
-        "Date": "2011/03/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "112",
-        "Average": "9.33",
-        "Strike-Rate": "36.01",
-        "Opposition": "Knights",
-        "Date": "2011/10/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "13",
         "Runs": "122",
-        "Average": "9.38",
+        "Average": "11.09",
         "Strike-Rate": "38.73",
         "Opposition": "Tuskers",
         "Date": "2011/11/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "12",
         "Runs": "123",
-        "Average": "8.79",
+        "Average": "10.25",
         "Strike-Rate": "36.07",
         "Opposition": "Knights",
         "Date": "2013/01/12",
@@ -843,5 +807,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "09/10",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2009/11/21",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2009-11-21-heat-knights",
+      "bat": {
+        "runs": "8",
+        "balls": 14
+      },
+      "bowl": "0/23",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/11/21",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2009-11-21-heat-knights",
+      "bat": {
+        "runs": "8",
+        "balls": 14
+      },
+      "bowl": "0/23",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/01/12",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2013-01-12-heat-knights",
+      "bat": {
+        "runs": "1",
+        "balls": 26
+      },
+      "bowl": "3/46",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 14,
+        "List A": 14,
+        "T20": 0
+      },
+      "runs": {
+        "total": 123,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "30",
+        "format": "List A",
+        "date": "2010/02/13",
+        "slug": "2010-02-13-knights-heat",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/46",
+        "format": "List A",
+        "date": "2013/01/12",
+        "slug": "2013-01-12-heat-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

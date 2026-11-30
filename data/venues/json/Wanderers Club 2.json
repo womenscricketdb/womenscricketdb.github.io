@@ -250,5 +250,49 @@
       "Metric": "Last Match",
       "Value": "2021/04/24"
     }
-  ]
+  ],
+  "page": {
+    "city": "Johannesburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Eastern Storm",
+        "matches": 1,
+        "from": "20/21",
+        "to": "20/21"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2021/04/24",
+        "last": "2021/04/24",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2021/04/24",
+        "season": "20/21",
+        "format": "List A",
+        "venue": "Wanderers Club 2",
+        "winner": "Eastern Storm",
+        "margin": "79",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2021-04-24-eastern-storm-badgers",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Badgers"
+      }
+    ]
+  }
 }

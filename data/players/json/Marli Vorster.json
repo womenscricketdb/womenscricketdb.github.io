@@ -131,17 +131,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2024/04/06",
-        "Opposition": "Boland",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "2",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2024/03/09",
         "Opposition": "Dragons",
         "Position": "10",
@@ -158,6 +147,17 @@
         "Position": "10",
         "Runs": "0",
         "Balls": "19",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2024/04/06",
+        "Opposition": "Boland",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "2",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -528,7 +528,7 @@
       {
         "Date": "2024/03/10",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
         "Match_Slug": "2024-03-10-rhinos-dragons"
@@ -536,7 +536,7 @@
       {
         "Date": "2024/02/25",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2024-02-25-eastern-storm-rhinos"
@@ -593,25 +593,7 @@
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2024/02/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2024/03/10",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
+        "Average": "-",
         "Strike-Rate": "0.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2024/10/27",
@@ -630,60 +612,42 @@
         "Innings": "2",
         "Runs": "2",
         "Average": "1.00",
-        "Strike-Rate": "50.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2024/02/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "2",
-        "Average": "0.67",
         "Strike-Rate": "40.00",
         "Opposition": "Dragons",
         "Date": "2024/03/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "0.50",
-        "Strike-Rate": "40.00",
-        "Opposition": "Dragons",
-        "Date": "2024/03/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "0.60",
+        "Average": "1.00",
         "Strike-Rate": "13.04",
         "Opposition": "Kei",
         "Date": "2024/04/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "3",
-        "Average": "0.50",
+        "Average": "0.75",
         "Strike-Rate": "7.14",
         "Opposition": "Heat",
         "Date": "2024/04/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "3",
-        "Average": "0.43",
+        "Average": "0.60",
         "Strike-Rate": "6.82",
         "Opposition": "Boland",
         "Date": "2024/04/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "3",
-        "Average": "0.43",
+        "Average": "0.60",
         "Strike-Rate": "6.67",
         "Opposition": "Limpopo Lillies",
         "Date": "2024/10/27",
@@ -818,5 +782,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "23/24",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/02/24",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2024-02-24-eastern-storm-rhinos",
+      "bat": {
+        "runs": "2",
+        "balls": 4
+      },
+      "bowl": "0/14",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/10/27",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2024-10-27-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "0*",
+        "balls": 1
+      },
+      "bowl": "0/10",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 5,
+        "T20": 3
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2024/02/24",
+        "slug": "2024-02-24-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/53",
+        "format": "List A",
+        "date": "2024/03/09",
+        "slug": "2024-03-09-rhinos-dragons",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -266,5 +266,49 @@
       "Metric": "Last Match",
       "Value": "2007/03/18"
     }
-  ]
+  ],
+  "page": {
+    "city": "Cape Town",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Cobras",
+        "matches": 1,
+        "from": "06/07",
+        "to": "06/07"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2007/03/18",
+        "last": "2007/03/18",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2007/03/18",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "UWC Main Oval",
+        "winner": "Boland",
+        "margin": "6",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2007-03-18-cobras-boland",
+        "no_scorecard": false,
+        "home_team": "Cobras",
+        "away_team": "Boland"
+      }
+    ]
+  }
 }

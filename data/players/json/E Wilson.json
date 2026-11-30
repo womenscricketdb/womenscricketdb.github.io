@@ -207,7 +207,7 @@
       {
         "Date": "2021/03/04",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2021-03-04-tuskers-limpopo-lillies"
@@ -218,35 +218,26 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2021/03/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "50.00",
         "Opposition": "Heat",
         "Date": "2021/03/05",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "23",
-        "Average": "11.50",
+        "Average": "23.00",
         "Strike-Rate": "85.19",
         "Opposition": "Rhinos",
         "Date": "2021/03/06",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "23",
-        "Average": "7.67",
+        "Average": "11.50",
         "Strike-Rate": "69.70",
         "Opposition": "Eastern Storm",
         "Date": "2021/03/08",
@@ -254,35 +245,26 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2021/03/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "50.00",
         "Opposition": "Heat",
         "Date": "2021/03/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "23",
-        "Average": "11.50",
+        "Average": "23.00",
         "Strike-Rate": "85.19",
         "Opposition": "Rhinos",
         "Date": "2021/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "23",
-        "Average": "7.67",
+        "Average": "11.50",
         "Strike-Rate": "69.70",
         "Opposition": "Eastern Storm",
         "Date": "2021/03/08",
@@ -290,5 +272,71 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "20/21",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/04",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2021-03-04-tuskers-limpopo-lillies",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2021/03/08",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2021-03-08-eastern-storm-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 23,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "17*",
+        "format": "List A",
+        "date": "2021/03/06",
+        "slug": "2021-03-06-tuskers-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

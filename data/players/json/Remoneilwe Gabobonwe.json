@@ -255,5 +255,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "24/25",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/04/02",
+      "team": "Heat",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2025-04-02-heat-dragons",
+      "bat": {
+        "runs": "0*",
+        "balls": 11
+      },
+      "bowl": "0/17",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/10/25",
+      "team": "Heat",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2025-10-25-heat-kei",
+      "bat": {
+        "runs": "3",
+        "balls": 21
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2025/10/25",
+        "slug": "2025-10-25-heat-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/17",
+        "format": "List A",
+        "date": "2025/04/02",
+        "slug": "2025-04-02-heat-dragons",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

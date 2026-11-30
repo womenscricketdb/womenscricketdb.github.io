@@ -153,7 +153,7 @@
       {
         "Date": "2014/02/22",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2014-02-22-badgers-iinyathi"
@@ -164,17 +164,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2014/02/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "18.18",
         "Opposition": "Warriors",
         "Date": "2014/02/23",
@@ -182,17 +173,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2014/02/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "18.18",
         "Opposition": "Warriors",
         "Date": "2014/02/23",
@@ -200,5 +182,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "13/14",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/02/22",
+      "team": "Iinyathi",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2014-02-22-badgers-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2014/02/22",
+      "team": "Iinyathi",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2014-02-22-badgers-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/02/23",
+      "team": "Iinyathi",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2014-02-23-warriors-iinyathi",
+      "bat": {
+        "runs": "2",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2014/02/23",
+        "slug": "2014-02-23-warriors-iinyathi",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -145,11 +145,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2020/02/01",
-        "Opposition": "Warriors",
-        "Position": "5",
+        "Date": "2020/01/18",
+        "Opposition": "Badgers",
+        "Position": "3",
         "Runs": "0",
-        "Balls": "2",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -477,7 +477,7 @@
       {
         "Date": "2020/01/19",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-01-19-kei-badgers"
@@ -542,17 +542,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "23",
-        "Average": "11.50",
+        "Average": "23.00",
         "Strike-Rate": "74.19",
         "Opposition": "Warriors",
         "Date": "2020/02/02",
@@ -572,59 +563,50 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Warriors",
         "Date": "2020/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "23",
-        "Average": "5.75",
+        "Average": "7.67",
         "Strike-Rate": "62.16",
         "Opposition": "Warriors",
         "Date": "2020/02/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "27",
-        "Average": "5.40",
+        "Average": "6.75",
         "Strike-Rate": "41.54",
         "Opposition": "Knights",
         "Date": "2021/03/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "29",
-        "Average": "4.83",
+        "Average": "5.80",
         "Strike-Rate": "40.85",
         "Opposition": "Badgers",
         "Date": "2021/03/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "34",
-        "Average": "4.86",
+        "Average": "5.67",
         "Strike-Rate": "40.00",
         "Opposition": "Boland",
         "Date": "2021/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "37",
-        "Average": "4.62",
+        "Average": "5.29",
         "Strike-Rate": "38.54",
         "Opposition": "Warriors",
         "Date": "2021/03/07",
@@ -723,5 +705,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "19/20",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2020/01/18",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2020-01-18-kei-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "1/50",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2021/03/07",
+      "team": "Kei",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2021-03-07-warriors-kei",
+      "bat": {
+        "runs": "3",
+        "balls": 11
+      },
+      "bowl": "0/12",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 6,
+        "T20": 2
+      },
+      "runs": {
+        "total": 37,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "23",
+        "format": "T20",
+        "date": "2020/02/02",
+        "slug": "2020-02-02-warriors-kei",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/17",
+        "format": "List A",
+        "date": "2020/02/01",
+        "slug": "2020-02-01-warriors-kei",
+        "opposition": "Warriors"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

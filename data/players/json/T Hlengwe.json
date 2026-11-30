@@ -62,9 +62,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2006/11/04",
-        "Opposition": "Dragons",
-        "Position": "9",
+        "Date": "2005/11/12",
+        "Opposition": "Rhinos",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -73,9 +73,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2005/11/12",
-        "Opposition": "Rhinos",
-        "Position": "11",
+        "Date": "2006/11/04",
+        "Opposition": "Dragons",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -180,7 +180,7 @@
       {
         "Date": "2006/11/04",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-11-04-dragons-dolphins"
@@ -188,7 +188,7 @@
       {
         "Date": "2005/11/12",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2005-11-12-rhinos-dolphins"
@@ -199,26 +199,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2005/11/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2006/11/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "-",
         "Strike-Rate": "50.00",
         "Opposition": "Lions",
         "Date": "2006/11/05",
@@ -226,26 +208,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2005/11/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2006/11/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "-",
         "Strike-Rate": "50.00",
         "Opposition": "Lions",
         "Date": "2006/11/05",
@@ -253,5 +217,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/12",
+      "team": "Dolphins",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2005-11-12-rhinos-dolphins",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/12",
+      "team": "Dolphins",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2005-11-12-rhinos-dolphins",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/11/05",
+      "team": "Dolphins",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2006-11-05-lions-dolphins",
+      "bat": {
+        "runs": "4*",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4*",
+        "format": "List A",
+        "date": "2006/11/05",
+        "slug": "2006-11-05-lions-dolphins",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

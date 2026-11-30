@@ -355,5 +355,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "18/19",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/17",
+      "team": "Eastern Storm",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2018-11-17-dolphins-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": "0/6",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2022/02/05",
+      "team": "Eastern Storm",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2022-02-05-eastern-storm-dragons",
+      "bat": {
+        "runs": "9",
+        "balls": 23
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2022/02/05",
+      "team": "Eastern Storm",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2022-02-05-eastern-storm-dragons",
+      "bat": {
+        "runs": "9",
+        "balls": 23
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 11,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "9",
+        "format": "List A",
+        "date": "2022/02/05",
+        "slug": "2022-02-05-eastern-storm-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/6",
+        "format": "List A",
+        "date": "2018/11/17",
+        "slug": "2018-11-17-dolphins-eastern-storm",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

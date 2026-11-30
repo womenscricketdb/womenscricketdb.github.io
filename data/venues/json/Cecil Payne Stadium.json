@@ -500,5 +500,91 @@
       "Metric": "Last Match",
       "Value": "2020/03/29"
     }
-  ]
+  ],
+  "page": {
+    "city": "Roodepoort",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 4,
+        "from": "19/20",
+        "to": "19/20"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2020/01/11",
+        "last": "2020/03/28",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 2,
+        "first": "2020/01/12",
+        "last": "2020/03/29",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2020/03/29",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "Cecil Payne Stadium",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2020-03-29-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2020/03/28",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "Cecil Payne Stadium",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2020-03-28-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2020/01/12",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "Cecil Payne Stadium",
+        "winner": "Cobras",
+        "margin": "5",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2020-01-12-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2020/01/11",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "Cecil Payne Stadium",
+        "winner": "Lions",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2020-01-11-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      }
+    ]
+  }
 }

@@ -404,5 +404,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "06/07",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/01/28",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-01-28-titans-dragons",
+      "bat": {
+        "runs": "0*",
+        "balls": 10
+      },
+      "bowl": "0/1",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2007/01/28",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-01-28-titans-dragons",
+      "bat": {
+        "runs": "0*",
+        "balls": 10
+      },
+      "bowl": "0/1",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/11/04",
+      "team": "Titans",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2007-11-04-knights-titans",
+      "bat": {
+        "runs": "8",
+        "balls": 47
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 12,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2007/11/04",
+        "slug": "2007-11-04-knights-titans",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/13",
+        "format": "List A",
+        "date": "2007/02/25",
+        "slug": "2007-02-25-titans-dolphins",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

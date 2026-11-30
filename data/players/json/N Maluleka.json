@@ -449,7 +449,7 @@
       {
         "Date": "2006/02/05",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-02-05-limpopo-lillies-lions"
@@ -530,78 +530,69 @@
         "Innings": "5",
         "Runs": "26",
         "Average": "5.20",
-        "Strike-Rate": "24.07",
-        "Opposition": "Lions",
-        "Date": "2006/02/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "26",
-        "Average": "4.33",
         "Strike-Rate": "22.41",
         "Opposition": "Titans",
         "Date": "2006/10/08",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "71",
-        "Average": "11.83",
+        "Average": "14.20",
         "Strike-Rate": "30.21",
         "Opposition": "Tuskers",
         "Date": "2006/10/21",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "90",
-        "Average": "12.86",
+        "Average": "15.00",
         "Strike-Rate": "29.61",
         "Opposition": "Dolphins",
         "Date": "2006/10/22",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "96",
-        "Average": "12.00",
+        "Average": "13.71",
         "Strike-Rate": "30.28",
         "Opposition": "Tuskers",
         "Date": "2006/11/04",
         "Format": "List A"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "97",
-        "Average": "10.78",
+        "Average": "12.12",
         "Strike-Rate": "29.13",
         "Opposition": "Rhinos",
         "Date": "2007/01/13",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "109",
-        "Average": "10.90",
+        "Average": "12.11",
         "Strike-Rate": "30.45",
         "Opposition": "Lions",
         "Date": "2007/02/03",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "111",
-        "Average": "10.09",
+        "Average": "11.10",
         "Strike-Rate": "30.66",
         "Opposition": "Lions",
         "Date": "2010/10/09",
         "Format": "List A"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "113",
-        "Average": "9.42",
+        "Average": "10.27",
         "Strike-Rate": "30.38",
         "Opposition": "Eastern Storm",
         "Date": "2012/01/28",
@@ -647,78 +638,69 @@
         "Innings": "5",
         "Runs": "26",
         "Average": "5.20",
-        "Strike-Rate": "24.07",
-        "Opposition": "Lions",
-        "Date": "2006/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "26",
-        "Average": "4.33",
         "Strike-Rate": "22.41",
         "Opposition": "Titans",
         "Date": "2006/10/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "71",
-        "Average": "11.83",
+        "Average": "14.20",
         "Strike-Rate": "30.21",
         "Opposition": "Tuskers",
         "Date": "2006/10/21",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "90",
-        "Average": "12.86",
+        "Average": "15.00",
         "Strike-Rate": "29.61",
         "Opposition": "Dolphins",
         "Date": "2006/10/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "96",
-        "Average": "12.00",
+        "Average": "13.71",
         "Strike-Rate": "30.28",
         "Opposition": "Tuskers",
         "Date": "2006/11/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "97",
-        "Average": "10.78",
+        "Average": "12.12",
         "Strike-Rate": "29.13",
         "Opposition": "Rhinos",
         "Date": "2007/01/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "109",
-        "Average": "10.90",
+        "Average": "12.11",
         "Strike-Rate": "30.45",
         "Opposition": "Lions",
         "Date": "2007/02/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "111",
-        "Average": "10.09",
+        "Average": "11.10",
         "Strike-Rate": "30.66",
         "Opposition": "Lions",
         "Date": "2010/10/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "113",
-        "Average": "9.42",
+        "Average": "10.27",
         "Strike-Rate": "30.38",
         "Opposition": "Eastern Storm",
         "Date": "2012/01/28",
@@ -763,5 +745,94 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "05/06",
+        "last": "11/12",
+        "captain": [
+          "06/07"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2005/10/23",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-23-titans-limpopo-lillies",
+      "bat": {
+        "runs": "7",
+        "balls": 61
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/23",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-23-titans-limpopo-lillies",
+      "bat": {
+        "runs": "7",
+        "balls": 61
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/01/28",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2012-01-28-eastern-storm-limpopo-lillies",
+      "bat": {
+        "runs": "2",
+        "balls": 10
+      },
+      "bowl": "0/8",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 13,
+        "List A": 13,
+        "T20": 0
+      },
+      "runs": {
+        "total": 113,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "45*",
+        "format": "List A",
+        "date": "2006/10/21",
+        "slug": "2006-10-21-tuskers-limpopo-lillies",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/8",
+        "format": "List A",
+        "date": "2012/01/28",
+        "slug": "2012-01-28-eastern-storm-limpopo-lillies",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

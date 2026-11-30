@@ -96,9 +96,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/02/21",
-        "Opposition": "Dolphins",
-        "Position": "4",
+        "Date": "2026/02/14",
+        "Opposition": "Cobras",
+        "Position": "7",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -107,9 +107,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/02/14",
-        "Opposition": "Cobras",
-        "Position": "7",
+        "Date": "2026/02/21",
+        "Opposition": "Dolphins",
+        "Position": "4",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -391,7 +391,7 @@
       {
         "Date": "2026/02/21",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-21-titans-dolphins"
@@ -399,7 +399,7 @@
       {
         "Date": "2026/02/14",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/26",
         "Fielding": "2 ct",
         "Match_Slug": "2026-02-14-titans-cobras"
@@ -409,7 +409,7 @@
       {
         "Date": "2026/03/01",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-03-01-lions-titans"
@@ -425,7 +425,7 @@
       {
         "Date": "2026/02/15",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "",
         "Match_Slug": "2026-02-15-titans-cobras"
@@ -437,25 +437,16 @@
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2026/02/14",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
+        "Average": "-",
+        "Strike-Rate": "0.00",
         "Opposition": "Dolphins",
-        "Date": "2026/02/21",
-        "Format": "List A"
+        "Date": "2026/02/22",
+        "Format": "T20"
       },
       {
-        "Innings": "3",
+        "Innings": "1",
         "Runs": "28",
-        "Average": "14.00",
+        "Average": "-",
         "Strike-Rate": "35.90",
         "Opposition": "Lions",
         "Date": "2026/02/28",
@@ -464,82 +455,19 @@
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2026/02/15",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Dolphins",
-        "Date": "2026/02/22",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Lions",
-        "Date": "2026/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2026/02/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2026/02/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2026/02/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
+        "Average": "-",
         "Strike-Rate": "0.00",
         "Opposition": "Dolphins",
         "Date": "2026/02/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "2",
         "Runs": "28",
-        "Average": "9.33",
+        "Average": "-",
         "Strike-Rate": "35.44",
         "Opposition": "Lions",
         "Date": "2026/02/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "28",
-        "Average": "7.00",
-        "Strike-Rate": "35.44",
-        "Opposition": "Lions",
-        "Date": "2026/03/01",
         "Format": "OVERALL"
       }
     ],
@@ -617,5 +545,83 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/02/14",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2026-02-14-titans-cobras",
+      "bat": null,
+      "bowl": "1/26",
+      "field": "2 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2026/02/14",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2026-02-14-titans-cobras",
+      "bat": null,
+      "bowl": "1/26",
+      "field": "2 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/03/01",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2026-03-01-lions-titans",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 3,
+        "T20": 3
+      },
+      "runs": {
+        "total": 28,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "28*",
+        "format": "List A",
+        "date": "2026/02/28",
+        "slug": "2026-02-28-lions-titans",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 1,
+        "T20": 4
+      },
+      "best_bowling": {
+        "value": "3/15",
+        "format": "T20",
+        "date": "2026/02/22",
+        "slug": "2026-02-22-titans-dolphins",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -308,7 +308,7 @@
       {
         "Date": "2016/10/15",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-10-15-limpopo-lillies-heat"
@@ -334,7 +334,7 @@
       {
         "Date": "2016/10/16",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/9",
         "Fielding": "",
         "Match_Slug": "2016-10-16-limpopo-lillies-heat"
@@ -354,17 +354,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2016/10/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "9",
-        "Average": "3.00",
+        "Average": "4.50",
         "Strike-Rate": "37.50",
         "Opposition": "Eastern Storm",
         "Date": "2017/03/04",
@@ -372,17 +363,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2016/10/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "25.00",
         "Opposition": "Eastern Storm",
         "Date": "2017/03/05",
@@ -399,35 +381,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2016/10/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2016/10/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "4.50",
         "Strike-Rate": "37.50",
         "Opposition": "Eastern Storm",
         "Date": "2017/03/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "13",
-        "Average": "2.60",
+        "Average": "4.33",
         "Strike-Rate": "32.50",
         "Opposition": "Eastern Storm",
         "Date": "2017/03/05",
@@ -454,5 +418,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "15/16",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/10/31",
+      "team": "Heat",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2015-10-31-warriors-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/03/05",
+      "team": "Heat",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2017-03-05-eastern-storm-heat",
+      "bat": {
+        "runs": "4",
+        "balls": 16
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 13,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "9",
+        "format": "List A",
+        "date": "2017/03/04",
+        "slug": "2017-03-04-eastern-storm-heat",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/9",
+        "format": "T20",
+        "date": "2016/10/16",
+        "slug": "2016-10-16-limpopo-lillies-heat",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

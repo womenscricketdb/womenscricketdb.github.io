@@ -202,7 +202,7 @@
       {
         "Date": "2018/01/14",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/7",
         "Fielding": "",
         "Match_Slug": "2018-01-14-dolphins-rhinos"
@@ -222,29 +222,11 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2018/01/14",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "12",
         "Average": "12.00",
         "Strike-Rate": "57.14",
         "Opposition": "Titans",
         "Date": "2016/04/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "12",
-        "Average": "6.00",
-        "Strike-Rate": "57.14",
-        "Opposition": "Rhinos",
-        "Date": "2018/01/14",
         "Format": "OVERALL"
       }
     ],
@@ -268,5 +250,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "15/16",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/04/02",
+      "team": "Dolphins",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2016-04-02-dolphins-titans",
+      "bat": {
+        "runs": "12",
+        "balls": 21
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2018/01/14",
+      "team": "Dolphins",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2018-01-14-dolphins-rhinos",
+      "bat": null,
+      "bowl": "0/7",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 12,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "12",
+        "format": "List A",
+        "date": "2016/04/02",
+        "slug": "2016-04-02-dolphins-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/7",
+        "format": "T20",
+        "date": "2018/01/14",
+        "slug": "2018-01-14-dolphins-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

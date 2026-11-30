@@ -240,11 +240,16 @@ const WCA = (() => {
         const map = {};
         teamNames.forEach((teamName, i) => {
             const data = teams[i];
-            const row = data && Array.isArray(data.summary)
+            // The main ground worked out for the team page (gen_entity_pages.py:
+            // most home matches over the last five seasons, Home_Grounds.csv
+            // overrides); the older summary "Home Venue" only as a fallback.
+            const fromPage = data && data.page && data.page.home;
+            const row = !fromPage && data && Array.isArray(data.summary)
                 ? data.summary.find(r => r.Metric === "Home Venue")
                 : null;
-            if (row && row.Value) {
-                (map[row.Value] = map[row.Value] || []).push(teamName);
+            const venue = fromPage || (row && row.Value);
+            if (venue) {
+                (map[venue] = map[venue] || []).push(teamName);
             }
         });
 
@@ -391,6 +396,8 @@ const WCA = (() => {
         "Bowling_Opposition_Tier": "Opposition Tier",
         "Fielding_Opposition_Tier": "Opposition Tier",
         "Part_Opposition_Tier": "Opposition Tier",
+        "Debut_Tier": "Debut",
+        "Position_Tier": "Batting Position",
         "Strike-Rate": "Strike Rate",
         "BBI": "Best Bowling (Innings)",
         // Columns consolidate.py derives from a combined display string
@@ -443,6 +450,9 @@ const WCA = (() => {
         POOL_WINNER_ADVANCED: "Advanced from Pool",
         ELIMINATED_REGULAR_SEASON: "Regular Season Finish",
         ELIMINATED_POOL_STAGE: "Pool Stage Finish",
+        // The pipeline only knows a final position once the season is over;
+        // until then the database says UNKNOWN.
+        UNKNOWN: "In progress",
     };
 
     function finishTypeLabel(code) {
@@ -475,10 +485,12 @@ const WCA = (() => {
      */
     function resultLabel(winner, margin, marginType, outcome) {
         if (!winner) return outcome || "Result not recorded";
+        if (marginType === "Walk-over") return `${winner} won by a walk-over`;
         if (margin == null || margin === "" || !marginType) return `${winner} won`;
         const n = Number(margin);
-        const unit = marginType.toLowerCase(); // "Runs" | "Wickets"
         const count = Number.isFinite(n) ? (n % 1 === 0 ? n : n.toFixed(1)) : margin;
+        // "Runs" | "Wickets": "by 1 wicket", "by 1 run"
+        const unit = Number(count) === 1 ? marginType.toLowerCase().replace(/s$/, "") : marginType.toLowerCase();
         return `${winner} won by ${count} ${unit}`;
     }
 

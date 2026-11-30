@@ -482,5 +482,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/01/14",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2006-01-14-lions-rhinos",
+      "bat": {
+        "runs": "22",
+        "balls": 27
+      },
+      "bowl": null,
+      "field": "2 ct",
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/01/14",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2006-01-14-lions-rhinos",
+      "bat": {
+        "runs": "22",
+        "balls": 27
+      },
+      "bowl": null,
+      "field": "2 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/03/12",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2006-03-12-titans-lions",
+      "bat": {
+        "runs": "20",
+        "balls": 43
+      },
+      "bowl": "2/35",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 61,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "22",
+        "format": "List A",
+        "date": "2006/01/14",
+        "slug": "2006-01-14-lions-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/35",
+        "format": "List A",
+        "date": "2006/03/12",
+        "slug": "2006-03-12-titans-lions",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

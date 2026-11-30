@@ -257,5 +257,91 @@
       "Metric": "Last Match",
       "Value": "2007/03/25"
     }
-  ]
+  ],
+  "page": {
+    "city": "Duiwelskloof",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Limpopo Lillies",
+        "matches": 4,
+        "from": "06/07",
+        "to": "06/07"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 4,
+        "first": "2007/01/13",
+        "last": "2007/03/25",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2007/03/25",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Modjadjiskloof Oval",
+        "winner": "Titans",
+        "margin": "",
+        "type": "Walk-over",
+        "outcome": null,
+        "slug": "2007-03-25-limpopo-lillies-titans",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2007/02/24",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Modjadjiskloof Oval",
+        "winner": "Dolphins",
+        "margin": "",
+        "type": "Walk-over",
+        "outcome": null,
+        "slug": "2007-02-24-limpopo-lillies-dolphins",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2007/01/27",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Modjadjiskloof Oval",
+        "winner": "Dragons",
+        "margin": "",
+        "type": "Walk-over",
+        "outcome": null,
+        "slug": "2007-01-27-limpopo-lillies-dragons",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2007/01/13",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Modjadjiskloof Oval",
+        "winner": "Rhinos",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2007-01-13-limpopo-lillies-rhinos",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Rhinos"
+      }
+    ]
+  }
 }

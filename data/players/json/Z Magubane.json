@@ -878,7 +878,7 @@
       {
         "Date": "2022/10/30",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-10-30-tuskers-limpopo-lillies"
@@ -1090,26 +1090,17 @@
       },
       {
         "Innings": "7",
-        "Runs": "22",
-        "Average": "5.50",
-        "Strike-Rate": "43.14",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/10/30",
-        "Format": "T20"
-      },
-      {
-        "Innings": "8",
         "Runs": "27",
-        "Average": "5.40",
+        "Average": "6.75",
         "Strike-Rate": "41.54",
         "Opposition": "Heat",
         "Date": "2022/11/27",
         "Format": "T20"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "31",
-        "Average": "5.17",
+        "Average": "6.20",
         "Strike-Rate": "38.75",
         "Opposition": "Dragons",
         "Date": "2023/11/26",
@@ -1245,51 +1236,42 @@
         "Innings": "15",
         "Runs": "81",
         "Average": "7.36",
-        "Strike-Rate": "42.63",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/10/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "16",
-        "Runs": "81",
-        "Average": "6.75",
         "Strike-Rate": "41.97",
         "Opposition": "Rhinos",
         "Date": "2022/11/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "16",
         "Runs": "81",
-        "Average": "6.23",
+        "Average": "6.75",
         "Strike-Rate": "41.75",
         "Opposition": "Heat",
         "Date": "2022/11/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
+        "Innings": "17",
         "Runs": "86",
-        "Average": "6.14",
+        "Average": "6.62",
         "Strike-Rate": "41.35",
         "Opposition": "Heat",
         "Date": "2022/11/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "19",
+        "Innings": "18",
         "Runs": "90",
-        "Average": "6.00",
+        "Average": "6.43",
         "Strike-Rate": "40.36",
         "Opposition": "Dragons",
         "Date": "2023/11/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "20",
+        "Innings": "19",
         "Runs": "104",
-        "Average": "6.50",
+        "Average": "6.93",
         "Strike-Rate": "41.27",
         "Opposition": "Boland",
         "Date": "2024/04/04",
@@ -1496,5 +1478,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "18/19",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/10",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2018-11-10-limpopo-lillies-tuskers",
+      "bat": {
+        "runs": "9",
+        "balls": 24
+      },
+      "bowl": "1/19",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/04/04",
+      "team": "Tuskers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2024-04-04-boland-tuskers",
+      "bat": {
+        "runs": "14",
+        "balls": 29
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 20,
+        "List A": 11,
+        "T20": 9
+      },
+      "runs": {
+        "total": 104,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "20*",
+        "format": "List A",
+        "date": "2022/10/29",
+        "slug": "2022-10-29-tuskers-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 10,
+        "List A": 6,
+        "T20": 4
+      },
+      "best_bowling": {
+        "value": "3/10",
+        "format": "List A",
+        "date": "2019/02/23",
+        "slug": "2019-02-23-tuskers-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

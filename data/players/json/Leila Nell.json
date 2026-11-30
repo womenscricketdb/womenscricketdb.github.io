@@ -153,17 +153,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2022/10/02",
-        "Opposition": "Iinyathi",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2019/01/20",
         "Opposition": "Limpopo Lillies",
         "Position": "5",
@@ -172,6 +161,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2022/10/02",
+        "Opposition": "Iinyathi",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -375,7 +375,7 @@
       {
         "Date": "2022/10/02",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2022-10-02-warriors-iinyathi"
@@ -447,17 +447,8 @@
       },
       {
         "Innings": "4",
-        "Runs": "9",
-        "Average": "2.25",
-        "Strike-Rate": "42.86",
-        "Opposition": "Iinyathi",
-        "Date": "2022/10/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
         "Runs": "24",
-        "Average": "4.80",
+        "Average": "6.00",
         "Strike-Rate": "61.54",
         "Opposition": "Boland",
         "Date": "2022/10/23",
@@ -501,26 +492,17 @@
       },
       {
         "Innings": "4",
-        "Runs": "9",
-        "Average": "2.25",
-        "Strike-Rate": "42.86",
-        "Opposition": "Iinyathi",
-        "Date": "2022/10/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "44",
-        "Average": "8.80",
+        "Average": "11.00",
         "Strike-Rate": "65.67",
         "Opposition": "Boland",
         "Date": "2022/10/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "59",
-        "Average": "9.83",
+        "Average": "11.80",
         "Strike-Rate": "69.41",
         "Opposition": "Boland",
         "Date": "2022/10/23",
@@ -565,5 +547,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      },
+      {
+        "team": "Warriors",
+        "first": "22/23",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/04",
+      "team": "Eastern Storm",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2018-11-04-eastern-storm-rhinos",
+      "bat": {
+        "runs": "7",
+        "balls": 14
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/10/23",
+      "team": "Warriors",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2022-10-23-boland-warriors",
+      "bat": {
+        "runs": "15",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 1,
+        "T20": 5
+      },
+      "runs": {
+        "total": 59,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "35",
+        "format": "List A",
+        "date": "2022/10/22",
+        "slug": "2022-10-22-boland-warriors",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/12",
+        "format": "T20",
+        "date": "2022/10/02",
+        "slug": "2022-10-02-warriors-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

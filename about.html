@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/about.html">
     <meta name="description" content="The story behind the database: scope, methodology, and how the provincial union map was built.">
@@ -36,8 +37,7 @@
         .wca-about-note {
             background: var(--wca-surface);
             border: 1px solid var(--wca-border);
-            border-left: 4px solid var(--wca-gold);
-            border-radius: 8px;
+            border-radius: var(--wca-radius);
             padding: 1rem 1.25rem;
             margin-top: 2.5rem;
             font-family: var(--wca-font-body);
@@ -51,7 +51,7 @@
             font-family: var(--wca-font-display);
             font-weight: 700;
             font-size: 1.15rem;
-            color: var(--wca-gold);
+            color: var(--wca-text);
             margin-bottom: 0.5rem;
         }
         .wca-qa-answer {
@@ -83,8 +83,8 @@
         <div class="wca-qa-answer">
             <p>The Women's Provincial Cricket Database is an independent archive of South African women's domestic
             cricket. The aim is to make the history of the provincial game easier to access through statistics,
-            records and historical information. It contains data from 1,835 matches, at 171 venues, involving
-            1,723 players.</p>
+            records and historical information. It contains data from <span data-fig="matches">1,883</span> matches, at <span data-fig="venues">167</span> venues, involving
+            <span data-fig="players">1,745</span> players.</p>
         </div>
     </div>
 
@@ -136,7 +136,7 @@
                 <li>CSA Women's T20 Super League 2020/21</li>
                 <li>CSA Women's T20 Super League 2022/23</li>
             </ul>
-            <p>Another competition competition played in recent seasons is the Global Cricket Tournament. While this competition does involve
+            <p>Another competition played in recent seasons is the Global Cricket Tournament. While this competition does involve
             provincial teams, it's a mid-season mini-competition organised by the Titans Cricket Union and not CSA.
             Given the small number of teams, and the fact it's not a CSA competition, it is also excluded.</p>
         </div>
@@ -145,7 +145,7 @@
     <div class="wca-qa-block">
         <p class="wca-qa-question">Opposition Tier / Proxy Divisions</p>
         <div class="wca-qa-answer">
-            <p>The 21 seasons contained in the dataset has a number of different competition structures and formats.
+            <p>The <span data-fig="seasons">22</span> seasons in the dataset have a number of different competition structures and formats.
             This includes seasons where there are no divisions but instead geographic pools, usually two or three of
             them. To still be able to filter out performances against smaller unions, I set up a proxy division
             system for the seasons without clear divisions. Proxy Division 1 is the top 6 teams as listed on the
@@ -169,7 +169,7 @@
     <div class="wca-qa-block">
         <p class="wca-qa-question">Player Identification</p>
         <div class="wca-qa-answer">
-            <p>Of the 1,723 players, 632 of them only have initials and no first name. Unfortunately this is
+            <p>Over 600 of the <span data-fig="players">1,745</span> players only have initials and no first name. Unfortunately this is
             somewhat a reflection of the record-keeping of the era. Here's a look at the raw data: 1,776 unique
             players were found in the data, around 780 of them with only initials and surname. Of those I
             identified 53 duplicate players; these instances had their records merged, in order to be more
@@ -259,9 +259,23 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/nav.js"></script>
+<script src="assets/js/data-loader.js"></script>
 <script>
     WCA_NAV.render("about");
     WCA_NAV.renderFooter();
+    // The figures in the text follow the data, so they never go stale.
+    (async () => {
+        const n = v => Number(v).toLocaleString("en-GB");
+        const ms = await WCA.fetchMatchIndex() || [];
+        const players = await WCA.fetchNameIndex("players") || [];
+        const figs = {
+            matches: ms.length,
+            venues: new Set(ms.map(m => m.venue).filter(Boolean)).size,
+            seasons: new Set(ms.map(m => m.season)).size,
+            players: players.length,
+        };
+        document.querySelectorAll("[data-fig]").forEach(el => { const v = figs[el.dataset.fig]; if (v) el.textContent = n(v); });
+    })();
 </script>
 </body>
 </html>

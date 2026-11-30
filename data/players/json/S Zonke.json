@@ -258,7 +258,7 @@
       {
         "Date": "2008/03/28",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-03-28-warriors-heat"
@@ -266,7 +266,7 @@
       {
         "Date": "2008/03/27",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2008-03-27-warriors-eastern-storm"
@@ -274,7 +274,7 @@
       {
         "Date": "2008/03/26",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-03-26-warriors-rhinos"
@@ -372,33 +372,6 @@
         "Innings": "6",
         "Runs": "13",
         "Average": "4.33",
-        "Strike-Rate": "23.21",
-        "Opposition": "Rhinos",
-        "Date": "2008/03/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "13",
-        "Average": "3.25",
-        "Strike-Rate": "23.21",
-        "Opposition": "Eastern Storm",
-        "Date": "2008/03/27",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
-        "Runs": "13",
-        "Average": "2.60",
-        "Strike-Rate": "23.21",
-        "Opposition": "Heat",
-        "Date": "2008/03/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
-        "Runs": "13",
-        "Average": "2.17",
         "Strike-Rate": "21.67",
         "Opposition": "Cobras",
         "Date": "2008/03/30",
@@ -453,33 +426,6 @@
         "Innings": "6",
         "Runs": "13",
         "Average": "4.33",
-        "Strike-Rate": "23.21",
-        "Opposition": "Rhinos",
-        "Date": "2008/03/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "13",
-        "Average": "3.25",
-        "Strike-Rate": "23.21",
-        "Opposition": "Eastern Storm",
-        "Date": "2008/03/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "13",
-        "Average": "2.60",
-        "Strike-Rate": "23.21",
-        "Opposition": "Heat",
-        "Date": "2008/03/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "13",
-        "Average": "2.17",
         "Strike-Rate": "21.67",
         "Opposition": "Cobras",
         "Date": "2008/03/30",
@@ -487,5 +433,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Warriors",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2007-10-13-dolphins-warriors",
+      "bat": {
+        "runs": "2",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2008/03/30",
+      "team": "Warriors",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2008-03-30-warriors-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "runs": {
+        "total": 13,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5*",
+        "format": "List A",
+        "date": "2007/10/27",
+        "slug": "2007-10-27-iinyathi-warriors",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

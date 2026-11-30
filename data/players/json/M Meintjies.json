@@ -42,17 +42,6 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2007/11/24",
-        "Opposition": "Dragons",
-        "Position": "11",
-        "Runs": "0*",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2007/10/13",
         "Opposition": "Knights",
         "Position": "9",
@@ -69,6 +58,17 @@
         "Position": "10",
         "Runs": "0*",
         "Balls": "5",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/11/24",
+        "Opposition": "Dragons",
+        "Position": "11",
+        "Runs": "0*",
+        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -236,5 +236,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Rhinos",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2007-10-13-rhinos-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2007/11/24",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-11-24-dragons-rhinos",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0*",
+        "format": "List A",
+        "date": "2007/10/20",
+        "slug": "2007-10-20-heat-rhinos",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

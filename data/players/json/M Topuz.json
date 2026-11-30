@@ -124,22 +124,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/10/20",
-        "Opposition": "Rhinos",
+        "Date": "2007/10/13",
+        "Opposition": "Dragons",
         "Position": "7",
         "Runs": "0",
-        "Balls": "3",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2007/11/03",
-        "Opposition": "Lions",
-        "Position": "8",
+        "Date": "2007/10/20",
+        "Opposition": "Rhinos",
+        "Position": "7",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -423,5 +423,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Heat",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-10-13-dragons-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2007/11/25",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2007-11-25-knights-heat",
+      "bat": {
+        "runs": "2",
+        "balls": 10
+      },
+      "bowl": "0/14",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 20,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2007/11/10",
+        "slug": "2007-11-10-heat-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/14",
+        "format": "List A",
+        "date": "2007/11/25",
+        "slug": "2007-11-25-knights-heat",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

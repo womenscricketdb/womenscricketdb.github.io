@@ -42,6 +42,17 @@
     "top5": [
       {
         "Format": "List A",
+        "Date": "2013/01/13",
+        "Opposition": "Tuskers",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
         "Date": "2013/03/16",
         "Opposition": "Dolphins",
         "Position": "9",
@@ -56,17 +67,6 @@
         "Date": "2013/03/23",
         "Opposition": "Knights",
         "Position": "9",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
-        "Date": "2013/01/13",
-        "Opposition": "Tuskers",
-        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -136,7 +136,7 @@
       {
         "Date": "2013/03/23",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-03-23-dragons-knights"
@@ -144,7 +144,7 @@
       {
         "Date": "2013/03/16",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-03-16-dragons-dolphins"
@@ -152,70 +152,77 @@
       {
         "Date": "2013/01/13",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-01-13-tuskers-dragons"
       }
     ]
   },
-  "progression": {
-    "batting": [
+  "profile": {
+    "teams": [
       {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2013/01/13",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2013/03/16",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2013/03/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2013/01/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2013/03/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2013/03/23",
-        "Format": "OVERALL"
+        "team": "Dragons",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
       }
     ],
-    "bowling": []
+    "debut": {
+      "date": "2013/01/13",
+      "team": "Dragons",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2013-01-13-tuskers-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/01/13",
+      "team": "Dragons",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2013-01-13-tuskers-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/03/23",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2013-03-23-dragons-knights",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }
