@@ -213,8 +213,8 @@
 
         return `
         <div class="wca-innings-card">
-            <div class="wca-innings-team">${WCA.entityLink(innings.batting_team, "team")}</div>
-            <div class="wca-innings-score">${WCA.escapeHtml(innings.runs)}/${WCA.escapeHtml(innings.wickets)} <small style="font-size:1rem; color: var(--wca-text-dim);">(${WCA.escapeHtml(innings.overs)} overs)</small></div>
+            ${innings.batting_team ? `<div class="wca-innings-team">${WCA.entityLink(innings.batting_team, "team")}</div>` : `<div class="wca-innings-team">Innings ${WCA.escapeHtml(innings.innings_number)}</div>`}
+            ${innings.runs != null && innings.runs !== "" ? `<div class="wca-innings-score">${WCA.escapeHtml(innings.runs)}/${WCA.escapeHtml(innings.wickets ?? "")}${innings.overs ? ` <small style="font-size:1rem; color: var(--wca-text-dim);">(${WCA.escapeHtml(innings.overs)} overs)</small>` : ""}</div>` : ""}
             ${batters ? `<p class="wca-perf-heading">Top Batting</p><ul class="wca-perf-list">${batters}</ul>` : ""}
             ${bowlers ? `<p class="wca-perf-heading">Top Bowling</p><ul class="wca-perf-list">${bowlers}</ul>` : ""}
         </div>`;
@@ -426,6 +426,21 @@
      * back to showing only the (still-correct) top batters/bowlers with
      * no team score line for that case.
      */
+    // First choice: the team of the batters in innings 1 (allPlayers carries
+    // each player's team). The toss is only the fallback: matches from the
+    // CSA scorecards have no toss, and without this their team, score and
+    // overs came out as "null".
+    function battingOrderFromPlayers(match) {
+        const teams = Array.isArray(match.teams) ? match.teams : [];
+        if (teams.length !== 2) return null;
+        const teamOf = {};
+        (match.allPlayers || []).forEach(p => { if (p.Known_Name && p.Team_Name) teamOf[p.Known_Name] = p.Team_Name; });
+        const first = (match.topBatting || []).filter(b => String(b.Innings_Number) === "1").map(b => teamOf[b.Player]).find(Boolean);
+        const battedFirst = teams.find(t => t.Team_Name === first);
+        if (!battedFirst) return null;
+        return [battedFirst, teams.find(t => t !== battedFirst)];
+    }
+
     function battingOrder(teams) {
         if (!Array.isArray(teams) || teams.length !== 2) return null;
         const tossWinner = teams.find(t => t.Won_Toss === "1" || t.Won_Toss === 1);
@@ -439,7 +454,7 @@
     /** Merge team totals (from `teams`) with per-innings top performers (from topBatting/topBowling) into one array, ordered by Innings_Number. */
     function buildInningsFromParts(match) {
         const teams = Array.isArray(match.teams) ? match.teams : [];
-        const order = battingOrder(teams);
+        const order = battingOrderFromPlayers(match) || battingOrder(teams);
         const battingByInnings = groupBy(match.topBatting || [], "Innings_Number");
         const bowlingByInnings = groupBy(match.topBowling || [], "Innings_Number");
         const inningsNumbers = Array.from(new Set([
