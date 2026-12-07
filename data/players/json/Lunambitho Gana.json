@@ -3,6 +3,14 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Heat",
+        "Innings": "2",
+        "Runs": "61",
+        "Average": "30.50",
+        "Strike-Rate": "82.43"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Tuskers",
         "Innings": "2",
         "Runs": "60",
@@ -60,14 +68,6 @@
       {
         "Format": "List A",
         "Opposition": "Boland",
-        "Innings": "0",
-        "Runs": "0",
-        "Average": "-",
-        "Strike-Rate": "-"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Heat",
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
@@ -92,21 +92,29 @@
       {
         "Format": "T20",
         "Opposition": "Boland",
-        "Innings": "2",
-        "Runs": "16",
-        "Average": "16.00",
-        "Strike-Rate": "50.00"
+        "Innings": "3",
+        "Runs": "33",
+        "Average": "16.50",
+        "Strike-Rate": "61.11"
       },
       {
         "Format": "T20",
         "Opposition": "Heat",
-        "Innings": "2",
-        "Runs": "7",
-        "Average": "3.50",
-        "Strike-Rate": "29.17"
+        "Innings": "3",
+        "Runs": "31",
+        "Average": "10.33",
+        "Strike-Rate": "56.36"
       }
     ],
     "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "Khaya Majola Oval",
+        "Innings": "2",
+        "Runs": "76",
+        "Average": "38.00",
+        "Strike-Rate": "73.08"
+      },
       {
         "Format": "List A",
         "Venue": "UFS 4 Oval",
@@ -149,14 +157,6 @@
       },
       {
         "Format": "List A",
-        "Venue": "Khaya Majola Oval",
-        "Innings": "1",
-        "Runs": "15",
-        "Average": "15.00",
-        "Strike-Rate": "45.45"
-      },
-      {
-        "Format": "List A",
         "Venue": "Bridgton Sports Grounds",
         "Innings": "1",
         "Runs": "14",
@@ -182,10 +182,10 @@
       {
         "Format": "T20",
         "Venue": "Khaya Majola Oval",
-        "Innings": "1",
-        "Runs": "21",
-        "Average": "21.00",
-        "Strike-Rate": "72.41"
+        "Innings": "2",
+        "Runs": "45",
+        "Average": "22.50",
+        "Strike-Rate": "75.00"
       },
       {
         "Format": "T20",
@@ -194,6 +194,14 @@
         "Runs": "20",
         "Average": "20.00",
         "Strike-Rate": "62.50"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Paul Roos Oval",
+        "Innings": "1",
+        "Runs": "17",
+        "Average": "17.00",
+        "Strike-Rate": "77.27"
       },
       {
         "Format": "T20",
@@ -215,26 +223,37 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "15",
-        "Runs": "219",
-        "High Score": "37",
-        "Average": "16.85",
-        "50s": "0",
+        "Innings": "17",
+        "Runs": "280",
+        "High Score": "61",
+        "Average": "18.67",
+        "50s": "1",
         "100s": "0",
-        "Strike Rate*": "44.88"
+        "Strike Rate*": "49.04"
       },
       {
         "Format": "T20",
-        "Innings": "6",
-        "Runs": "64",
-        "High Score": "21",
-        "Average": "12.80",
+        "Innings": "8",
+        "Runs": "105",
+        "High Score": "24",
+        "Average": "15.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "54.70"
+        "Strike Rate*": "61.76"
       }
     ],
     "top5": [
+      {
+        "Format": "List A",
+        "Date": "2026/10/10",
+        "Opposition": "Heat",
+        "Position": "1",
+        "Runs": "61",
+        "Balls": "71",
+        "Fours": "9",
+        "Sixes": "0",
+        "Strike-Rate": "85.92"
+      },
       {
         "Format": "List A",
         "Date": "2025/03/01",
@@ -280,15 +299,15 @@
         "Strike-Rate": "45.31"
       },
       {
-        "Format": "List A",
-        "Date": "2026/02/28",
-        "Opposition": "Kei",
-        "Position": "3",
-        "Runs": "15",
-        "Balls": "33",
-        "Fours": "1",
+        "Format": "T20",
+        "Date": "2026/10/11",
+        "Opposition": "Heat",
+        "Position": "2",
+        "Runs": "24",
+        "Balls": "31",
+        "Fours": "4",
         "Sixes": "0",
-        "Strike-Rate": "45.45"
+        "Strike-Rate": "77.42"
       },
       {
         "Format": "T20",
@@ -314,6 +333,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/11/08",
+        "Opposition": "Boland",
+        "Position": "1",
+        "Runs": "17",
+        "Balls": "22",
+        "Fours": "2",
+        "Sixes": "0",
+        "Strike-Rate": "77.27"
+      },
+      {
+        "Format": "T20",
         "Date": "2025/03/09",
         "Opposition": "Boland",
         "Position": "4",
@@ -322,28 +352,6 @@
         "Fours": "1",
         "Sixes": "0",
         "Strike-Rate": "51.72"
-      },
-      {
-        "Format": "T20",
-        "Date": "2025/11/09",
-        "Opposition": "Heat",
-        "Position": "7",
-        "Runs": "7",
-        "Balls": "16",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "43.75"
-      },
-      {
-        "Format": "T20",
-        "Date": "2024/03/03",
-        "Opposition": "Boland",
-        "Position": "8",
-        "Runs": "1*",
-        "Balls": "3",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "33.33"
       }
     ],
     "bySeason": [
@@ -465,6 +473,40 @@
         "6s": "0",
         "Teams": "Warriors",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "0",
+        "Runs": "61",
+        "Highest Score": "61",
+        "Average": "30.50",
+        "Strike-Rate": "73.49",
+        "100s": "0",
+        "50s": "1",
+        "0s": "1",
+        "4s": "9",
+        "6s": "0",
+        "Teams": "Kei",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "0",
+        "Runs": "41",
+        "Highest Score": "24",
+        "Average": "20.50",
+        "Strike-Rate": "77.36",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "6",
+        "6s": "0",
+        "Teams": "Kei",
+        "Format": "T20"
       }
     ]
   },
@@ -536,48 +578,64 @@
     "career": [
       {
         "Format": "List A",
-        "Catches": "1",
+        "Catches": "3",
         "Stumpings": "0",
-        "Matches as Wicketkeeper": "1",
+        "Matches as Wicketkeeper": "2",
         "Matches as Captain": "0"
       },
       {
         "Format": "T20",
         "Catches": "1",
         "Stumpings": "0",
-        "Matches as Wicketkeeper": "0",
+        "Matches as Wicketkeeper": "1",
         "Matches as Captain": "0"
       }
     ],
     "span": [
       {
         "Format": "List A",
-        "Teams Represented": "Warriors",
-        "Total Matches": "16",
+        "Teams Represented": "Kei, Warriors",
+        "Total Matches": "18",
         "First Match": "2024/04/02",
-        "Last Match": "2026/04/03",
+        "Last Match": "2026/11/07",
         "Career Span": "2024 - 2026"
       },
       {
         "Format": "T20",
-        "Teams Represented": "Warriors",
-        "Total Matches": "6",
+        "Teams Represented": "Kei, Warriors",
+        "Total Matches": "8",
         "First Match": "2023/03/19",
-        "Last Match": "2025/11/09",
-        "Career Span": "2023 - 2025"
+        "Last Match": "2026/11/08",
+        "Career Span": "2023 - 2026"
       },
       {
         "Format": "Overall",
-        "Teams Represented": "Warriors",
-        "Total Matches": "22",
+        "Teams Represented": "Kei, Warriors",
+        "Total Matches": "26",
         "First Match": "2023/03/19",
-        "Last Match": "2026/04/03",
+        "Last Match": "2026/11/08",
         "Career Span": "2023 - 2026"
       }
     ]
   },
   "matches": {
     "T20": [
+      {
+        "Date": "2026/11/08",
+        "Opponent": "Boland",
+        "Batting": "17 (22)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-08-boland-kei"
+      },
+      {
+        "Date": "2026/10/11",
+        "Opponent": "Heat",
+        "Batting": "24 (31)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-11-kei-heat"
+      },
       {
         "Date": "2025/11/09",
         "Opponent": "Heat",
@@ -628,6 +686,22 @@
       }
     ],
     "List A": [
+      {
+        "Date": "2026/11/07",
+        "Opponent": "Boland",
+        "Batting": "0 (12)",
+        "Bowling": "–",
+        "Fielding": "2 ct",
+        "Match_Slug": "2026-11-07-boland-kei"
+      },
+      {
+        "Date": "2026/10/10",
+        "Opponent": "Heat",
+        "Batting": "61 (71)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-10-kei-heat"
+      },
       {
         "Date": "2026/04/03",
         "Opponent": "Limpopo Lillies",
@@ -711,7 +785,7 @@
       {
         "Date": "2025/03/08",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-03-08-boland-warriors"
@@ -815,6 +889,24 @@
         "Format": "T20"
       },
       {
+        "Innings": "7",
+        "Runs": "88",
+        "Average": "14.67",
+        "Strike-Rate": "59.46",
+        "Opposition": "Heat",
+        "Date": "2026/10/11",
+        "Format": "T20"
+      },
+      {
+        "Innings": "8",
+        "Runs": "105",
+        "Average": "15.00",
+        "Strike-Rate": "61.76",
+        "Opposition": "Boland",
+        "Date": "2026/11/08",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Runs": "12",
         "Average": "12.00",
@@ -861,101 +953,110 @@
       },
       {
         "Innings": "6",
-        "Runs": "95",
-        "Average": "23.75",
-        "Strike-Rate": "49.48",
-        "Opposition": "Boland",
-        "Date": "2025/03/08",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
         "Runs": "104",
-        "Average": "20.80",
+        "Average": "26.00",
         "Strike-Rate": "50.49",
         "Opposition": "Rhinos",
         "Date": "2025/03/30",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "117",
-        "Average": "19.50",
+        "Average": "23.40",
         "Strike-Rate": "45.70",
         "Opposition": "Dragons",
         "Date": "2025/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "117",
-        "Average": "16.71",
+        "Average": "19.50",
         "Strike-Rate": "45.35",
         "Opposition": "Iinyathi",
         "Date": "2025/10/18",
         "Format": "List A"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "117",
-        "Average": "14.62",
+        "Average": "16.71",
         "Strike-Rate": "44.83",
         "Opposition": "Heat",
         "Date": "2025/11/08",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "132",
-        "Average": "14.67",
+        "Average": "16.50",
         "Strike-Rate": "44.90",
         "Opposition": "Kei",
         "Date": "2026/02/28",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "146",
-        "Average": "14.60",
+        "Average": "16.22",
         "Strike-Rate": "45.48",
         "Opposition": "Rhinos",
         "Date": "2026/03/30",
         "Format": "List A"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "175",
-        "Average": "15.91",
+        "Average": "17.50",
         "Strike-Rate": "45.45",
         "Opposition": "Tuskers",
         "Date": "2026/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "212",
-        "Average": "17.67",
+        "Average": "19.27",
         "Strike-Rate": "47.32",
         "Opposition": "Knights",
         "Date": "2026/04/01",
         "Format": "List A"
       },
       {
-        "Innings": "15",
+        "Innings": "14",
         "Runs": "213",
-        "Average": "16.38",
+        "Average": "17.75",
         "Strike-Rate": "46.61",
         "Opposition": "Eastern Storm",
         "Date": "2026/04/02",
         "Format": "List A"
       },
       {
-        "Innings": "16",
+        "Innings": "15",
         "Runs": "219",
-        "Average": "15.64",
+        "Average": "16.85",
         "Strike-Rate": "44.88",
         "Opposition": "Limpopo Lillies",
         "Date": "2026/04/03",
+        "Format": "List A"
+      },
+      {
+        "Innings": "16",
+        "Runs": "280",
+        "Average": "20.00",
+        "Strike-Rate": "50.09",
+        "Opposition": "Heat",
+        "Date": "2026/10/10",
+        "Format": "List A"
+      },
+      {
+        "Innings": "17",
+        "Runs": "280",
+        "Average": "18.67",
+        "Strike-Rate": "49.04",
+        "Opposition": "Boland",
+        "Date": "2026/11/07",
         "Format": "List A"
       },
       {
@@ -1041,119 +1142,146 @@
       },
       {
         "Innings": "10",
-        "Runs": "137",
-        "Average": "19.57",
-        "Strike-Rate": "51.89",
-        "Opposition": "Boland",
-        "Date": "2025/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
         "Runs": "152",
-        "Average": "19.00",
+        "Average": "21.71",
         "Strike-Rate": "51.88",
         "Opposition": "Boland",
         "Date": "2025/03/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "161",
-        "Average": "17.89",
+        "Average": "20.12",
         "Strike-Rate": "52.44",
         "Opposition": "Rhinos",
         "Date": "2025/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "174",
-        "Average": "17.40",
+        "Average": "19.33",
         "Strike-Rate": "48.74",
         "Opposition": "Dragons",
         "Date": "2025/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "174",
-        "Average": "15.82",
+        "Average": "17.40",
         "Strike-Rate": "48.47",
         "Opposition": "Iinyathi",
         "Date": "2025/10/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "14",
         "Runs": "174",
-        "Average": "14.50",
+        "Average": "15.82",
         "Strike-Rate": "48.07",
         "Opposition": "Heat",
         "Date": "2025/11/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "15",
         "Runs": "181",
-        "Average": "13.92",
+        "Average": "15.08",
         "Strike-Rate": "47.88",
         "Opposition": "Heat",
         "Date": "2025/11/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "16",
         "Runs": "196",
-        "Average": "14.00",
+        "Average": "15.08",
         "Strike-Rate": "47.69",
         "Opposition": "Kei",
         "Date": "2026/02/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
+        "Innings": "17",
         "Runs": "210",
-        "Average": "14.00",
+        "Average": "15.00",
         "Strike-Rate": "47.95",
         "Opposition": "Rhinos",
         "Date": "2026/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "19",
+        "Innings": "18",
         "Runs": "239",
-        "Average": "14.94",
+        "Average": "15.93",
         "Strike-Rate": "47.61",
         "Opposition": "Tuskers",
         "Date": "2026/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "20",
+        "Innings": "19",
         "Runs": "276",
-        "Average": "16.24",
+        "Average": "17.25",
         "Strike-Rate": "48.85",
         "Opposition": "Knights",
         "Date": "2026/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "21",
+        "Innings": "20",
         "Runs": "277",
-        "Average": "15.39",
+        "Average": "16.29",
         "Strike-Rate": "48.26",
         "Opposition": "Eastern Storm",
         "Date": "2026/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "22",
+        "Innings": "21",
         "Runs": "283",
-        "Average": "14.89",
+        "Average": "15.72",
         "Strike-Rate": "46.78",
         "Opposition": "Limpopo Lillies",
         "Date": "2026/04/03",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "22",
+        "Runs": "344",
+        "Average": "18.11",
+        "Strike-Rate": "50.89",
+        "Opposition": "Heat",
+        "Date": "2026/10/10",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "23",
+        "Runs": "368",
+        "Average": "18.40",
+        "Strike-Rate": "52.05",
+        "Opposition": "Heat",
+        "Date": "2026/10/11",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "24",
+        "Runs": "368",
+        "Average": "17.52",
+        "Strike-Rate": "51.18",
+        "Opposition": "Boland",
+        "Date": "2026/11/07",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "25",
+        "Runs": "385",
+        "Average": "17.50",
+        "Strike-Rate": "51.96",
+        "Opposition": "Boland",
+        "Date": "2026/11/08",
         "Format": "OVERALL"
       }
     ],
@@ -1177,5 +1305,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "22/23",
+        "last": "25/26",
+        "captain": []
+      },
+      {
+        "team": "Kei",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/03/19",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2023-03-19-warriors-kei",
+      "bat": {
+        "runs": "20",
+        "balls": 32
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/11/08",
+      "team": "Kei",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2026-11-08-boland-kei",
+      "bat": {
+        "runs": "17",
+        "balls": 22
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 26,
+        "List A": 18,
+        "T20": 8
+      },
+      "runs": {
+        "total": 385,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "61",
+        "format": "List A",
+        "date": "2026/10/10",
+        "slug": "2026-10-10-kei-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/3",
+        "format": "T20",
+        "date": "2025/03/09",
+        "slug": "2025-03-09-boland-warriors",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

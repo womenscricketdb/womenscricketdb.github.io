@@ -26,6 +26,14 @@
         "Strike-Rate": "47.62"
       },
       {
+        "Format": "List A",
+        "Opposition": "Dragons",
+        "Innings": "1",
+        "Runs": "6",
+        "Average": "6.00",
+        "Strike-Rate": "40.00"
+      },
+      {
         "Format": "T20",
         "Opposition": "Badgers",
         "Innings": "1",
@@ -76,6 +84,14 @@
         "Strike-Rate": "37.50"
       },
       {
+        "Format": "List A",
+        "Venue": "Polokwane Oval",
+        "Innings": "1",
+        "Runs": "6",
+        "Average": "6.00",
+        "Strike-Rate": "40.00"
+      },
+      {
         "Format": "T20",
         "Venue": "Sinovich Park",
         "Innings": "1",
@@ -103,13 +119,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "4",
-        "Runs": "39",
+        "Innings": "5",
+        "Runs": "45",
         "High Score": "18",
-        "Average": "9.75",
+        "Average": "9.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "34.82"
+        "Strike Rate*": "35.43"
       },
       {
         "Format": "T20",
@@ -155,6 +171,17 @@
         "Fours": "1",
         "Sixes": "0",
         "Strike-Rate": "37.5"
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/10/24",
+        "Opposition": "Dragons",
+        "Position": "2",
+        "Runs": "6",
+        "Balls": "15",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "40"
       },
       {
         "Format": "List A",
@@ -280,6 +307,23 @@
         "6s": "0",
         "Teams": "Titans",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "6",
+        "Highest Score": "6",
+        "Average": "6.00",
+        "Strike-Rate": "40.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Teams": "Limpopo Lillies",
+        "Format": "List A"
       }
     ]
   },
@@ -341,11 +385,11 @@
     "span": [
       {
         "Format": "List A",
-        "Teams Represented": "Titans",
-        "Total Matches": "4",
+        "Teams Represented": "Limpopo Lillies, Titans",
+        "Total Matches": "5",
         "First Match": "2024/10/19",
-        "Last Match": "2025/12/06",
-        "Career Span": "2024 - 2025"
+        "Last Match": "2026/10/24",
+        "Career Span": "2024 - 2026"
       },
       {
         "Format": "T20",
@@ -357,16 +401,24 @@
       },
       {
         "Format": "Overall",
-        "Teams Represented": "Titans",
-        "Total Matches": "8",
+        "Teams Represented": "Limpopo Lillies, Titans",
+        "Total Matches": "9",
         "First Match": "2024/10/19",
-        "Last Match": "2025/12/07",
-        "Career Span": "2024 - 2025"
+        "Last Match": "2026/10/24",
+        "Career Span": "2024 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/10/24",
+        "Opponent": "Dragons",
+        "Batting": "6 (15)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-24-limpopo-lillies-dragons"
+      },
       {
         "Date": "2025/12/06",
         "Opponent": "Dolphins",
@@ -471,6 +523,15 @@
         "Strike-Rate": "34.82",
         "Opposition": "Dolphins",
         "Date": "2025/12/06",
+        "Format": "List A"
+      },
+      {
+        "Innings": "5",
+        "Runs": "45",
+        "Average": "9.00",
+        "Strike-Rate": "35.43",
+        "Opposition": "Dragons",
+        "Date": "2026/10/24",
         "Format": "List A"
       },
       {
@@ -580,8 +641,104 @@
         "Opposition": "Dolphins",
         "Date": "2025/12/07",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "9",
+        "Runs": "90",
+        "Average": "10.00",
+        "Strike-Rate": "46.15",
+        "Opposition": "Dragons",
+        "Date": "2026/10/24",
+        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "24/25",
+        "last": "25/26",
+        "captain": []
+      },
+      {
+        "team": "Limpopo Lillies",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/10/19",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2024-10-19-titans-cobras",
+      "bat": {
+        "runs": "2",
+        "balls": 17
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2024/10/19",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2024-10-19-titans-cobras",
+      "bat": {
+        "runs": "2",
+        "balls": 17
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/10/24",
+      "team": "Limpopo Lillies",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2026-10-24-limpopo-lillies-dragons",
+      "bat": {
+        "runs": "6",
+        "balls": 15
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 5,
+        "T20": 4
+      },
+      "runs": {
+        "total": 90,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "32",
+        "format": "T20",
+        "date": "2025/11/21",
+        "slug": "2025-11-21-titans-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -126,9 +126,20 @@
       },
       {
         "Format": "T20",
-        "Date": "2026/02/15",
-        "Opposition": "Dragons",
-        "Position": "7",
+        "Date": "2024/12/15",
+        "Opposition": "Lions",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2025/02/23",
+        "Opposition": "Knights",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -139,17 +150,6 @@
         "Format": "T20",
         "Date": "2025/10/26",
         "Opposition": "Badgers",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2025/11/09",
-        "Opposition": "Dragons",
         "Position": "9",
         "Runs": "0",
         "Balls": "0",
@@ -417,7 +417,7 @@
       {
         "Date": "2026/02/15",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-15-dragons-dolphins"
@@ -433,7 +433,7 @@
       {
         "Date": "2025/11/09",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/7",
         "Fielding": "",
         "Match_Slug": "2025-11-09-dolphins-dragons"
@@ -441,7 +441,7 @@
       {
         "Date": "2025/10/26",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-10-26-dolphins-badgers"
@@ -457,7 +457,7 @@
       {
         "Date": "2025/02/23",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2025-02-23-dolphins-knights"
@@ -495,56 +495,20 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Knights",
-        "Date": "2025/02/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "12",
-        "Average": "4.00",
+        "Average": "6.00",
         "Strike-Rate": "92.31",
         "Opposition": "Cobras",
         "Date": "2025/03/23",
         "Format": "T20"
       },
       {
-        "Innings": "4",
-        "Runs": "12",
-        "Average": "3.00",
-        "Strike-Rate": "92.31",
-        "Opposition": "Badgers",
-        "Date": "2025/10/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "12",
-        "Average": "2.40",
-        "Strike-Rate": "92.31",
-        "Opposition": "Dragons",
-        "Date": "2025/11/09",
-        "Format": "T20"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "13",
-        "Average": "2.60",
+        "Average": "6.50",
         "Strike-Rate": "86.67",
         "Opposition": "Cobras",
         "Date": "2025/11/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "7",
-        "Runs": "13",
-        "Average": "2.17",
-        "Strike-Rate": "86.67",
-        "Opposition": "Dragons",
-        "Date": "2026/02/15",
         "Format": "T20"
       },
       {
@@ -567,65 +531,29 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Knights",
-        "Date": "2025/02/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "12",
-        "Average": "4.00",
+        "Average": "6.00",
         "Strike-Rate": "92.31",
         "Opposition": "Cobras",
         "Date": "2025/03/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "12",
-        "Average": "3.00",
-        "Strike-Rate": "92.31",
-        "Opposition": "Badgers",
-        "Date": "2025/10/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "28",
-        "Average": "5.60",
+        "Average": "9.33",
         "Strike-Rate": "70.00",
         "Opposition": "Dragons",
         "Date": "2025/11/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
-        "Runs": "28",
-        "Average": "4.67",
-        "Strike-Rate": "70.00",
-        "Opposition": "Dragons",
-        "Date": "2025/11/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
+        "Innings": "4",
         "Runs": "29",
-        "Average": "4.83",
+        "Average": "9.67",
         "Strike-Rate": "69.05",
         "Opposition": "Cobras",
         "Date": "2025/11/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "29",
-        "Average": "4.14",
-        "Strike-Rate": "69.05",
-        "Opposition": "Dragons",
-        "Date": "2026/02/15",
         "Format": "OVERALL"
       }
     ],
@@ -721,5 +649,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "24/25",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/12/15",
+      "team": "Dolphins",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2024-12-15-dolphins-lions",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "1/23",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2024/12/15",
+      "team": "Dolphins",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2024-12-15-dolphins-lions",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "1/23",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/02/15",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2026-02-15-dragons-dolphins",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 1,
+        "T20": 7
+      },
+      "runs": {
+        "total": 29,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "16",
+        "format": "List A",
+        "date": "2025/11/08",
+        "slug": "2025-11-08-dolphins-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/23",
+        "format": "T20",
+        "date": "2024/12/15",
+        "slug": "2024-12-15-dolphins-lions",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

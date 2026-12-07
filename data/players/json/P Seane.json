@@ -434,7 +434,7 @@
       {
         "Date": "2006/11/04",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-11-04-heat-boland"
@@ -598,53 +598,44 @@
       },
       {
         "Innings": "10",
-        "Runs": "14",
-        "Average": "1.75",
-        "Strike-Rate": "15.73",
-        "Opposition": "Boland",
-        "Date": "2006/11/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "11",
         "Runs": "16",
-        "Average": "1.78",
+        "Average": "2.00",
         "Strike-Rate": "15.84",
         "Opposition": "Cobras",
         "Date": "2007/01/13",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "17",
-        "Average": "1.70",
+        "Average": "1.89",
         "Strike-Rate": "16.50",
         "Opposition": "Warriors",
         "Date": "2007/02/10",
         "Format": "List A"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "25",
-        "Average": "2.27",
+        "Average": "2.50",
         "Strike-Rate": "21.19",
         "Opposition": "Cobras",
         "Date": "2007/02/24",
         "Format": "List A"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "25",
-        "Average": "2.08",
+        "Average": "2.27",
         "Strike-Rate": "21.01",
         "Opposition": "Knights",
         "Date": "2007/03/25",
         "Format": "List A"
       },
       {
-        "Innings": "15",
+        "Innings": "14",
         "Runs": "25",
-        "Average": "2.08",
+        "Average": "2.27",
         "Strike-Rate": "21.01",
         "Opposition": "Titans",
         "Date": "2007/10/28",
@@ -733,53 +724,44 @@
       },
       {
         "Innings": "10",
-        "Runs": "14",
-        "Average": "1.75",
-        "Strike-Rate": "15.73",
-        "Opposition": "Boland",
-        "Date": "2006/11/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
         "Runs": "16",
-        "Average": "1.78",
+        "Average": "2.00",
         "Strike-Rate": "15.84",
         "Opposition": "Cobras",
         "Date": "2007/01/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "17",
-        "Average": "1.70",
+        "Average": "1.89",
         "Strike-Rate": "16.50",
         "Opposition": "Warriors",
         "Date": "2007/02/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "25",
-        "Average": "2.27",
+        "Average": "2.50",
         "Strike-Rate": "21.19",
         "Opposition": "Cobras",
         "Date": "2007/02/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "25",
-        "Average": "2.08",
+        "Average": "2.27",
         "Strike-Rate": "21.01",
         "Opposition": "Knights",
         "Date": "2007/03/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "14",
         "Runs": "25",
-        "Average": "2.08",
+        "Average": "2.27",
         "Strike-Rate": "21.01",
         "Opposition": "Titans",
         "Date": "2007/10/28",
@@ -842,5 +824,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/19",
+      "team": "Heat",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-19-heat-boland",
+      "bat": {
+        "runs": "0*",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/19",
+      "team": "Heat",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-19-heat-boland",
+      "bat": {
+        "runs": "0*",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/10/28",
+      "team": "Heat",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2007-10-28-titans-heat",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": "1/7",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 15,
+        "List A": 15,
+        "T20": 0
+      },
+      "runs": {
+        "total": 25,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2007/02/24",
+        "slug": "2007-02-24-heat-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/7",
+        "format": "List A",
+        "date": "2007/10/28",
+        "slug": "2007-10-28-titans-heat",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -99,9 +99,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2022/03/20",
-        "Opposition": "Rhinos",
-        "Position": "8",
+        "Date": "2022/01/16",
+        "Opposition": "Heat",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -121,9 +121,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2022/01/16",
-        "Opposition": "Heat",
-        "Position": "9",
+        "Date": "2022/03/20",
+        "Opposition": "Rhinos",
+        "Position": "8",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -245,7 +245,7 @@
       {
         "Date": "2022/03/20",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2022-03-20-knights-rhinos"
@@ -253,7 +253,7 @@
       {
         "Date": "2022/01/23",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-01-23-knights-limpopo-lillies"
@@ -261,7 +261,7 @@
       {
         "Date": "2022/01/16",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
         "Match_Slug": "2022-01-16-heat-knights"
@@ -279,7 +279,7 @@
       {
         "Date": "2022/01/22",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2022-01-22-knights-limpopo-lillies"
@@ -290,44 +290,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2022/01/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2022/03/20",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "3",
-        "Average": "1.50",
+        "Average": "3.00",
         "Strike-Rate": "20.00",
         "Opposition": "Rhinos",
         "Date": "2022/03/19",
@@ -335,50 +299,77 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2022/01/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/01/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "3",
-        "Average": "0.75",
+        "Average": "3.00",
         "Strike-Rate": "20.00",
         "Opposition": "Rhinos",
         "Date": "2022/03/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "3",
-        "Average": "0.60",
-        "Strike-Rate": "20.00",
-        "Opposition": "Rhinos",
-        "Date": "2022/03/20",
         "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "21/22",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/01/16",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2022-01-16-heat-knights",
+      "bat": null,
+      "bowl": null,
+      "field": "2 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/03/20",
+      "team": "Knights",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2022-03-20-knights-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2022/03/19",
+        "slug": "2022-03-19-knights-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

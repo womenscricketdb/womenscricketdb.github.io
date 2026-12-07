@@ -258,5 +258,49 @@
       "Metric": "Last Match",
       "Value": "2007/11/10"
     }
-  ]
+  ],
+  "page": {
+    "city": "Pietermaritzburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Tuskers",
+        "matches": 1,
+        "from": "07/08",
+        "to": "07/08"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2007/11/10",
+        "last": "2007/11/10",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2007/11/10",
+        "season": "07/08",
+        "format": "List A",
+        "venue": "Woodlands",
+        "winner": "Warriors",
+        "margin": "11",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2007-11-10-tuskers-warriors",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Warriors"
+      }
+    ]
+  }
 }

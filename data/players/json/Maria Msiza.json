@@ -139,7 +139,18 @@
       },
       {
         "Format": "List A",
-        "Date": "2022/02/26",
+        "Date": "2019/10/26",
+        "Opposition": "Dragons",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2020/02/22",
         "Opposition": "Lions",
         "Position": "11",
         "Runs": "0",
@@ -160,10 +171,10 @@
         "Strike-Rate": "0"
       },
       {
-        "Format": "List A",
-        "Date": "2022/01/22",
-        "Opposition": "Eastern Storm",
-        "Position": "10",
+        "Format": "T20",
+        "Date": "2020/01/26",
+        "Opposition": "Knights",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -208,17 +219,6 @@
         "Date": "2022/02/27",
         "Opposition": "Lions",
         "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2020/01/26",
-        "Opposition": "Knights",
-        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -598,7 +598,7 @@
       {
         "Date": "2022/02/26",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/24",
         "Fielding": "",
         "Match_Slug": "2022-02-26-titans-lions"
@@ -606,7 +606,7 @@
       {
         "Date": "2022/01/22",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2022-01-22-eastern-storm-titans"
@@ -638,7 +638,7 @@
       {
         "Date": "2020/02/22",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "1 ct",
         "Match_Slug": "2020-02-22-titans-lions"
@@ -656,7 +656,7 @@
       {
         "Date": "2022/02/27",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
         "Match_Slug": "2022-02-27-titans-lions"
@@ -664,7 +664,7 @@
       {
         "Date": "2022/02/13",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2022-02-13-titans-dragons"
@@ -672,7 +672,7 @@
       {
         "Date": "2022/01/23",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
         "Match_Slug": "2022-01-23-eastern-storm-titans"
@@ -680,7 +680,7 @@
       {
         "Date": "2020/03/08",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/24",
         "Fielding": "",
         "Match_Slug": "2020-03-08-knights-titans"
@@ -688,7 +688,7 @@
       {
         "Date": "2020/01/26",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-01-26-titans-knights"
@@ -708,102 +708,30 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Lions",
-        "Date": "2020/02/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "12.50",
         "Opposition": "Knights",
         "Date": "2020/03/07",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "60.00",
         "Opposition": "Dragons",
         "Date": "2020/03/14",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "9",
-        "Average": "1.80",
+        "Average": "2.25",
         "Strike-Rate": "56.25",
         "Opposition": "Cobras",
         "Date": "2021/03/23",
         "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "9",
-        "Average": "1.50",
-        "Strike-Rate": "56.25",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/01/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "9",
-        "Average": "1.29",
-        "Strike-Rate": "56.25",
-        "Opposition": "Lions",
-        "Date": "2022/02/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2020/01/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2020/03/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/01/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2022/02/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2022/02/27",
-        "Format": "T20"
       },
       {
         "Innings": "1",
@@ -816,101 +744,29 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Knights",
-        "Date": "2020/01/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Lions",
-        "Date": "2020/02/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "1",
-        "Average": "0.25",
+        "Average": "0.50",
         "Strike-Rate": "12.50",
         "Opposition": "Knights",
         "Date": "2020/03/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "1",
-        "Average": "0.20",
-        "Strike-Rate": "12.50",
-        "Opposition": "Knights",
-        "Date": "2020/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "1.50",
+        "Average": "3.00",
         "Strike-Rate": "60.00",
         "Opposition": "Dragons",
         "Date": "2020/03/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "4",
         "Runs": "9",
-        "Average": "1.29",
+        "Average": "2.25",
         "Strike-Rate": "56.25",
         "Opposition": "Cobras",
         "Date": "2021/03/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "9",
-        "Average": "1.12",
-        "Strike-Rate": "56.25",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/01/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "9",
-        "Average": "1.00",
-        "Strike-Rate": "56.25",
-        "Opposition": "Eastern Storm",
-        "Date": "2022/01/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "9",
-        "Average": "0.90",
-        "Strike-Rate": "56.25",
-        "Opposition": "Dragons",
-        "Date": "2022/02/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
-        "Runs": "9",
-        "Average": "0.82",
-        "Strike-Rate": "56.25",
-        "Opposition": "Lions",
-        "Date": "2022/02/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "9",
-        "Average": "0.75",
-        "Strike-Rate": "56.25",
-        "Opposition": "Lions",
-        "Date": "2022/02/27",
         "Format": "OVERALL"
       }
     ],
@@ -1114,5 +970,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "19/20",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/10/26",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2019-10-26-titans-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/12",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/10/26",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2019-10-26-titans-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/12",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2022/02/27",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2022-02-27-titans-lions",
+      "bat": null,
+      "bowl": "0/15",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 12,
+        "List A": 7,
+        "T20": 5
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2020/03/14",
+        "slug": "2020-03-14-dragons-titans",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "2/24",
+        "format": "List A",
+        "date": "2022/02/26",
+        "slug": "2022-02-26-titans-lions",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

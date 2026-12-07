@@ -173,7 +173,7 @@
       {
         "Date": "2020/02/22",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-02-22-limpopo-lillies-heat"
@@ -194,15 +194,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2020/02/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
         "Runs": "1",
         "Average": "-",
         "Strike-Rate": "50.00",
@@ -212,17 +203,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2020/02/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "1.00",
+        "Average": "-",
         "Strike-Rate": "50.00",
         "Opposition": "Rhinos",
         "Date": "2020/03/15",
@@ -230,5 +212,71 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2020/02/22",
+      "team": "Heat",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2020-02-22-limpopo-lillies-heat",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/03/15",
+      "team": "Heat",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2020-03-15-heat-rhinos",
+      "bat": {
+        "runs": "1*",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1*",
+        "format": "T20",
+        "date": "2020/03/15",
+        "slug": "2020-03-15-heat-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

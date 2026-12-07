@@ -164,7 +164,7 @@
       {
         "Date": "2007/02/03",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-02-03-limpopo-lillies-lions"
@@ -191,30 +191,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "20.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2007/02/03",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "20.00",
         "Opposition": "Dragons",
         "Date": "2006/10/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "20.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2007/02/03",
         "Format": "OVERALL"
       }
     ],
@@ -238,5 +220,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/10/07",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-10-07-lions-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 5
+      },
+      "bowl": "0/22",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2006/10/07",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-10-07-lions-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 5
+      },
+      "bowl": "0/22",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/02/03",
+      "team": "Lions",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2007-02-03-limpopo-lillies-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2006/10/07",
+        "slug": "2006-10-07-lions-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/22",
+        "format": "List A",
+        "date": "2006/10/07",
+        "slug": "2006-10-07-lions-dragons",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

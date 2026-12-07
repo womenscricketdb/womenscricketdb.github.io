@@ -192,7 +192,7 @@
       {
         "Date": "2019/11/10",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-11-10-dragons-dolphins"
@@ -200,7 +200,7 @@
       {
         "Date": "2019/10/13",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-10-13-dragons-lions"
@@ -221,24 +221,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2019/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2019/11/10",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "3",
         "Average": "-",
         "Strike-Rate": "33.33",
@@ -248,29 +230,11 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2019/10/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "3",
-        "Average": "3.00",
+        "Average": "-",
         "Strike-Rate": "33.33",
         "Opposition": "Dolphins",
         "Date": "2019/11/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "3",
-        "Average": "1.50",
-        "Strike-Rate": "33.33",
-        "Opposition": "Dolphins",
-        "Date": "2019/11/10",
         "Format": "OVERALL"
       }
     ],
@@ -283,5 +247,77 @@
       "team": "Dragons",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/10/13",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2019-10-13-dragons-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/10/13",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2019-10-13-dragons-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2019/11/10",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2019-11-10-dragons-dolphins",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3*",
+        "format": "List A",
+        "date": "2019/11/09",
+        "slug": "2019-11-09-dragons-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

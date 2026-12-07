@@ -161,20 +161,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2025/04/02",
-        "Opposition": "Rhinos",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2025/11/16",
-        "Opposition": "Kei",
-        "Position": "6",
+        "Date": "2025/03/31",
+        "Opposition": "Tuskers",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -186,6 +175,17 @@
         "Date": "2025/10/31",
         "Opposition": "Iinyathi",
         "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2025/11/16",
+        "Opposition": "Kei",
+        "Position": "6",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -409,7 +409,7 @@
       {
         "Date": "2025/04/02",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/29",
         "Fielding": "",
         "Match_Slug": "2025-04-02-boland-rhinos"
@@ -417,7 +417,7 @@
       {
         "Date": "2025/03/31",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/20",
         "Fielding": "",
         "Match_Slug": "2025-03-31-boland-tuskers"
@@ -433,7 +433,7 @@
       {
         "Date": "2025/03/29",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/24",
         "Fielding": "",
         "Match_Slug": "2025-03-29-boland-dragons"
@@ -443,7 +443,7 @@
       {
         "Date": "2025/11/16",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-11-16-kei-boland"
@@ -451,7 +451,7 @@
       {
         "Date": "2025/10/31",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-10-31-boland-iinyathi"
@@ -462,53 +462,26 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2025/03/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "100.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2025/03/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "100.00",
-        "Opposition": "Tuskers",
-        "Date": "2025/03/31",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "100.00",
-        "Opposition": "Rhinos",
-        "Date": "2025/04/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
-        "Runs": "3",
-        "Average": "0.60",
-        "Strike-Rate": "30.00",
-        "Opposition": "Iinyathi",
-        "Date": "2025/11/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "6",
         "Average": "1.00",
+        "Strike-Rate": "100.00",
+        "Opposition": "Eastern Storm",
+        "Date": "2025/03/30",
+        "Format": "List A"
+      },
+      {
+        "Innings": "2",
+        "Runs": "3",
+        "Average": "1.50",
+        "Strike-Rate": "30.00",
+        "Opposition": "Iinyathi",
+        "Date": "2025/11/01",
+        "Format": "List A"
+      },
+      {
+        "Innings": "3",
+        "Runs": "6",
+        "Average": "2.00",
         "Strike-Rate": "17.65",
         "Opposition": "Kei",
         "Date": "2025/11/15",
@@ -516,92 +489,29 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2025/10/31",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2025/11/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2025/03/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "100.00",
         "Opposition": "Eastern Storm",
         "Date": "2025/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "100.00",
-        "Opposition": "Tuskers",
-        "Date": "2025/03/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "100.00",
-        "Opposition": "Rhinos",
-        "Date": "2025/04/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "1",
-        "Average": "0.20",
-        "Strike-Rate": "100.00",
-        "Opposition": "Iinyathi",
-        "Date": "2025/10/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "2",
         "Runs": "3",
-        "Average": "0.50",
+        "Average": "1.50",
         "Strike-Rate": "30.00",
         "Opposition": "Iinyathi",
         "Date": "2025/11/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "3",
         "Runs": "6",
-        "Average": "0.86",
+        "Average": "2.00",
         "Strike-Rate": "17.65",
         "Opposition": "Kei",
         "Date": "2025/11/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "6",
-        "Average": "0.75",
-        "Strike-Rate": "17.65",
-        "Opposition": "Kei",
-        "Date": "2025/11/16",
         "Format": "OVERALL"
       }
     ],
@@ -679,5 +589,74 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "24/25",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/03/29",
+      "team": "Boland",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2025-03-29-boland-dragons",
+      "bat": null,
+      "bowl": "1/24",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/11/16",
+      "team": "Boland",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2025-11-16-kei-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 6,
+        "T20": 2
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2025/11/15",
+        "slug": "2025-11-15-kei-boland",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/20",
+        "format": "List A",
+        "date": "2025/03/30",
+        "slug": "2025-03-30-boland-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

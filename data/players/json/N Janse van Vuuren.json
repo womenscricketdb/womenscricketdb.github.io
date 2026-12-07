@@ -116,17 +116,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/11/03",
-        "Opposition": "Eastern Storm",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2006/10/07",
         "Opposition": "Lions",
         "Position": "7",
@@ -135,6 +124,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/11/03",
+        "Opposition": "Eastern Storm",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -320,7 +320,7 @@
       {
         "Date": "2007/11/03",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2007-11-03-eastern-storm-dragons"
@@ -398,15 +398,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Runs": "9",
-        "Average": "1.80",
-        "Strike-Rate": "45.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2007/11/03",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "2",
         "Average": "2.00",
@@ -440,15 +431,6 @@
         "Strike-Rate": "45.00",
         "Opposition": "Titans",
         "Date": "2006/11/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "9",
-        "Average": "1.80",
-        "Strike-Rate": "45.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2007/11/03",
         "Format": "OVERALL"
       }
     ],
@@ -508,5 +490,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/29",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2005-10-29-dolphins-dragons",
+      "bat": {
+        "runs": "2",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/29",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2005-10-29-dolphins-dragons",
+      "bat": {
+        "runs": "2",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/11/03",
+      "team": "Dragons",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2007-11-03-eastern-storm-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2006/11/18",
+        "slug": "2006-11-18-dragons-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/5",
+        "format": "List A",
+        "date": "2006/11/18",
+        "slug": "2006-11-18-dragons-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

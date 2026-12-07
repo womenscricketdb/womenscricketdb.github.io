@@ -127,9 +127,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/02/10",
-        "Opposition": "Heat",
-        "Position": "9",
+        "Date": "2006/03/18",
+        "Opposition": "Iinyathi",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -242,7 +242,7 @@
       {
         "Date": "2007/02/10",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-02-10-heat-warriors"
@@ -266,7 +266,7 @@
       {
         "Date": "2006/10/07",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-10-07-iinyathi-warriors"
@@ -274,7 +274,7 @@
       {
         "Date": "2006/03/18",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-03-18-iinyathi-warriors"
@@ -285,62 +285,35 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2006/03/18",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2006/10/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "16",
-        "Average": "5.33",
+        "Average": "16.00",
         "Strike-Rate": "76.19",
         "Opposition": "Cobras",
         "Date": "2006/10/21",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "17",
-        "Average": "4.25",
+        "Average": "8.50",
         "Strike-Rate": "70.83",
         "Opposition": "Knights",
         "Date": "2007/02/03",
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Runs": "17",
-        "Average": "3.40",
-        "Strike-Rate": "70.83",
-        "Opposition": "Heat",
-        "Date": "2007/02/10",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "18",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "64.29",
         "Opposition": "Knights",
         "Date": "2007/02/11",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "4",
         "Runs": "20",
-        "Average": "2.86",
+        "Average": "5.00",
         "Strike-Rate": "60.61",
         "Opposition": "Iinyathi",
         "Date": "2007/03/25",
@@ -348,62 +321,35 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2006/03/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2006/10/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "16",
-        "Average": "5.33",
+        "Average": "16.00",
         "Strike-Rate": "76.19",
         "Opposition": "Cobras",
         "Date": "2006/10/21",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "17",
-        "Average": "4.25",
+        "Average": "8.50",
         "Strike-Rate": "70.83",
         "Opposition": "Knights",
         "Date": "2007/02/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "17",
-        "Average": "3.40",
-        "Strike-Rate": "70.83",
-        "Opposition": "Heat",
-        "Date": "2007/02/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "18",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "64.29",
         "Opposition": "Knights",
         "Date": "2007/02/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "4",
         "Runs": "20",
-        "Average": "2.86",
+        "Average": "5.00",
         "Strike-Rate": "60.61",
         "Opposition": "Iinyathi",
         "Date": "2007/03/25",
@@ -411,5 +357,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/03/18",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2006-03-18-iinyathi-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/03/18",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2006-03-18-iinyathi-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/03/25",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2007-03-25-warriors-iinyathi",
+      "bat": {
+        "runs": "2",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 20,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "16",
+        "format": "List A",
+        "date": "2006/10/21",
+        "slug": "2006-10-21-cobras-warriors",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -3,6 +3,14 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Rhinos",
+        "Innings": "1",
+        "Runs": "23",
+        "Average": "23.00",
+        "Strike-Rate": "121.05"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Tuskers",
         "Innings": "1",
         "Runs": "14",
@@ -78,10 +86,10 @@
       {
         "Format": "List A",
         "Venue": "Polokwane Oval",
-        "Innings": "1",
-        "Runs": "14",
-        "Average": "14.00",
-        "Strike-Rate": "37.84"
+        "Innings": "2",
+        "Runs": "37",
+        "Average": "18.50",
+        "Strike-Rate": "66.07"
       },
       {
         "Format": "List A",
@@ -143,13 +151,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "3",
-        "Runs": "24",
-        "High Score": "14",
-        "Average": "8.00",
+        "Innings": "4",
+        "Runs": "47",
+        "High Score": "23",
+        "Average": "11.75",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "42.86"
+        "Strike Rate*": "62.67"
       },
       {
         "Format": "T20",
@@ -163,6 +171,17 @@
       }
     ],
     "top5": [
+      {
+        "Format": "List A",
+        "Date": "2019/02/02",
+        "Opposition": "Rhinos",
+        "Position": "3",
+        "Runs": "23",
+        "Balls": "19",
+        "Fours": "3",
+        "Sixes": "0",
+        "Strike-Rate": "121.05"
+      },
       {
         "Format": "List A",
         "Date": "2018/11/10",
@@ -266,17 +285,17 @@
     "bySeason": [
       {
         "Season": "18/19",
-        "Matches": "3",
-        "Innings": "3",
+        "Matches": "4",
+        "Innings": "4",
         "Not Out": "0",
-        "Runs": "24",
-        "Highest Score": "14",
-        "Average": "8.00",
-        "Strike-Rate": "42.86",
+        "Runs": "47",
+        "Highest Score": "23",
+        "Average": "11.75",
+        "Strike-Rate": "62.67",
         "100s": "0",
         "50s": "0",
         "0s": "0",
-        "4s": "2",
+        "4s": "5",
         "6s": "0",
         "Teams": "Limpopo Lillies",
         "Format": "List A"
@@ -376,9 +395,9 @@
       {
         "Format": "List A",
         "Teams Represented": "Cobras, Limpopo Lillies",
-        "Total Matches": "4",
+        "Total Matches": "5",
         "First Match": "2006/03/05",
-        "Last Match": "2019/01/19",
+        "Last Match": "2019/02/02",
         "Career Span": "2006 - 2019"
       },
       {
@@ -392,7 +411,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Cobras, Limpopo Lillies",
-        "Total Matches": "10",
+        "Total Matches": "11",
         "First Match": "2006/03/05",
         "Last Match": "2020/02/23",
         "Career Span": "2006 - 2020"
@@ -401,6 +420,14 @@
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2019/02/02",
+        "Opponent": "Rhinos",
+        "Batting": "23 (19)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2019-02-02-limpopo-lillies-rhinos"
+      },
       {
         "Date": "2019/01/19",
         "Opponent": "Eastern Storm",
@@ -428,7 +455,7 @@
       {
         "Date": "2006/03/05",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-03-05-cobras-heat"
@@ -489,38 +516,38 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2006/03/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "66.67",
         "Opposition": "Dolphins",
         "Date": "2018/10/27",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "20",
-        "Average": "6.67",
+        "Average": "10.00",
         "Strike-Rate": "43.48",
         "Opposition": "Tuskers",
         "Date": "2018/11/10",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "24",
-        "Average": "6.00",
+        "Average": "8.00",
         "Strike-Rate": "42.86",
         "Opposition": "Eastern Storm",
         "Date": "2019/01/19",
+        "Format": "List A"
+      },
+      {
+        "Innings": "4",
+        "Runs": "47",
+        "Average": "11.75",
+        "Strike-Rate": "62.67",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
         "Format": "List A"
       },
       {
@@ -579,90 +606,90 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2006/03/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "66.67",
         "Opposition": "Dolphins",
         "Date": "2018/10/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "12",
-        "Average": "4.00",
+        "Average": "6.00",
         "Strike-Rate": "63.16",
         "Opposition": "Dolphins",
         "Date": "2018/10/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "26",
-        "Average": "6.50",
+        "Average": "8.67",
         "Strike-Rate": "46.43",
         "Opposition": "Tuskers",
         "Date": "2018/11/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "33",
-        "Average": "6.60",
+        "Average": "8.25",
         "Strike-Rate": "53.23",
         "Opposition": "Tuskers",
         "Date": "2018/11/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "37",
-        "Average": "6.17",
+        "Average": "7.40",
         "Strike-Rate": "51.39",
         "Opposition": "Eastern Storm",
         "Date": "2019/01/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "41",
-        "Average": "5.86",
+        "Average": "6.83",
         "Strike-Rate": "50.00",
         "Opposition": "Eastern Storm",
         "Date": "2019/01/20",
         "Format": "OVERALL"
       },
       {
+        "Innings": "7",
+        "Runs": "64",
+        "Average": "9.14",
+        "Strike-Rate": "63.37",
+        "Opposition": "Rhinos",
+        "Date": "2019/02/02",
+        "Format": "OVERALL"
+      },
+      {
         "Innings": "8",
-        "Runs": "46",
-        "Average": "5.75",
-        "Strike-Rate": "51.69",
+        "Runs": "69",
+        "Average": "8.62",
+        "Strike-Rate": "63.89",
         "Opposition": "Rhinos",
         "Date": "2019/02/03",
         "Format": "OVERALL"
       },
       {
         "Innings": "9",
-        "Runs": "49",
-        "Average": "5.44",
-        "Strike-Rate": "49.00",
+        "Runs": "72",
+        "Average": "8.00",
+        "Strike-Rate": "60.50",
         "Opposition": "Tuskers",
         "Date": "2020/02/02",
         "Format": "OVERALL"
       },
       {
         "Innings": "10",
-        "Runs": "53",
-        "Average": "5.30",
-        "Strike-Rate": "48.18",
+        "Runs": "76",
+        "Average": "7.60",
+        "Strike-Rate": "58.91",
         "Opposition": "Heat",
         "Date": "2020/02/23",
         "Format": "OVERALL"
@@ -677,5 +704,86 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      },
+      {
+        "team": "Limpopo Lillies",
+        "first": "18/19",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/03/05",
+      "team": "Cobras",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2006-03-05-cobras-heat",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/03/05",
+      "team": "Cobras",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2006-03-05-cobras-heat",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2020/02/23",
+      "team": "Limpopo Lillies",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2020-02-23-limpopo-lillies-heat",
+      "bat": {
+        "runs": "4",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 5,
+        "T20": 6
+      },
+      "runs": {
+        "total": 76,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "23",
+        "format": "List A",
+        "date": "2019/02/02",
+        "slug": "2019-02-02-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
+  }
 }

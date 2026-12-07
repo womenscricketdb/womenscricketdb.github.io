@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/seasons.html">
     <meta name="description" content="League tables and results for every season, format and division since 2005/06.">
@@ -34,44 +35,28 @@
     <link rel="stylesheet" href="assets/css/site.css">
 
     <style>
-        .wca-standings-selectors {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-bottom: 0.75rem;
-            font-family: var(--wca-font-body);
-        }
-        .wca-standings-selectors .wca-filter-group {
-            display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-        }
-        .wca-standings-selectors .form-label {
-            font-size: 0.8rem;
-            color: var(--wca-text-dim);
-            margin-bottom: 0;
-        }
-        .wca-standings-selectors select {
-            background: var(--wca-surface);
-            border: 1px solid var(--wca-border);
-            color: var(--wca-text);
-            border-radius: 8px;
-            padding: 0.5rem 0.75rem;
-            font-family: var(--wca-font-body);
-            font-size: 0.9rem;
-            min-width: 160px;
-        }
+        .wca-standings-note { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--wca-text-dim); font-style: italic; }
+        .wca-standings-selectors { margin-bottom: 0.5rem; }
+        .wca-standings-selectors .wca-text-row { margin-bottom: 0.6rem; }
+        .wca-standings-selectors .lbl { min-width: 4.2rem; }
+        .wca-standings-table td.team a { font-weight: 600; }
+        .wca-standings-table .finish { display: none; font-size: 0.78rem; color: var(--wca-text-dim); }
+        @media (max-width: 575px) { .wca-standings-table .finish { display: block; } }
+        .wca-standings-table tr.champ td { background: var(--wca-surface-raised); }
+        .wca-pos-note { font-family: var(--wca-font-body); font-size: 0.85rem; color: var(--wca-text-dim); margin: 0.6rem 0 0; }
         .wca-tournament-heading {
             font-family: var(--wca-font-body);
             color: var(--wca-text-dim);
             font-size: 0.9rem;
-            margin-bottom: 1.25rem;
+            margin: 0.5rem 0 0.75rem;
         }
         .wca-pool-heading {
-            font-family: var(--wca-font-display);
+            font-family: var(--wca-font-body);
             font-weight: 700;
-            color: var(--wca-gold);
-            font-size: 1rem;
+            color: var(--wca-text-dim);
+            font-size: 0.8rem;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
             margin: 1.5rem 0 0.5rem;
         }
         .wca-pool-heading:first-of-type { margin-top: 0; }
@@ -84,36 +69,23 @@
 <main class="container py-4">
     <div class="wca-breadcrumb"><a href="index.html">Home</a> / Seasons</div>
     <h1 class="wca-section-title">Seasons</h1>
-    <p class="text-secondary" style="font-family: var(--wca-font-body); font-size:0.9rem;">
-        League tables season by season. Pick a season, format and division below.
-    </p>
+    <p class="wca-intro">League tables and matches, season by season.</p>
 
     <div class="wca-standings-selectors">
-        <div class="wca-filter-group">
-            <label class="form-label fw-bold" for="seasonSelect">Season</label>
-            <select id="seasonSelect" aria-label="Season"></select>
-        </div>
-        <div class="wca-filter-group">
-            <label class="form-label fw-bold" for="formatSelect">Format</label>
-            <select id="formatSelect" aria-label="Format"></select>
-        </div>
-        <div class="wca-filter-group">
-            <label class="form-label fw-bold" for="divisionSelect">Division</label>
-            <select id="divisionSelect" aria-label="Division"></select>
-        </div>
+        <div class="wca-text-row"><span class="lbl">Season</span>
+            <select id="seasonSelect" class="wca-inline-select" aria-label="Season"></select></div>
+        <div class="wca-text-row"><span class="lbl">Format</span>
+            <select id="formatSelect" hidden aria-hidden="true" tabindex="-1"></select><div id="formatOpts"></div></div>
+        <div class="wca-text-row wca-filter-group"><span class="lbl">Division</span>
+            <select id="divisionSelect" hidden aria-hidden="true" tabindex="-1"></select><div id="divisionOpts"></div></div>
     </div>
-
-    <p class="text-secondary" style="font-family: var(--wca-font-body); font-size:0.85rem;">
-        <i class="bi bi-info-circle-fill text-warning me-1" data-bs-toggle="tooltip" data-bs-placement="top"
-           title="Position reflects final on-field outcomes, including any playoffs, not just the round-robin points table, so it can differ from a simple points/NRR ranking."></i>
-        Position accounts for playoffs, not just points.
-    </p>
 
     <div id="standingsRoot">
         <div class="wca-loading"><div class="wca-spinner"></div> Loading standings…</div>
     </div>
+    <p class="wca-pos-note" id="posNote">Positions include any play-offs, so they can differ from the points table order.</p>
 
-    <h2 class="wca-section-title" style="font-size:1.3rem; margin-top:2rem;">Matches</h2>
+    <h2 class="wca-h2">Matches</h2>
     <div id="matchesRoot">
         <div class="wca-loading"><div class="wca-spinner"></div> Loading matches…</div>
     </div>
@@ -129,14 +101,15 @@
 <script src="assets/js/nav.js"></script>
 <script src="assets/js/data-loader.js"></script>
 <script src="assets/js/table-render.js"></script>
+<script src="assets/js/entity-page.js"></script>
 <script>
     WCA_NAV.render("seasons");
     WCA_NAV.renderFooter();
 
-    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
 
     let allStandings = [];
     let allMatches = [];
+    const placedFinish = {};
 
     // A row displayed on this page always has a fixed Season/Format/Division
     // (chosen via the selectors above), so those columns are dropped rather
@@ -145,7 +118,9 @@
         return {
             Position: r.Position,
             Team: r.Team,
-            Result: WCA.finishTypeLabel(r.Finish_Type),
+            // A place decided by the 5th-8th play-offs ("5th place"), worked out
+            // on the team pages, beats the generic "Regular Season Finish".
+            Result: placedFinish[`${r.Team}|${r.Season}|${r.Format}`] || WCA.finishTypeLabel(r.Finish_Type),
             M: r.Matches_Played,
             W: r.Wins,
             L: r.Losses,
@@ -154,6 +129,42 @@
             Pts: r.Points,
             NRR: r.Net_Run_Rate,
         };
+    }
+
+    // League table: a plain table (no sorting, no sideways scroll). The finish
+    // ("Champions", "In progress") is a column on wider screens and a small
+    // line under the team on phones; when every team shares the same finish
+    // (a season still being played) it is said once below the table instead.
+    function standingsTable(rows) {
+        const all = rows.map(toDisplayRow);
+        const finishes = new Set(all.map(r => r.Result || ""));
+        const oneFinish = finishes.size === 1;
+        const showT = all.some(r => +r.T), showNR = all.some(r => +r.NR);
+        const e = WCA.escapeHtml;
+        const nrr = v => (v == null || v === "") ? "-" : (+v > 0 ? "+" : "") + (+v).toFixed(3);
+        const head = `<tr><th class="num">Pos</th><th>Team</th><th class="num">M</th><th class="num">W</th><th class="num">L</th>`
+            + (showT ? `<th class="num">T</th>` : "") + (showNR ? `<th class="num">NR</th>` : "")
+            + `<th class="num">Pts</th><th class="num">NRR</th>` + (oneFinish ? "" : `<th class="hide-sm">Finish</th>`) + `</tr>`;
+        const body = all.map(r => `<tr${/^Champion/.test(r.Result || "") ? ' class="champ"' : ""}>
+            <td class="num">${e(r.Position ?? "")}</td>
+            <td class="team"><a href="${WCA.teamUrl(r.Team)}">${e(r.Team)}</a>${oneFinish || !r.Result ? "" : `<span class="finish">${e(r.Result)}</span>`}</td>
+            <td class="num">${e(r.M ?? "")}</td><td class="num">${e(r.W ?? "")}</td><td class="num">${e(r.L ?? "")}</td>`
+            + (showT ? `<td class="num">${e(r.T ?? "")}</td>` : "") + (showNR ? `<td class="num">${e(r.NR ?? "")}</td>` : "")
+            + `<td class="num"><b>${e(r.Pts ?? "")}</b></td><td class="num">${nrr(r.NRR)}</td>`
+            + (oneFinish ? "" : `<td class="hide-sm">${e(r.Result || "")}</td>`) + `</tr>`).join("");
+        const wrap = document.createElement("div");
+        wrap.innerHTML = `<table class="wca-plain-table wca-standings-table"><thead>${head}</thead><tbody>${body}</tbody></table>`
+            + (oneFinish && [...finishes][0] ? `<p class="wca-pos-note">${e([...finishes][0])}.</p>` : "");
+        return wrap;
+    }
+
+    // Format and Division: the hidden selects keep the state; these text
+    // options mirror them (same look as everywhere else on the site).
+    function mirrorOptions(selectId, rootId, label) {
+        const sel = document.getElementById(selectId), root = document.getElementById(rootId);
+        const vals = Array.from(sel.options).map(o => o.value);
+        root.innerHTML = "";
+        root.appendChild(WCA_ENTITY.textOptions(vals, sel.value, v => { sel.value = v; sel.dispatchEvent(new Event("change")); }, { label }));
     }
 
     function setUrl(season, format, division) {
@@ -174,7 +185,7 @@
             // MatchIndex.json as of this fix, pending a consolidate.py
             // change (see handover); harmless no-op fallback to "Result
             // not recorded" until then.
-            Result: WCA.resultLabel(m.winner, m.win_margin, m.win_margin_type, m.outcome),
+            Result: WCA.resultLabel(m.winner, m.win_margin, m.win_margin_type, m.outcome) + (m.no_scorecard ? " (scorecard not available)" : ""),
         };
     }
 
@@ -240,6 +251,7 @@
         setUrl(season, format, division);
 
         const root = document.getElementById("standingsRoot");
+        document.getElementById("posNote").hidden = true;
 
         if (!hasDivisions) {
             // Genuinely no standings for this season/format at all (e.g.
@@ -261,14 +273,26 @@
         root.innerHTML = `<p class="wca-tournament-heading">${WCA.escapeHtml(rows[0].Tournament)}</p><div id="standingsTables"></div>`;
         const tablesRoot = document.getElementById("standingsTables");
 
+        // Matches that were played and decided but have no scorecard: counted in the table, without net run rate or bonus points.
+        const shortDiv = division === "Division 1" ? "Div 1" : "Div 2";
+        const noCard = allMatches.filter(m => m.no_scorecard && m.season === season && m.format === format && m.division === shortDiv)
+            .sort((a, b) => (a.date || "").localeCompare(b.date || ""));
+        if (noCard.length) {
+            const note = document.createElement("p");
+            note.className = "wca-standings-note";
+            const list = noCard.map(m => `<a class="wca-entity-link" href="${WCA.matchUrl(m.slug)}">${WCA.escapeHtml(m.team_home)} v ${WCA.escapeHtml(m.team_away)}</a>`).join(", ");
+            note.innerHTML = `Scorecards are not currently available for ${noCard.length === 1 ? "one match" : noCard.length + " matches"} (${list}). `
+                + `${noCard.length === 1 ? "Its result and points are" : "Their results and points are"} included; net run rate and bonus points are not.`;
+            root.appendChild(note);
+        }
+
         const pools = Array.from(new Set(rows.map(r => r.Pool))).sort();
         const hasPools = pools.length > 1 || (pools.length === 1 && pools[0] !== "");
+        document.getElementById("posNote").hidden = hasPools;
 
         if (!hasPools) {
             const sorted = [...rows].sort((a, b) => (a.Position ?? 999) - (b.Position ?? 999));
-            const tableRoot = document.createElement("div");
-            tablesRoot.appendChild(tableRoot);
-            WCA_TABLE.render(tableRoot, sorted.map(toDisplayRow), { compact: true, noFilters: true, defaultSort: { col: "Position", dir: "asc" } });
+            tablesRoot.appendChild(standingsTable(sorted));
             return;
         }
 
@@ -278,10 +302,15 @@
             heading.textContent = pool || "Ungrouped";
             tablesRoot.appendChild(heading);
 
-            const sorted = rows.filter(r => r.Pool === pool).sort((a, b) => (a.Position ?? 999) - (b.Position ?? 999));
-            const tableRoot = document.createElement("div");
-            tablesRoot.appendChild(tableRoot);
-            WCA_TABLE.render(tableRoot, sorted.map(toDisplayRow), { compact: true, noFilters: true, defaultSort: { col: "Position", dir: "asc" } });
+            // Inside a pool, Position can be a team's overall play-off finish
+            // (2018/19: Knights 4th overall, top of Pool A), so a pool is
+            // ordered by points then net run rate and numbered 1, 2, 3...
+            // The play-off result stays in the Finish column.
+            const num = v => (v == null || v === "" || isNaN(+v)) ? -Infinity : +v;
+            const sorted = rows.filter(r => r.Pool === pool)
+                .sort((a, b) => num(b.Points) - num(a.Points) || num(b.Net_Run_Rate) - num(a.Net_Run_Rate))
+                .map((r, i) => ({ ...r, Position: i + 1 }));
+            tablesRoot.appendChild(standingsTable(sorted));
         });
     }
 
@@ -316,6 +345,7 @@
         formatSelect.innerHTML = options.map(f => `<option value="${WCA.escapeHtml(f)}">${WCA.escapeHtml(f)}</option>`).join("");
         formatSelect.value = (preferredValue && options.includes(preferredValue)) ? preferredValue
             : (options.includes("List A") ? "List A" : options[0]);
+        mirrorOptions("formatSelect", "formatOpts", "Format");
     }
     function updateDivisionOptions(season, format, preferredValue) {
         const divisionSelect = document.getElementById("divisionSelect");
@@ -338,11 +368,20 @@
         divisionSelect.innerHTML = options.map(d => `<option value="${WCA.escapeHtml(d)}">${WCA.escapeHtml(d)}</option>`).join("");
         divisionSelect.value = (preferredValue && options.includes(preferredValue)) ? preferredValue
             : (options.includes("Division 1") ? "Division 1" : options[0]);
+        mirrorOptions("divisionSelect", "divisionOpts", "Division");
     }
 
     async function load() {
         allStandings = await WCA.fetchStandings() || [];
         allMatches = await WCA.fetchMatchIndex() || [];
+        const teamNames = await WCA.fetchNameIndex("teams") || [];
+        const teams = await Promise.all(teamNames.map(n => WCA.fetchTeam(n).catch(() => null)));
+        teams.forEach((t, i) => {
+            const fmts = (t && t.page && t.page.fmt) || {};
+            Object.entries(fmts).forEach(([fmt, f]) => (f.seasons || []).forEach(x => {
+                if (/^\d+(st|nd|rd|th) place$/.test(x.finish || "")) placedFinish[`${teamNames[i]}|${x.season}|${fmt}`] = x.finish;
+            }));
+        });
 
         // Union of both sources - a season with real matches but no
         // standings (20/21) must still be selectable, not silently

@@ -274,5 +274,91 @@
       "Metric": "Last Match",
       "Value": "2012/02/11"
     }
-  ]
+  ],
+  "page": {
+    "city": "Pietermaritzburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Tuskers",
+        "matches": 4,
+        "from": "10/11",
+        "to": "11/12"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 4,
+        "first": "2010/11/06",
+        "last": "2012/02/11",
+        "bf": 2,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2012/02/11",
+        "season": "11/12",
+        "format": "List A",
+        "venue": "Carter High School",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "No Result",
+        "slug": "2012-02-11-tuskers-knights",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Knights"
+      },
+      {
+        "date": "2011/02/27",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "Carter High School",
+        "winner": "Heat",
+        "margin": "93",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2011-02-27-tuskers-heat",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2010/11/07",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "Carter High School",
+        "winner": "Tuskers",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2010-11-07-tuskers-dragons",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2010/11/06",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "Carter High School",
+        "winner": "Tuskers",
+        "margin": "12",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2010-11-06-tuskers-knights",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Knights"
+      }
+    ]
+  }
 }

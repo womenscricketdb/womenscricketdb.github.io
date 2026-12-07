@@ -62,17 +62,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2026/04/03",
-        "Opposition": "Knights",
-        "Position": "2",
-        "Runs": "0",
-        "Balls": "1",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2026/03/30",
         "Opposition": "Eastern Storm",
         "Position": "10",
@@ -81,6 +70,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/04/03",
+        "Opposition": "Knights",
+        "Position": "2",
+        "Runs": "0",
+        "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -199,7 +199,7 @@
       {
         "Date": "2026/03/30",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
         "Match_Slug": "2026-03-30-iinyathi-eastern-storm"
@@ -210,26 +210,17 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2026/03/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "133.33",
         "Opposition": "Rhinos",
         "Date": "2026/04/01",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "100.00",
         "Opposition": "Knights",
         "Date": "2026/04/03",
@@ -237,26 +228,17 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2026/03/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "133.33",
         "Opposition": "Rhinos",
         "Date": "2026/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "100.00",
         "Opposition": "Knights",
         "Date": "2026/04/03",
@@ -283,5 +265,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/03/30",
+      "team": "Iinyathi",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2026-03-30-iinyathi-eastern-storm",
+      "bat": null,
+      "bowl": "0/21",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/04/03",
+      "team": "Iinyathi",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2026-04-03-knights-iinyathi",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2026/04/01",
+        "slug": "2026-04-01-iinyathi-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/21",
+        "format": "List A",
+        "date": "2026/03/30",
+        "slug": "2026-03-30-iinyathi-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

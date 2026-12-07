@@ -2,6 +2,14 @@
   "batting": {
     "byOpposition": [
       {
+        "Format": "List A",
+        "Opposition": "Limpopo Lillies",
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00"
+      },
+      {
         "Format": "T20",
         "Opposition": "Eastern Storm",
         "Innings": "0",
@@ -18,8 +26,27 @@
         "Strike-Rate": "-"
       }
     ],
-    "byVenue": [],
+    "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "Polokwane Oval",
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00"
+      }
+    ],
     "career": [
+      {
+        "Format": "List A",
+        "Innings": "1",
+        "Runs": "1",
+        "High Score": "1",
+        "Average": "1.00",
+        "50s": "0",
+        "100s": "0",
+        "Strike Rate*": "25.00"
+      },
       {
         "Format": "T20",
         "Innings": "0",
@@ -33,15 +60,15 @@
     ],
     "top5": [
       {
-        "Format": "T20",
-        "Date": "2020/02/09",
-        "Opposition": "Eastern Storm",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
+        "Format": "List A",
+        "Date": "2019/02/02",
+        "Opposition": "Limpopo Lillies",
+        "Position": "7",
+        "Runs": "1",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "25"
       },
       {
         "Format": "T20",
@@ -53,6 +80,36 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2020/02/09",
+        "Opposition": "Eastern Storm",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      }
+    ],
+    "bySeason": [
+      {
+        "Season": "18/19",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "1",
+        "Highest Score": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Rhinos",
+        "Format": "List A"
       }
     ]
   },
@@ -69,6 +126,16 @@
     ],
     "byVenue": [],
     "career": [
+      {
+        "Format": "List A",
+        "Innings": "0",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "-",
+        "Best Figures": "",
+        "3-fors": "0",
+        "5-fors": "0"
+      },
       {
         "Format": "T20",
         "Innings": "0",
@@ -95,6 +162,14 @@
     "career": [],
     "span": [
       {
+        "Format": "List A",
+        "Teams Represented": "Rhinos",
+        "Total Matches": "1",
+        "First Match": "2019/02/02",
+        "Last Match": "2019/02/02",
+        "Career Span": "2019 - 2019"
+      },
+      {
         "Format": "T20",
         "Teams Represented": "Rhinos",
         "Total Matches": "2",
@@ -105,7 +180,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Rhinos",
-        "Total Matches": "2",
+        "Total Matches": "3",
         "First Match": "2018/11/25",
         "Last Match": "2020/02/09",
         "Career Span": "2018 - 2020"
@@ -117,7 +192,7 @@
       {
         "Date": "2020/02/09",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-02-09-rhinos-eastern-storm"
@@ -125,10 +200,20 @@
       {
         "Date": "2018/11/25",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-11-25-rhinos-tuskers"
+      }
+    ],
+    "List A": [
+      {
+        "Date": "2019/02/02",
+        "Opponent": "Limpopo Lillies",
+        "Batting": "1 (4)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2019-02-02-limpopo-lillies-rhinos"
       }
     ]
   },
@@ -136,41 +221,86 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2018/11/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2020/02/09",
-        "Format": "T20"
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2019/02/02",
+        "Format": "List A"
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2018/11/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2020/02/09",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2019/02/02",
         "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "18/19",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/25",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2018-11-25-rhinos-tuskers",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/02/09",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2020-02-09-rhinos-eastern-storm",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2019/02/02",
+        "slug": "2019-02-02-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

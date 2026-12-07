@@ -423,5 +423,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "18/19",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/02/02",
+      "team": "Boland",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2019-02-02-dragons-boland",
+      "bat": {
+        "runs": "1*",
+        "balls": 4
+      },
+      "bowl": "1/64",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/02/02",
+      "team": "Boland",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2019-02-02-dragons-boland",
+      "bat": {
+        "runs": "1*",
+        "balls": 4
+      },
+      "bowl": "1/64",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2022/03/20",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2022-03-20-boland-badgers",
+      "bat": {
+        "runs": "1*",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "T20",
+        "date": "2019/02/03",
+        "slug": "2019-02-03-dragons-boland",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/64",
+        "format": "List A",
+        "date": "2019/02/02",
+        "slug": "2019-02-02-dragons-boland",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

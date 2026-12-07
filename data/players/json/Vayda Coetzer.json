@@ -200,5 +200,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "20/21",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/07",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2021-03-07-eastern-storm-rhinos",
+      "bat": {
+        "runs": "11",
+        "balls": 31
+      },
+      "bowl": null,
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2021/03/08",
+      "team": "Rhinos",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2021-03-08-rhinos-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 11,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "11",
+        "format": "List A",
+        "date": "2021/03/07",
+        "slug": "2021-03-07-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

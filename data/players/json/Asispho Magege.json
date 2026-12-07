@@ -164,17 +164,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2023/03/19",
-        "Opposition": "Warriors",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "4",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "T20",
         "Date": "2020/01/19",
         "Opposition": "Badgers",
         "Position": "8",
@@ -183,6 +172,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2023/03/19",
+        "Opposition": "Warriors",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "4",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -533,7 +533,7 @@
       {
         "Date": "2020/01/19",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-01-19-kei-badgers"
@@ -599,15 +599,6 @@
         "Innings": "2",
         "Runs": "7",
         "Average": "3.50",
-        "Strike-Rate": "100.00",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "7",
-        "Average": "2.33",
         "Strike-Rate": "63.64",
         "Opposition": "Warriors",
         "Date": "2023/03/19",
@@ -653,24 +644,15 @@
         "Innings": "5",
         "Runs": "13",
         "Average": "3.25",
-        "Strike-Rate": "76.47",
-        "Opposition": "Badgers",
-        "Date": "2020/01/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "13",
-        "Average": "2.60",
         "Strike-Rate": "72.22",
         "Opposition": "Warriors",
         "Date": "2020/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "13",
-        "Average": "2.17",
+        "Average": "2.60",
         "Strike-Rate": "59.09",
         "Opposition": "Warriors",
         "Date": "2023/03/19",
@@ -787,5 +769,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "19/20",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/10/26",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2019-10-26-kei-iinyathi",
+      "bat": {
+        "runs": "4*",
+        "balls": 1
+      },
+      "bowl": "0/10",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2023/03/19",
+      "team": "Kei",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2023-03-19-warriors-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "0/22",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "runs": {
+        "total": 13,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "T20",
+        "date": "2019/10/27",
+        "slug": "2019-10-27-kei-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 3,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "2/30",
+        "format": "List A",
+        "date": "2020/02/01",
+        "slug": "2020-02-01-warriors-kei",
+        "opposition": "Warriors"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

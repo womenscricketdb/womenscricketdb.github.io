@@ -250,5 +250,63 @@
       "Metric": "Last Match",
       "Value": "2007/02/11"
     }
-  ]
+  ],
+  "page": {
+    "city": "Pietermaritzburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Tuskers",
+        "matches": 2,
+        "from": "06/07",
+        "to": "06/07"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2007/01/27",
+        "last": "2007/02/11",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2007/02/11",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Collegians Ground",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2007-02-11-tuskers-titans",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2007/01/27",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Collegians Ground",
+        "winner": "Tuskers",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2007-01-27-tuskers-rhinos",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Rhinos"
+      }
+    ]
+  }
 }

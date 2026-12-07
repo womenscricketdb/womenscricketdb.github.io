@@ -302,9 +302,15 @@ const WCA_CHART = (() => {
         wrap.appendChild(canvasHolder);
         container.appendChild(wrap);
 
-        const gold = cssVar("--wca-gold", "#ffc107");
-        const textDim = cssVar("--wca-text-dim", "#9c9c9c");
-        const border = cssVar("--wca-border", "rgba(255,255,255,0.08)");
+        const line = cssVar("--wca-link", "#26617E");
+        const textDim = cssVar("--wca-text-dim", "#5E554C");
+        const border = cssVar("--wca-border", "#D9D0BC");
+        // "#rrggbb" -> rgba() so the fill and the dashed gap segments follow
+        // the line colour token instead of a second hard-coded copy of it.
+        const withAlpha = (hex, a) => {
+            const n = parseInt(hex.replace("#", ""), 16);
+            return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${a})`;
+        };
 
         let chart = null;
 
@@ -366,9 +372,9 @@ const WCA_CHART = (() => {
                     datasets: [{
                         label: metricLabel,
                         data: dataPoints,
-                        borderColor: gold,
-                        backgroundColor: "rgba(255, 193, 7, 0.15)",
-                        pointBackgroundColor: gold,
+                        borderColor: line,
+                        backgroundColor: withAlpha(line, 0.15),
+                        pointBackgroundColor: line,
                         pointRadius: 3,
                         pointHoverRadius: 5,
                         borderWidth: 2,
@@ -400,7 +406,7 @@ const WCA_CHART = (() => {
                         spanGaps: true,
                         segment: {
                             borderDash: ctx => (ctx.p0.skip || ctx.p1.skip) ? [6, 6] : undefined,
-                            borderColor: ctx => (ctx.p0.skip || ctx.p1.skip) ? "rgba(255, 193, 7, 0.45)" : undefined,
+                            borderColor: ctx => (ctx.p0.skip || ctx.p1.skip) ? withAlpha(line, 0.45) : undefined,
                         },
                     }],
                 },

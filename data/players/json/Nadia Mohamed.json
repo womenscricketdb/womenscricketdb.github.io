@@ -99,9 +99,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2024/11/17",
-        "Opposition": "Rhinos",
-        "Position": "8",
+        "Date": "2024/11/10",
+        "Opposition": "Limpopo Lillies",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -110,9 +110,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2024/11/10",
-        "Opposition": "Limpopo Lillies",
-        "Position": "10",
+        "Date": "2024/11/17",
+        "Opposition": "Rhinos",
+        "Position": "8",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -255,7 +255,7 @@
       {
         "Date": "2024/11/17",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-11-17-tuskers-rhinos"
@@ -263,7 +263,7 @@
       {
         "Date": "2024/11/10",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-11-10-tuskers-limpopo-lillies"
@@ -300,24 +300,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "2",
-        "Runs": "18",
-        "Average": "9.00",
-        "Strike-Rate": "37.50",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2024/11/10",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "18",
-        "Average": "6.00",
-        "Strike-Rate": "37.50",
-        "Opposition": "Rhinos",
-        "Date": "2024/11/17",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "3",
         "Average": "3.00",
@@ -343,24 +325,6 @@
         "Opposition": "Limpopo Lillies",
         "Date": "2024/11/09",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "21",
-        "Average": "7.00",
-        "Strike-Rate": "33.33",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2024/11/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "21",
-        "Average": "5.25",
-        "Strike-Rate": "33.33",
-        "Opposition": "Rhinos",
-        "Date": "2024/11/17",
-        "Format": "OVERALL"
       }
     ],
     "bowling": [
@@ -383,5 +347,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/10/13",
+      "team": "Tuskers",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2024-10-13-dragons-tuskers",
+      "bat": {
+        "runs": "18",
+        "balls": 48
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/11/17",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2024-11-17-tuskers-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 1,
+        "T20": 3
+      },
+      "runs": {
+        "total": 21,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "18",
+        "format": "T20",
+        "date": "2024/10/13",
+        "slug": "2024-10-13-dragons-tuskers",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/10",
+        "format": "List A",
+        "date": "2024/11/09",
+        "slug": "2024-11-09-tuskers-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

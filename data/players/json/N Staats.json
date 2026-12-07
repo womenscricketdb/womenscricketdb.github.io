@@ -319,7 +319,7 @@
       {
         "Date": "2013/02/09",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "",
         "Match_Slug": "2013-02-09-tuskers-knights"
@@ -327,7 +327,7 @@
       {
         "Date": "2013/01/12",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-01-12-heat-knights"
@@ -459,33 +459,15 @@
         "Innings": "8",
         "Runs": "19",
         "Average": "2.71",
-        "Strike-Rate": "22.35",
-        "Opposition": "Heat",
-        "Date": "2013/01/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
-        "Runs": "19",
-        "Average": "2.38",
-        "Strike-Rate": "22.35",
-        "Opposition": "Tuskers",
-        "Date": "2013/02/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "10",
-        "Runs": "19",
-        "Average": "2.11",
         "Strike-Rate": "18.63",
         "Opposition": "Dolphins",
         "Date": "2013/02/10",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "21",
-        "Average": "2.10",
+        "Average": "2.62",
         "Strike-Rate": "17.95",
         "Opposition": "Dragons",
         "Date": "2013/03/23",
@@ -558,33 +540,15 @@
         "Innings": "8",
         "Runs": "19",
         "Average": "2.71",
-        "Strike-Rate": "22.35",
-        "Opposition": "Heat",
-        "Date": "2013/01/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "19",
-        "Average": "2.38",
-        "Strike-Rate": "22.35",
-        "Opposition": "Tuskers",
-        "Date": "2013/02/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "19",
-        "Average": "2.11",
         "Strike-Rate": "18.63",
         "Opposition": "Dolphins",
         "Date": "2013/02/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "21",
-        "Average": "2.10",
+        "Average": "2.62",
         "Strike-Rate": "17.95",
         "Opposition": "Dragons",
         "Date": "2013/03/23",
@@ -629,5 +593,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "11/12",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/10/08",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2011-10-08-heat-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/10/08",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2011-10-08-heat-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/03/23",
+      "team": "Knights",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2013-03-23-dragons-knights",
+      "bat": {
+        "runs": "2",
+        "balls": 15
+      },
+      "bowl": "0/48",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 11,
+        "T20": 0
+      },
+      "runs": {
+        "total": 21,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7*",
+        "format": "List A",
+        "date": "2012/02/12",
+        "slug": "2012-02-12-dolphins-knights",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/20",
+        "format": "List A",
+        "date": "2013/02/09",
+        "slug": "2013-02-09-tuskers-knights",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

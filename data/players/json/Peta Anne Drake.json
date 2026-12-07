@@ -368,7 +368,7 @@
       {
         "Date": "2007/10/27",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/19",
         "Fielding": "",
         "Match_Slug": "2007-10-27-boland-tuskers"
@@ -400,7 +400,7 @@
       {
         "Date": "2007/03/18",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-03-18-cobras-boland"
@@ -445,47 +445,29 @@
       },
       {
         "Innings": "3",
-        "Runs": "23",
-        "Average": "11.50",
-        "Strike-Rate": "47.92",
-        "Opposition": "Cobras",
-        "Date": "2007/03/18",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "29",
-        "Average": "9.67",
+        "Average": "14.50",
         "Strike-Rate": "41.43",
         "Opposition": "Dolphins",
         "Date": "2007/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "48",
-        "Average": "12.00",
+        "Average": "16.00",
         "Strike-Rate": "41.38",
         "Opposition": "Cobras",
         "Date": "2007/04/07",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "48",
-        "Average": "9.60",
+        "Average": "12.00",
         "Strike-Rate": "37.21",
         "Opposition": "Warriors",
         "Date": "2007/10/20",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "48",
-        "Average": "8.00",
-        "Strike-Rate": "37.21",
-        "Opposition": "Tuskers",
-        "Date": "2007/10/27",
         "Format": "List A"
       },
       {
@@ -508,47 +490,29 @@
       },
       {
         "Innings": "3",
-        "Runs": "23",
-        "Average": "11.50",
-        "Strike-Rate": "47.92",
-        "Opposition": "Cobras",
-        "Date": "2007/03/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "29",
-        "Average": "9.67",
+        "Average": "14.50",
         "Strike-Rate": "41.43",
         "Opposition": "Dolphins",
         "Date": "2007/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "48",
-        "Average": "12.00",
+        "Average": "16.00",
         "Strike-Rate": "41.38",
         "Opposition": "Cobras",
         "Date": "2007/04/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "48",
-        "Average": "9.60",
+        "Average": "12.00",
         "Strike-Rate": "37.21",
         "Opposition": "Warriors",
         "Date": "2007/10/20",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "48",
-        "Average": "8.00",
-        "Strike-Rate": "37.21",
-        "Opposition": "Tuskers",
-        "Date": "2007/10/27",
         "Format": "OVERALL"
       }
     ],
@@ -634,5 +598,95 @@
       "team": "Boland",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      },
+      {
+        "team": "Boland",
+        "first": "06/07",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/01/13",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2007-01-13-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "13",
+        "balls": 17
+      },
+      "bowl": "2/26",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2007/01/13",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2007-01-13-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "13",
+        "balls": 17
+      },
+      "bowl": "2/26",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/10/27",
+      "team": "Boland",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2007-10-27-boland-tuskers",
+      "bat": null,
+      "bowl": "1/19",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 48,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "19",
+        "format": "List A",
+        "date": "2007/04/07",
+        "slug": "2007-04-07-boland-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/26",
+        "format": "List A",
+        "date": "2007/01/13",
+        "slug": "2007-01-13-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
+  }
 }

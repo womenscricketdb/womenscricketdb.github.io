@@ -63,9 +63,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/01/20",
-        "Opposition": "Lions",
-        "Position": "7",
+        "Date": "2018/11/04",
+        "Opposition": "Iinyathi",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -74,9 +74,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2018/11/04",
-        "Opposition": "Iinyathi",
-        "Position": "9",
+        "Date": "2019/01/20",
+        "Opposition": "Lions",
+        "Position": "7",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -164,7 +164,7 @@
       {
         "Date": "2019/01/20",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-01-20-dragons-lions"
@@ -172,7 +172,7 @@
       {
         "Date": "2018/11/04",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-11-04-iinyathi-dragons"
@@ -182,78 +182,91 @@
       {
         "Date": "2019/02/02",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-02-02-dragons-boland"
       }
     ]
   },
-  "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2018/11/04",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2019/01/20",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2019/02/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2018/11/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2019/01/20",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Boland",
-        "Date": "2019/02/02",
-        "Format": "OVERALL"
-      }
-    ],
-    "bowling": []
-  },
   "titles": [
+    {
+      "season": "18/19",
+      "format": "List A",
+      "team": "Dragons",
+      "finish_type": "CHAMPION"
+    },
     {
       "season": "18/19",
       "format": "T20",
       "team": "Dragons",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/04",
+      "team": "Dragons",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2018-11-04-iinyathi-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/11/04",
+      "team": "Dragons",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2018-11-04-iinyathi-dragons",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2019/02/02",
+      "team": "Dragons",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2019-02-02-dragons-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

@@ -54,22 +54,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/11/23",
+        "Date": "2013/02/24",
         "Opposition": "Titans",
-        "Position": "4",
+        "Position": "2",
         "Runs": "0",
-        "Balls": "20",
+        "Balls": "5",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2013/02/24",
+        "Date": "2013/11/23",
         "Opposition": "Titans",
-        "Position": "2",
+        "Position": "4",
         "Runs": "0",
-        "Balls": "5",
+        "Balls": "20",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -317,5 +317,94 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "12/13",
+        "last": "14/15",
+        "captain": [
+          "13/14"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2013/02/24",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2013-02-24-titans-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": "0/59",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2013/02/24",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2013-02-24-titans-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": "0/59",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/11/15",
+      "team": "Limpopo Lillies",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2014-11-15-tuskers-limpopo-lillies",
+      "bat": {
+        "runs": "56",
+        "balls": 72
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 56,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "56",
+        "format": "List A",
+        "date": "2014/11/15",
+        "slug": "2014-11-15-tuskers-limpopo-lillies",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/59",
+        "format": "List A",
+        "date": "2013/02/24",
+        "slug": "2013-02-24-titans-limpopo-lillies",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

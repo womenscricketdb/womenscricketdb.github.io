@@ -266,22 +266,22 @@
       },
       {
         "Format": "T20",
-        "Date": "2013/10/19",
-        "Opposition": "Warriors",
-        "Position": "6",
+        "Date": "2013/10/13",
+        "Opposition": "Iinyathi",
+        "Position": "8",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "T20",
-        "Date": "2013/10/13",
-        "Opposition": "Iinyathi",
-        "Position": "8",
+        "Date": "2013/10/19",
+        "Opposition": "Warriors",
+        "Position": "6",
         "Runs": "0",
-        "Balls": "6",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -999,7 +999,7 @@
       {
         "Date": "2015/03/08",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-03-08-heat-kei"
@@ -1365,15 +1365,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "5",
-        "Runs": "14",
-        "Average": "3.50",
-        "Strike-Rate": "42.42",
-        "Opposition": "Heat",
-        "Date": "2015/03/08",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
@@ -1690,17 +1681,8 @@
       },
       {
         "Innings": "36",
-        "Runs": "85",
-        "Average": "2.43",
-        "Strike-Rate": "23.42",
-        "Opposition": "Heat",
-        "Date": "2015/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "37",
         "Runs": "86",
-        "Average": "2.39",
+        "Average": "2.46",
         "Strike-Rate": "23.12",
         "Opposition": "Heat",
         "Date": "2015/11/28",
@@ -1943,5 +1925,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "10/11",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/32",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": "0/32",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/11/28",
+      "team": "Kei",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2015-11-28-kei-heat",
+      "bat": {
+        "runs": "1",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 37,
+        "List A": 32,
+        "T20": 5
+      },
+      "runs": {
+        "total": 86,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "16",
+        "format": "List A",
+        "date": "2011/03/26",
+        "slug": "2011-03-26-kei-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/15",
+        "format": "List A",
+        "date": "2014/02/08",
+        "slug": "2014-02-08-badgers-kei",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
   }
 }

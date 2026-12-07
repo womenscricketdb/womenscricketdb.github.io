@@ -78,20 +78,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2005/12/11",
-        "Opposition": "Warriors",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "4",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2006/01/07",
-        "Opposition": "Knights",
-        "Position": "8",
+        "Date": "2005/11/12",
+        "Opposition": "Badgers",
+        "Position": "7",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -111,14 +100,25 @@
       },
       {
         "Format": "List A",
-        "Date": "2005/11/12",
-        "Opposition": "Badgers",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "0",
+        "Date": "2005/11/20",
+        "Opposition": "Knights",
+        "Position": "10",
+        "Runs": "0*",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2005/12/11",
+        "Opposition": "Warriors",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "4",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -238,7 +238,7 @@
       {
         "Date": "2006/01/07",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/0",
         "Fielding": "1 ct",
         "Match_Slug": "2006-01-07-boland-knights"
@@ -270,7 +270,7 @@
       {
         "Date": "2005/11/19",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2005-11-19-heat-boland"
@@ -278,7 +278,7 @@
       {
         "Date": "2005/11/12",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2005-11-12-badgers-boland"
@@ -290,109 +290,55 @@
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2005/11/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2005/11/19",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
+        "Average": "-",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2005/11/20",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "4.00",
         "Strike-Rate": "57.14",
         "Opposition": "Iinyathi",
         "Date": "2005/12/10",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "36.36",
         "Opposition": "Warriors",
         "Date": "2005/12/11",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "4",
-        "Average": "0.80",
-        "Strike-Rate": "36.36",
-        "Opposition": "Knights",
-        "Date": "2006/01/07",
         "Format": "List A"
       },
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2005/11/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2005/11/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
+        "Average": "-",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2005/11/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "4.00",
         "Strike-Rate": "57.14",
         "Opposition": "Iinyathi",
         "Date": "2005/12/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "36.36",
         "Opposition": "Warriors",
         "Date": "2005/12/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "4",
-        "Average": "0.80",
-        "Strike-Rate": "36.36",
-        "Opposition": "Knights",
-        "Date": "2006/01/07",
         "Format": "OVERALL"
       }
     ],
@@ -416,5 +362,83 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/12",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/12",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/01/07",
+      "team": "Boland",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2006-01-07-boland-knights",
+      "bat": null,
+      "bowl": "1/0",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2005/12/10",
+        "slug": "2005-12-10-iinyathi-boland",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/0",
+        "format": "List A",
+        "date": "2006/01/07",
+        "slug": "2006-01-07-boland-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

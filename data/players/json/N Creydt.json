@@ -255,5 +255,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "22/23",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/10/01",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2022-10-01-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "1",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/10/02",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2022-10-02-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "20*",
+        "balls": 22
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 21,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "20*",
+        "format": "T20",
+        "date": "2022/10/02",
+        "slug": "2022-10-02-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

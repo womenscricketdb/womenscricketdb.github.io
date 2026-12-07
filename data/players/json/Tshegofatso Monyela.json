@@ -19,6 +19,14 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Dragons",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "15.38"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Titans",
         "Innings": "1",
         "Runs": "1",
@@ -34,6 +42,22 @@
         "Strike-Rate": "0.00"
       },
       {
+        "Format": "List A",
+        "Opposition": "Rhinos",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "0.00",
+        "Strike-Rate": "0.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Dragons",
+        "Innings": "1",
+        "Runs": "7",
+        "Average": "7.00",
+        "Strike-Rate": "77.78"
+      },
+      {
         "Format": "T20",
         "Opposition": "Lions",
         "Innings": "1",
@@ -44,6 +68,14 @@
       {
         "Format": "T20",
         "Opposition": "Cobras",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Rhinos",
         "Innings": "0",
         "Runs": "0",
         "Average": "-",
@@ -61,11 +93,27 @@
       },
       {
         "Format": "List A",
+        "Venue": "Willowmoore Park Main Oval",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "15.38"
+      },
+      {
+        "Format": "List A",
         "Venue": "Hammanskraal Oval",
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "20.00"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Willowmoore Park Main Oval",
+        "Innings": "1",
+        "Runs": "7",
+        "Average": "7.00",
+        "Strike-Rate": "77.78"
       },
       {
         "Format": "T20",
@@ -79,23 +127,23 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "4",
-        "Runs": "15",
+        "Innings": "6",
+        "Runs": "17",
         "High Score": "7",
-        "Average": "5.00",
+        "Average": "3.40",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "21.13"
+        "Strike Rate*": "18.09"
       },
       {
         "Format": "T20",
-        "Innings": "1",
-        "Runs": "4",
-        "High Score": "4",
-        "Average": "-",
+        "Innings": "2",
+        "Runs": "11",
+        "High Score": "7",
+        "Average": "11.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "33.33"
+        "Strike Rate*": "52.38"
       }
     ],
     "top5": [
@@ -123,6 +171,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2026/10/10",
+        "Opposition": "Dragons",
+        "Position": "3",
+        "Runs": "2",
+        "Balls": "13",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "15.38"
+      },
+      {
+        "Format": "List A",
         "Date": "2023/02/04",
         "Opposition": "Titans",
         "Position": "4",
@@ -144,15 +203,15 @@
         "Strike-Rate": "0"
       },
       {
-        "Format": "List A",
-        "Date": "2021/10/28",
-        "Opposition": "Titans",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
+        "Format": "T20",
+        "Date": "2026/10/11",
+        "Opposition": "Dragons",
+        "Position": "3",
+        "Runs": "7",
+        "Balls": "9",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "77.78"
       },
       {
         "Format": "T20",
@@ -170,6 +229,17 @@
         "Date": "2022/10/02",
         "Opposition": "Cobras",
         "Position": "9",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/11/08",
+        "Opposition": "Rhinos",
+        "Position": "3",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -245,6 +315,40 @@
         "6s": "0",
         "Teams": "Dragons",
         "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "0",
+        "Runs": "2",
+        "Highest Score": "2",
+        "Average": "1.00",
+        "Strike-Rate": "8.70",
+        "100s": "0",
+        "50s": "0",
+        "0s": "1",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Eastern Storm",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "7",
+        "Highest Score": "7",
+        "Average": "7.00",
+        "Strike-Rate": "77.78",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Eastern Storm",
+        "Format": "T20"
       }
     ]
   },
@@ -345,37 +449,60 @@
         "Stumpings": "0",
         "Matches as Wicketkeeper": "0",
         "Matches as Captain": "0"
+      },
+      {
+        "Format": "T20",
+        "Catches": "3",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "0",
+        "Matches as Captain": "0"
       }
     ],
     "span": [
       {
         "Format": "List A",
-        "Teams Represented": "Dragons",
-        "Total Matches": "5",
+        "Teams Represented": "Dragons, Eastern Storm",
+        "Total Matches": "7",
         "First Match": "2021/02/23",
-        "Last Match": "2023/02/04",
-        "Career Span": "2021 - 2023"
+        "Last Match": "2026/11/07",
+        "Career Span": "2021 - 2026"
       },
       {
         "Format": "T20",
-        "Teams Represented": "Dragons",
-        "Total Matches": "2",
+        "Teams Represented": "Dragons, Eastern Storm",
+        "Total Matches": "4",
         "First Match": "2022/03/27",
-        "Last Match": "2022/10/02",
-        "Career Span": "2022 - 2022"
+        "Last Match": "2026/11/08",
+        "Career Span": "2022 - 2026"
       },
       {
         "Format": "Overall",
-        "Teams Represented": "Dragons",
-        "Total Matches": "7",
+        "Teams Represented": "Dragons, Eastern Storm",
+        "Total Matches": "11",
         "First Match": "2021/02/23",
-        "Last Match": "2023/02/04",
-        "Career Span": "2021 - 2023"
+        "Last Match": "2026/11/08",
+        "Career Span": "2021 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/11/07",
+        "Opponent": "Rhinos",
+        "Batting": "0 (10)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-07-rhinos-eastern-storm"
+      },
+      {
+        "Date": "2026/10/10",
+        "Opponent": "Dragons",
+        "Batting": "2 (13)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-10-eastern-storm-dragons"
+      },
       {
         "Date": "2023/02/04",
         "Opponent": "Titans",
@@ -387,7 +514,7 @@
       {
         "Date": "2021/10/28",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "",
         "Match_Slug": "2021-10-28-dragons-titans"
@@ -419,9 +546,25 @@
     ],
     "T20": [
       {
+        "Date": "2026/11/08",
+        "Opponent": "Rhinos",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "3 ct",
+        "Match_Slug": "2026-11-08-rhinos-eastern-storm"
+      },
+      {
+        "Date": "2026/10/11",
+        "Opponent": "Dragons",
+        "Batting": "7 (9)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-11-eastern-storm-dragons"
+      },
+      {
         "Date": "2022/10/02",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-10-02-dragons-cobras"
@@ -467,20 +610,29 @@
       },
       {
         "Innings": "4",
-        "Runs": "14",
-        "Average": "4.67",
-        "Strike-Rate": "21.21",
+        "Runs": "15",
+        "Average": "5.00",
+        "Strike-Rate": "21.13",
         "Opposition": "Titans",
-        "Date": "2021/10/28",
+        "Date": "2023/02/04",
         "Format": "List A"
       },
       {
         "Innings": "5",
-        "Runs": "15",
-        "Average": "3.75",
-        "Strike-Rate": "21.13",
-        "Opposition": "Titans",
-        "Date": "2023/02/04",
+        "Runs": "17",
+        "Average": "4.25",
+        "Strike-Rate": "20.24",
+        "Opposition": "Dragons",
+        "Date": "2026/10/10",
+        "Format": "List A"
+      },
+      {
+        "Innings": "6",
+        "Runs": "17",
+        "Average": "3.40",
+        "Strike-Rate": "18.09",
+        "Opposition": "Rhinos",
+        "Date": "2026/11/07",
         "Format": "List A"
       },
       {
@@ -494,11 +646,11 @@
       },
       {
         "Innings": "2",
-        "Runs": "4",
-        "Average": "4.00",
-        "Strike-Rate": "33.33",
-        "Opposition": "Cobras",
-        "Date": "2022/10/02",
+        "Runs": "11",
+        "Average": "11.00",
+        "Strike-Rate": "52.38",
+        "Opposition": "Dragons",
+        "Date": "2026/10/11",
         "Format": "T20"
       },
       {
@@ -530,38 +682,47 @@
       },
       {
         "Innings": "4",
-        "Runs": "14",
-        "Average": "4.67",
-        "Strike-Rate": "21.21",
-        "Opposition": "Titans",
-        "Date": "2021/10/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "18",
-        "Average": "6.00",
+        "Average": "9.00",
         "Strike-Rate": "23.08",
         "Opposition": "Lions",
         "Date": "2022/03/27",
         "Format": "OVERALL"
       },
       {
+        "Innings": "5",
+        "Runs": "19",
+        "Average": "6.33",
+        "Strike-Rate": "22.89",
+        "Opposition": "Titans",
+        "Date": "2023/02/04",
+        "Format": "OVERALL"
+      },
+      {
         "Innings": "6",
-        "Runs": "18",
-        "Average": "4.50",
-        "Strike-Rate": "23.08",
-        "Opposition": "Cobras",
-        "Date": "2022/10/02",
+        "Runs": "21",
+        "Average": "5.25",
+        "Strike-Rate": "21.88",
+        "Opposition": "Dragons",
+        "Date": "2026/10/10",
         "Format": "OVERALL"
       },
       {
         "Innings": "7",
-        "Runs": "19",
-        "Average": "3.80",
-        "Strike-Rate": "22.89",
-        "Opposition": "Titans",
-        "Date": "2023/02/04",
+        "Runs": "28",
+        "Average": "5.60",
+        "Strike-Rate": "26.67",
+        "Opposition": "Dragons",
+        "Date": "2026/10/11",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "8",
+        "Runs": "28",
+        "Average": "4.67",
+        "Strike-Rate": "24.35",
+        "Opposition": "Rhinos",
+        "Date": "2026/11/07",
         "Format": "OVERALL"
       }
     ],
@@ -611,5 +772,95 @@
       "team": "Dragons",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "20/21",
+        "last": "22/23",
+        "captain": []
+      },
+      {
+        "team": "Eastern Storm",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/02/23",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2021-02-23-dolphins-dragons",
+      "bat": {
+        "runs": "7*",
+        "balls": 29
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": "no_divisions"
+    },
+    "div1": {
+      "date": "2021/10/27",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2021-10-27-lions-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": "4/21",
+      "field": "1 ct"
+    },
+    "same": false,
+    "latest": {
+      "date": "2026/11/08",
+      "team": "Eastern Storm",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2026-11-08-rhinos-eastern-storm",
+      "bat": null,
+      "bowl": null,
+      "field": "3 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 7,
+        "T20": 4
+      },
+      "runs": {
+        "total": 28,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7*",
+        "format": "List A",
+        "date": "2021/02/23",
+        "slug": "2021-02-23-dolphins-dragons",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "4/21",
+        "format": "List A",
+        "date": "2021/10/27",
+        "slug": "2021-10-27-lions-dragons",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 5,
+        "stumped": 0
+      }
+    }
+  }
 }

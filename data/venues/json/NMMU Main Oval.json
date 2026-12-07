@@ -292,5 +292,89 @@
       "Metric": "Last Match",
       "Value": "2024/04/06"
     }
-  ]
+  ],
+  "page": {
+    "city": "George",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Tuskers",
+        "matches": 1,
+        "from": "23/24",
+        "to": "23/24"
+      },
+      {
+        "team": "Iinyathi",
+        "matches": 1,
+        "from": "23/24",
+        "to": "23/24"
+      },
+      {
+        "team": "Eastern Storm",
+        "matches": 1,
+        "from": "23/24",
+        "to": "23/24"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 3,
+        "first": "2024/04/03",
+        "last": "2024/04/06",
+        "bf": 2,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2024/04/06",
+        "season": "23/24",
+        "format": "List A",
+        "venue": "NMMU Main Oval",
+        "winner": "Eastern Storm",
+        "margin": "6",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2024-04-06-eastern-storm-kei",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Kei"
+      },
+      {
+        "date": "2024/04/04",
+        "season": "23/24",
+        "format": "List A",
+        "venue": "NMMU Main Oval",
+        "winner": "Iinyathi",
+        "margin": "45",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2024-04-04-iinyathi-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Eastern Storm"
+      },
+      {
+        "date": "2024/04/03",
+        "season": "23/24",
+        "format": "List A",
+        "venue": "NMMU Main Oval",
+        "winner": "Heat",
+        "margin": "41",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2024-04-03-tuskers-heat",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Heat"
+      }
+    ]
+  }
 }

@@ -13,12 +13,6 @@
       "Average Score": "120"
     },
     {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "120"
-    },
-    {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 2nd Innings Score",
@@ -31,12 +25,6 @@
       "Average Score": "26"
     },
     {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "26"
-    },
-    {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
@@ -45,12 +33,6 @@
     {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average Winning Score",
-      "Average Score": "120"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
       "Average Score": "120"
     }
@@ -70,7 +52,7 @@
       "Career Span": "2019 - 2019",
       "Rank": "2",
       "Value": "1",
-      "Player": "A Klingenberg"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "List A",
@@ -102,7 +84,7 @@
       "Career Span": "2019 - 2019",
       "Rank": "1",
       "Value": "1",
-      "Player": "A Klingenberg"
+      "Player": "Akani Mushwana"
     },
     {
       "Format": "List A",
@@ -110,7 +92,7 @@
       "Career Span": "2019 - 2019",
       "Rank": "2",
       "Value": "1",
-      "Player": "Akani Mushwana"
+      "Player": "Alacia Giles"
     },
     {
       "Format": "List A",
@@ -118,7 +100,7 @@
       "Career Span": "2019 - 2019",
       "Rank": "3",
       "Value": "1",
-      "Player": "Alacia Giles"
+      "Player": "Angel Mgwenya"
     },
     {
       "Format": "List A",
@@ -126,7 +108,7 @@
       "Career Span": "2019 - 2019",
       "Rank": "4",
       "Value": "1",
-      "Player": "Angel Mgwenya"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "List A",
@@ -502,5 +484,91 @@
       "Metric": "Last Match",
       "Value": "2022/11/27"
     }
-  ]
+  ],
+  "page": {
+    "city": "Emalahleni",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Rhinos",
+        "matches": 4,
+        "from": "19/20",
+        "to": "22/23"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2019/11/23",
+        "last": "2022/03/26",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 2,
+        "first": "2022/03/27",
+        "last": "2022/11/27",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2022/11/27",
+        "season": "22/23",
+        "format": "T20",
+        "venue": "Cambridge Academy",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2022-11-27-rhinos-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Eastern Storm"
+      },
+      {
+        "date": "2022/03/27",
+        "season": "21/22",
+        "format": "T20",
+        "venue": "Cambridge Academy",
+        "winner": "Heat",
+        "margin": "94",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-03-27-rhinos-heat",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2022/03/26",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "Cambridge Academy",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2022-03-26-rhinos-heat",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Heat"
+      },
+      {
+        "date": "2019/11/23",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "Cambridge Academy",
+        "winner": "Limpopo Lillies",
+        "margin": "1",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-11-23-rhinos-limpopo-lillies",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Limpopo Lillies"
+      }
+    ]
+  }
 }

@@ -207,17 +207,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2018/11/25",
-        "Opposition": "Knights",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2018/11/18",
         "Opposition": "Badgers",
         "Position": "9",
@@ -226,6 +215,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2018/11/25",
+        "Opposition": "Knights",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       },
       {
         "Format": "T20",
@@ -715,7 +715,7 @@
       {
         "Date": "2022/02/06",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2022-02-06-warriors-kei"
@@ -731,7 +731,7 @@
       {
         "Date": "2018/11/25",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/53",
         "Fielding": "",
         "Match_Slug": "2018-11-25-knights-kei"
@@ -834,32 +834,14 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Knights",
-        "Date": "2018/11/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Heat",
         "Date": "2019/01/20",
         "Format": "T20"
       },
       {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Warriors",
-        "Date": "2022/02/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.25",
+        "Average": "0.50",
         "Strike-Rate": "14.29",
         "Opposition": "Badgers",
         "Date": "2022/02/20",
@@ -894,89 +876,71 @@
       },
       {
         "Innings": "4",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "12.50",
-        "Opposition": "Knights",
-        "Date": "2018/11/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "4",
-        "Average": "0.80",
+        "Average": "1.00",
         "Strike-Rate": "28.57",
         "Opposition": "Heat",
         "Date": "2019/01/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "4",
-        "Average": "0.80",
+        "Average": "1.00",
         "Strike-Rate": "25.00",
         "Opposition": "Heat",
         "Date": "2019/01/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "4",
-        "Average": "0.80",
+        "Average": "1.00",
         "Strike-Rate": "22.22",
         "Opposition": "Knights",
         "Date": "2021/03/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "8",
-        "Average": "1.60",
+        "Average": "2.00",
         "Strike-Rate": "18.60",
         "Opposition": "Badgers",
         "Date": "2021/03/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "19",
-        "Average": "3.80",
+        "Average": "4.75",
         "Strike-Rate": "33.93",
         "Opposition": "Boland",
         "Date": "2021/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "23",
-        "Average": "4.60",
+        "Average": "5.75",
         "Strike-Rate": "38.98",
         "Opposition": "Warriors",
         "Date": "2021/03/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
-        "Runs": "23",
-        "Average": "3.83",
-        "Strike-Rate": "38.98",
-        "Opposition": "Warriors",
-        "Date": "2022/02/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "24",
-        "Average": "3.43",
+        "Average": "4.80",
         "Strike-Rate": "36.36",
         "Opposition": "Badgers",
         "Date": "2022/02/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "25",
-        "Average": "3.12",
+        "Average": "4.17",
         "Strike-Rate": "35.71",
         "Opposition": "Badgers",
         "Date": "2022/02/20",
@@ -1147,5 +1111,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "18/19",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/17",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2018-11-17-badgers-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": "0/33",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/02/20",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2022-02-20-badgers-kei",
+      "bat": {
+        "runs": "1",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 13,
+        "List A": 8,
+        "T20": 5
+      },
+      "runs": {
+        "total": 25,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "11*",
+        "format": "List A",
+        "date": "2021/03/06",
+        "slug": "2021-03-06-boland-kei",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/11",
+        "format": "T20",
+        "date": "2019/01/20",
+        "slug": "2019-01-20-kei-heat",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -253,7 +253,7 @@
       },
       {
         "Format": "T20",
-        "Date": "2022/02/27",
+        "Date": "2019/11/24",
         "Opposition": "Titans",
         "Position": "1",
         "Runs": "0",
@@ -264,7 +264,7 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/11/24",
+        "Date": "2022/02/27",
         "Opposition": "Titans",
         "Position": "1",
         "Runs": "0",
@@ -471,7 +471,7 @@
       {
         "Date": "2020/01/11",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2020-01-11-lions-cobras"
@@ -575,44 +575,35 @@
       },
       {
         "Innings": "4",
-        "Runs": "74",
-        "Average": "18.50",
-        "Strike-Rate": "74.75",
-        "Opposition": "Cobras",
-        "Date": "2020/01/11",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "96",
-        "Average": "19.20",
+        "Average": "24.00",
         "Strike-Rate": "80.00",
         "Opposition": "Cobras",
         "Date": "2022/02/05",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "126",
-        "Average": "21.00",
+        "Average": "25.20",
         "Strike-Rate": "90.65",
         "Opposition": "Eastern Storm",
         "Date": "2022/02/12",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "153",
-        "Average": "21.86",
+        "Average": "25.50",
         "Strike-Rate": "90.00",
         "Opposition": "Titans",
         "Date": "2022/02/26",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "154",
-        "Average": "19.25",
+        "Average": "22.00",
         "Strike-Rate": "86.52",
         "Opposition": "Dolphins",
         "Date": "2022/03/12",
@@ -710,71 +701,62 @@
       },
       {
         "Innings": "6",
-        "Runs": "83",
-        "Average": "16.60",
-        "Strike-Rate": "75.45",
-        "Opposition": "Cobras",
-        "Date": "2020/01/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
         "Runs": "105",
-        "Average": "17.50",
+        "Average": "21.00",
         "Strike-Rate": "80.15",
         "Opposition": "Cobras",
         "Date": "2022/02/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "135",
-        "Average": "19.29",
+        "Average": "22.50",
         "Strike-Rate": "90.00",
         "Opposition": "Eastern Storm",
         "Date": "2022/02/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "136",
-        "Average": "17.00",
+        "Average": "19.43",
         "Strike-Rate": "88.89",
         "Opposition": "Eastern Storm",
         "Date": "2022/02/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "163",
-        "Average": "18.11",
+        "Average": "20.38",
         "Strike-Rate": "88.59",
         "Opposition": "Titans",
         "Date": "2022/02/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "163",
-        "Average": "16.30",
+        "Average": "18.11",
         "Strike-Rate": "87.63",
         "Opposition": "Titans",
         "Date": "2022/02/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "164",
-        "Average": "14.91",
+        "Average": "16.40",
         "Strike-Rate": "84.54",
         "Opposition": "Dolphins",
         "Date": "2022/03/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "178",
-        "Average": "14.83",
+        "Average": "16.18",
         "Strike-Rate": "83.57",
         "Opposition": "Dolphins",
         "Date": "2022/03/13",
@@ -782,5 +764,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "19/20",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/11/02",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2019-11-02-lions-dolphins",
+      "bat": {
+        "runs": "9",
+        "balls": 34
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/11/02",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2019-11-02-lions-dolphins",
+      "bat": {
+        "runs": "9",
+        "balls": 34
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2022/03/13",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2022-03-13-lions-dolphins",
+      "bat": {
+        "runs": "14",
+        "balls": 19
+      },
+      "bowl": null,
+      "field": "3 st"
+    },
+    "tiles": {
+      "matches": {
+        "total": 13,
+        "List A": 8,
+        "T20": 5
+      },
+      "runs": {
+        "total": 178,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "37",
+        "format": "List A",
+        "date": "2019/11/23",
+        "slug": "2019-11-23-lions-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 9,
+        "caught": 5,
+        "stumped": 4
+      }
+    }
   }
 }

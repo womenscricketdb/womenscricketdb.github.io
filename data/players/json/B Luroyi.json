@@ -88,22 +88,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2019/02/02",
-        "Opposition": "Dragons",
+        "Date": "2019/01/12",
+        "Opposition": "Cobras",
         "Position": "11",
         "Runs": "0",
-        "Balls": "4",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2019/01/12",
-        "Opposition": "Cobras",
+        "Date": "2019/02/02",
+        "Opposition": "Dragons",
         "Position": "11",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -573,5 +573,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/17",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2018-11-17-boland-iinyathi",
+      "bat": {
+        "runs": "3*",
+        "balls": 6
+      },
+      "bowl": "0/18",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/11/17",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2018-11-17-boland-iinyathi",
+      "bat": {
+        "runs": "3*",
+        "balls": 6
+      },
+      "bowl": "0/18",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2019/02/03",
+      "team": "Boland",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2019-02-03-dragons-boland",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": "0/11",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3*",
+        "format": "List A",
+        "date": "2018/11/17",
+        "slug": "2018-11-17-boland-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/8",
+        "format": "List A",
+        "date": "2019/01/12",
+        "slug": "2019-01-12-boland-cobras",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

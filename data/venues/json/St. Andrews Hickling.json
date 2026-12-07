@@ -266,9 +266,41 @@
       "Format": "List A",
       "Record": "Largest Win by Wickets",
       "Value": "9",
+      "Team": "Knights",
+      "Opposition": "Iinyathi",
+      "Date": "2026/11/14"
+    },
+    {
+      "Format": "List A",
+      "Record": "Largest Win by Wickets",
+      "Value": "9",
       "Team": "Cobras",
       "Opposition": "Knights",
       "Date": "2015/04/08"
+    },
+    {
+      "Format": "T20",
+      "Record": "Highest Total",
+      "Value": "0",
+      "Team": "Knights",
+      "Opposition": "Iinyathi",
+      "Date": "2026/11/15"
+    },
+    {
+      "Format": "T20",
+      "Record": "Highest Total",
+      "Value": "0",
+      "Team": "Iinyathi",
+      "Opposition": "Knights",
+      "Date": "2026/11/15"
+    },
+    {
+      "Format": "T20",
+      "Record": "Largest Win by Runs",
+      "Value": "28",
+      "Team": "Iinyathi",
+      "Opposition": "Knights",
+      "Date": "2026/11/15"
     }
   ],
   "summary": [
@@ -278,11 +310,15 @@
     },
     {
       "Metric": "Total Matches",
-      "Value": "15"
+      "Value": "17"
     },
     {
       "Metric": "List A Matches",
-      "Value": "15"
+      "Value": "16"
+    },
+    {
+      "Metric": "T20 Matches",
+      "Value": "1"
     },
     {
       "Metric": "First Match",
@@ -290,7 +326,311 @@
     },
     {
       "Metric": "Last Match",
-      "Value": "2026/04/03"
+      "Value": "2026/11/15"
     }
-  ]
+  ],
+  "page": {
+    "city": "Bloemfontein",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Knights",
+        "matches": 6,
+        "from": "14/15",
+        "to": "26/27"
+      },
+      {
+        "team": "Lions",
+        "matches": 3,
+        "from": "14/15",
+        "to": "18/19"
+      },
+      {
+        "team": "Warriors",
+        "matches": 3,
+        "from": "14/15",
+        "to": "24/25"
+      },
+      {
+        "team": "Boland",
+        "matches": 2,
+        "from": "18/19",
+        "to": "25/26"
+      },
+      {
+        "team": "Dolphins",
+        "matches": 1,
+        "from": "18/19",
+        "to": "18/19"
+      },
+      {
+        "team": "Dragons",
+        "matches": 1,
+        "from": "18/19",
+        "to": "18/19"
+      },
+      {
+        "team": "Kei",
+        "matches": 1,
+        "from": "25/26",
+        "to": "25/26"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 16,
+        "first": "2015/04/07",
+        "last": "2026/11/14",
+        "bf": 7,
+        "ch": 7
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2026/11/15",
+        "last": "2026/11/15",
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2026/11/15",
+        "season": "26/27",
+        "format": "T20",
+        "venue": "St. Andrews Hickling",
+        "winner": "Iinyathi",
+        "margin": "28",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-11-15-knights-iinyathi",
+        "no_scorecard": true,
+        "home_team": "Knights",
+        "away_team": "Iinyathi"
+      },
+      {
+        "date": "2026/11/14",
+        "season": "26/27",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Knights",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2026-11-14-knights-iinyathi",
+        "no_scorecard": true,
+        "home_team": "Knights",
+        "away_team": "Iinyathi"
+      },
+      {
+        "date": "2026/04/03",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Boland",
+        "margin": "5",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2026-04-03-boland-rhinos",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2026/03/30",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Limpopo Lillies",
+        "margin": "80",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-03-30-kei-limpopo-lillies",
+        "no_scorecard": false,
+        "home_team": "Kei",
+        "away_team": "Limpopo Lillies"
+      },
+      {
+        "date": "2025/03/29",
+        "season": "24/25",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2025-03-29-warriors-limpopo-lillies",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Limpopo Lillies"
+      },
+      {
+        "date": "2019/03/29",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Dolphins",
+        "margin": "1",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-29-lions-dolphins",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2019/03/28",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Lions",
+        "margin": "6",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-28-boland-lions",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2019/03/27",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Dragons",
+        "margin": "3",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-27-dragons-titans",
+        "no_scorecard": false,
+        "home_team": "Dragons",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2019/03/26",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Iinyathi",
+        "margin": "1",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-03-26-knights-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Iinyathi"
+      },
+      {
+        "date": "2019/03/26",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Titans",
+        "margin": "147",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-03-26-dolphins-titans",
+        "no_scorecard": false,
+        "home_team": "Dolphins",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2019/03/25",
+        "season": "18/19",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Titans",
+        "margin": "6",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-03-25-lions-titans",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2015/04/11",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Dolphins",
+        "margin": "87",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2015-04-11-warriors-dolphins",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2015/04/10",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Dragons",
+        "margin": "5",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-04-10-warriors-dragons",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2015/04/10",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Knights",
+        "margin": "3",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2015-04-10-knights-dolphins",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2015/04/09",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Warriors",
+        "margin": "5",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2015-04-09-knights-warriors",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Warriors"
+      },
+      {
+        "date": "2015/04/08",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Cobras",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-04-08-knights-cobras",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2015/04/07",
+        "season": "14/15",
+        "format": "List A",
+        "venue": "St. Andrews Hickling",
+        "winner": "Lions",
+        "margin": "27",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2015-04-07-lions-dolphins",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dolphins"
+      }
+    ]
+  }
 }

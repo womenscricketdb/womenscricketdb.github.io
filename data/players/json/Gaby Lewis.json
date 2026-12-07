@@ -270,5 +270,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/10/25",
+      "team": "Badgers",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2025-10-25-dolphins-badgers",
+      "bat": {
+        "runs": "47",
+        "balls": 49
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2025/10/25",
+      "team": "Badgers",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2025-10-25-dolphins-badgers",
+      "bat": {
+        "runs": "47",
+        "balls": 49
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2025/10/26",
+      "team": "Badgers",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2025-10-26-dolphins-badgers",
+      "bat": {
+        "runs": "14",
+        "balls": 11
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 61,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "47",
+        "format": "List A",
+        "date": "2025/10/25",
+        "slug": "2025-10-25-dolphins-badgers",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

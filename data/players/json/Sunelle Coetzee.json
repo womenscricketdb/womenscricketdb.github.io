@@ -587,7 +587,7 @@
       {
         "Date": "2007/03/18",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/37",
         "Fielding": "",
         "Match_Slug": "2007-03-18-knights-badgers"
@@ -904,38 +904,38 @@
       },
       {
         "Innings": "19",
-        "Runs": "114",
-        "Average": "6.71",
-        "Strike-Rate": "48.93",
-        "Opposition": "Knights",
-        "Date": "2007/03/18",
-        "Format": "List A"
-      },
-      {
-        "Innings": "20",
         "Runs": "119",
-        "Average": "6.61",
+        "Average": "7.00",
         "Strike-Rate": "47.22",
         "Opposition": "Iinyathi",
         "Date": "2007/10/13",
         "Format": "List A"
       },
       {
-        "Innings": "21",
+        "Innings": "20",
         "Runs": "121",
-        "Average": "6.37",
+        "Average": "6.72",
         "Strike-Rate": "44.00",
         "Opposition": "Cobras",
         "Date": "2007/10/20",
         "Format": "List A"
       },
       {
-        "Innings": "22",
+        "Innings": "21",
         "Runs": "126",
-        "Average": "6.30",
+        "Average": "6.63",
         "Strike-Rate": "44.52",
         "Opposition": "Dolphins",
         "Date": "2007/10/27",
+        "Format": "List A"
+      },
+      {
+        "Innings": "22",
+        "Runs": "127",
+        "Average": "6.35",
+        "Strike-Rate": "43.79",
+        "Opposition": "Boland",
+        "Date": "2007/11/03",
         "Format": "List A"
       },
       {
@@ -943,23 +943,14 @@
         "Runs": "127",
         "Average": "6.05",
         "Strike-Rate": "43.79",
-        "Opposition": "Boland",
-        "Date": "2007/11/03",
+        "Opposition": "Warriors",
+        "Date": "2007/11/17",
         "Format": "List A"
       },
       {
         "Innings": "24",
         "Runs": "127",
         "Average": "5.77",
-        "Strike-Rate": "43.79",
-        "Opposition": "Warriors",
-        "Date": "2007/11/17",
-        "Format": "List A"
-      },
-      {
-        "Innings": "25",
-        "Runs": "127",
-        "Average": "5.52",
         "Strike-Rate": "43.34",
         "Opposition": "Iinyathi",
         "Date": "2010/02/13",
@@ -1129,38 +1120,38 @@
       },
       {
         "Innings": "19",
-        "Runs": "114",
-        "Average": "6.71",
-        "Strike-Rate": "48.93",
-        "Opposition": "Knights",
-        "Date": "2007/03/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "20",
         "Runs": "119",
-        "Average": "6.61",
+        "Average": "7.00",
         "Strike-Rate": "47.22",
         "Opposition": "Iinyathi",
         "Date": "2007/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "21",
+        "Innings": "20",
         "Runs": "121",
-        "Average": "6.37",
+        "Average": "6.72",
         "Strike-Rate": "44.00",
         "Opposition": "Cobras",
         "Date": "2007/10/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "22",
+        "Innings": "21",
         "Runs": "126",
-        "Average": "6.30",
+        "Average": "6.63",
         "Strike-Rate": "44.52",
         "Opposition": "Dolphins",
         "Date": "2007/10/27",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "22",
+        "Runs": "127",
+        "Average": "6.35",
+        "Strike-Rate": "43.79",
+        "Opposition": "Boland",
+        "Date": "2007/11/03",
         "Format": "OVERALL"
       },
       {
@@ -1168,23 +1159,14 @@
         "Runs": "127",
         "Average": "6.05",
         "Strike-Rate": "43.79",
-        "Opposition": "Boland",
-        "Date": "2007/11/03",
+        "Opposition": "Warriors",
+        "Date": "2007/11/17",
         "Format": "OVERALL"
       },
       {
         "Innings": "24",
         "Runs": "127",
         "Average": "5.77",
-        "Strike-Rate": "43.79",
-        "Opposition": "Warriors",
-        "Date": "2007/11/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "25",
-        "Runs": "127",
-        "Average": "5.52",
         "Strike-Rate": "43.34",
         "Opposition": "Iinyathi",
         "Date": "2010/02/13",
@@ -1607,5 +1589,96 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "05/06",
+        "last": "09/10",
+        "captain": [
+          "05/06",
+          "06/07",
+          "07/08"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2005/11/12",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "2",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/12",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "2",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2010/02/13",
+      "team": "Badgers",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2010-02-13-iinyathi-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 25,
+        "List A": 25,
+        "T20": 0
+      },
+      "runs": {
+        "total": 127,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "38",
+        "format": "List A",
+        "date": "2007/01/27",
+        "slug": "2007-01-27-cobras-badgers",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 23,
+        "List A": 23,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "5/24",
+        "format": "List A",
+        "date": "2006/03/12",
+        "slug": "2006-03-12-knights-badgers",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

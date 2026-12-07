@@ -88,17 +88,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2025/03/30",
-        "Opposition": "Eastern Storm",
-        "Position": "5",
-        "Runs": "0",
-        "Balls": "2",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2018/10/27",
         "Opposition": "Titans",
         "Position": "11",
@@ -109,10 +98,21 @@
         "Strike-Rate": "0"
       },
       {
+        "Format": "List A",
+        "Date": "2025/03/30",
+        "Opposition": "Eastern Storm",
+        "Position": "5",
+        "Runs": "0",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
         "Format": "T20",
-        "Date": "2018/11/18",
-        "Opposition": "Iinyathi",
-        "Position": "10",
+        "Date": "2018/10/28",
+        "Opposition": "Titans",
+        "Position": "7",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -121,9 +121,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2018/10/28",
-        "Opposition": "Titans",
-        "Position": "7",
+        "Date": "2018/11/18",
+        "Opposition": "Iinyathi",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -281,7 +281,7 @@
       {
         "Date": "2018/11/18",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-11-18-boland-iinyathi"
@@ -289,7 +289,7 @@
       {
         "Date": "2018/10/28",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-10-28-titans-boland"
@@ -329,24 +329,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2018/10/28",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2018/11/18",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Titans",
         "Date": "2018/10/27",
@@ -357,32 +339,14 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Titans",
-        "Date": "2018/10/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Iinyathi",
-        "Date": "2018/11/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Eastern Storm",
         "Date": "2025/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.20",
+        "Average": "0.33",
         "Strike-Rate": "9.09",
         "Opposition": "Rhinos",
         "Date": "2025/04/02",
@@ -390,5 +354,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "18/19",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/10/27",
+      "team": "Boland",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2018-10-27-titans-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/10/27",
+      "team": "Boland",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2018-10-27-titans-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2025/04/02",
+      "team": "Boland",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2025-04-02-boland-rhinos",
+      "bat": {
+        "runs": "1",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2025/04/02",
+        "slug": "2025-04-02-boland-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

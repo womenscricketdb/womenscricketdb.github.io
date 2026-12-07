@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/venues.html">
     <meta name="description" content="Ground-by-ground scoring history for every venue in South African women's domestic cricket.">
@@ -36,7 +37,7 @@
         .wca-venue-map-card {
             background: var(--wca-surface);
             border: 1px solid var(--wca-border);
-            border-radius: 10px;
+            border-radius: var(--wca-radius);
             padding: 1rem;
             margin-bottom: 2rem;
         }
@@ -53,13 +54,14 @@
         .wca-venue-list-item {
             display: block;
             padding: 0.6rem 0.9rem;
-            border-radius: 6px;
-            color: var(--wca-text);
+            border-radius: var(--wca-radius-sm);
+            color: var(--wca-link);
             text-decoration: none;
             font-family: var(--wca-font-body);
         }
-        .wca-venue-list-item:hover { background: var(--wca-surface-raised); color: #fff; text-decoration:none; }
+        .wca-venue-list-item:hover { background: var(--wca-surface-raised); color: var(--wca-link-hover); text-decoration:none; }
         .wca-venue-list-item .city { color: var(--wca-text-dim); font-size: 0.8rem; }
+        .wca-text-row .lbl { min-width: 2.6rem; }
         .wca-venue-team-logo {
             height: 18px;
             width: 18px;
@@ -79,17 +81,20 @@
 
     <div class="wca-venue-map-card">
         <div id="venueMap"></div>
-        <div class="hint">Hover a marker for the city and its grounds (on touch, tap once to see it, tap again to open), or pick from the list if a city/town has more than one. White markers are a team's home ground.</div>
+        <div class="hint">Gold markers are a team's home ground. Hover a marker for the city and its grounds (on a phone, tap once to see them and again to open).</div>
     </div>
 
-    <div class="wca-format-toggle" id="homeGroundToggle">
-        <button type="button" class="active" data-mode="all">All Venues</button>
-        <button type="button" data-mode="home">Home Grounds Only</button>
+    <div class="wca-text-row"><span class="lbl">Show</span>
+        <div class="wca-format-toggle" id="homeGroundToggle">
+            <button type="button" class="active" data-mode="all">All venues</button>
+            <button type="button" data-mode="home">Home grounds only</button>
+        </div>
     </div>
-
-    <div class="wca-format-toggle" id="clusterToggle" style="margin-top:0.5rem;">
-        <button type="button" data-cluster="on">Group Nearby</button>
-        <button type="button" data-cluster="off">Individual</button>
+    <div class="wca-text-row"><span class="lbl">Map</span>
+        <div class="wca-format-toggle" id="clusterToggle">
+            <button type="button" data-cluster="on">Group nearby</button>
+            <button type="button" data-cluster="off">Individual grounds</button>
+        </div>
     </div>
 
     <div class="wca-alpha-strip" id="alphaStrip"></div>

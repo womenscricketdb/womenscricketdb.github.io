@@ -255,5 +255,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "11/12",
+        "last": "11/12",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/02/26",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2012-02-26-rhinos-lions",
+      "bat": {
+        "runs": "29*",
+        "balls": 0
+      },
+      "bowl": "4/11",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/02/26",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2012-02-26-rhinos-lions",
+      "bat": {
+        "runs": "29*",
+        "balls": 0
+      },
+      "bowl": "4/11",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/03/24",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2012-03-24-lions-titans",
+      "bat": {
+        "runs": "9",
+        "balls": 20
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 38,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "29*",
+        "format": "List A",
+        "date": "2012/02/26",
+        "slug": "2012-02-26-rhinos-lions",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "4/11",
+        "format": "List A",
+        "date": "2012/02/26",
+        "slug": "2012-02-26-rhinos-lions",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

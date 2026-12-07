@@ -193,7 +193,7 @@
       {
         "Date": "2008/03/29",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-03-29-rhinos-badgers"
@@ -254,15 +254,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Rhinos",
-        "Date": "2008/03/29",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "0",
         "Average": "-",
@@ -288,15 +279,6 @@
         "Opposition": "Eastern Storm",
         "Date": "2008/03/28",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Rhinos",
-        "Date": "2008/03/29",
-        "Format": "OVERALL"
       }
     ],
     "bowling": [
@@ -319,5 +301,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/03/26",
+      "team": "Badgers",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2008-03-26-dragons-badgers",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": "0/22",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2008/03/29",
+      "team": "Badgers",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2008-03-29-rhinos-badgers",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0*",
+        "format": "List A",
+        "date": "2008/03/26",
+        "slug": "2008-03-26-dragons-badgers",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/22",
+        "format": "List A",
+        "date": "2008/03/26",
+        "slug": "2008-03-26-dragons-badgers",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

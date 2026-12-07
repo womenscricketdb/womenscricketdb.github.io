@@ -266,5 +266,103 @@
       "Metric": "Last Match",
       "Value": "2008/03/29"
     }
-  ]
+  ],
+  "page": {
+    "city": "Pretoria",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Eastern Storm",
+        "matches": 2,
+        "from": "07/08",
+        "to": "07/08"
+      },
+      {
+        "team": "Heat",
+        "matches": 1,
+        "from": "07/08",
+        "to": "07/08"
+      },
+      {
+        "team": "Rhinos",
+        "matches": 1,
+        "from": "07/08",
+        "to": "07/08"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 4,
+        "first": "2008/03/26",
+        "last": "2008/03/29",
+        "bf": 0,
+        "ch": 3
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2008/03/29",
+        "season": "07/08",
+        "format": "List A",
+        "venue": "UP 4 Oval",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "No Result",
+        "slug": "2008-03-29-eastern-storm-tuskers",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Tuskers"
+      },
+      {
+        "date": "2008/03/28",
+        "season": "07/08",
+        "format": "List A",
+        "venue": "UP 4 Oval",
+        "winner": "Eastern Storm",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2008-03-28-eastern-storm-badgers",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2008/03/27",
+        "season": "07/08",
+        "format": "List A",
+        "venue": "UP 4 Oval",
+        "winner": "Cobras",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2008-03-27-rhinos-cobras",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2008/03/26",
+        "season": "07/08",
+        "format": "List A",
+        "venue": "UP 4 Oval",
+        "winner": "Tuskers",
+        "margin": "6",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2008-03-26-heat-tuskers",
+        "no_scorecard": false,
+        "home_team": "Heat",
+        "away_team": "Tuskers"
+      }
+    ]
+  }
 }

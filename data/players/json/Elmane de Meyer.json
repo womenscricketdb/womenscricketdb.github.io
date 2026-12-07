@@ -126,6 +126,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2007/03/17",
+        "Opposition": "Dragons",
+        "Position": "8",
+        "Runs": "13",
+        "Balls": "15",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "86.67"
+      },
+      {
+        "Format": "List A",
         "Date": "2007/10/13",
         "Opposition": "Knights",
         "Position": "5",
@@ -159,14 +170,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/02/27",
+        "Date": "2007/03/17",
         "Opposition": "Lions",
-        "Position": "9",
-        "Runs": "2",
-        "Balls": "0",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -332,18 +343,18 @@
       {
         "Format": "List A",
         "Date": "2007/03/17",
-        "Opposition": "Dragons",
-        "Figures": "1-23",
-        "Overs": "4",
-        "Economy": "5.75"
-      },
-      {
-        "Format": "List A",
-        "Date": "2007/03/17",
         "Opposition": "Lions",
         "Figures": "1-16",
         "Overs": "5",
         "Economy": "3.2"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/03/17",
+        "Opposition": "Dragons",
+        "Figures": "1-23",
+        "Overs": "4",
+        "Economy": "5.75"
       },
       {
         "Format": "List A",
@@ -770,5 +781,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "06/07",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/03/17",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-03-17-dragons-rhinos",
+      "bat": {
+        "runs": "13",
+        "balls": 15
+      },
+      "bowl": "1/23",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2007/03/17",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-03-17-dragons-rhinos",
+      "bat": {
+        "runs": "13",
+        "balls": 15
+      },
+      "bowl": "1/23",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/02/27",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2011-02-27-rhinos-lions",
+      "bat": {
+        "runs": "2",
+        "balls": 0
+      },
+      "bowl": "0/18",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "runs": {
+        "total": 52,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "17",
+        "format": "List A",
+        "date": "2011/02/12",
+        "slug": "2011-02-12-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/27",
+        "format": "List A",
+        "date": "2011/02/12",
+        "slug": "2011-02-12-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

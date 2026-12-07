@@ -7,20 +7,14 @@
       "Average Score": "130"
     },
     {
-      "Format": "List A",
+      "Format": "T20",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
-      "Average Score": "130"
+      "Average Score": "30"
     },
     {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "60.5"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
       "Average Score": "60.5"
     },
@@ -31,10 +25,10 @@
       "Average Score": "131"
     },
     {
-      "Format": "List A",
+      "Format": "T20",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "131"
+      "Average Score": "34"
     },
     {
       "Format": "T20",
@@ -43,32 +37,20 @@
       "Average Score": "50"
     },
     {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "50"
-    },
-    {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
       "Average Score": "131"
     },
     {
-      "Format": "List A",
+      "Format": "T20",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
-      "Average Score": "131"
+      "Average Score": "34"
     },
     {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average Winning Score",
-      "Average Score": "62.5"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
       "Average Score": "62.5"
     }
@@ -552,5 +534,91 @@
       "Metric": "Last Match",
       "Value": "2026/03/08"
     }
-  ]
+  ],
+  "page": {
+    "city": "Johannesburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 4,
+        "from": "21/22",
+        "to": "25/26"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2022/03/12",
+        "last": "2026/03/07",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 2,
+        "first": "2022/03/13",
+        "last": "2026/03/08",
+        "bf": 1,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2026/03/08",
+        "season": "25/26",
+        "format": "T20",
+        "venue": "Steyn City",
+        "winner": "Lions",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2026-03-08-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2026/03/07",
+        "season": "25/26",
+        "format": "List A",
+        "venue": "Steyn City",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2026-03-07-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2022/03/13",
+        "season": "21/22",
+        "format": "T20",
+        "venue": "Steyn City",
+        "winner": "Lions",
+        "margin": "25",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-03-13-lions-dolphins",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2022/03/12",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "Steyn City",
+        "winner": "Dolphins",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2022-03-12-lions-dolphins",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dolphins"
+      }
+    ]
+  }
 }

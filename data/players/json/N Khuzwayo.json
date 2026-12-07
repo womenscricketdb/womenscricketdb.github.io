@@ -247,5 +247,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2020/02/01",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2020-02-01-tuskers-limpopo-lillies",
+      "bat": {
+        "runs": "6",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/03/08",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2020-03-08-eastern-storm-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2020/02/01",
+        "slug": "2020-02-01-tuskers-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

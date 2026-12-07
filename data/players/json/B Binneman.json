@@ -894,7 +894,7 @@
       {
         "Date": "2017/10/14",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-10-14-tuskers-rhinos"
@@ -1278,24 +1278,15 @@
         "Innings": "18",
         "Runs": "209",
         "Average": "12.29",
-        "Strike-Rate": "42.74",
-        "Opposition": "Tuskers",
-        "Date": "2017/10/14",
-        "Format": "List A"
-      },
-      {
-        "Innings": "19",
-        "Runs": "209",
-        "Average": "11.61",
         "Strike-Rate": "41.47",
         "Opposition": "Eastern Storm",
         "Date": "2017/11/11",
         "Format": "List A"
       },
       {
-        "Innings": "20",
+        "Innings": "19",
         "Runs": "214",
-        "Average": "11.26",
+        "Average": "11.89",
         "Strike-Rate": "41.00",
         "Opposition": "Dolphins",
         "Date": "2018/01/13",
@@ -1629,33 +1620,24 @@
         "Innings": "27",
         "Runs": "368",
         "Average": "14.72",
-        "Strike-Rate": "50.34",
-        "Opposition": "Tuskers",
-        "Date": "2017/10/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "28",
-        "Runs": "368",
-        "Average": "14.15",
         "Strike-Rate": "49.33",
         "Opposition": "Eastern Storm",
         "Date": "2017/11/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "29",
+        "Innings": "28",
         "Runs": "383",
-        "Average": "14.19",
+        "Average": "14.73",
         "Strike-Rate": "50.00",
         "Opposition": "Eastern Storm",
         "Date": "2017/11/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "30",
+        "Innings": "29",
         "Runs": "388",
-        "Average": "13.86",
+        "Average": "14.37",
         "Strike-Rate": "49.49",
         "Opposition": "Dolphins",
         "Date": "2018/01/13",
@@ -1844,5 +1826,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "09/10",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/01/10",
+      "team": "Rhinos",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2010-01-10-rhinos-titans",
+      "bat": {
+        "runs": "12",
+        "balls": 55
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2010/01/10",
+      "team": "Rhinos",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2010-01-10-rhinos-titans",
+      "bat": {
+        "runs": "12",
+        "balls": 55
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/01/13",
+      "team": "Rhinos",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2018-01-13-dolphins-rhinos",
+      "bat": {
+        "runs": "5",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 30,
+        "List A": 20,
+        "T20": 10
+      },
+      "runs": {
+        "total": 388,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "62",
+        "format": "List A",
+        "date": "2015/10/10",
+        "slug": "2015-10-10-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "3/38",
+        "format": "T20",
+        "date": "2015/02/22",
+        "slug": "2015-02-22-dragons-rhinos",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
   }
 }

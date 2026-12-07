@@ -851,7 +851,7 @@
       {
         "Date": "2014/01/12",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "",
         "Match_Slug": "2014-01-12-boland-kei"
@@ -1313,53 +1313,44 @@
       },
       {
         "Innings": "26",
-        "Runs": "23",
-        "Average": "1.44",
-        "Strike-Rate": "11.22",
-        "Opposition": "Boland",
-        "Date": "2014/01/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "27",
         "Runs": "24",
-        "Average": "1.41",
+        "Average": "1.50",
         "Strike-Rate": "11.32",
         "Opposition": "Badgers",
         "Date": "2014/01/18",
         "Format": "List A"
       },
       {
-        "Innings": "28",
+        "Innings": "27",
         "Runs": "25",
-        "Average": "1.39",
+        "Average": "1.47",
         "Strike-Rate": "9.62",
         "Opposition": "Iinyathi",
         "Date": "2014/01/25",
         "Format": "List A"
       },
       {
-        "Innings": "29",
+        "Innings": "28",
         "Runs": "27",
-        "Average": "1.42",
+        "Average": "1.50",
         "Strike-Rate": "9.22",
         "Opposition": "Warriors",
         "Date": "2014/11/15",
         "Format": "List A"
       },
       {
-        "Innings": "30",
+        "Innings": "29",
         "Runs": "28",
-        "Average": "1.47",
+        "Average": "1.56",
         "Strike-Rate": "9.21",
         "Opposition": "Badgers",
         "Date": "2014/11/29",
         "Format": "List A"
       },
       {
-        "Innings": "31",
+        "Innings": "30",
         "Runs": "28",
-        "Average": "1.40",
+        "Average": "1.47",
         "Strike-Rate": "9.09",
         "Opposition": "Badgers",
         "Date": "2018/11/17",
@@ -1628,71 +1619,62 @@
       },
       {
         "Innings": "27",
-        "Runs": "26",
-        "Average": "1.62",
-        "Strike-Rate": "12.15",
-        "Opposition": "Boland",
-        "Date": "2014/01/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "28",
         "Runs": "27",
-        "Average": "1.59",
+        "Average": "1.69",
         "Strike-Rate": "12.22",
         "Opposition": "Badgers",
         "Date": "2014/01/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "29",
+        "Innings": "28",
         "Runs": "28",
-        "Average": "1.56",
+        "Average": "1.65",
         "Strike-Rate": "10.41",
         "Opposition": "Iinyathi",
         "Date": "2014/01/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "30",
+        "Innings": "29",
         "Runs": "30",
-        "Average": "1.58",
+        "Average": "1.67",
         "Strike-Rate": "9.93",
         "Opposition": "Warriors",
         "Date": "2014/11/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "31",
+        "Innings": "30",
         "Runs": "31",
-        "Average": "1.63",
+        "Average": "1.72",
         "Strike-Rate": "9.90",
         "Opposition": "Badgers",
         "Date": "2014/11/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "32",
+        "Innings": "31",
         "Runs": "31",
-        "Average": "1.63",
+        "Average": "1.72",
         "Strike-Rate": "9.72",
         "Opposition": "Badgers",
         "Date": "2014/11/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "33",
+        "Innings": "32",
         "Runs": "31",
-        "Average": "1.55",
+        "Average": "1.63",
         "Strike-Rate": "9.60",
         "Opposition": "Badgers",
         "Date": "2018/11/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "34",
+        "Innings": "33",
         "Runs": "31",
-        "Average": "1.48",
+        "Average": "1.55",
         "Strike-Rate": "9.39",
         "Opposition": "Badgers",
         "Date": "2018/11/18",
@@ -2259,5 +2241,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "10/11",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "2*",
+        "balls": 5
+      },
+      "bowl": "1/41",
+      "field": "2 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2010-10-09-badgers-kei",
+      "bat": {
+        "runs": "2*",
+        "balls": 5
+      },
+      "bowl": "1/41",
+      "field": "2 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/11/18",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2018-11-18-badgers-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": "1/22",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 34,
+        "List A": 31,
+        "T20": 3
+      },
+      "runs": {
+        "total": 31,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4*",
+        "format": "List A",
+        "date": "2011/01/16",
+        "slug": "2011-01-16-kei-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 13,
+        "List A": 10,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "2/58",
+        "format": "T20",
+        "date": "2014/11/30",
+        "slug": "2014-11-30-kei-badgers",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 7,
+        "caught": 7,
+        "stumped": 0
+      }
+    }
   }
 }

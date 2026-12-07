@@ -270,5 +270,92 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      },
+      {
+        "team": "Titans",
+        "first": "09/10",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/03/26",
+      "team": "Badgers",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2008-03-26-dragons-badgers",
+      "bat": {
+        "runs": "24",
+        "balls": 46
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/10/04",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2009-10-04-titans-rhinos",
+      "bat": {
+        "runs": "9",
+        "balls": 23
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2009/10/04",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2009-10-04-titans-rhinos",
+      "bat": {
+        "runs": "9",
+        "balls": 23
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 34,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "24",
+        "format": "List A",
+        "date": "2008/03/26",
+        "slug": "2008-03-26-dragons-badgers",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

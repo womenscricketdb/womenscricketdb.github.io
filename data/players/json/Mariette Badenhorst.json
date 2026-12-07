@@ -314,5 +314,88 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": [
+          "05/06"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "16",
+        "balls": 36
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "16",
+        "balls": 36
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/03/12",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-03-12-rhinos-dragons",
+      "bat": {
+        "runs": "2*",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 38,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "16",
+        "format": "List A",
+        "date": "2005/10/02",
+        "slug": "2005-10-02-rhinos-lions",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

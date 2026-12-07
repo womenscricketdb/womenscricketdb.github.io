@@ -145,6 +145,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2020/02/02",
+        "Opposition": "Limpopo Lillies",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
         "Date": "2020/03/08",
         "Opposition": "Eastern Storm",
         "Position": "7",
@@ -158,17 +169,6 @@
         "Format": "T20",
         "Date": "2022/01/23",
         "Opposition": "Rhinos",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2020/02/02",
-        "Opposition": "Limpopo Lillies",
         "Position": "10",
         "Runs": "0",
         "Balls": "0",
@@ -427,7 +427,7 @@
       {
         "Date": "2022/01/23",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-01-23-rhinos-tuskers"
@@ -443,7 +443,7 @@
       {
         "Date": "2020/02/02",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
         "Match_Slug": "2020-02-02-tuskers-limpopo-lillies"
@@ -500,27 +500,9 @@
         "Innings": "2",
         "Runs": "1",
         "Average": "1.00",
-        "Strike-Rate": "14.29",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2020/02/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "1",
-        "Average": "0.50",
         "Strike-Rate": "4.55",
         "Opposition": "Eastern Storm",
         "Date": "2020/03/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "4.55",
-        "Opposition": "Rhinos",
-        "Date": "2022/01/23",
         "Format": "T20"
       },
       {
@@ -554,36 +536,18 @@
         "Innings": "4",
         "Runs": "2",
         "Average": "1.00",
-        "Strike-Rate": "4.76",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2020/02/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "2",
-        "Average": "0.67",
         "Strike-Rate": "4.65",
         "Opposition": "Eastern Storm",
         "Date": "2020/03/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "2",
-        "Average": "0.50",
+        "Average": "0.67",
         "Strike-Rate": "3.45",
         "Opposition": "Eastern Storm",
         "Date": "2020/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "2",
-        "Average": "0.40",
-        "Strike-Rate": "3.45",
-        "Opposition": "Rhinos",
-        "Date": "2022/01/23",
         "Format": "OVERALL"
       }
     ],
@@ -679,5 +643,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "19/20",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/11/16",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2019-11-16-heat-tuskers",
+      "bat": {
+        "runs": "1*",
+        "balls": 23
+      },
+      "bowl": "0/20",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/01/23",
+      "team": "Tuskers",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2022-01-23-rhinos-tuskers",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1*",
+        "format": "List A",
+        "date": "2019/11/16",
+        "slug": "2019-11-16-heat-tuskers",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/6",
+        "format": "T20",
+        "date": "2020/02/02",
+        "slug": "2020-02-02-tuskers-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -224,7 +224,7 @@
       {
         "Date": "2006/02/05",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-02-05-limpopo-lillies-lions"
@@ -252,26 +252,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "17",
-        "Average": "8.50",
-        "Strike-Rate": "42.50",
-        "Opposition": "Lions",
-        "Date": "2006/02/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "23",
-        "Average": "7.67",
+        "Average": "11.50",
         "Strike-Rate": "48.94",
         "Opposition": "Titans",
         "Date": "2006/10/08",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "29",
-        "Average": "7.25",
+        "Average": "9.67",
         "Strike-Rate": "44.62",
         "Opposition": "Rhinos",
         "Date": "2007/01/13",
@@ -288,26 +279,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "17",
-        "Average": "8.50",
-        "Strike-Rate": "42.50",
-        "Opposition": "Lions",
-        "Date": "2006/02/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "23",
-        "Average": "7.67",
+        "Average": "11.50",
         "Strike-Rate": "48.94",
         "Opposition": "Titans",
         "Date": "2006/10/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "29",
-        "Average": "7.25",
+        "Average": "9.67",
         "Strike-Rate": "44.62",
         "Opposition": "Rhinos",
         "Date": "2007/01/13",
@@ -315,5 +297,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/01/29",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2006-01-29-limpopo-lillies-titans",
+      "bat": {
+        "runs": "17",
+        "balls": 40
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/01/29",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2006-01-29-limpopo-lillies-titans",
+      "bat": {
+        "runs": "17",
+        "balls": 40
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/01/13",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2007-01-13-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "6",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 29,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "17",
+        "format": "List A",
+        "date": "2006/01/29",
+        "slug": "2006-01-29-limpopo-lillies-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -117,19 +117,19 @@
       },
       {
         "Format": "List A",
-        "Venue": "Recreation Ground",
-        "Innings": "1",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "-"
-      },
-      {
-        "Format": "List A",
         "Venue": "Fort Hare University",
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "5.88"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Recreation Ground",
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "-"
       },
       {
         "Format": "T20",
@@ -1666,5 +1666,95 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "10/11",
+        "last": "14/15",
+        "captain": [
+          "11/12",
+          "12/13"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2011/01/15",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2011-01-15-iinyathi-kei",
+      "bat": {
+        "runs": "1",
+        "balls": 17
+      },
+      "bowl": "0/36",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/01/15",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2011-01-15-iinyathi-kei",
+      "bat": {
+        "runs": "1",
+        "balls": 17
+      },
+      "bowl": "0/36",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/11/30",
+      "team": "Kei",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2014-11-30-kei-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 29,
+        "List A": 27,
+        "T20": 2
+      },
+      "runs": {
+        "total": 76,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "20",
+        "format": "List A",
+        "date": "2014/01/25",
+        "slug": "2014-01-25-iinyathi-kei",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/76",
+        "format": "List A",
+        "date": "2011/02/27",
+        "slug": "2011-02-27-warriors-kei",
+        "opposition": "Warriors"
+      },
+      "dismissals": {
+        "total": 7,
+        "caught": 7,
+        "stumped": 0
+      }
+    }
   }
 }

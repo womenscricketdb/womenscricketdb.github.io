@@ -167,9 +167,20 @@
       },
       {
         "Format": "T20",
-        "Date": "2026/03/01",
-        "Opposition": "Dragons",
+        "Date": "2024/12/01",
+        "Opposition": "Titans",
         "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2024/12/15",
+        "Opposition": "Badgers",
+        "Position": "5",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -192,17 +203,6 @@
         "Date": "2026/02/15",
         "Opposition": "Titans",
         "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2024/12/01",
-        "Opposition": "Titans",
-        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -573,7 +573,7 @@
       {
         "Date": "2024/11/30",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/36",
         "Fielding": "",
         "Match_Slug": "2024-11-30-cobras-titans"
@@ -589,7 +589,7 @@
       {
         "Date": "2024/04/06",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/24",
         "Fielding": "1 ct",
         "Match_Slug": "2024-04-06-cobras-titans"
@@ -599,7 +599,7 @@
       {
         "Date": "2026/03/01",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/28",
         "Fielding": "",
         "Match_Slug": "2026-03-01-cobras-dragons"
@@ -607,7 +607,7 @@
       {
         "Date": "2026/02/15",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
         "Match_Slug": "2026-02-15-titans-cobras"
@@ -615,7 +615,7 @@
       {
         "Date": "2025/11/02",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
         "Match_Slug": "2025-11-02-dragons-cobras"
@@ -623,7 +623,7 @@
       {
         "Date": "2024/12/15",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/17",
         "Fielding": "",
         "Match_Slug": "2024-12-15-badgers-cobras"
@@ -631,7 +631,7 @@
       {
         "Date": "2024/12/01",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/25",
         "Fielding": "",
         "Match_Slug": "2024-12-01-cobras-titans"
@@ -639,7 +639,7 @@
       {
         "Date": "2024/04/07",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/17",
         "Fielding": "",
         "Match_Slug": "2024-04-07-cobras-titans"
@@ -650,44 +650,26 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2024/04/06",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "31.58",
         "Opposition": "Knights",
         "Date": "2024/10/12",
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Runs": "6",
-        "Average": "2.00",
-        "Strike-Rate": "31.58",
-        "Opposition": "Titans",
-        "Date": "2024/11/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "4.50",
         "Strike-Rate": "32.14",
         "Opposition": "Badgers",
         "Date": "2024/12/14",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "10",
-        "Average": "2.00",
+        "Average": "3.33",
         "Strike-Rate": "31.25",
         "Opposition": "Lions",
         "Date": "2025/02/22",
@@ -695,155 +677,29 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2024/04/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2024/12/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2024/12/15",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2025/11/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2026/02/15",
-        "Format": "T20"
-      },
-      {
-        "Innings": "6",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2026/03/01",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2024/04/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2024/04/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "6",
-        "Average": "2.00",
+        "Average": "6.00",
         "Strike-Rate": "31.58",
         "Opposition": "Knights",
         "Date": "2024/10/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "6",
-        "Average": "1.50",
-        "Strike-Rate": "31.58",
-        "Opposition": "Titans",
-        "Date": "2024/11/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "6",
-        "Average": "1.20",
-        "Strike-Rate": "31.58",
-        "Opposition": "Titans",
-        "Date": "2024/12/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "2",
         "Runs": "9",
-        "Average": "1.50",
+        "Average": "4.50",
         "Strike-Rate": "32.14",
         "Opposition": "Badgers",
         "Date": "2024/12/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
-        "Runs": "9",
-        "Average": "1.29",
-        "Strike-Rate": "32.14",
-        "Opposition": "Badgers",
-        "Date": "2024/12/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
+        "Innings": "3",
         "Runs": "10",
-        "Average": "1.25",
+        "Average": "3.33",
         "Strike-Rate": "31.25",
         "Opposition": "Lions",
         "Date": "2025/02/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "10",
-        "Average": "1.11",
-        "Strike-Rate": "31.25",
-        "Opposition": "Dragons",
-        "Date": "2025/11/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "10",
-        "Average": "1.00",
-        "Strike-Rate": "31.25",
-        "Opposition": "Titans",
-        "Date": "2026/02/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
-        "Runs": "10",
-        "Average": "0.91",
-        "Strike-Rate": "31.25",
-        "Opposition": "Dragons",
-        "Date": "2026/03/01",
         "Format": "OVERALL"
       }
     ],
@@ -1067,5 +923,83 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "23/24",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/04/06",
+      "team": "Cobras",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2024-04-06-cobras-titans",
+      "bat": null,
+      "bowl": "1/24",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2024/04/06",
+      "team": "Cobras",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2024-04-06-cobras-titans",
+      "bat": null,
+      "bowl": "1/24",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/03/01",
+      "team": "Cobras",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2026-03-01-cobras-dragons",
+      "bat": null,
+      "bowl": "1/28",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 5,
+        "T20": 6
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2024/10/12",
+        "slug": "2024-10-12-cobras-knights",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 12,
+        "List A": 6,
+        "T20": 6
+      },
+      "best_bowling": {
+        "value": "3/17",
+        "format": "T20",
+        "date": "2024/12/15",
+        "slug": "2024-12-15-badgers-cobras",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
+  }
 }

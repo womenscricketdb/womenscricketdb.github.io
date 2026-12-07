@@ -1226,5 +1226,82 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "16/17",
+        "last": "21/22",
+        "captain": [
+          "16/17"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2016/10/15",
+      "team": "Kei",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2016-10-15-dolphins-kei",
+      "bat": {
+        "runs": "4",
+        "balls": 11
+      },
+      "bowl": "0/11",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/02/05",
+      "team": "Kei",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2022-02-05-kei-warriors",
+      "bat": {
+        "runs": "23*",
+        "balls": 50
+      },
+      "bowl": "1/47",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 6,
+        "T20": 5
+      },
+      "runs": {
+        "total": 81,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "23*",
+        "format": "List A",
+        "date": "2022/02/05",
+        "slug": "2022-02-05-kei-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 12,
+        "List A": 9,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "7/24",
+        "format": "List A",
+        "date": "2017/02/25",
+        "slug": "2017-02-25-kei-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

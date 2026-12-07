@@ -498,7 +498,7 @@
       {
         "Date": "2010/02/14",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
         "Match_Slug": "2010-02-14-rhinos-eastern-storm"
@@ -695,15 +695,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "12",
-        "Runs": "79",
-        "Average": "7.18",
-        "Strike-Rate": "46.20",
-        "Opposition": "Eastern Storm",
-        "Date": "2010/02/14",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "4",
         "Average": "4.00",
@@ -800,15 +791,6 @@
         "Strike-Rate": "46.20",
         "Opposition": "Titans",
         "Date": "2010/01/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "79",
-        "Average": "7.18",
-        "Strike-Rate": "46.20",
-        "Opposition": "Eastern Storm",
-        "Date": "2010/02/14",
         "Format": "OVERALL"
       }
     ],
@@ -976,5 +958,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "07/08",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/03/26",
+      "team": "Rhinos",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2008-03-26-warriors-rhinos",
+      "bat": {
+        "runs": "4",
+        "balls": 27
+      },
+      "bowl": "1/37",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2009/10/04",
+      "team": "Rhinos",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2009-10-04-titans-rhinos",
+      "bat": {
+        "runs": "10",
+        "balls": 11
+      },
+      "bowl": "0/46",
+      "field": "1 ct"
+    },
+    "same": false,
+    "latest": {
+      "date": "2010/02/14",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2010-02-14-rhinos-eastern-storm",
+      "bat": null,
+      "bowl": "0/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 12,
+        "List A": 12,
+        "T20": 0
+      },
+      "runs": {
+        "total": 79,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "17",
+        "format": "List A",
+        "date": "2009/01/14",
+        "slug": "2009-01-14-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/16",
+        "format": "List A",
+        "date": "2009/01/14",
+        "slug": "2009-01-14-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 6,
+        "caught": 6,
+        "stumped": 0
+      }
+    }
   }
 }

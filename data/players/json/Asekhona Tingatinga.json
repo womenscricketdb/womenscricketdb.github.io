@@ -3,27 +3,73 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Eastern Storm",
         "Innings": "0",
         "Runs": "0",
         "Average": "-",
         "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "0.00"
       }
     ],
-    "byVenue": [],
+    "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "Buffalo Park",
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00"
+      }
+    ],
     "career": [
       {
         "Format": "List A",
-        "Innings": "0",
+        "Innings": "1",
+        "Runs": "1",
+        "High Score": "1",
+        "Average": "1.00",
+        "50s": "0",
+        "100s": "0",
+        "Strike Rate*": "25.00"
+      },
+      {
+        "Format": "T20",
+        "Innings": "1",
         "Runs": "0",
         "High Score": "0",
         "Average": "-",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "-"
+        "Strike Rate*": "0.00"
       }
     ],
     "top5": [
+      {
+        "Format": "List A",
+        "Date": "2026/10/17",
+        "Opposition": "Iinyathi",
+        "Position": "11",
+        "Runs": "1",
+        "Balls": "4",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "25"
+      },
       {
         "Format": "List A",
         "Date": "2026/04/01",
@@ -34,6 +80,53 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/18",
+        "Opposition": "Iinyathi",
+        "Position": "11",
+        "Runs": "0*",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      }
+    ],
+    "bySeason": [
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "1",
+        "Highest Score": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Boland",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "1",
+        "Runs": "0",
+        "Highest Score": "0*",
+        "Average": "-",
+        "Strike-Rate": "0.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Boland",
+        "Format": "T20"
       }
     ]
   },
@@ -46,17 +139,43 @@
         "Wickets": "0",
         "Average": "-",
         "Economy": "3.33"
+      },
+      {
+        "Format": "List A",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "3.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "5.50"
       }
     ],
     "byVenue": [],
     "career": [
       {
         "Format": "List A",
+        "Innings": "2",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "3.13",
+        "Best Figures": "0/10",
+        "3-fors": "0",
+        "5-fors": "0"
+      },
+      {
+        "Format": "T20",
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
-        "Economy": "3.33",
-        "Best Figures": "0/10",
+        "Economy": "5.50",
+        "Best Figures": "0/11",
         "3-fors": "0",
         "5-fors": "0"
       }
@@ -69,6 +188,22 @@
         "Figures": "0-10",
         "Overs": "3",
         "Economy": "3.33"
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/10/17",
+        "Opposition": "Iinyathi",
+        "Figures": "0-15",
+        "Overs": "5",
+        "Economy": "3"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/18",
+        "Opposition": "Iinyathi",
+        "Figures": "0-11",
+        "Overs": "2",
+        "Economy": "5.5"
       }
     ],
     "bySeason": [
@@ -88,6 +223,40 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Boland",
+        "Matches": "1",
+        "Innings": "1",
+        "Overs": "5.0",
+        "Maidens": "1",
+        "Runs": "15",
+        "Wickets": "0",
+        "BBI": "0/15",
+        "Average": "-",
+        "Economy": "3.00",
+        "Strike-Rate": "-",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Boland",
+        "Matches": "1",
+        "Innings": "1",
+        "Overs": "2.0",
+        "Maidens": "0",
+        "Runs": "11",
+        "Wickets": "0",
+        "BBI": "0/11",
+        "Average": "-",
+        "Economy": "5.50",
+        "Strike-Rate": "-",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -105,17 +274,25 @@
       {
         "Format": "List A",
         "Teams Represented": "Boland",
-        "Total Matches": "1",
+        "Total Matches": "2",
         "First Match": "2026/04/01",
-        "Last Match": "2026/04/01",
+        "Last Match": "2026/10/17",
+        "Career Span": "2026 - 2026"
+      },
+      {
+        "Format": "T20",
+        "Teams Represented": "Boland",
+        "Total Matches": "1",
+        "First Match": "2026/10/18",
+        "Last Match": "2026/10/18",
         "Career Span": "2026 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Boland",
-        "Total Matches": "1",
+        "Total Matches": "3",
         "First Match": "2026/04/01",
-        "Last Match": "2026/04/01",
+        "Last Match": "2026/10/18",
         "Career Span": "2026 - 2026"
       }
     ]
@@ -123,12 +300,30 @@
   "matches": {
     "List A": [
       {
+        "Date": "2026/10/17",
+        "Opponent": "Iinyathi",
+        "Batting": "1 (4)",
+        "Bowling": "0/15",
+        "Fielding": "",
+        "Match_Slug": "2026-10-17-iinyathi-boland"
+      },
+      {
         "Date": "2026/04/01",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "1 ct",
         "Match_Slug": "2026-04-01-boland-eastern-storm"
+      }
+    ],
+    "T20": [
+      {
+        "Date": "2026/10/18",
+        "Opponent": "Iinyathi",
+        "Batting": "0* (2)",
+        "Bowling": "0/11",
+        "Fielding": "",
+        "Match_Slug": "2026-10-18-iinyathi-boland"
       }
     ]
   },
@@ -136,20 +331,38 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2026/04/01",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
         "Format": "List A"
       },
       {
         "Innings": "1",
         "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2026/04/01",
+        "Average": "-",
+        "Strike-Rate": "0.00",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
+        "Format": "T20"
+      },
+      {
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "25.00",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "2",
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "16.67",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
         "Format": "OVERALL"
       }
     ],
@@ -164,6 +377,24 @@
         "Format": "List A"
       },
       {
+        "Innings": "2",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "3.12",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
+        "Format": "List A"
+      },
+      {
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "5.50",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
@@ -171,7 +402,97 @@
         "Opposition": "Eastern Storm",
         "Date": "2026/04/01",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "2",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "3.12",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/17",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "3",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "3.60",
+        "Opposition": "Iinyathi",
+        "Date": "2026/10/18",
+        "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "25/26",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/04/01",
+      "team": "Boland",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2026-04-01-boland-eastern-storm",
+      "bat": null,
+      "bowl": "0/10",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/18",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2026-10-18-iinyathi-boland",
+      "bat": {
+        "runs": "0*",
+        "balls": 2
+      },
+      "bowl": "0/11",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2026/10/17",
+        "slug": "2026-10-17-iinyathi-boland",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/10",
+        "format": "List A",
+        "date": "2026/04/01",
+        "slug": "2026-04-01-boland-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

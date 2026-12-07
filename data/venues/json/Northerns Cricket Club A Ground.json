@@ -512,5 +512,63 @@
       "Metric": "Last Match",
       "Value": "2025/01/26"
     }
-  ]
+  ],
+  "page": {
+    "city": "Benoni",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Eastern Storm",
+        "matches": 2,
+        "from": "24/25",
+        "to": "24/25"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2025/01/25",
+        "last": "2025/01/25",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2025/01/26",
+        "last": "2025/01/26",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2025/01/26",
+        "season": "24/25",
+        "format": "T20",
+        "venue": "Northerns Cricket Club A Ground",
+        "winner": "Eastern Storm",
+        "margin": "12",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2025-01-26-eastern-storm-tuskers",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Tuskers"
+      },
+      {
+        "date": "2025/01/25",
+        "season": "24/25",
+        "format": "List A",
+        "venue": "Northerns Cricket Club A Ground",
+        "winner": "Eastern Storm",
+        "margin": "157",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2025-01-25-eastern-storm-tuskers",
+        "no_scorecard": false,
+        "home_team": "Eastern Storm",
+        "away_team": "Tuskers"
+      }
+    ]
+  }
 }

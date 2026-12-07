@@ -188,7 +188,7 @@
       {
         "Date": "2006/11/04",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2006-11-04-dragons-dolphins"
@@ -199,17 +199,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2006/11/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "23.53",
         "Opposition": "Lions",
         "Date": "2006/11/05",
@@ -217,17 +208,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2006/11/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "23.53",
         "Opposition": "Lions",
         "Date": "2006/11/05",
@@ -272,5 +254,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/11/04",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-11-04-dragons-dolphins",
+      "bat": null,
+      "bowl": "0/12",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2006/11/04",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2006-11-04-dragons-dolphins",
+      "bat": null,
+      "bowl": "0/12",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/11/05",
+      "team": "Dolphins",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2006-11-05-lions-dolphins",
+      "bat": {
+        "runs": "4",
+        "balls": 17
+      },
+      "bowl": "0/19",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2006/11/05",
+        "slug": "2006-11-05-lions-dolphins",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/12",
+        "format": "List A",
+        "date": "2006/11/04",
+        "slug": "2006-11-04-dragons-dolphins",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

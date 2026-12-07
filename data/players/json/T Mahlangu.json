@@ -342,7 +342,7 @@
       {
         "Date": "2006/03/12",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-03-12-rhinos-dragons"
@@ -472,71 +472,62 @@
       },
       {
         "Innings": "8",
-        "Runs": "13",
-        "Average": "1.62",
-        "Strike-Rate": "13.54",
-        "Opposition": "Dragons",
-        "Date": "2006/03/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
         "Runs": "15",
-        "Average": "1.88",
+        "Average": "2.14",
         "Strike-Rate": "14.85",
         "Opposition": "Lions",
         "Date": "2006/10/21",
         "Format": "List A"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "15",
-        "Average": "1.67",
+        "Average": "1.88",
         "Strike-Rate": "14.56",
         "Opposition": "Dragons",
         "Date": "2006/10/28",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "17",
-        "Average": "1.89",
+        "Average": "2.12",
         "Strike-Rate": "15.45",
         "Opposition": "Tuskers",
         "Date": "2006/11/25",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "22",
-        "Average": "2.20",
+        "Average": "2.44",
         "Strike-Rate": "14.19",
         "Opposition": "Tuskers",
         "Date": "2007/01/27",
         "Format": "List A"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "24",
-        "Average": "2.18",
+        "Average": "2.40",
         "Strike-Rate": "13.41",
         "Opposition": "Dolphins",
         "Date": "2007/01/28",
         "Format": "List A"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "24",
-        "Average": "2.00",
+        "Average": "2.18",
         "Strike-Rate": "13.33",
         "Opposition": "Dragons",
         "Date": "2007/03/17",
         "Format": "List A"
       },
       {
-        "Innings": "15",
+        "Innings": "14",
         "Runs": "24",
-        "Average": "1.85",
+        "Average": "2.00",
         "Strike-Rate": "13.26",
         "Opposition": "Lions",
         "Date": "2007/03/17",
@@ -607,71 +598,62 @@
       },
       {
         "Innings": "8",
-        "Runs": "13",
-        "Average": "1.62",
-        "Strike-Rate": "13.54",
-        "Opposition": "Dragons",
-        "Date": "2006/03/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
         "Runs": "15",
-        "Average": "1.88",
+        "Average": "2.14",
         "Strike-Rate": "14.85",
         "Opposition": "Lions",
         "Date": "2006/10/21",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "9",
         "Runs": "15",
-        "Average": "1.67",
+        "Average": "1.88",
         "Strike-Rate": "14.56",
         "Opposition": "Dragons",
         "Date": "2006/10/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "17",
-        "Average": "1.89",
+        "Average": "2.12",
         "Strike-Rate": "15.45",
         "Opposition": "Tuskers",
         "Date": "2006/11/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "22",
-        "Average": "2.20",
+        "Average": "2.44",
         "Strike-Rate": "14.19",
         "Opposition": "Tuskers",
         "Date": "2007/01/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "24",
-        "Average": "2.18",
+        "Average": "2.40",
         "Strike-Rate": "13.41",
         "Opposition": "Dolphins",
         "Date": "2007/01/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "13",
         "Runs": "24",
-        "Average": "2.00",
+        "Average": "2.18",
         "Strike-Rate": "13.33",
         "Opposition": "Dragons",
         "Date": "2007/03/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "14",
         "Runs": "24",
-        "Average": "1.85",
+        "Average": "2.00",
         "Strike-Rate": "13.26",
         "Opposition": "Lions",
         "Date": "2007/03/17",
@@ -698,5 +680,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "4",
+        "balls": 20
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "4",
+        "balls": 20
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/03/17",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2007-03-17-lions-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 15,
+        "List A": 15,
+        "T20": 0
+      },
+      "runs": {
+        "total": 24,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2005/11/13",
+        "slug": "2005-11-13-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/5",
+        "format": "List A",
+        "date": "2005/11/13",
+        "slug": "2005-11-13-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -292,5 +292,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "16/17",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/10/08",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2016-10-08-rhinos-eastern-storm",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/03/11",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2017-03-11-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "7",
+        "balls": 7
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 7,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2017/03/11",
+        "slug": "2017-03-11-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

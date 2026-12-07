@@ -301,5 +301,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "16/17",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/02/04",
+      "team": "Badgers",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2017-02-04-badgers-kei",
+      "bat": {
+        "runs": "14",
+        "balls": 29
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2017/02/05",
+      "team": "Badgers",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2017-02-05-badgers-kei",
+      "bat": {
+        "runs": "1*",
+        "balls": 5
+      },
+      "bowl": "0/20",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 15,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "14",
+        "format": "List A",
+        "date": "2017/02/04",
+        "slug": "2017-02-04-badgers-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/20",
+        "format": "T20",
+        "date": "2017/02/05",
+        "slug": "2017-02-05-badgers-kei",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

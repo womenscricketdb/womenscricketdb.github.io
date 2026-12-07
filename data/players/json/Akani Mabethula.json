@@ -164,22 +164,22 @@
       },
       {
         "Format": "T20",
-        "Date": "2024/03/24",
-        "Opposition": "Dragons",
-        "Position": "8",
+        "Date": "2023/10/29",
+        "Opposition": "Rhinos",
+        "Position": "6",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "T20",
-        "Date": "2023/10/29",
-        "Opposition": "Rhinos",
-        "Position": "6",
+        "Date": "2024/03/24",
+        "Opposition": "Dragons",
+        "Position": "8",
         "Runs": "0",
-        "Balls": "4",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -503,5 +503,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/10/29",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2023-10-29-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/04/05",
+      "team": "Limpopo Lillies",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2024-04-05-boland-limpopo-lillies",
+      "bat": {
+        "runs": "3",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "runs": {
+        "total": 19,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "14",
+        "format": "List A",
+        "date": "2024/04/04",
+        "slug": "2024-04-04-limpopo-lillies-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 3,
+        "caught": 2,
+        "stumped": 1
+      }
+    }
   }
 }

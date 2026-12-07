@@ -448,7 +448,7 @@
       {
         "Date": "2012/11/24",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
         "Match_Slug": "2012-11-24-knights-dolphins"
@@ -488,7 +488,7 @@
       {
         "Date": "2011/01/15",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/9",
         "Fielding": "",
         "Match_Slug": "2011-01-15-knights-dragons"
@@ -506,7 +506,7 @@
       {
         "Date": "2012/10/06",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/23",
         "Fielding": "",
         "Match_Slug": "2012-10-06-tuskers-knights"
@@ -526,75 +526,48 @@
       },
       {
         "Innings": "2",
-        "Runs": "2",
-        "Average": "1.00",
-        "Strike-Rate": "18.18",
-        "Opposition": "Dragons",
-        "Date": "2011/01/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "16",
-        "Average": "5.33",
+        "Average": "8.00",
         "Strike-Rate": "45.71",
         "Opposition": "Tuskers",
         "Date": "2011/02/12",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "4.00",
+        "Average": "5.33",
         "Strike-Rate": "42.11",
         "Opposition": "Dolphins",
         "Date": "2011/02/13",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "17",
-        "Average": "3.40",
+        "Average": "4.25",
         "Strike-Rate": "35.42",
         "Opposition": "Heat",
         "Date": "2011/03/26",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "21",
-        "Average": "4.20",
+        "Average": "5.25",
         "Strike-Rate": "32.31",
         "Opposition": "Dragons",
         "Date": "2012/11/11",
         "Format": "List A"
       },
       {
-        "Innings": "7",
-        "Runs": "21",
-        "Average": "3.50",
-        "Strike-Rate": "32.31",
-        "Opposition": "Dolphins",
-        "Date": "2012/11/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "32",
-        "Average": "4.57",
+        "Average": "6.40",
         "Strike-Rate": "39.51",
         "Opposition": "Tuskers",
         "Date": "2012/11/25",
         "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2012/10/06",
-        "Format": "T20"
       },
       {
         "Innings": "1",
@@ -607,71 +580,44 @@
       },
       {
         "Innings": "2",
-        "Runs": "2",
-        "Average": "1.00",
-        "Strike-Rate": "18.18",
-        "Opposition": "Dragons",
-        "Date": "2011/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "16",
-        "Average": "5.33",
+        "Average": "8.00",
         "Strike-Rate": "45.71",
         "Opposition": "Tuskers",
         "Date": "2011/02/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "4.00",
+        "Average": "5.33",
         "Strike-Rate": "42.11",
         "Opposition": "Dolphins",
         "Date": "2011/02/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "17",
-        "Average": "3.40",
+        "Average": "4.25",
         "Strike-Rate": "35.42",
         "Opposition": "Heat",
         "Date": "2011/03/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
-        "Runs": "17",
-        "Average": "2.83",
-        "Strike-Rate": "35.42",
-        "Opposition": "Tuskers",
-        "Date": "2012/10/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "21",
-        "Average": "3.50",
+        "Average": "5.25",
         "Strike-Rate": "32.31",
         "Opposition": "Dragons",
         "Date": "2012/11/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
-        "Runs": "21",
-        "Average": "3.00",
-        "Strike-Rate": "32.31",
-        "Opposition": "Dolphins",
-        "Date": "2012/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
+        "Innings": "6",
         "Runs": "32",
-        "Average": "4.00",
+        "Average": "6.40",
         "Strike-Rate": "39.51",
         "Opposition": "Tuskers",
         "Date": "2012/11/25",
@@ -842,5 +788,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "10/11",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2010-10-09-knights-heat",
+      "bat": {
+        "runs": "2",
+        "balls": 11
+      },
+      "bowl": "3/58",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2010-10-09-knights-heat",
+      "bat": {
+        "runs": "2",
+        "balls": 11
+      },
+      "bowl": "3/58",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/11/25",
+      "team": "Knights",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2012-11-25-knights-tuskers",
+      "bat": {
+        "runs": "11",
+        "balls": 16
+      },
+      "bowl": "0/25",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 8,
+        "T20": 1
+      },
+      "runs": {
+        "total": 32,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "14",
+        "format": "List A",
+        "date": "2011/02/12",
+        "slug": "2011-02-12-knights-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 13,
+        "List A": 12,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "5/33",
+        "format": "List A",
+        "date": "2011/02/13",
+        "slug": "2011-02-13-knights-dolphins",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -258,5 +258,49 @@
       "Metric": "Last Match",
       "Value": "2007/03/31"
     }
-  ]
+  ],
+  "page": {
+    "city": "Paarl",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Boland",
+        "matches": 1,
+        "from": "06/07",
+        "to": "06/07"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2007/03/31",
+        "last": "2007/03/31",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2007/03/31",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Parys A Ground",
+        "winner": "Boland",
+        "margin": "109",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2007-03-31-boland-dolphins",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Dolphins"
+      }
+    ]
+  }
 }

@@ -73,10 +73,10 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/03/13",
-        "Opposition": "Cobras",
+        "Date": "2011/02/27",
+        "Opposition": "Warriors",
         "Position": "9",
-        "Runs": "0",
+        "Runs": "0*",
         "Balls": "8",
         "Fours": "0",
         "Sixes": "0",
@@ -84,10 +84,10 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/02/27",
-        "Opposition": "Warriors",
+        "Date": "2011/03/13",
+        "Opposition": "Cobras",
         "Position": "9",
-        "Runs": "0*",
+        "Runs": "0",
         "Balls": "8",
         "Fours": "0",
         "Sixes": "0",
@@ -282,5 +282,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/01/16",
+      "team": "Kei",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2011-01-16-kei-warriors",
+      "bat": {
+        "runs": "1",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/01/16",
+      "team": "Kei",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2011-01-16-kei-warriors",
+      "bat": {
+        "runs": "1",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/03/13",
+      "team": "Kei",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2011-03-13-kei-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2011/01/16",
+        "slug": "2011-01-16-kei-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

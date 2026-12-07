@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/teams.html">
     <meta name="description" content="Provincial records, results and information for every South African women's domestic cricket team.">
@@ -36,7 +37,7 @@
         .wca-team-map-card {
             background: var(--wca-surface);
             border: 1px solid var(--wca-border);
-            border-radius: 10px;
+            border-radius: var(--wca-radius);
             padding: 1rem;
             margin-bottom: 2rem;
         }
@@ -63,8 +64,7 @@
             gap: 0.65rem;
             background: var(--wca-surface);
             border: 1px solid var(--wca-border);
-            border-left: 4px solid var(--wca-gold);
-            border-radius: 8px;
+            border-radius: var(--wca-radius);
             padding: 0.85rem 1rem;
             color: var(--wca-text);
             text-decoration: none;
@@ -73,7 +73,7 @@
         }
         .wca-team-card:hover {
             background: var(--wca-surface-raised);
-            color: #fff;
+            color: var(--wca-text);
             text-decoration: none;
         }
         .wca-team-card .logo {

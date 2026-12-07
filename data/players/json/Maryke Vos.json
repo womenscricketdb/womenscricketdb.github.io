@@ -116,8 +116,8 @@
       },
       {
         "Format": "List A",
-        "Date": "2006/10/07",
-        "Opposition": "Cobras",
+        "Date": "2006/03/04",
+        "Opposition": "Heat",
         "Position": "10",
         "Runs": "0",
         "Balls": "0",
@@ -335,7 +335,7 @@
       {
         "Date": "2006/10/07",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-10-07-boland-cobras"
@@ -351,7 +351,7 @@
       {
         "Date": "2006/03/25",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/16",
         "Fielding": "",
         "Match_Slug": "2006-03-25-boland-titans"
@@ -359,7 +359,7 @@
       {
         "Date": "2006/03/12",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/10",
         "Fielding": "",
         "Match_Slug": "2006-03-12-boland-cobras"
@@ -367,7 +367,7 @@
       {
         "Date": "2006/03/04",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-03-04-boland-heat"
@@ -395,53 +395,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "4",
-        "Average": "2.00",
-        "Strike-Rate": "50.00",
-        "Opposition": "Heat",
-        "Date": "2006/03/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "4",
-        "Average": "1.33",
-        "Strike-Rate": "50.00",
-        "Opposition": "Cobras",
-        "Date": "2006/03/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "1.00",
-        "Strike-Rate": "50.00",
-        "Opposition": "Titans",
-        "Date": "2006/03/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "12",
-        "Average": "2.40",
+        "Average": "6.00",
         "Strike-Rate": "57.14",
         "Opposition": "Cobras",
         "Date": "2006/04/08",
         "Format": "List A"
       },
       {
-        "Innings": "6",
-        "Runs": "12",
-        "Average": "2.00",
-        "Strike-Rate": "57.14",
-        "Opposition": "Cobras",
-        "Date": "2006/10/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "2.29",
+        "Average": "5.33",
         "Strike-Rate": "41.03",
         "Opposition": "Warriors",
         "Date": "2006/10/22",
@@ -458,53 +422,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "4",
-        "Average": "2.00",
-        "Strike-Rate": "50.00",
-        "Opposition": "Heat",
-        "Date": "2006/03/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "4",
-        "Average": "1.33",
-        "Strike-Rate": "50.00",
-        "Opposition": "Cobras",
-        "Date": "2006/03/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "1.00",
-        "Strike-Rate": "50.00",
-        "Opposition": "Titans",
-        "Date": "2006/03/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "12",
-        "Average": "2.40",
+        "Average": "6.00",
         "Strike-Rate": "57.14",
         "Opposition": "Cobras",
         "Date": "2006/04/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
-        "Runs": "12",
-        "Average": "2.00",
-        "Strike-Rate": "57.14",
-        "Opposition": "Cobras",
-        "Date": "2006/10/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
+        "Innings": "3",
         "Runs": "16",
-        "Average": "2.29",
+        "Average": "5.33",
         "Strike-Rate": "41.03",
         "Opposition": "Warriors",
         "Date": "2006/10/22",
@@ -585,5 +513,100 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": [
+          "05/06"
+        ]
+      },
+      {
+        "team": "Boland",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/22",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-22-lions-dragons",
+      "bat": {
+        "runs": "4",
+        "balls": 8
+      },
+      "bowl": "0/34",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/22",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-22-lions-dragons",
+      "bat": {
+        "runs": "4",
+        "balls": 8
+      },
+      "bowl": "0/34",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/10/22",
+      "team": "Boland",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2006-10-22-boland-warriors",
+      "bat": {
+        "runs": "4",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 16,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2006/04/08",
+        "slug": "2006-04-08-boland-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/10",
+        "format": "List A",
+        "date": "2006/03/12",
+        "slug": "2006-03-12-boland-cobras",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -42,7 +42,7 @@ function groupVenuesByCity(venues) {
  * transitively (A close to B, B close to C merges all three, even if A-C
  * alone exceeds the threshold). Only called when clustering is enabled;
  * homeTeams from every merged city are unioned together, so a cluster
- * containing any team's home ground still renders white, same meaning as
+ * containing any team's home ground still renders gold, same meaning as
  * it has today for a single city.
  *
  * Distance alone isn't enough, though: Johannesburg and Pretoria sit close
@@ -112,8 +112,8 @@ function unionForPoint(lng, lat, geoFeatures) {
  * @param {string|HTMLElement} container
  * @param {Array<{name:string, lat:number, lng:number, city?:string, homeTeams?:string[]}>} venues
  *   homeTeams, if present and non-empty, marks this venue as a team's home
- *   ground: its dot renders white instead of gold, and its link inside a
- *   multi-venue popover renders white too, so it stands out from the other
+ *   ground: its dot renders gold instead of white, and its link inside a
+ *   multi-venue popover renders bold, so it stands out from the other
  *   grounds in that city rather than needing a separate legend.
  * @param {object} options
  *   geojsonUrl   path to CricketUnions.geojson
@@ -150,8 +150,8 @@ function renderVenueMap(container, venues, options = {}) {
         .style("position", "absolute")
         .style("pointer-events", "none")
         .style("opacity", 0)
-        .style("background", "rgba(20, 20, 20, 0.92)")
-        .style("color", "#fff")
+        .style("background", "rgba(43, 36, 32, 0.94)")
+        .style("color", "#F4EFE2")
         .style("padding", "5px 10px")
         .style("border-radius", "4px")
         .style("font-size", "13px")
@@ -165,12 +165,12 @@ function renderVenueMap(container, venues, options = {}) {
         .attr("class", "venue-map-popover")
         .style("position", "absolute")
         .style("display", "none")
-        .style("background", "#1e1e1e")
-        .style("border", "1px solid rgba(255,255,255,0.15)")
+        .style("background", "#FBF8F0")
+        .style("border", "1px solid #D9D0BC")
         .style("border-radius", "6px")
         .style("padding", "8px 10px")
         .style("min-width", "160px")
-        .style("box-shadow", "0 6px 18px rgba(0,0,0,0.5)")
+        .style("box-shadow", "0 6px 18px rgba(43,36,32,0.22)")
         .style("z-index", 20);
 
     function closePopover() { popover.style("display", "none"); }
@@ -188,8 +188,8 @@ function renderVenueMap(container, venues, options = {}) {
             .join("path")
             .attr("class", "union-bg")
             .attr("d", path)
-            .attr("fill", "#232323")
-            .attr("stroke", "#3a3a3a")
+            .attr("fill", "#EBE4D2")
+            .attr("stroke", "#C9BFA8")
             .attr("stroke-width", 1)
             // Clicking empty map background (not a marker) should close
             // whatever's open, same as clicking outside the whole widget,
@@ -259,21 +259,21 @@ function renderVenueMap(container, venues, options = {}) {
             const listHtml = d.cities.length > 1
                 // Cluster spans more than one town - group venues under a
                 // small city sub-header each, so it's clear this dot isn't
-                // just one busy town. isHome styling (white/bold) is
+                // just one busy town. isHome styling (bold) is
                 // preserved exactly as the single-city case below.
                 ? d.cities.map(city => `
-                    <div style="font-family: var(--wca-font-body, sans-serif); font-size: 12px; color: #9c9c9c; margin: 6px 0 2px;">${city}</div>
+                    <div style="font-family: var(--wca-font-body, sans-serif); font-size: 12px; color: #5E554C; margin: 6px 0 2px;">${city}</div>
                     ${d.venuesByCity.filter(v => v.city === city).map(v => {
                         const isHome = !!d.homeTeams[v.name];
-                        return `<a href="${linkFn ? linkFn(v.name) : "#"}" style="display:block; padding:3px 0; color:${isHome ? "#ffffff" : "#ffc107"}; font-family: var(--wca-font-body, sans-serif); font-size: 13px; text-decoration:none; font-weight:${isHome ? "700" : "400"};">${v.name}</a>`;
+                        return `<a href="${linkFn ? linkFn(v.name) : "#"}" style="display:block; padding:3px 0; color:#26617E; font-family: var(--wca-font-body, sans-serif); font-size: 13px; text-decoration:none; font-weight:${isHome ? "700" : "400"};">${v.name}</a>`;
                     }).join("")}
                 `).join("")
                 // Single city, multiple grounds - unchanged from before.
                 : `
-                    <div style="font-family: var(--wca-font-body, sans-serif); font-size: 12px; color: #9c9c9c; margin-bottom: 4px;">${d.cities[0]}</div>
+                    <div style="font-family: var(--wca-font-body, sans-serif); font-size: 12px; color: #5E554C; margin-bottom: 4px;">${d.cities[0]}</div>
                     ${d.venues.map(name => {
                         const isHome = !!d.homeTeams[name];
-                        return `<a href="${linkFn ? linkFn(name) : "#"}" style="display:block; padding:3px 0; color:${isHome ? "#ffffff" : "#ffc107"}; font-family: var(--wca-font-body, sans-serif); font-size: 13px; text-decoration:none; font-weight:${isHome ? "700" : "400"};">${name}</a>`;
+                        return `<a href="${linkFn ? linkFn(name) : "#"}" style="display:block; padding:3px 0; color:#26617E; font-family: var(--wca-font-body, sans-serif); font-size: 13px; text-decoration:none; font-weight:${isHome ? "700" : "400"};">${name}</a>`;
                     }).join("")}
                 `;
             popover.html(listHtml);
@@ -329,8 +329,8 @@ function renderVenueMap(container, venues, options = {}) {
             .attr("cx", (d) => d.x)
             .attr("cy", (d) => d.y)
             .attr("r", (d) => (d.venues.length > 1 ? 6.5 : 4.5))
-            .attr("fill", (d) => Object.keys(d.homeTeams).length ? "#ffffff" : "#ffc107")
-            .attr("stroke", "#101010")
+            .attr("fill", (d) => Object.keys(d.homeTeams).length ? "#E5B853" : "#FBF8F0")
+            .attr("stroke", "#2B2420")
             .attr("stroke-width", 1)
             .style("pointer-events", "none")
             .style("transition", "r 120ms ease");

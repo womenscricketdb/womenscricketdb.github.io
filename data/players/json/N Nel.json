@@ -480,7 +480,7 @@
       {
         "Date": "2010/02/13",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2010-02-13-dolphins-dragons"
@@ -488,7 +488,7 @@
       {
         "Date": "2010/01/23",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/0",
         "Fielding": "1 ct",
         "Match_Slug": "2010-01-23-tuskers-dolphins"
@@ -496,7 +496,7 @@
       {
         "Date": "2010/01/10",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/17",
         "Fielding": "",
         "Match_Slug": "2010-01-10-heat-dolphins"
@@ -504,7 +504,7 @@
       {
         "Date": "2010/01/09",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/27",
         "Fielding": "1 ct",
         "Match_Slug": "2010-01-09-knights-dolphins"
@@ -600,53 +600,17 @@
       },
       {
         "Innings": "6",
-        "Runs": "73",
-        "Average": "12.17",
-        "Strike-Rate": "52.14",
-        "Opposition": "Knights",
-        "Date": "2010/01/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "73",
-        "Average": "10.43",
-        "Strike-Rate": "52.14",
-        "Opposition": "Heat",
-        "Date": "2010/01/10",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
-        "Runs": "73",
-        "Average": "9.12",
-        "Strike-Rate": "52.14",
-        "Opposition": "Tuskers",
-        "Date": "2010/01/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
-        "Runs": "73",
-        "Average": "8.11",
-        "Strike-Rate": "52.14",
-        "Opposition": "Dragons",
-        "Date": "2010/02/13",
-        "Format": "List A"
-      },
-      {
-        "Innings": "10",
         "Runs": "110",
-        "Average": "11.00",
+        "Average": "18.33",
         "Strike-Rate": "57.29",
         "Opposition": "Lions",
         "Date": "2010/03/06",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "7",
         "Runs": "121",
-        "Average": "12.10",
+        "Average": "20.17",
         "Strike-Rate": "60.50",
         "Opposition": "Cobras",
         "Date": "2010/03/20",
@@ -699,53 +663,17 @@
       },
       {
         "Innings": "6",
-        "Runs": "73",
-        "Average": "12.17",
-        "Strike-Rate": "52.14",
-        "Opposition": "Knights",
-        "Date": "2010/01/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "73",
-        "Average": "10.43",
-        "Strike-Rate": "52.14",
-        "Opposition": "Heat",
-        "Date": "2010/01/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "73",
-        "Average": "9.12",
-        "Strike-Rate": "52.14",
-        "Opposition": "Tuskers",
-        "Date": "2010/01/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "73",
-        "Average": "8.11",
-        "Strike-Rate": "52.14",
-        "Opposition": "Dragons",
-        "Date": "2010/02/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
         "Runs": "110",
-        "Average": "11.00",
+        "Average": "18.33",
         "Strike-Rate": "57.29",
         "Opposition": "Lions",
         "Date": "2010/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "7",
         "Runs": "121",
-        "Average": "12.10",
+        "Average": "20.17",
         "Strike-Rate": "60.50",
         "Opposition": "Cobras",
         "Date": "2010/03/20",
@@ -942,5 +870,92 @@
       "team": "Dolphins",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "08/09",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/10/18",
+      "team": "Dolphins",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2008-10-18-dolphins-iinyathi",
+      "bat": {
+        "runs": "9",
+        "balls": 31
+      },
+      "bowl": "3/20",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2008/10/18",
+      "team": "Dolphins",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2008-10-18-dolphins-iinyathi",
+      "bat": {
+        "runs": "9",
+        "balls": 31
+      },
+      "bowl": "3/20",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2010/03/20",
+      "team": "Dolphins",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2010-03-20-dolphins-cobras",
+      "bat": {
+        "runs": "11*",
+        "balls": 8
+      },
+      "bowl": "1/25",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 11,
+        "T20": 0
+      },
+      "runs": {
+        "total": 121,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "37",
+        "format": "List A",
+        "date": "2010/03/06",
+        "slug": "2010-03-06-lions-dolphins",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 14,
+        "List A": 14,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/12",
+        "format": "List A",
+        "date": "2008/11/01",
+        "slug": "2008-11-01-knights-dolphins",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 5,
+        "caught": 4,
+        "stumped": 1
+      }
+    }
+  }
 }

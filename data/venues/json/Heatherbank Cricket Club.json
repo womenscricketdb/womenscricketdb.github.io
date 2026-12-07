@@ -294,5 +294,77 @@
       "Metric": "Last Match",
       "Value": "2013/10/06"
     }
-  ]
+  ],
+  "page": {
+    "city": "Port Elizabeth",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Warriors",
+        "matches": 3,
+        "from": "12/13",
+        "to": "13/14"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2013/01/13",
+        "last": "2013/03/23",
+        "bf": 1,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2013/10/06",
+        "last": "2013/10/06",
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2013/10/06",
+        "season": "13/14",
+        "format": "T20",
+        "venue": "Heatherbank Cricket Club",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2013-10-06-warriors-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Iinyathi"
+      },
+      {
+        "date": "2013/03/23",
+        "season": "12/13",
+        "format": "List A",
+        "venue": "Heatherbank Cricket Club",
+        "winner": "Warriors",
+        "margin": "87",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2013-03-23-warriors-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Iinyathi"
+      },
+      {
+        "date": "2013/01/13",
+        "season": "12/13",
+        "format": "List A",
+        "venue": "Heatherbank Cricket Club",
+        "winner": "Warriors",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2013-01-13-warriors-kei",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Kei"
+      }
+    ]
+  }
 }

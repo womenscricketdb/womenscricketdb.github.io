@@ -410,5 +410,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "07/08",
+        "last": "08/09",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/03/26",
+      "team": "Badgers",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2008-03-26-dragons-badgers",
+      "bat": {
+        "runs": "3",
+        "balls": 14
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2009/01/13",
+      "team": "Badgers",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2009-01-13-rhinos-badgers",
+      "bat": {
+        "runs": "4*",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 66,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "28*",
+        "format": "List A",
+        "date": "2008/03/28",
+        "slug": "2008-03-28-eastern-storm-badgers",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

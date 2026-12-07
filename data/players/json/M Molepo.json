@@ -89,25 +89,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2014/01/12",
+        "Date": "2012/02/26",
         "Opposition": "Titans",
         "Position": "10",
-        "Runs": "0",
-        "Balls": "6",
+        "Runs": "0*",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2014/01/25",
-        "Opposition": "Rhinos",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
       },
       {
         "Format": "List A",
@@ -116,6 +105,17 @@
         "Position": "9",
         "Runs": "0",
         "Balls": "15",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2014/01/12",
+        "Opposition": "Titans",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -254,7 +254,7 @@
       {
         "Date": "2014/01/25",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2014-01-25-limpopo-lillies-rhinos"
@@ -352,15 +352,6 @@
         "Innings": "6",
         "Runs": "6",
         "Average": "1.20",
-        "Strike-Rate": "12.00",
-        "Opposition": "Rhinos",
-        "Date": "2014/01/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "6",
-        "Average": "1.00",
         "Strike-Rate": "11.76",
         "Opposition": "Lions",
         "Date": "2014/02/09",
@@ -415,15 +406,6 @@
         "Innings": "6",
         "Runs": "6",
         "Average": "1.20",
-        "Strike-Rate": "12.00",
-        "Opposition": "Rhinos",
-        "Date": "2014/01/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "6",
-        "Average": "1.00",
         "Strike-Rate": "11.76",
         "Opposition": "Lions",
         "Date": "2014/02/09",
@@ -450,5 +432,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "11/12",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/02/26",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2012-02-26-limpopo-lillies-titans",
+      "bat": {
+        "runs": "0*",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/02/26",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2012-02-26-limpopo-lillies-titans",
+      "bat": {
+        "runs": "0*",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/02/09",
+      "team": "Limpopo Lillies",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2014-02-09-limpopo-lillies-lions",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2014/01/11",
+        "slug": "2014-01-11-lions-limpopo-lillies",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/17",
+        "format": "List A",
+        "date": "2013/11/16",
+        "slug": "2013-11-16-eastern-storm-limpopo-lillies",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

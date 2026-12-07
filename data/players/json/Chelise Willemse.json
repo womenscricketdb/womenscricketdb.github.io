@@ -69,17 +69,6 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2015/01/17",
-        "Opposition": "Eastern Storm",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "1",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2014/11/29",
         "Opposition": "Limpopo Lillies",
         "Position": "9",
@@ -88,6 +77,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2015/01/17",
+        "Opposition": "Eastern Storm",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       },
       {
         "Format": "T20",
@@ -321,7 +321,7 @@
       {
         "Date": "2014/11/29",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/17",
         "Fielding": "",
         "Match_Slug": "2014-11-29-rhinos-limpopo-lillies"
@@ -350,24 +350,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2014/11/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2015/01/17",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
         "Runs": "29",
         "Average": "29.00",
         "Strike-Rate": "-",
@@ -388,33 +370,33 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2014/11/29",
-        "Format": "OVERALL"
+        "Strike-Rate": "0.00",
+        "Opposition": "Eastern Storm",
+        "Date": "2015/01/17",
+        "Format": "List A"
       },
       {
-        "Innings": "2",
+        "Innings": "1",
         "Runs": "29",
-        "Average": "14.50",
+        "Average": "29.00",
         "Strike-Rate": "-",
         "Opposition": "Limpopo Lillies",
         "Date": "2014/11/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "29",
-        "Average": "9.67",
+        "Average": "14.50",
         "Strike-Rate": "2900.00",
         "Opposition": "Eastern Storm",
         "Date": "2015/01/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "36",
-        "Average": "9.00",
+        "Average": "12.00",
         "Strike-Rate": "257.14",
         "Opposition": "Eastern Storm",
         "Date": "2015/01/18",
@@ -477,5 +459,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "14/15",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/11/29",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2014-11-29-rhinos-limpopo-lillies",
+      "bat": null,
+      "bowl": "2/17",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2015/01/18",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2015-01-18-rhinos-eastern-storm",
+      "bat": {
+        "runs": "7",
+        "balls": 13
+      },
+      "bowl": "0/19",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 36,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "29",
+        "format": "T20",
+        "date": "2014/11/30",
+        "slug": "2014-11-30-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/9",
+        "format": "T20",
+        "date": "2014/11/30",
+        "slug": "2014-11-30-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

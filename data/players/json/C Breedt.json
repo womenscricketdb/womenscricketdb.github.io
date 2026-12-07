@@ -91,9 +91,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2018/11/18",
-        "Opposition": "Cobras",
-        "Position": "5",
+        "Date": "2018/11/04",
+        "Opposition": "Lions",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -102,9 +102,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2018/11/04",
-        "Opposition": "Lions",
-        "Position": "9",
+        "Date": "2018/11/18",
+        "Opposition": "Cobras",
+        "Position": "5",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -304,7 +304,7 @@
       {
         "Date": "2018/11/17",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/37",
         "Fielding": "1 ct",
         "Match_Slug": "2018-11-17-cobras-titans"
@@ -322,7 +322,7 @@
       {
         "Date": "2018/11/18",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-11-18-cobras-titans"
@@ -330,7 +330,7 @@
       {
         "Date": "2018/11/04",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/8",
         "Fielding": "",
         "Match_Slug": "2018-11-04-lions-titans"
@@ -349,66 +349,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "3",
-        "Average": "1.50",
-        "Strike-Rate": "50.00",
-        "Opposition": "Cobras",
-        "Date": "2018/11/17",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2018/11/04",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2018/11/18",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "3",
         "Average": "3.00",
         "Strike-Rate": "50.00",
         "Opposition": "Lions",
         "Date": "2018/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "3",
-        "Average": "1.50",
-        "Strike-Rate": "50.00",
-        "Opposition": "Lions",
-        "Date": "2018/11/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "3",
-        "Average": "1.00",
-        "Strike-Rate": "50.00",
-        "Opposition": "Cobras",
-        "Date": "2018/11/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "3",
-        "Average": "0.75",
-        "Strike-Rate": "50.00",
-        "Opposition": "Cobras",
-        "Date": "2018/11/18",
         "Format": "OVERALL"
       }
     ],
@@ -469,12 +415,88 @@
       }
     ]
   },
-  "titles": [
-    {
-      "season": "18/19",
-      "format": "List A",
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/03",
       "team": "Titans",
-      "finish_type": "CHAMPION"
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2018-11-03-lions-titans",
+      "bat": {
+        "runs": "3",
+        "balls": 6
+      },
+      "bowl": "0/7",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2018/11/03",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2018-11-03-lions-titans",
+      "bat": {
+        "runs": "3",
+        "balls": 6
+      },
+      "bowl": "0/7",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/11/18",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "T20",
+      "slug": "2018-11-18-cobras-titans",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2018/11/03",
+        "slug": "2018-11-03-lions-titans",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/8",
+        "format": "T20",
+        "date": "2018/11/04",
+        "slug": "2018-11-04-lions-titans",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
     }
-  ]
+  }
 }

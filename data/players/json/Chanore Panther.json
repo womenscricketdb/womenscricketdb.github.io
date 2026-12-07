@@ -216,7 +216,7 @@
       {
         "Date": "2013/01/12",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
         "Match_Slug": "2013-01-12-dolphins-dragons"
@@ -244,17 +244,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "29",
-        "Average": "29.00",
-        "Strike-Rate": "30.53",
-        "Opposition": "Dragons",
-        "Date": "2013/01/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "31",
-        "Average": "15.50",
+        "Average": "31.00",
         "Strike-Rate": "30.39",
         "Opposition": "Dragons",
         "Date": "2013/03/16",
@@ -271,17 +262,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "29",
-        "Average": "29.00",
-        "Strike-Rate": "30.53",
-        "Opposition": "Dragons",
-        "Date": "2013/01/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "31",
-        "Average": "15.50",
+        "Average": "31.00",
         "Strike-Rate": "30.39",
         "Opposition": "Dragons",
         "Date": "2013/03/16",
@@ -326,5 +308,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "10/11",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Dolphins",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2010-10-09-dolphins-tuskers",
+      "bat": {
+        "runs": "29*",
+        "balls": 95
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Dolphins",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2010-10-09-dolphins-tuskers",
+      "bat": {
+        "runs": "29*",
+        "balls": 95
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/03/16",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2013-03-16-dragons-dolphins",
+      "bat": {
+        "runs": "2",
+        "balls": 7
+      },
+      "bowl": "0/26",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 31,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "29*",
+        "format": "List A",
+        "date": "2010/10/09",
+        "slug": "2010-10-09-dolphins-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/11",
+        "format": "List A",
+        "date": "2013/01/12",
+        "slug": "2013-01-12-dolphins-dragons",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

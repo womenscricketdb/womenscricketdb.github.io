@@ -492,5 +492,91 @@
       "Metric": "Last Match",
       "Value": "2019/11/24"
     }
-  ]
+  ],
+  "page": {
+    "city": "Dainfern",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 4,
+        "from": "19/20",
+        "to": "19/20"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2019/11/23",
+        "last": "2019/11/23",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 3,
+        "first": "2019/11/03",
+        "last": "2019/11/24",
+        "bf": 2,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2019/11/24",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "Steyn School",
+        "winner": "Titans",
+        "margin": "33",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-11-24-lions-titans",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2019/11/23",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "Steyn School",
+        "winner": "Titans",
+        "margin": "4",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-11-23-lions-titans",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2019/11/10",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "Steyn School",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2019-11-10-lions-knights",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Knights"
+      },
+      {
+        "date": "2019/11/03",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "Steyn School",
+        "winner": "Dolphins",
+        "margin": "17",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2019-11-03-lions-dolphins",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dolphins"
+      }
+    ]
+  }
 }

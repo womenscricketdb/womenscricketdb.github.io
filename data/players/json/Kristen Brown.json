@@ -99,17 +99,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/01/20",
-        "Opposition": "Kei",
-        "Position": "3",
-        "Runs": "0",
-        "Balls": "2",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "T20",
         "Date": "2018/10/21",
         "Opposition": "Knights",
         "Position": "11",
@@ -118,6 +107,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2019/01/20",
+        "Opposition": "Kei",
+        "Position": "3",
+        "Runs": "0",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -252,7 +252,7 @@
       {
         "Date": "2018/10/21",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-10-21-heat-knights"
@@ -273,15 +273,15 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2018/10/21",
-        "Format": "T20"
+        "Runs": "4",
+        "Average": "4.00",
+        "Strike-Rate": "57.14",
+        "Opposition": "Kei",
+        "Date": "2019/01/19",
+        "Format": "List A"
       },
       {
-        "Innings": "2",
+        "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -290,9 +290,9 @@
         "Format": "T20"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "5",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "25.00",
         "Opposition": "Badgers",
         "Date": "2019/02/24",
@@ -305,39 +305,21 @@
         "Strike-Rate": "57.14",
         "Opposition": "Kei",
         "Date": "2019/01/19",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2018/10/21",
         "Format": "OVERALL"
       },
       {
         "Innings": "2",
         "Runs": "4",
         "Average": "2.00",
-        "Strike-Rate": "57.14",
-        "Opposition": "Kei",
-        "Date": "2019/01/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "4",
-        "Average": "1.33",
         "Strike-Rate": "44.44",
         "Opposition": "Kei",
         "Date": "2019/01/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "33.33",
         "Opposition": "Badgers",
         "Date": "2019/02/24",
@@ -345,5 +327,71 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/10/21",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2018-10-21-heat-knights",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/02/24",
+      "team": "Heat",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2019-02-24-heat-badgers",
+      "bat": {
+        "runs": "5",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 1,
+        "T20": 3
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "T20",
+        "date": "2019/02/24",
+        "slug": "2019-02-24-heat-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

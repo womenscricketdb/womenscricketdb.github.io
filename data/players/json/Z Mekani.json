@@ -490,7 +490,7 @@
       {
         "Date": "2016/01/09",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/3",
         "Fielding": "",
         "Match_Slug": "2016-01-09-kei-warriors"
@@ -508,7 +508,7 @@
       {
         "Date": "2016/01/10",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2016-01-10-kei-warriors"
@@ -521,42 +521,33 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2016/01/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Iinyathi",
         "Date": "2016/02/27",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "9.09",
         "Opposition": "Dragons",
         "Date": "2016/03/29",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "5",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "11.63",
         "Opposition": "Boland",
         "Date": "2016/03/30",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "16.67",
         "Opposition": "Titans",
         "Date": "2016/04/01",
@@ -564,17 +555,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2016/01/10",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "25.00",
         "Opposition": "Iinyathi",
         "Date": "2016/02/28",
@@ -584,60 +566,42 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2016/01/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2016/01/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Iinyathi",
         "Date": "2016/02/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.25",
+        "Average": "0.50",
         "Strike-Rate": "20.00",
         "Opposition": "Iinyathi",
         "Date": "2016/02/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "2",
-        "Average": "0.40",
+        "Average": "0.67",
         "Strike-Rate": "13.33",
         "Opposition": "Dragons",
         "Date": "2016/03/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "6",
-        "Average": "1.20",
+        "Average": "2.00",
         "Strike-Rate": "12.77",
         "Opposition": "Boland",
         "Date": "2016/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "10",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "17.24",
         "Opposition": "Titans",
         "Date": "2016/04/01",
@@ -754,5 +718,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "15/16",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/01/09",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2016-01-09-kei-warriors",
+      "bat": null,
+      "bowl": "1/3",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2016/04/01",
+      "team": "Warriors",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2016-04-01-warriors-titans",
+      "bat": {
+        "runs": "4",
+        "balls": 11
+      },
+      "bowl": "0/8",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 5,
+        "T20": 2
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4*",
+        "format": "List A",
+        "date": "2016/03/30",
+        "slug": "2016-03-30-boland-warriors",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/3",
+        "format": "List A",
+        "date": "2016/01/09",
+        "slug": "2016-01-09-kei-warriors",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -42,20 +42,9 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2010/01/24",
-        "Opposition": "Eastern Storm",
+        "Date": "2009/10/04",
+        "Opposition": "Rhinos",
         "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
-        "Date": "2009/11/22",
-        "Opposition": "Lions",
-        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -75,8 +64,19 @@
       },
       {
         "Format": "List A",
-        "Date": "2009/10/04",
-        "Opposition": "Rhinos",
+        "Date": "2009/11/22",
+        "Opposition": "Lions",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2010/01/24",
+        "Opposition": "Eastern Storm",
         "Position": "10",
         "Runs": "0",
         "Balls": "0",
@@ -147,7 +147,7 @@
       {
         "Date": "2010/01/24",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2010-01-24-titans-eastern-storm"
@@ -155,7 +155,7 @@
       {
         "Date": "2009/11/22",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2009-11-22-titans-lions"
@@ -163,7 +163,7 @@
       {
         "Date": "2009/11/01",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2009-11-01-eastern-storm-titans"
@@ -171,88 +171,77 @@
       {
         "Date": "2009/10/04",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2009-10-04-titans-rhinos"
       }
     ]
   },
-  "progression": {
-    "batting": [
+  "profile": {
+    "teams": [
       {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2009/10/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2009/11/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2009/11/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2010/01/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2009/10/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2009/11/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2009/11/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2010/01/24",
-        "Format": "OVERALL"
+        "team": "Titans",
+        "first": "09/10",
+        "last": "09/10",
+        "captain": []
       }
     ],
-    "bowling": []
+    "debut": {
+      "date": "2009/10/04",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2009-10-04-titans-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/10/04",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2009-10-04-titans-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2010/01/24",
+      "team": "Titans",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2010-01-24-titans-eastern-storm",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

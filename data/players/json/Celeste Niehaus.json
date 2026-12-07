@@ -385,7 +385,7 @@
       {
         "Date": "2010/10/09",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2010-10-09-lions-limpopo-lillies"
@@ -409,7 +409,7 @@
       {
         "Date": "2009/10/03",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2009-10-03-lions-eastern-storm"
@@ -425,7 +425,7 @@
       {
         "Date": "2008/11/01",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-11-01-warriors-lions"
@@ -453,71 +453,44 @@
       },
       {
         "Innings": "2",
-        "Runs": "16",
-        "Average": "8.00",
-        "Strike-Rate": "53.33",
-        "Opposition": "Warriors",
-        "Date": "2008/11/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "24",
-        "Average": "8.00",
+        "Average": "12.00",
         "Strike-Rate": "47.06",
         "Opposition": "Knights",
         "Date": "2008/11/29",
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "24",
-        "Average": "6.00",
-        "Strike-Rate": "47.06",
-        "Opposition": "Eastern Storm",
-        "Date": "2009/10/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "31",
-        "Average": "6.20",
+        "Average": "10.33",
         "Strike-Rate": "47.69",
         "Opposition": "Rhinos",
         "Date": "2009/11/01",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "35",
-        "Average": "5.83",
+        "Average": "8.75",
         "Strike-Rate": "43.75",
         "Opposition": "Dolphins",
         "Date": "2010/03/06",
         "Format": "List A"
       },
       {
-        "Innings": "7",
-        "Runs": "35",
-        "Average": "5.00",
-        "Strike-Rate": "43.75",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2010/10/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
+        "Innings": "5",
         "Runs": "55",
-        "Average": "6.88",
+        "Average": "11.00",
         "Strike-Rate": "47.01",
         "Opposition": "Titans",
         "Date": "2010/10/10",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "6",
         "Runs": "61",
-        "Average": "6.78",
+        "Average": "10.17",
         "Strike-Rate": "47.29",
         "Opposition": "Rhinos",
         "Date": "2011/01/29",
@@ -534,71 +507,44 @@
       },
       {
         "Innings": "2",
-        "Runs": "16",
-        "Average": "8.00",
-        "Strike-Rate": "53.33",
-        "Opposition": "Warriors",
-        "Date": "2008/11/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "24",
-        "Average": "8.00",
+        "Average": "12.00",
         "Strike-Rate": "47.06",
         "Opposition": "Knights",
         "Date": "2008/11/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "24",
-        "Average": "6.00",
-        "Strike-Rate": "47.06",
-        "Opposition": "Eastern Storm",
-        "Date": "2009/10/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "31",
-        "Average": "6.20",
+        "Average": "10.33",
         "Strike-Rate": "47.69",
         "Opposition": "Rhinos",
         "Date": "2009/11/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "35",
-        "Average": "5.83",
+        "Average": "8.75",
         "Strike-Rate": "43.75",
         "Opposition": "Dolphins",
         "Date": "2010/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
-        "Runs": "35",
-        "Average": "5.00",
-        "Strike-Rate": "43.75",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2010/10/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
+        "Innings": "5",
         "Runs": "55",
-        "Average": "6.88",
+        "Average": "11.00",
         "Strike-Rate": "47.01",
         "Opposition": "Titans",
         "Date": "2010/10/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "6",
         "Runs": "61",
-        "Average": "6.78",
+        "Average": "10.17",
         "Strike-Rate": "47.29",
         "Opposition": "Rhinos",
         "Date": "2011/01/29",
@@ -643,5 +589,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "08/09",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/10/18",
+      "team": "Lions",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2008-10-18-lions-cobras",
+      "bat": {
+        "runs": "16",
+        "balls": 30
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2008/10/18",
+      "team": "Lions",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2008-10-18-lions-cobras",
+      "bat": {
+        "runs": "16",
+        "balls": 30
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/01/29",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2011-01-29-lions-rhinos",
+      "bat": {
+        "runs": "6",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "runs": {
+        "total": 61,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "20",
+        "format": "List A",
+        "date": "2010/10/10",
+        "slug": "2010-10-10-titans-lions",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/23",
+        "format": "List A",
+        "date": "2010/10/10",
+        "slug": "2010-10-10-titans-lions",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

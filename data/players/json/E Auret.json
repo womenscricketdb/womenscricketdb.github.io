@@ -286,7 +286,7 @@
       {
         "Date": "2006/10/21",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-10-21-cobras-warriors"
@@ -326,7 +326,7 @@
       {
         "Date": "2006/03/05",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-03-05-cobras-heat"
@@ -388,56 +388,38 @@
       },
       {
         "Innings": "4",
-        "Runs": "18",
-        "Average": "4.50",
-        "Strike-Rate": "38.30",
-        "Opposition": "Heat",
-        "Date": "2006/03/05",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "20",
-        "Average": "4.00",
+        "Average": "5.00",
         "Strike-Rate": "38.46",
         "Opposition": "Boland",
         "Date": "2006/03/12",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "46",
-        "Average": "7.67",
+        "Average": "9.20",
         "Strike-Rate": "57.50",
         "Opposition": "Dolphins",
         "Date": "2006/04/01",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "47",
-        "Average": "7.83",
+        "Average": "9.40",
         "Strike-Rate": "54.02",
         "Opposition": "Boland",
         "Date": "2006/04/08",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "48",
-        "Average": "6.86",
+        "Average": "8.00",
         "Strike-Rate": "46.60",
         "Opposition": "Boland",
         "Date": "2006/10/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
-        "Runs": "48",
-        "Average": "6.00",
-        "Strike-Rate": "46.60",
-        "Opposition": "Warriors",
-        "Date": "2006/10/21",
         "Format": "List A"
       },
       {
@@ -469,56 +451,38 @@
       },
       {
         "Innings": "4",
-        "Runs": "18",
-        "Average": "4.50",
-        "Strike-Rate": "38.30",
-        "Opposition": "Heat",
-        "Date": "2006/03/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "20",
-        "Average": "4.00",
+        "Average": "5.00",
         "Strike-Rate": "38.46",
         "Opposition": "Boland",
         "Date": "2006/03/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "46",
-        "Average": "7.67",
+        "Average": "9.20",
         "Strike-Rate": "57.50",
         "Opposition": "Dolphins",
         "Date": "2006/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "47",
-        "Average": "7.83",
+        "Average": "9.40",
         "Strike-Rate": "54.02",
         "Opposition": "Boland",
         "Date": "2006/04/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "48",
-        "Average": "6.86",
+        "Average": "8.00",
         "Strike-Rate": "46.60",
         "Opposition": "Boland",
         "Date": "2006/10/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "48",
-        "Average": "6.00",
-        "Strike-Rate": "46.60",
-        "Opposition": "Warriors",
-        "Date": "2006/10/21",
         "Format": "OVERALL"
       }
     ],
@@ -556,5 +520,89 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/02/11",
+      "team": "Cobras",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2006-02-11-iinyathi-cobras",
+      "bat": {
+        "runs": "11",
+        "balls": 24
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/02/11",
+      "team": "Cobras",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2006-02-11-iinyathi-cobras",
+      "bat": {
+        "runs": "11",
+        "balls": 24
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/10/21",
+      "team": "Cobras",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2006-10-21-cobras-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "runs": {
+        "total": 48,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "26",
+        "format": "List A",
+        "date": "2006/04/01",
+        "slug": "2006-04-01-dolphins-cobras",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/11",
+        "format": "List A",
+        "date": "2006/10/07",
+        "slug": "2006-10-07-boland-cobras",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 4,
+        "caught": 4,
+        "stumped": 0
+      }
+    }
+  }
 }

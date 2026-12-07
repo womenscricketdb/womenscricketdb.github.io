@@ -360,5 +360,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/10/18",
+      "team": "Rhinos",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2025-10-18-rhinos-knights",
+      "bat": {
+        "runs": "6",
+        "balls": 15
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/11/09",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2025-11-09-eastern-storm-rhinos",
+      "bat": {
+        "runs": "10",
+        "balls": 27
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 16,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "10",
+        "format": "T20",
+        "date": "2025/11/09",
+        "slug": "2025-11-09-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

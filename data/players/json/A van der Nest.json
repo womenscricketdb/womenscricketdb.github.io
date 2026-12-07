@@ -44,17 +44,6 @@
       {
         "Format": "List A",
         "Date": "2007/03/17",
-        "Opposition": "Lions",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "3",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2007/03/17",
         "Opposition": "Dragons",
         "Position": "11",
         "Runs": "4",
@@ -62,6 +51,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "80"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/03/17",
+        "Opposition": "Lions",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "3",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -200,5 +200,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/03/17",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-03-17-dragons-rhinos",
+      "bat": {
+        "runs": "4",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2007/03/17",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-03-17-dragons-rhinos",
+      "bat": {
+        "runs": "4",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/03/17",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2007-03-17-lions-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2007/03/17",
+        "slug": "2007-03-17-dragons-rhinos",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

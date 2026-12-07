@@ -274,5 +274,77 @@
       "Metric": "Last Match",
       "Value": "2005/11/13"
     }
-  ]
+  ],
+  "page": {
+    "city": "Pretoria",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Titans",
+        "matches": 3,
+        "from": "05/06",
+        "to": "05/06"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 3,
+        "first": "2005/10/09",
+        "last": "2005/11/13",
+        "bf": 0,
+        "ch": 3
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2005/11/13",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Groenkloof Oval",
+        "winner": "Dolphins",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2005-11-13-titans-dolphins",
+        "no_scorecard": false,
+        "home_team": "Titans",
+        "away_team": "Dolphins"
+      },
+      {
+        "date": "2005/10/23",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Groenkloof Oval",
+        "winner": "Titans",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2005-10-23-titans-limpopo-lillies",
+        "no_scorecard": false,
+        "home_team": "Titans",
+        "away_team": "Limpopo Lillies"
+      },
+      {
+        "date": "2005/10/09",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Groenkloof Oval",
+        "winner": "Titans",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2005-10-09-titans-rhinos",
+        "no_scorecard": false,
+        "home_team": "Titans",
+        "away_team": "Rhinos"
+      }
+    ]
+  }
 }

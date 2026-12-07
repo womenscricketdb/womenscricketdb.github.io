@@ -782,5 +782,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/10/18",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2025-10-18-dragons-titans",
+      "bat": {
+        "runs": "54",
+        "balls": 95
+      },
+      "bowl": "0/26",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2025/10/18",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2025-10-18-dragons-titans",
+      "bat": {
+        "runs": "54",
+        "balls": 95
+      },
+      "bowl": "0/26",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/02/28",
+      "team": "Dragons",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2026-02-28-cobras-dragons",
+      "bat": {
+        "runs": "24*",
+        "balls": 52
+      },
+      "bowl": "1/0",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 5,
+        "T20": 3
+      },
+      "runs": {
+        "total": 184,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "54",
+        "format": "List A",
+        "date": "2025/10/18",
+        "slug": "2025-10-18-dragons-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/0",
+        "format": "List A",
+        "date": "2026/02/28",
+        "slug": "2026-02-28-cobras-dragons",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -109,9 +109,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2025/03/09",
-        "Opposition": "Heat",
-        "Position": "9",
+        "Date": "2024/11/17",
+        "Opposition": "Warriors",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -131,9 +131,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2024/11/17",
-        "Opposition": "Warriors",
-        "Position": "11",
+        "Date": "2025/03/09",
+        "Opposition": "Heat",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -373,7 +373,7 @@
       {
         "Date": "2025/03/09",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/19",
         "Fielding": "",
         "Match_Slug": "2025-03-09-iinyathi-heat"
@@ -381,7 +381,7 @@
       {
         "Date": "2025/02/16",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/4",
         "Fielding": "",
         "Match_Slug": "2025-02-16-kei-iinyathi"
@@ -389,7 +389,7 @@
       {
         "Date": "2024/11/17",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
         "Match_Slug": "2024-11-17-warriors-iinyathi"
@@ -399,7 +399,7 @@
       {
         "Date": "2025/04/02",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/4",
         "Fielding": "",
         "Match_Slug": "2025-04-02-iinyathi-limpopo-lillies"
@@ -407,7 +407,7 @@
       {
         "Date": "2025/04/01",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/25",
         "Fielding": "",
         "Match_Slug": "2025-04-01-iinyathi-tuskers"
@@ -428,28 +428,10 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Warriors",
-        "Date": "2024/11/17",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2025/02/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2025/03/09",
-        "Format": "T20"
+        "Strike-Rate": "0.00",
+        "Opposition": "Eastern Storm",
+        "Date": "2025/03/31",
+        "Format": "List A"
       },
       {
         "Innings": "1",
@@ -458,78 +440,6 @@
         "Strike-Rate": "0.00",
         "Opposition": "Eastern Storm",
         "Date": "2025/03/31",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Tuskers",
-        "Date": "2025/04/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2025/04/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Warriors",
-        "Date": "2024/11/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2025/02/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2025/03/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2025/03/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Tuskers",
-        "Date": "2025/04/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2025/04/02",
         "Format": "OVERALL"
       }
     ],
@@ -643,5 +553,74 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/11/17",
+      "team": "Iinyathi",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2024-11-17-warriors-iinyathi",
+      "bat": null,
+      "bowl": "0/11",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/04/02",
+      "team": "Iinyathi",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2025-04-02-iinyathi-limpopo-lillies",
+      "bat": null,
+      "bowl": "3/4",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 3,
+        "T20": 3
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2025/03/31",
+        "slug": "2025-03-31-iinyathi-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 3,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "3/4",
+        "format": "List A",
+        "date": "2025/04/02",
+        "slug": "2025-04-02-iinyathi-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

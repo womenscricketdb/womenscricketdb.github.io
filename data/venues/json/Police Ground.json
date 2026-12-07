@@ -533,5 +533,119 @@
       "Metric": "Last Match",
       "Value": "2019/01/27"
     }
-  ]
+  ],
+  "page": {
+    "city": "East London",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Iinyathi",
+        "matches": 6,
+        "from": "07/08",
+        "to": "18/19"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 3,
+        "first": "2007/10/27",
+        "last": "2018/02/24",
+        "bf": 2,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 3,
+        "first": "2015/03/01",
+        "last": "2019/01/27",
+        "bf": 1,
+        "ch": 2
+      }
+    },
+    "matches": [
+      {
+        "date": "2019/01/27",
+        "season": "18/19",
+        "format": "T20",
+        "venue": "Police Ground",
+        "winner": "Titans",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-01-27-iinyathi-titans",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2018/02/25",
+        "season": "17/18",
+        "format": "T20",
+        "venue": "Police Ground",
+        "winner": "Iinyathi",
+        "margin": "8",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-02-25-iinyathi-knights",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Knights"
+      },
+      {
+        "date": "2018/02/24",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "Police Ground",
+        "winner": "Knights",
+        "margin": "111",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-02-24-iinyathi-knights",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Knights"
+      },
+      {
+        "date": "2015/03/01",
+        "season": "14/15",
+        "format": "T20",
+        "venue": "Police Ground",
+        "winner": "Iinyathi",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-03-01-iinyathi-badgers",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2014/01/19",
+        "season": "13/14",
+        "format": "List A",
+        "venue": "Police Ground",
+        "winner": "Iinyathi",
+        "margin": "51",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2014-01-19-iinyathi-badgers",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2007/10/27",
+        "season": "07/08",
+        "format": "List A",
+        "venue": "Police Ground",
+        "winner": "Iinyathi",
+        "margin": "4",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2007-10-27-iinyathi-warriors",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Warriors"
+      }
+    ]
+  }
 }

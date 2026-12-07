@@ -97,33 +97,33 @@
       },
       {
         "Format": "List A",
-        "Date": "2009/10/03",
-        "Opposition": "Tuskers",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "8",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2009/11/21",
-        "Opposition": "Knights",
-        "Position": "9",
-        "Runs": "0",
-        "Balls": "13",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2009/01/13",
         "Opposition": "Dragons",
         "Position": "6",
         "Runs": "0",
         "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2009/01/14",
+        "Opposition": "Tuskers",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2009/10/03",
+        "Opposition": "Tuskers",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "8",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -509,5 +509,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "08/09",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2009/01/12",
+      "team": "Heat",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2009-01-12-heat-rhinos",
+      "bat": {
+        "runs": "1",
+        "balls": 2
+      },
+      "bowl": "0/2",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/10/03",
+      "team": "Heat",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2009-10-03-tuskers-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 8
+      },
+      "bowl": "0/31",
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2009/11/21",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2009-11-21-heat-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 13
+      },
+      "bowl": "0/22",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2009/01/12",
+        "slug": "2009-01-12-heat-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/2",
+        "format": "List A",
+        "date": "2009/01/12",
+        "slug": "2009-01-12-heat-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

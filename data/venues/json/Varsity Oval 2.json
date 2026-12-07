@@ -274,5 +274,63 @@
       "Metric": "Last Match",
       "Value": "2009/10/04"
     }
-  ]
+  ],
+  "page": {
+    "city": "Pietermaritzburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Tuskers",
+        "matches": 2,
+        "from": "09/10",
+        "to": "09/10"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 2,
+        "first": "2009/10/03",
+        "last": "2009/10/04",
+        "bf": 1,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2009/10/04",
+        "season": "09/10",
+        "format": "List A",
+        "venue": "Varsity Oval 2",
+        "winner": "Knights",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2009-10-04-tuskers-knights",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Knights"
+      },
+      {
+        "date": "2009/10/03",
+        "season": "09/10",
+        "format": "List A",
+        "venue": "Varsity Oval 2",
+        "winner": "Tuskers",
+        "margin": "127",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2009-10-03-tuskers-heat",
+        "no_scorecard": false,
+        "home_team": "Tuskers",
+        "away_team": "Heat"
+      }
+    ]
+  }
 }

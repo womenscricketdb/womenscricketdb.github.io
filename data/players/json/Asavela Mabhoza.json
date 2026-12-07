@@ -361,7 +361,7 @@
       {
         "Date": "2026/02/15",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-15-iinyathi-kei"
@@ -449,15 +449,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "4",
-        "Runs": "8",
-        "Average": "4.00",
-        "Strike-Rate": "28.57",
-        "Opposition": "Iinyathi",
-        "Date": "2026/02/15",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "4",
         "Average": "4.00",
@@ -510,17 +501,74 @@
         "Opposition": "Boland",
         "Date": "2025/11/16",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "17",
-        "Average": "3.40",
-        "Strike-Rate": "32.08",
-        "Opposition": "Iinyathi",
-        "Date": "2026/02/15",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "23/24",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/03/16",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2024-03-16-iinyathi-kei",
+      "bat": {
+        "runs": "4",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/02/15",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2026-02-15-iinyathi-kei",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 17,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7*",
+        "format": "T20",
+        "date": "2025/10/26",
+        "slug": "2025-10-26-heat-kei",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

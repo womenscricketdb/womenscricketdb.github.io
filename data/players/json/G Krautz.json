@@ -42,14 +42,14 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2006/03/05",
-        "Opposition": "Badgers",
-        "Position": "11",
+        "Date": "2006/01/21",
+        "Opposition": "Knights",
+        "Position": "10",
         "Runs": "0",
-        "Balls": "5",
+        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": "0"
+        "Strike-Rate": ""
       },
       {
         "Format": "List A",
@@ -64,14 +64,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2006/01/21",
-        "Opposition": "Knights",
-        "Position": "10",
+        "Date": "2006/03/05",
+        "Opposition": "Badgers",
+        "Position": "11",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "5",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -171,7 +171,7 @@
       {
         "Date": "2006/01/21",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-01-21-warriors-knights"
@@ -184,22 +184,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2006/01/21",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2006/01/28",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -211,22 +202,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2006/01/21",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2006/01/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -236,5 +218,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/01/21",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2006-01-21-warriors-knights",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/01/21",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2006-01-21-warriors-knights",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/03/05",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2006-03-05-badgers-warriors",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2006/01/28",
+        "slug": "2006-01-28-boland-warriors",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

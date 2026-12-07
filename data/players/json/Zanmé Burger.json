@@ -338,17 +338,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2013/10/19",
-        "Opposition": "Rhinos",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2013/10/05",
         "Opposition": "Limpopo Lillies",
         "Position": "7",
@@ -363,6 +352,17 @@
         "Date": "2013/10/13",
         "Opposition": "Lions",
         "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2013/10/19",
+        "Opposition": "Rhinos",
+        "Position": "6",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -981,7 +981,7 @@
       {
         "Date": "2013/11/23",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/51",
         "Fielding": "",
         "Match_Slug": "2013-11-23-dragons-tuskers"
@@ -989,7 +989,7 @@
       {
         "Date": "2013/11/17",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/3",
         "Fielding": "",
         "Match_Slug": "2013-11-17-heat-dragons"
@@ -1061,7 +1061,7 @@
       {
         "Date": "2010/11/06",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/36",
         "Fielding": "1 ct",
         "Match_Slug": "2010-11-06-dolphins-dragons"
@@ -1109,7 +1109,7 @@
       {
         "Date": "2009/11/01",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/21",
         "Fielding": "",
         "Match_Slug": "2009-11-01-heat-dragons"
@@ -1157,7 +1157,7 @@
       {
         "Date": "2007/11/24",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/18",
         "Fielding": "",
         "Match_Slug": "2007-11-24-dragons-rhinos"
@@ -1191,7 +1191,7 @@
       {
         "Date": "2013/10/19",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/15",
         "Fielding": "",
         "Match_Slug": "2013-10-19-dragons-rhinos"
@@ -1199,7 +1199,7 @@
       {
         "Date": "2013/10/13",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/13",
         "Fielding": "",
         "Match_Slug": "2013-10-13-dragons-lions"
@@ -1207,7 +1207,7 @@
       {
         "Date": "2013/10/05",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/4",
         "Fielding": "",
         "Match_Slug": "2013-10-05-dragons-limpopo-lillies"
@@ -1261,215 +1261,170 @@
       },
       {
         "Innings": "4",
-        "Runs": "48",
-        "Average": "12.00",
-        "Strike-Rate": "70.59",
-        "Opposition": "Rhinos",
-        "Date": "2007/11/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "50",
-        "Average": "10.00",
+        "Average": "12.50",
         "Strike-Rate": "58.14",
         "Opposition": "Eastern Storm",
         "Date": "2009/01/10",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "53",
-        "Average": "8.83",
+        "Average": "10.60",
         "Strike-Rate": "58.24",
         "Opposition": "Rhinos",
         "Date": "2009/01/11",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "53",
-        "Average": "7.57",
+        "Average": "8.83",
         "Strike-Rate": "54.64",
         "Opposition": "Tuskers",
         "Date": "2009/01/12",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "53",
-        "Average": "7.57",
+        "Average": "8.83",
         "Strike-Rate": "53.00",
         "Opposition": "Heat",
         "Date": "2009/01/13",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "62",
-        "Average": "8.86",
+        "Average": "10.33",
         "Strike-Rate": "54.39",
         "Opposition": "Badgers",
         "Date": "2009/01/14",
         "Format": "List A"
       },
       {
-        "Innings": "10",
-        "Runs": "62",
-        "Average": "7.75",
-        "Strike-Rate": "54.39",
-        "Opposition": "Heat",
-        "Date": "2009/11/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "69",
-        "Average": "7.67",
+        "Average": "9.86",
         "Strike-Rate": "51.11",
         "Opposition": "Dolphins",
         "Date": "2009/11/21",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "76",
-        "Average": "7.60",
+        "Average": "9.50",
         "Strike-Rate": "46.34",
         "Opposition": "Tuskers",
         "Date": "2009/11/22",
         "Format": "List A"
       },
       {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "78",
-        "Average": "7.09",
+        "Average": "8.67",
         "Strike-Rate": "44.83",
         "Opposition": "Heat",
         "Date": "2010/01/24",
         "Format": "List A"
       },
       {
-        "Innings": "14",
+        "Innings": "12",
         "Runs": "82",
-        "Average": "6.83",
+        "Average": "8.20",
         "Strike-Rate": "41.41",
         "Opposition": "Dolphins",
         "Date": "2010/02/13",
         "Format": "List A"
       },
       {
-        "Innings": "15",
+        "Innings": "13",
         "Runs": "87",
-        "Average": "6.69",
+        "Average": "7.91",
         "Strike-Rate": "35.95",
         "Opposition": "Tuskers",
         "Date": "2010/02/14",
         "Format": "List A"
       },
       {
-        "Innings": "16",
-        "Runs": "87",
-        "Average": "6.21",
-        "Strike-Rate": "35.95",
-        "Opposition": "Dolphins",
-        "Date": "2010/11/06",
-        "Format": "List A"
-      },
-      {
-        "Innings": "17",
+        "Innings": "14",
         "Runs": "91",
-        "Average": "6.07",
+        "Average": "7.58",
         "Strike-Rate": "37.14",
         "Opposition": "Tuskers",
         "Date": "2010/11/07",
         "Format": "List A"
       },
       {
-        "Innings": "18",
+        "Innings": "15",
         "Runs": "110",
-        "Average": "6.88",
+        "Average": "8.46",
         "Strike-Rate": "34.16",
         "Opposition": "Knights",
         "Date": "2011/01/15",
         "Format": "List A"
       },
       {
-        "Innings": "19",
+        "Innings": "16",
         "Runs": "117",
-        "Average": "6.88",
+        "Average": "8.36",
         "Strike-Rate": "35.24",
         "Opposition": "Tuskers",
         "Date": "2011/01/16",
         "Format": "List A"
       },
       {
-        "Innings": "20",
+        "Innings": "17",
         "Runs": "155",
-        "Average": "8.61",
+        "Average": "10.33",
         "Strike-Rate": "36.30",
         "Opposition": "Heat",
         "Date": "2011/01/29",
         "Format": "List A"
       },
       {
-        "Innings": "21",
+        "Innings": "18",
         "Runs": "156",
-        "Average": "8.21",
+        "Average": "9.75",
         "Strike-Rate": "35.78",
         "Opposition": "Knights",
         "Date": "2011/02/26",
         "Format": "List A"
       },
       {
-        "Innings": "22",
+        "Innings": "19",
         "Runs": "162",
-        "Average": "8.10",
+        "Average": "9.53",
         "Strike-Rate": "35.22",
         "Opposition": "Heat",
         "Date": "2011/03/12",
         "Format": "List A"
       },
       {
-        "Innings": "23",
+        "Innings": "20",
         "Runs": "172",
-        "Average": "8.19",
+        "Average": "9.56",
         "Strike-Rate": "34.96",
         "Opposition": "Dolphins",
         "Date": "2013/03/16",
         "Format": "List A"
       },
       {
-        "Innings": "24",
+        "Innings": "21",
         "Runs": "208",
-        "Average": "9.90",
+        "Average": "11.56",
         "Strike-Rate": "37.14",
         "Opposition": "Knights",
         "Date": "2013/03/23",
         "Format": "List A"
       },
       {
-        "Innings": "25",
-        "Runs": "208",
-        "Average": "9.45",
-        "Strike-Rate": "37.14",
-        "Opposition": "Heat",
-        "Date": "2013/11/17",
-        "Format": "List A"
-      },
-      {
-        "Innings": "26",
-        "Runs": "208",
-        "Average": "9.04",
-        "Strike-Rate": "37.14",
-        "Opposition": "Tuskers",
-        "Date": "2013/11/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "27",
+        "Innings": "22",
         "Runs": "209",
-        "Average": "9.09",
+        "Average": "11.61",
         "Strike-Rate": "36.99",
         "Opposition": "Dolphins",
         "Date": "2013/11/24",
@@ -1491,33 +1446,6 @@
         "Strike-Rate": "100.00",
         "Opposition": "Titans",
         "Date": "2013/09/29",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "4",
-        "Average": "4.00",
-        "Strike-Rate": "100.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2013/10/05",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "2.00",
-        "Strike-Rate": "100.00",
-        "Opposition": "Lions",
-        "Date": "2013/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "4",
-        "Average": "1.33",
-        "Strike-Rate": "100.00",
-        "Opposition": "Rhinos",
-        "Date": "2013/10/19",
         "Format": "T20"
       },
       {
@@ -1549,260 +1477,188 @@
       },
       {
         "Innings": "4",
-        "Runs": "48",
-        "Average": "12.00",
-        "Strike-Rate": "70.59",
-        "Opposition": "Rhinos",
-        "Date": "2007/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "50",
-        "Average": "10.00",
+        "Average": "12.50",
         "Strike-Rate": "58.14",
         "Opposition": "Eastern Storm",
         "Date": "2009/01/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "53",
-        "Average": "8.83",
+        "Average": "10.60",
         "Strike-Rate": "58.24",
         "Opposition": "Rhinos",
         "Date": "2009/01/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "53",
-        "Average": "7.57",
+        "Average": "8.83",
         "Strike-Rate": "54.64",
         "Opposition": "Tuskers",
         "Date": "2009/01/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "53",
-        "Average": "7.57",
+        "Average": "8.83",
         "Strike-Rate": "53.00",
         "Opposition": "Heat",
         "Date": "2009/01/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "62",
-        "Average": "8.86",
+        "Average": "10.33",
         "Strike-Rate": "54.39",
         "Opposition": "Badgers",
         "Date": "2009/01/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
-        "Runs": "62",
-        "Average": "7.75",
-        "Strike-Rate": "54.39",
-        "Opposition": "Heat",
-        "Date": "2009/11/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "69",
-        "Average": "7.67",
+        "Average": "9.86",
         "Strike-Rate": "51.11",
         "Opposition": "Dolphins",
         "Date": "2009/11/21",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "76",
-        "Average": "7.60",
+        "Average": "9.50",
         "Strike-Rate": "46.34",
         "Opposition": "Tuskers",
         "Date": "2009/11/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "78",
-        "Average": "7.09",
+        "Average": "8.67",
         "Strike-Rate": "44.83",
         "Opposition": "Heat",
         "Date": "2010/01/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "12",
         "Runs": "82",
-        "Average": "6.83",
+        "Average": "8.20",
         "Strike-Rate": "41.41",
         "Opposition": "Dolphins",
         "Date": "2010/02/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "13",
         "Runs": "87",
-        "Average": "6.69",
+        "Average": "7.91",
         "Strike-Rate": "35.95",
         "Opposition": "Tuskers",
         "Date": "2010/02/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
-        "Runs": "87",
-        "Average": "6.21",
-        "Strike-Rate": "35.95",
-        "Opposition": "Dolphins",
-        "Date": "2010/11/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "17",
+        "Innings": "14",
         "Runs": "91",
-        "Average": "6.07",
+        "Average": "7.58",
         "Strike-Rate": "37.14",
         "Opposition": "Tuskers",
         "Date": "2010/11/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
+        "Innings": "15",
         "Runs": "110",
-        "Average": "6.88",
+        "Average": "8.46",
         "Strike-Rate": "34.16",
         "Opposition": "Knights",
         "Date": "2011/01/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "19",
+        "Innings": "16",
         "Runs": "117",
-        "Average": "6.88",
+        "Average": "8.36",
         "Strike-Rate": "35.24",
         "Opposition": "Tuskers",
         "Date": "2011/01/16",
         "Format": "OVERALL"
       },
       {
-        "Innings": "20",
+        "Innings": "17",
         "Runs": "155",
-        "Average": "8.61",
+        "Average": "10.33",
         "Strike-Rate": "36.30",
         "Opposition": "Heat",
         "Date": "2011/01/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "21",
+        "Innings": "18",
         "Runs": "156",
-        "Average": "8.21",
+        "Average": "9.75",
         "Strike-Rate": "35.78",
         "Opposition": "Knights",
         "Date": "2011/02/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "22",
+        "Innings": "19",
         "Runs": "162",
-        "Average": "8.10",
+        "Average": "9.53",
         "Strike-Rate": "35.22",
         "Opposition": "Heat",
         "Date": "2011/03/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "23",
+        "Innings": "20",
         "Runs": "172",
-        "Average": "8.19",
+        "Average": "9.56",
         "Strike-Rate": "34.96",
         "Opposition": "Dolphins",
         "Date": "2013/03/16",
         "Format": "OVERALL"
       },
       {
-        "Innings": "24",
+        "Innings": "21",
         "Runs": "208",
-        "Average": "9.90",
+        "Average": "11.56",
         "Strike-Rate": "37.14",
         "Opposition": "Knights",
         "Date": "2013/03/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "25",
+        "Innings": "22",
         "Runs": "210",
-        "Average": "10.00",
+        "Average": "11.67",
         "Strike-Rate": "37.43",
         "Opposition": "Eastern Storm",
         "Date": "2013/09/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "26",
+        "Innings": "23",
         "Runs": "212",
-        "Average": "10.10",
+        "Average": "11.78",
         "Strike-Rate": "37.59",
         "Opposition": "Titans",
         "Date": "2013/09/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "27",
-        "Runs": "212",
-        "Average": "9.64",
-        "Strike-Rate": "37.59",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2013/10/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "28",
-        "Runs": "212",
-        "Average": "9.22",
-        "Strike-Rate": "37.59",
-        "Opposition": "Lions",
-        "Date": "2013/10/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "29",
-        "Runs": "212",
-        "Average": "8.83",
-        "Strike-Rate": "37.59",
-        "Opposition": "Rhinos",
-        "Date": "2013/10/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "30",
-        "Runs": "212",
-        "Average": "8.48",
-        "Strike-Rate": "37.59",
-        "Opposition": "Heat",
-        "Date": "2013/11/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "31",
-        "Runs": "212",
-        "Average": "8.15",
-        "Strike-Rate": "37.59",
-        "Opposition": "Tuskers",
-        "Date": "2013/11/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "32",
+        "Innings": "24",
         "Runs": "213",
-        "Average": "8.19",
+        "Average": "11.83",
         "Strike-Rate": "37.43",
         "Opposition": "Dolphins",
         "Date": "2013/11/24",
@@ -2387,5 +2243,91 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "07/08",
+        "last": "13/14",
+        "captain": [
+          "09/10"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2007/10/13",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2007-10-13-dragons-heat",
+      "bat": {
+        "runs": "40",
+        "balls": 48
+      },
+      "bowl": "3/46",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/11/01",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2009-11-01-heat-dragons",
+      "bat": null,
+      "bowl": "2/21",
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2013/11/24",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2013-11-24-dragons-dolphins",
+      "bat": {
+        "runs": "1*",
+        "balls": 5
+      },
+      "bowl": "0/26",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 32,
+        "List A": 27,
+        "T20": 5
+      },
+      "runs": {
+        "total": 213,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "40",
+        "format": "List A",
+        "date": "2007/10/13",
+        "slug": "2007-10-13-dragons-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 49,
+        "List A": 44,
+        "T20": 5
+      },
+      "best_bowling": {
+        "value": "6/17",
+        "format": "List A",
+        "date": "2009/01/13",
+        "slug": "2009-01-13-heat-dragons",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 6,
+        "caught": 6,
+        "stumped": 0
+      }
+    }
   }
 }

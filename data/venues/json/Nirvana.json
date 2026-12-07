@@ -274,5 +274,119 @@
       "Metric": "Last Match",
       "Value": "2012/11/24"
     }
-  ]
+  ],
+  "page": {
+    "city": "Polokwane",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Limpopo Lillies",
+        "matches": 6,
+        "from": "05/06",
+        "to": "12/13"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 6,
+        "first": "2006/02/05",
+        "last": "2012/11/24",
+        "bf": 2,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2012/11/24",
+        "season": "12/13",
+        "format": "List A",
+        "venue": "Nirvana",
+        "winner": "Limpopo Lillies",
+        "margin": "5",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2012-11-24-limpopo-lillies-rhinos",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2011/03/12",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "Nirvana",
+        "winner": "Limpopo Lillies",
+        "margin": "74",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2011-03-12-limpopo-lillies-eastern-storm",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Eastern Storm"
+      },
+      {
+        "date": "2007/02/03",
+        "season": "06/07",
+        "format": "List A",
+        "venue": "Nirvana",
+        "winner": "Lions",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2007-02-03-limpopo-lillies-lions",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2006/03/05",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Nirvana",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2006-03-05-limpopo-lillies-dragons",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2006/02/12",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Nirvana",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2006-02-12-limpopo-lillies-rhinos",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Rhinos"
+      },
+      {
+        "date": "2006/02/05",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Nirvana",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "No Result",
+        "slug": "2006-02-05-limpopo-lillies-lions",
+        "no_scorecard": false,
+        "home_team": "Limpopo Lillies",
+        "away_team": "Lions"
+      }
+    ]
+  }
 }

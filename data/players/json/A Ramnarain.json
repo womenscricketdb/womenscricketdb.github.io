@@ -126,7 +126,7 @@
       {
         "Date": "2013/11/24",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/16",
         "Fielding": "",
         "Match_Slug": "2013-11-24-dragons-dolphins"
@@ -134,26 +134,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2013/11/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2013/11/24",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -174,5 +155,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "13/14",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/11/24",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2013-11-24-dragons-dolphins",
+      "bat": null,
+      "bowl": "1/16",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/11/24",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2013-11-24-dragons-dolphins",
+      "bat": null,
+      "bowl": "1/16",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/11/24",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2013-11-24-dragons-dolphins",
+      "bat": null,
+      "bowl": "1/16",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/16",
+        "format": "List A",
+        "date": "2013/11/24",
+        "slug": "2013-11-24-dragons-dolphins",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

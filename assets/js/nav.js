@@ -23,7 +23,6 @@ const WCA_NAV = (() => {
         { key: "venues", label: "Venues", href: "venues.html" },
         { key: "records", label: "Records", href: "records.html" },
         { key: "seasons", label: "Seasons", href: "seasons.html" },
-        { key: "quiz", label: "Quiz", href: "quiz.html" },
         { key: "about", label: "About", href: "about.html" },
     ];
 
@@ -92,10 +91,13 @@ const WCA_NAV = (() => {
         return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
     }
 
-    // Low-poly triangle mosaic behind the header, redrawn once per calendar
-    // day (local time). Reads the header/gold colours straight from the CSS
-    // custom properties, so a future palette tweak in site.css is picked up
-    // automatically without touching this file.
+    // Quarter-circle arc pattern behind the header, redrawn once per
+    // calendar day (local time). Each tile holds two opposite quarter discs
+    // in a randomly chosen orientation, so the pattern is all curves and
+    // never repeats the same way twice. Tone-on-tone (translucent white and
+    // black over the header colour) with the odd mustard arc, read from the
+    // --wca-highlight token, so a palette change in site.css is picked up
+    // without touching this file.
     function paintHeaderPattern() {
         const layer = document.getElementById("wcaHeaderPattern");
         if (!layer) return;
@@ -106,12 +108,14 @@ const WCA_NAV = (() => {
         const NS = "http://www.w3.org/2000/svg";
         const TILE = 26;
         const GRID = 7;
+        const R = TILE / 2;
         const size = TILE * GRID;
-        const GOLD_CHANCE = 0.012;
+        const HIGHLIGHT_CHANCE = 0.02;
 
-        const goldVar = getComputedStyle(document.documentElement)
-            .getPropertyValue("--wca-gold").trim() || "#ffc107";
-        const gold = hexToRgb(goldVar);
+        const hlVar = getComputedStyle(document.documentElement)
+            .getPropertyValue("--wca-highlight").trim() || "#E5B853";
+        const hl = hexToRgb(hlVar);
+        const highlight = `rgba(${hl.r},${hl.g},${hl.b},0.30)`;
 
         const shades = [
             "rgba(255,255,255,0.03)",
@@ -122,6 +126,7 @@ const WCA_NAV = (() => {
             "rgba(0,0,0,0.22)",
             "rgba(0,0,0,0.08)",
         ];
+        const pick = () => rand() < HIGHLIGHT_CHANCE ? highlight : shades[Math.floor(rand() * shades.length)];
 
         const svg = document.createElementNS(NS, "svg");
         svg.setAttribute("xmlns", NS);
@@ -129,26 +134,26 @@ const WCA_NAV = (() => {
         svg.setAttribute("height", size);
         svg.setAttribute("viewBox", `0 0 ${size} ${size}`);
 
+        const sector = (d, fill) => {
+            const path = document.createElementNS(NS, "path");
+            path.setAttribute("d", d);
+            path.setAttribute("fill", fill);
+            svg.appendChild(path);
+        };
+
         for (let r = 0; r < GRID; r++) {
             for (let c = 0; c < GRID; c++) {
                 const x = c * TILE, y = r * TILE;
-                const flip = rand() < 0.5;
-                const triA = flip
-                    ? [[x, y], [x + TILE, y], [x, y + TILE]]
-                    : [[x, y], [x + TILE, y], [x + TILE, y + TILE]];
-                const triB = flip
-                    ? [[x + TILE, y], [x + TILE, y + TILE], [x, y + TILE]]
-                    : [[x, y], [x + TILE, y + TILE], [x, y + TILE]];
-
-                [triA, triB].forEach(tri => {
-                    const poly = document.createElementNS(NS, "polygon");
-                    poly.setAttribute("points", tri.map(p => p.join(",")).join(" "));
-                    const fill = rand() < GOLD_CHANCE
-                        ? `rgba(${gold.r},${gold.g},${gold.b},0.16)`
-                        : shades[Math.floor(rand() * shades.length)];
-                    poly.setAttribute("fill", fill);
-                    svg.appendChild(poly);
-                });
+                const a = pick(), b = pick();
+                if (rand() < 0.5) {
+                    // top-left and bottom-right corners
+                    sector(`M${x},${y} L${x + R},${y} A${R},${R} 0 0 1 ${x},${y + R} Z`, a);
+                    sector(`M${x + TILE},${y + TILE} L${x + TILE - R},${y + TILE} A${R},${R} 0 0 1 ${x + TILE},${y + TILE - R} Z`, b);
+                } else {
+                    // top-right and bottom-left corners
+                    sector(`M${x + TILE},${y} L${x + TILE - R},${y} A${R},${R} 0 0 0 ${x + TILE},${y + R} Z`, a);
+                    sector(`M${x},${y + TILE} L${x + R},${y + TILE} A${R},${R} 0 0 0 ${x},${y + TILE - R} Z`, b);
+                }
             }
         }
 

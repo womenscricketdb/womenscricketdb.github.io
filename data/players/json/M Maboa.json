@@ -70,14 +70,25 @@
       },
       {
         "Format": "List A",
-        "Date": "2012/02/12",
-        "Opposition": "Cobras",
+        "Date": "2011/10/08",
+        "Opposition": "Warriors",
         "Position": "11",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2011/11/05",
+        "Opposition": "Boland",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       },
       {
         "Format": "List A",
@@ -92,25 +103,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/10/08",
-        "Opposition": "Warriors",
+        "Date": "2012/02/12",
+        "Opposition": "Cobras",
         "Position": "11",
         "Runs": "0",
-        "Balls": "4",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2012/02/25",
-        "Opposition": "Kei",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -286,7 +286,7 @@
       {
         "Date": "2012/02/25",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/4",
         "Fielding": "1 ct",
         "Match_Slug": "2012-02-25-kei-iinyathi"
@@ -318,7 +318,7 @@
       {
         "Date": "2011/11/05",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/17",
         "Fielding": "1 ct",
         "Match_Slug": "2011-11-05-boland-iinyathi"
@@ -346,11 +346,11 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Boland",
-        "Date": "2011/11/05",
+        "Runs": "5",
+        "Average": "5.00",
+        "Strike-Rate": "29.41",
+        "Opposition": "Cobras",
+        "Date": "2011/11/06",
         "Format": "List A"
       },
       {
@@ -358,35 +358,17 @@
         "Runs": "5",
         "Average": "2.50",
         "Strike-Rate": "29.41",
-        "Opposition": "Cobras",
-        "Date": "2011/11/06",
+        "Opposition": "Boland",
+        "Date": "2012/02/11",
         "Format": "List A"
       },
       {
         "Innings": "4",
         "Runs": "5",
         "Average": "1.67",
-        "Strike-Rate": "29.41",
-        "Opposition": "Boland",
-        "Date": "2012/02/11",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
-        "Runs": "5",
-        "Average": "1.25",
         "Strike-Rate": "27.78",
         "Opposition": "Cobras",
         "Date": "2012/02/12",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "5",
-        "Average": "1.00",
-        "Strike-Rate": "27.78",
-        "Opposition": "Kei",
-        "Date": "2012/02/25",
         "Format": "List A"
       },
       {
@@ -400,11 +382,11 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Boland",
-        "Date": "2011/11/05",
+        "Runs": "5",
+        "Average": "5.00",
+        "Strike-Rate": "29.41",
+        "Opposition": "Cobras",
+        "Date": "2011/11/06",
         "Format": "OVERALL"
       },
       {
@@ -412,35 +394,17 @@
         "Runs": "5",
         "Average": "2.50",
         "Strike-Rate": "29.41",
-        "Opposition": "Cobras",
-        "Date": "2011/11/06",
+        "Opposition": "Boland",
+        "Date": "2012/02/11",
         "Format": "OVERALL"
       },
       {
         "Innings": "4",
         "Runs": "5",
         "Average": "1.67",
-        "Strike-Rate": "29.41",
-        "Opposition": "Boland",
-        "Date": "2012/02/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "5",
-        "Average": "1.25",
         "Strike-Rate": "27.78",
         "Opposition": "Cobras",
         "Date": "2012/02/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "5",
-        "Average": "1.00",
-        "Strike-Rate": "27.78",
-        "Opposition": "Kei",
-        "Date": "2012/02/25",
         "Format": "OVERALL"
       }
     ],
@@ -518,5 +482,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "11/12",
+        "last": "11/12",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/10/08",
+      "team": "Iinyathi",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2011-10-08-iinyathi-warriors",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "1/27",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/10/08",
+      "team": "Iinyathi",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2011-10-08-iinyathi-warriors",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "1/27",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/02/25",
+      "team": "Iinyathi",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2012-02-25-kei-iinyathi",
+      "bat": null,
+      "bowl": "0/4",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5*",
+        "format": "List A",
+        "date": "2011/11/06",
+        "slug": "2011-11-06-cobras-iinyathi",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/17",
+        "format": "List A",
+        "date": "2011/11/05",
+        "slug": "2011-11-05-boland-iinyathi",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

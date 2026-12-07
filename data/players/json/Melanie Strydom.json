@@ -498,7 +498,7 @@
       {
         "Date": "2012/01/15",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-01-15-warriors-kei"
@@ -1087,17 +1087,8 @@
       },
       {
         "Innings": "35",
-        "Runs": "438",
-        "Average": "12.88",
-        "Strike-Rate": "47.71",
-        "Opposition": "Kei",
-        "Date": "2012/01/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "36",
         "Runs": "440",
-        "Average": "12.57",
+        "Average": "12.94",
         "Strike-Rate": "47.67",
         "Opposition": "Badgers",
         "Date": "2012/01/29",
@@ -1411,17 +1402,8 @@
       },
       {
         "Innings": "35",
-        "Runs": "438",
-        "Average": "12.88",
-        "Strike-Rate": "47.71",
-        "Opposition": "Kei",
-        "Date": "2012/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "36",
         "Runs": "440",
-        "Average": "12.57",
+        "Average": "12.94",
         "Strike-Rate": "47.67",
         "Opposition": "Badgers",
         "Date": "2012/01/29",
@@ -1466,5 +1448,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "05/06",
+        "last": "11/12",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2005-10-29-warriors-iinyathi",
+      "bat": {
+        "runs": "25",
+        "balls": 56
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2005-10-29-warriors-iinyathi",
+      "bat": {
+        "runs": "25",
+        "balls": 56
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/01/29",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2012-01-29-badgers-warriors",
+      "bat": {
+        "runs": "2",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 36,
+        "List A": 36,
+        "T20": 0
+      },
+      "runs": {
+        "total": 440,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "65",
+        "format": "List A",
+        "date": "2006/01/21",
+        "slug": "2006-01-21-warriors-knights",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/5",
+        "format": "List A",
+        "date": "2010/11/07",
+        "slug": "2010-11-07-warriors-boland",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 7,
+        "caught": 6,
+        "stumped": 1
+      }
+    }
   }
 }

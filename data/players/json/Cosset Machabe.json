@@ -436,7 +436,7 @@
       {
         "Date": "2025/02/16",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
         "Match_Slug": "2025-02-16-dragons-rhinos"
@@ -523,15 +523,6 @@
         "Format": "T20"
       },
       {
-        "Innings": "4",
-        "Runs": "15",
-        "Average": "15.00",
-        "Strike-Rate": "40.54",
-        "Opposition": "Dragons",
-        "Date": "2025/02/16",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
@@ -610,15 +601,6 @@
         "Strike-Rate": "34.69",
         "Opposition": "Limpopo Lillies",
         "Date": "2024/10/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "17",
-        "Average": "4.25",
-        "Strike-Rate": "34.69",
-        "Opposition": "Dragons",
-        "Date": "2025/02/16",
         "Format": "OVERALL"
       }
     ],
@@ -732,5 +714,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "23/24",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/10/29",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2023-10-29-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "0*",
+        "balls": 1
+      },
+      "bowl": "2/18",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/02/16",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2025-02-16-dragons-rhinos",
+      "bat": null,
+      "bowl": "0/11",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 17,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "11*",
+        "format": "T20",
+        "date": "2024/03/10",
+        "slug": "2024-03-10-rhinos-dragons",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/18",
+        "format": "T20",
+        "date": "2023/10/29",
+        "slug": "2023-10-29-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

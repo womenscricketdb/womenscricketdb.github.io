@@ -225,7 +225,7 @@
       {
         "Date": "2016/10/16",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/9",
         "Fielding": "",
         "Match_Slug": "2016-10-16-limpopo-lillies-heat"
@@ -248,15 +248,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2016/10/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Titans",
         "Date": "2016/10/29",
@@ -264,15 +255,6 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2016/10/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -319,5 +301,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "16/17",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2016/10/16",
+      "team": "Heat",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2016-10-16-limpopo-lillies-heat",
+      "bat": null,
+      "bowl": "2/9",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2016/10/29",
+      "team": "Heat",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2016-10-29-heat-titans",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "0/31",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2016/10/29",
+        "slug": "2016-10-29-heat-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 0,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/9",
+        "format": "T20",
+        "date": "2016/10/16",
+        "slug": "2016-10-16-limpopo-lillies-heat",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

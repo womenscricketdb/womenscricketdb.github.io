@@ -126,7 +126,7 @@
       {
         "Date": "2005/11/13",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/10",
         "Fielding": "",
         "Match_Slug": "2005-11-13-titans-dolphins"
@@ -134,26 +134,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2005/11/13",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Titans",
-        "Date": "2005/11/13",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -174,5 +155,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/13",
+      "team": "Dolphins",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-11-13-titans-dolphins",
+      "bat": null,
+      "bowl": "1/10",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/13",
+      "team": "Dolphins",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-11-13-titans-dolphins",
+      "bat": null,
+      "bowl": "1/10",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2005/11/13",
+      "team": "Dolphins",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-11-13-titans-dolphins",
+      "bat": null,
+      "bowl": "1/10",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/10",
+        "format": "List A",
+        "date": "2005/11/13",
+        "slug": "2005-11-13-titans-dolphins",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

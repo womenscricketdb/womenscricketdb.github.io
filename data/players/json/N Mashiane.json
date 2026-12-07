@@ -612,5 +612,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "11/12",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/01/15",
+      "team": "Rhinos",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2012-01-15-titans-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": "1/15",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/01/15",
+      "team": "Rhinos",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2012-01-15-titans-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": "1/15",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/01/18",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2015-01-18-rhinos-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "List A",
+        "date": "2014/11/29",
+        "slug": "2014-11-29-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/15",
+        "format": "List A",
+        "date": "2012/01/15",
+        "slug": "2012-01-15-titans-rhinos",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

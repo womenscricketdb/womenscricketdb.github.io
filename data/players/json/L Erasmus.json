@@ -984,5 +984,98 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      },
+      {
+        "team": "Knights",
+        "first": "08/09",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/22",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-22-lions-dragons",
+      "bat": {
+        "runs": "10",
+        "balls": 29
+      },
+      "bowl": "1/17",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/22",
+      "team": "Dragons",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2005-10-22-lions-dragons",
+      "bat": {
+        "runs": "10",
+        "balls": 29
+      },
+      "bowl": "1/17",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2009/10/31",
+      "team": "Knights",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2009-10-31-knights-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 14,
+        "List A": 14,
+        "T20": 0
+      },
+      "runs": {
+        "total": 108,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "28",
+        "format": "List A",
+        "date": "2005/12/11",
+        "slug": "2005-12-11-dragons-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/17",
+        "format": "List A",
+        "date": "2005/10/22",
+        "slug": "2005-10-22-lions-dragons",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 0,
+        "stumped": 1
+      }
+    }
   }
 }

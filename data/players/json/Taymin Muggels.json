@@ -3,19 +3,19 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Kei",
+        "Innings": "2",
+        "Runs": "18",
+        "Average": "9.00",
+        "Strike-Rate": "54.55"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Warriors",
         "Innings": "1",
         "Runs": "13",
         "Average": "13.00",
         "Strike-Rate": "40.63"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Kei",
-        "Innings": "1",
-        "Runs": "12",
-        "Average": "12.00",
-        "Strike-Rate": "48.00"
       },
       {
         "Format": "List A",
@@ -77,6 +77,14 @@
       },
       {
         "Format": "List A",
+        "Venue": "Paul Roos Oval",
+        "Innings": "1",
+        "Runs": "6",
+        "Average": "6.00",
+        "Strike-Rate": "75.00"
+      },
+      {
+        "Format": "List A",
         "Venue": "Oudtshoorn High School",
         "Innings": "1",
         "Runs": "5",
@@ -103,13 +111,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "4",
-        "Runs": "33",
+        "Innings": "5",
+        "Runs": "39",
         "High Score": "13",
-        "Average": "8.25",
+        "Average": "7.80",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "33.33"
+        "Strike Rate*": "36.45"
       },
       {
         "Format": "T20",
@@ -147,6 +155,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2026/11/07",
+        "Opposition": "Kei",
+        "Position": "7",
+        "Runs": "6",
+        "Balls": "8",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "75"
+      },
+      {
+        "Format": "List A",
         "Date": "2024/04/04",
         "Opposition": "Tuskers",
         "Position": "2",
@@ -180,9 +199,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2024/03/24",
-        "Opposition": "Heat",
-        "Position": "7",
+        "Date": "2024/03/03",
+        "Opposition": "Warriors",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -191,9 +210,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2024/03/03",
-        "Opposition": "Warriors",
-        "Position": "9",
+        "Date": "2024/03/24",
+        "Opposition": "Heat",
+        "Position": "7",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -235,6 +254,23 @@
         "6s": "0",
         "Teams": "Boland",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "6",
+        "Highest Score": "6",
+        "Average": "6.00",
+        "Strike-Rate": "75.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Teams": "Boland",
+        "Format": "List A"
       }
     ]
   },
@@ -284,15 +320,23 @@
     ]
   },
   "misc": {
-    "career": [],
+    "career": [
+      {
+        "Format": "List A",
+        "Catches": "0",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "1",
+        "Matches as Captain": "0"
+      }
+    ],
     "span": [
       {
         "Format": "List A",
         "Teams Represented": "Boland",
-        "Total Matches": "4",
+        "Total Matches": "5",
         "First Match": "2023/11/18",
-        "Last Match": "2024/04/05",
-        "Career Span": "2023 - 2024"
+        "Last Match": "2026/11/07",
+        "Career Span": "2023 - 2026"
       },
       {
         "Format": "T20",
@@ -305,15 +349,23 @@
       {
         "Format": "Overall",
         "Teams Represented": "Boland",
-        "Total Matches": "7",
+        "Total Matches": "8",
         "First Match": "2023/11/18",
-        "Last Match": "2024/04/05",
-        "Career Span": "2023 - 2024"
+        "Last Match": "2026/11/07",
+        "Career Span": "2023 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/11/07",
+        "Opponent": "Kei",
+        "Batting": "6 (8)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-07-boland-kei"
+      },
       {
         "Date": "2024/04/05",
         "Opponent": "Limpopo Lillies",
@@ -351,7 +403,7 @@
       {
         "Date": "2024/03/24",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-03-24-boland-heat"
@@ -359,7 +411,7 @@
       {
         "Date": "2024/03/03",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2024-03-03-warriors-boland"
@@ -413,30 +465,21 @@
         "Format": "List A"
       },
       {
+        "Innings": "5",
+        "Runs": "39",
+        "Average": "7.80",
+        "Strike-Rate": "36.45",
+        "Opposition": "Kei",
+        "Date": "2026/11/07",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Runs": "5",
         "Average": "5.00",
         "Strike-Rate": "62.50",
         "Opposition": "Kei",
         "Date": "2023/11/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "62.50",
-        "Opposition": "Warriors",
-        "Date": "2024/03/03",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "62.50",
-        "Opposition": "Heat",
-        "Date": "2024/03/24",
         "Format": "T20"
       },
       {
@@ -468,41 +511,101 @@
       },
       {
         "Innings": "4",
-        "Runs": "30",
-        "Average": "7.50",
-        "Strike-Rate": "46.15",
-        "Opposition": "Warriors",
-        "Date": "2024/03/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "30",
-        "Average": "6.00",
-        "Strike-Rate": "46.15",
-        "Opposition": "Heat",
-        "Date": "2024/03/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
         "Runs": "35",
-        "Average": "5.83",
+        "Average": "8.75",
         "Strike-Rate": "43.21",
         "Opposition": "Tuskers",
         "Date": "2024/04/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "38",
-        "Average": "5.43",
+        "Average": "7.60",
         "Strike-Rate": "35.51",
         "Opposition": "Limpopo Lillies",
         "Date": "2024/04/05",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "6",
+        "Runs": "44",
+        "Average": "7.33",
+        "Strike-Rate": "38.26",
+        "Opposition": "Kei",
+        "Date": "2026/11/07",
+        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "23/24",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/11/18",
+      "team": "Boland",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2023-11-18-kei-boland",
+      "bat": {
+        "runs": "12",
+        "balls": 25
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/11/07",
+      "team": "Boland",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2026-11-07-boland-kei",
+      "bat": {
+        "runs": "6",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 5,
+        "T20": 3
+      },
+      "runs": {
+        "total": 44,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2024/03/02",
+        "slug": "2024-03-02-warriors-boland",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -268,7 +268,7 @@
       {
         "Date": "2022/10/23",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-10-23-boland-warriors"
@@ -276,7 +276,7 @@
       {
         "Date": "2022/10/02",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-10-02-boland-kei"
@@ -284,7 +284,7 @@
       {
         "Date": "2022/09/25",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
         "Match_Slug": "2022-09-25-knights-boland"
@@ -294,7 +294,7 @@
       {
         "Date": "2022/11/26",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-11-26-iinyathi-boland"
@@ -302,7 +302,7 @@
       {
         "Date": "2022/10/22",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2022-10-22-boland-warriors"
@@ -321,33 +321,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2022/09/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2022/10/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Warriors",
-        "Date": "2022/10/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "2",
         "Average": "2.00",
         "Strike-Rate": "40.00",
@@ -356,75 +329,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "2",
-        "Average": "1.00",
-        "Strike-Rate": "40.00",
-        "Opposition": "Warriors",
-        "Date": "2022/10/22",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "2",
-        "Average": "0.67",
-        "Strike-Rate": "40.00",
-        "Opposition": "Iinyathi",
-        "Date": "2022/11/26",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2022/09/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "40.00",
         "Opposition": "Kei",
         "Date": "2022/10/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "2",
-        "Average": "0.67",
-        "Strike-Rate": "40.00",
-        "Opposition": "Kei",
-        "Date": "2022/10/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "0.50",
-        "Strike-Rate": "40.00",
-        "Opposition": "Warriors",
-        "Date": "2022/10/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "2",
-        "Average": "0.40",
-        "Strike-Rate": "40.00",
-        "Opposition": "Warriors",
-        "Date": "2022/10/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "2",
-        "Average": "0.33",
-        "Strike-Rate": "40.00",
-        "Opposition": "Iinyathi",
-        "Date": "2022/11/26",
         "Format": "OVERALL"
       }
     ],
@@ -448,5 +358,74 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "22/23",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/09/25",
+      "team": "Boland",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2022-09-25-knights-boland",
+      "bat": null,
+      "bowl": "0/16",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/11/26",
+      "team": "Boland",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2022-11-26-iinyathi-boland",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 3,
+        "T20": 3
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2022/10/01",
+        "slug": "2022-10-01-boland-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/16",
+        "format": "T20",
+        "date": "2022/09/25",
+        "slug": "2022-09-25-knights-boland",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

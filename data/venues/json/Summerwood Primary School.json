@@ -8,31 +8,13 @@
     },
     {
       "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "111"
-    },
-    {
-      "Format": "T20",
       "Timeframe": "Overall",
       "Record": "Average 2nd Innings Score",
       "Average Score": "98"
     },
     {
       "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "98"
-    },
-    {
-      "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average Winning Score",
-      "Average Score": "111"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
       "Average Score": "111"
     }
@@ -260,5 +242,49 @@
       "Metric": "Last Match",
       "Value": "2022/03/06"
     }
-  ]
+  ],
+  "page": {
+    "city": "Gqeberha",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Warriors",
+        "matches": 1,
+        "from": "21/22",
+        "to": "21/22"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2022/03/06",
+        "last": "2022/03/06",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2022/03/06",
+        "season": "21/22",
+        "format": "T20",
+        "venue": "Summerwood Primary School",
+        "winner": "Badgers",
+        "margin": "13",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-03-06-warriors-badgers",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Badgers"
+      }
+    ]
+  }
 }

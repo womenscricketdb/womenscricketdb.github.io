@@ -69,8 +69,8 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2022/02/05",
-        "Opposition": "Limpopo Lillies",
+        "Date": "2022/01/22",
+        "Opposition": "Tuskers",
         "Position": "9",
         "Runs": "0",
         "Balls": "6",
@@ -80,8 +80,8 @@
       },
       {
         "Format": "List A",
-        "Date": "2022/01/22",
-        "Opposition": "Tuskers",
+        "Date": "2022/02/05",
+        "Opposition": "Limpopo Lillies",
         "Position": "9",
         "Runs": "0",
         "Balls": "6",
@@ -503,5 +503,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "21/22",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/01/22",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2022-01-22-rhinos-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": "0/6",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/02/06",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2022-02-06-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "0*",
+        "balls": 0
+      },
+      "bowl": "0/13",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "T20",
+        "date": "2022/01/23",
+        "slug": "2022-01-23-rhinos-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/19",
+        "format": "List A",
+        "date": "2022/02/05",
+        "slug": "2022-02-05-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

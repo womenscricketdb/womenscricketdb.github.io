@@ -266,5 +266,49 @@
       "Metric": "Last Match",
       "Value": "2019/11/16"
     }
-  ]
+  ],
+  "page": {
+    "city": "Stellenbosch",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Boland",
+        "matches": 1,
+        "from": "19/20",
+        "to": "19/20"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2019/11/16",
+        "last": "2019/11/16",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2019/11/16",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "Tassies Oval",
+        "winner": "Warriors",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2019-11-16-boland-warriors",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Warriors"
+      }
+    ]
+  }
 }

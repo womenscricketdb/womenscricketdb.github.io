@@ -161,7 +161,7 @@
       {
         "Date": "2009/10/04",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2009-10-04-iinyathi-cobras"
@@ -172,17 +172,8 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2009/10/04",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "3",
-        "Average": "3.00",
+        "Average": "-",
         "Strike-Rate": "25.00",
         "Opposition": "Warriors",
         "Date": "2009/10/31",
@@ -190,17 +181,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2009/10/04",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "3",
-        "Average": "3.00",
+        "Average": "-",
         "Strike-Rate": "25.00",
         "Opposition": "Warriors",
         "Date": "2009/10/31",
@@ -208,5 +190,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "09/10",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2009/10/04",
+      "team": "Iinyathi",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2009-10-04-iinyathi-cobras",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/10/04",
+      "team": "Iinyathi",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2009-10-04-iinyathi-cobras",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2009/10/31",
+      "team": "Iinyathi",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2009-10-31-warriors-iinyathi",
+      "bat": {
+        "runs": "3*",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3*",
+        "format": "List A",
+        "date": "2009/10/31",
+        "slug": "2009-10-31-warriors-iinyathi",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

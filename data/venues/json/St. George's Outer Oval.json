@@ -1,24 +1,5 @@
 {
-  "averages": [
-    {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "148"
-    },
-    {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "149"
-    },
-    {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average Winning Score",
-      "Average Score": "149"
-    }
-  ],
+  "averages": [],
   "careerRecords": [
     {
       "Format": "List A",
@@ -882,5 +863,161 @@
       "Metric": "Last Match",
       "Value": "2022/03/05"
     }
-  ]
+  ],
+  "page": {
+    "city": "Port Elizabeth",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Warriors",
+        "matches": 9,
+        "from": "08/09",
+        "to": "21/22"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 7,
+        "first": "2009/02/21",
+        "last": "2022/03/05",
+        "bf": 3,
+        "ch": 4
+      },
+      "T20": {
+        "matches": 2,
+        "first": "2015/11/08",
+        "last": "2016/10/30",
+        "bf": 1,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2022/03/05",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "St. George's Outer Oval",
+        "winner": "Badgers",
+        "margin": "3",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2022-03-05-warriors-badgers",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2018/02/03",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "St. George's Outer Oval",
+        "winner": "Boland",
+        "margin": "116",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-02-03-warriors-boland",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Boland"
+      },
+      {
+        "date": "2018/01/20",
+        "season": "17/18",
+        "format": "List A",
+        "venue": "St. George's Outer Oval",
+        "winner": "Warriors",
+        "margin": "132",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2018-01-20-warriors-kei",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Kei"
+      },
+      {
+        "date": "2016/10/30",
+        "season": "16/17",
+        "format": "T20",
+        "venue": "St. George's Outer Oval",
+        "winner": "Lions",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2016-10-30-warriors-lions",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2016/10/29",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "St. George's Outer Oval",
+        "winner": "Lions",
+        "margin": "1",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2016-10-29-warriors-lions",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2015/11/08",
+        "season": "15/16",
+        "format": "T20",
+        "venue": "St. George's Outer Oval",
+        "winner": "Warriors",
+        "margin": "42",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2015-11-08-warriors-badgers",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2015/11/07",
+        "season": "15/16",
+        "format": "List A",
+        "venue": "St. George's Outer Oval",
+        "winner": "Warriors",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2015-11-07-warriors-badgers",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Badgers"
+      },
+      {
+        "date": "2011/02/27",
+        "season": "10/11",
+        "format": "List A",
+        "venue": "St. George's Outer Oval",
+        "winner": "Warriors",
+        "margin": "327",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2011-02-27-warriors-kei",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Kei"
+      },
+      {
+        "date": "2009/02/21",
+        "season": "08/09",
+        "format": "List A",
+        "venue": "St. George's Outer Oval",
+        "winner": "Warriors",
+        "margin": "10",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2009-02-21-warriors-badgers",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Badgers"
+      }
+    ]
+  }
 }

@@ -106,34 +106,68 @@
       {
         "Date": "2022/10/29",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2022-10-29-kei-knights"
       }
     ]
   },
-  "progression": {
-    "batting": [
+  "profile": {
+    "teams": [
       {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2022/10/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2022/10/29",
-        "Format": "OVERALL"
+        "team": "Knights",
+        "first": "22/23",
+        "last": "22/23",
+        "captain": []
       }
     ],
-    "bowling": []
+    "debut": {
+      "date": "2022/10/29",
+      "team": "Knights",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2022-10-29-kei-knights",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/10/29",
+      "team": "Knights",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2022-10-29-kei-knights",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

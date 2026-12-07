@@ -188,7 +188,7 @@
       {
         "Date": "2008/11/01",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-11-01-warriors-lions"
@@ -199,26 +199,17 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2008/11/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "10.53",
         "Opposition": "Boland",
         "Date": "2008/11/29",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "3",
-        "Average": "1.00",
+        "Average": "1.50",
         "Strike-Rate": "10.34",
         "Opposition": "Knights",
         "Date": "2009/01/17",
@@ -226,26 +217,17 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Lions",
-        "Date": "2008/11/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "10.53",
         "Opposition": "Boland",
         "Date": "2008/11/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "3",
-        "Average": "1.00",
+        "Average": "1.50",
         "Strike-Rate": "10.34",
         "Opposition": "Knights",
         "Date": "2009/01/17",
@@ -253,5 +235,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "08/09",
+        "last": "08/09",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/11/01",
+      "team": "Warriors",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2008-11-01-warriors-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2008/11/01",
+      "team": "Warriors",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2008-11-01-warriors-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2009/01/17",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2009-01-17-warriors-knights",
+      "bat": {
+        "runs": "1",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2008/11/29",
+        "slug": "2008-11-29-boland-warriors",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

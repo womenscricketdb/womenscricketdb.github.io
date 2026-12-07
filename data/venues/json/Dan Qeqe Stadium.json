@@ -250,5 +250,49 @@
       "Metric": "Last Match",
       "Value": "2013/11/23"
     }
-  ]
+  ],
+  "page": {
+    "city": "Port Elizabeth",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Warriors",
+        "matches": 1,
+        "from": "13/14",
+        "to": "13/14"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2013/11/23",
+        "last": "2013/11/23",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2013/11/23",
+        "season": "13/14",
+        "format": "List A",
+        "venue": "Dan Qeqe Stadium",
+        "winner": "Boland",
+        "margin": "4",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2013-11-23-warriors-boland",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Boland"
+      }
+    ]
+  }
 }

@@ -104,8 +104,8 @@
       },
       {
         "Format": "List A",
-        "Date": "2014/02/01",
-        "Opposition": "Heat",
+        "Date": "2013/11/23",
+        "Opposition": "Dragons",
         "Position": "11",
         "Runs": "0",
         "Balls": "0",
@@ -115,8 +115,8 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/11/23",
-        "Opposition": "Dragons",
+        "Date": "2014/02/01",
+        "Opposition": "Heat",
         "Position": "11",
         "Runs": "0",
         "Balls": "0",
@@ -377,7 +377,7 @@
       {
         "Date": "2013/10/12",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-10-12-heat-tuskers"
@@ -385,7 +385,7 @@
       {
         "Date": "2013/09/29",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
         "Match_Slug": "2013-09-29-tuskers-dolphins"
@@ -403,7 +403,7 @@
       {
         "Date": "2014/03/02",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2014-03-02-tuskers-dolphins"
@@ -411,7 +411,7 @@
       {
         "Date": "2014/02/01",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2014-02-01-heat-tuskers"
@@ -419,7 +419,7 @@
       {
         "Date": "2013/11/23",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/8",
         "Fielding": "",
         "Match_Slug": "2013-11-23-dragons-tuskers"
@@ -432,24 +432,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2013/09/29",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2013/10/12",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2013/10/13",
@@ -457,35 +439,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2013/11/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2014/02/01",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2014/03/02",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "2",
-        "Average": "0.50",
+        "Average": "2.00",
         "Strike-Rate": "66.67",
         "Opposition": "Limpopo Lillies",
         "Date": "2014/11/15",
@@ -495,60 +450,15 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2013/09/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2013/10/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2013/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Dragons",
-        "Date": "2013/11/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Heat",
-        "Date": "2014/02/01",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Dolphins",
-        "Date": "2014/03/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "0.29",
+        "Average": "1.00",
         "Strike-Rate": "15.38",
         "Opposition": "Limpopo Lillies",
         "Date": "2014/11/15",
@@ -629,5 +539,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "13/14",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/09/29",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2013-09-29-tuskers-dolphins",
+      "bat": null,
+      "bowl": "0/16",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/09/29",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2013-09-29-tuskers-dolphins",
+      "bat": null,
+      "bowl": "0/16",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/11/15",
+      "team": "Tuskers",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2014-11-15-tuskers-limpopo-lillies",
+      "bat": {
+        "runs": "2",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "runs": {
+        "total": 2,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "List A",
+        "date": "2014/11/15",
+        "slug": "2014-11-15-tuskers-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/8",
+        "format": "List A",
+        "date": "2013/11/23",
+        "slug": "2013-11-23-dragons-tuskers",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

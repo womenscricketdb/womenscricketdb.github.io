@@ -309,5 +309,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "18/19",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/02/24",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2019-02-24-tuskers-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/03/07",
+      "team": "Tuskers",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2020-03-07-eastern-storm-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "T20",
+        "date": "2019/11/17",
+        "slug": "2019-11-17-heat-tuskers",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

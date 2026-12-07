@@ -224,7 +224,7 @@
       {
         "Date": "2007/02/10",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-02-10-heat-warriors"
@@ -252,26 +252,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "6",
-        "Average": "3.00",
-        "Strike-Rate": "60.00",
-        "Opposition": "Heat",
-        "Date": "2007/02/10",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "10",
-        "Average": "3.33",
+        "Average": "5.00",
         "Strike-Rate": "41.67",
         "Opposition": "Knights",
         "Date": "2007/02/11",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "20",
-        "Average": "5.00",
+        "Average": "6.67",
         "Strike-Rate": "44.44",
         "Opposition": "Limpopo Lillies",
         "Date": "2011/02/12",
@@ -288,26 +279,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "6",
-        "Average": "3.00",
-        "Strike-Rate": "60.00",
-        "Opposition": "Heat",
-        "Date": "2007/02/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "10",
-        "Average": "3.33",
+        "Average": "5.00",
         "Strike-Rate": "41.67",
         "Opposition": "Knights",
         "Date": "2007/02/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "20",
-        "Average": "5.00",
+        "Average": "6.67",
         "Strike-Rate": "44.44",
         "Opposition": "Limpopo Lillies",
         "Date": "2011/02/12",
@@ -315,5 +297,92 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      },
+      {
+        "team": "Rhinos",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/02/03",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2007-02-03-warriors-knights",
+      "bat": {
+        "runs": "6",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2007/02/03",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2007-02-03-warriors-knights",
+      "bat": {
+        "runs": "6",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/02/12",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2011-02-12-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "10",
+        "balls": 21
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 20,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "10",
+        "format": "List A",
+        "date": "2011/02/12",
+        "slug": "2011-02-12-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

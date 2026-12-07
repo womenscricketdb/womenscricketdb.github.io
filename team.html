@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/team.html">
     <meta name="description" content="Provincial records, results and player statistics for South African women's domestic cricket teams.">
@@ -34,12 +35,6 @@
     <link rel="stylesheet" href="assets/css/site.css">
 
     <style>
-        .wca-entity-hero {
-            background: linear-gradient(180deg, #0e2c1e 0%, var(--wca-bg) 100%);
-            border-bottom: 1px solid var(--wca-border);
-            padding: 2rem 0 1.5rem;
-        }
-        .wca-entity-hero h1 { font-weight: 700; color: #fff; font-size: clamp(1.6rem, 3.5vw, 2.3rem); margin-bottom: 0.25rem; }
         .wca-also-known-as {
             font-family: var(--wca-font-body);
             font-size: 0.85rem;
@@ -66,24 +61,11 @@
             height: 140px;
             width: 140px;
         }
+        /* phones: crest beside the name, no map (it pushed the tiles a screen down) */
         @media (max-width: 767px) {
-            .wca-team-hero-row {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 1rem;
-            }
-            .wca-team-hero-map { height: 120px; width: 120px; }
-            .wca-team-hero-logo { height: 100px; }
-        }
-        .wca-tab-nav .nav-link {
-            font-family: var(--wca-font-body);
-            font-weight: 600;
-            color: var(--wca-text-dim);
-        }
-        .wca-tab-nav .nav-link.active {
-            background-color: var(--wca-surface);
-            color: var(--wca-gold);
-            border-color: var(--wca-border) var(--wca-border) var(--wca-surface);
+            .wca-team-hero-row { gap: 0.9rem; align-items: center; }
+            .wca-team-hero-map { display: none; }
+            .wca-team-hero-logo { height: 64px; }
         }
     </style>
 </head>
@@ -94,12 +76,17 @@
 <section class="wca-entity-hero">
     <div class="container">
         <div class="wca-breadcrumb"><a href="index.html">Home</a> / <a href="teams.html">Teams</a> / <span id="crumbName">…</span></div>
-        <h1 id="teamName">Loading team…</h1>
-        <div id="alsoKnownAs" class="wca-also-known-as"></div>
         <div class="wca-team-hero-row">
             <div class="wca-team-hero-logo" id="teamHeroLogo"></div>
+            <div style="flex: 1; min-width: 0">
+                <h1 id="teamName">Loading team…</h1>
+                <div id="alsoKnownAs" class="wca-also-known-as"></div>
+                <div id="teamMeta" class="wca-entity-meta"></div>
+            </div>
             <div class="wca-team-hero-map" id="teamHighlightMap"></div>
         </div>
+        <div class="wca-entity-format"><span class="lbl">Format</span><span id="formatToggle"></span></div>
+        <div id="teamTiles"></div>
     </div>
 </section>
 
@@ -121,12 +108,16 @@
 <script src="assets/js/table-render.js"></script>
 <script src="assets/js/union-team-mapping.js"></script>
 <script src="assets/js/union-map.js"></script>
+<script src="assets/js/entity-page.js"></script>
 <script>
     WCA_NAV.render("teams");
     WCA_NAV.renderFooter();
 
+    const E = WCA_ENTITY, esc = E.esc;
     const params = new URLSearchParams(location.search);
     const teamName = params.get("name") || "";
+    let fmt = "List A";
+    let data = null;
 
     document.getElementById("teamName").textContent = teamName || "Unknown team";
     document.getElementById("crumbName").textContent = teamName || "Unknown";
@@ -135,185 +126,159 @@
     if (teamName && TEAM_NAME_TO_UNION[teamName]) {
         renderUnionHighlight("#teamHighlightMap", teamName, { geojsonUrl: "assets/geo/CricketUnions.geojson" });
     }
-
     if (teamName) {
         const logoImg = document.createElement("img");
         logoImg.src = `assets/images/thumb/${encodeURIComponent(teamName)}.png`;
         logoImg.alt = teamName;
-        logoImg.onerror = () => logoImg.remove(); // silent fallback, no broken-image icon
+        logoImg.onerror = () => logoImg.remove();
         document.getElementById("teamHeroLogo").appendChild(logoImg);
-
         WCA.fetchTeamAliases().then(aliasMap => {
             const aliases = aliasMap[teamName];
-            if (aliases && aliases.length) {
-                document.getElementById("alsoKnownAs").textContent = `Also known as: ${aliases.join(", ")}`;
-            }
+            if (aliases && aliases.length) document.getElementById("alsoKnownAs").textContent = `Also known as: ${aliases.join(", ")}`;
         });
     }
 
-    // Section order doubles as tab order, first section with data becomes
-    // the default-open tab, so "most runs for a team" etc. is one click away.
-    // splitKey names the column that identifies WHICH record a row belongs
-    // to, for sections that interleave multiple distinct record types under
-    // one flat table (e.g. "Most Runs" / "Most Wickets" / "Most Catches" all
-    // sharing a "Record" or "Type" column), those get split into one table
-    // per record type instead of one jumbled combined table.
-    const SECTIONS = [
-        { key: "summary", label: "Summary", compact2col: true },
-        { key: "results", label: "Results" },
-        { key: "records", label: "Records", splitKey: "Record" },
-        { key: "averages", label: "Averages", splitKey: "Record", compact2col: true },
-        { key: "headToHead", label: "Head-to-Head", formatToggle: true },
-        { key: "squads", label: "Squads" },
-        { key: "playerRecords", label: "Player Records", splitKey: "Record" },
-        { key: "careerRecords", label: "Career Records", splitKey: "Type" },
-    ];
+    const TABS = [["seasons", "Seasons"], ["matches", "Matches"], ["h2h", "Head-to-head"], ["records", "Records"], ["players", "Players"]];
+    const panes = {};
+    const state = { open: {}, matchSeason: null, squadSeason: null };
 
-    /**
-     * squadsBySeason is { "05/06": [Known_Name, ...], ... } - a plain
-     * season-keyed roster, not a row array like every other section here,
-     * so it gets its own small season-select control (same plain <select>
-     * convention as seasons.html) rather than going through WCA_TABLE at
-     * all. Defaults to the most recent season, not OVERALL like every
-     * other filter on the site - a whole-career "OVERALL squad" would
-     * just be every player who ever played for the team, which isn't a
-     * meaningful roster view.
-     */
-    function renderSquadsPane(pane, squadsBySeason) {
-        const seasons = Object.keys(squadsBySeason).sort((a, b) => a.localeCompare(b));
-        const mostRecent = seasons[seasons.length - 1];
-
-        const controls = document.createElement("div");
-        controls.className = "wca-filter-row mb-3";
-        controls.innerHTML = `
-            <label class="form-label fw-bold" for="squadSeasonSelect">Season</label>
-            <select id="squadSeasonSelect" aria-label="Season">
-                ${seasons.map(s => `<option value="${s}">${s}</option>`).join("")}
-            </select>`;
-        pane.appendChild(controls);
-
-        const list = document.createElement("div");
-        list.className = "wca-squad-list";
-        pane.appendChild(list);
-
-        function renderSeason(season) {
-            const names = squadsBySeason[season] || [];
-            list.innerHTML = names.length
-                ? `<ul class="wca-squad-grid">${names.map(n => `<li>${WCA.entityLink(n, "player")}</li>`).join("")}</ul>`
-                : `<div class="wca-empty-state">No squad recorded for this season.</div>`;
-        }
-
-        const select = controls.querySelector("#squadSeasonSelect");
-        select.value = mostRecent;
-        select.addEventListener("change", () => renderSeason(select.value));
-        renderSeason(mostRecent);
+    function renderTiles() {
+        const t = data.page.fmt[fmt].tiles;
+        document.getElementById("teamTiles").innerHTML = E.tiles([
+            ["Matches", t.matches], ["Won", t.won], ["Lost", t.lost], ["Win %", t.winPct == null ? "-" : t.winPct.toFixed(1)],
+            ["Titles", t.titles], ["Seasons in the top tier", t.topTier]]);
     }
+
+    // Seasons: one row per season; a season with several stages or knockout matches opens to show them
+    function renderSeasons() {
+        const pane = panes.seasons;
+        const rows = data.page.fmt[fmt].seasons;
+        if (!rows.length) { pane.innerHTML = `<div class="wca-empty-state">No ${esc(fmt)} seasons recorded.</div>`; return; }
+        const num = (v, d) => v == null ? "" : (d ? (v > 0 ? "+" : "") + Number(v).toFixed(d) : Number(v).toLocaleString("en-ZA"));
+        let html = `<div class="table-responsive"><table class="wca-plain-table"><thead><tr><th>Season</th><th>Stage</th><th class="num">Pos</th>`
+            + `<th class="num">P</th><th class="num">W</th><th class="num">L</th><th class="num hide-sm">NR</th><th class="num hide-sm">Pts</th><th class="num hide-sm">NRR</th><th>Finish</th></tr></thead><tbody>`;
+        rows.forEach(s => {
+            const key = fmt + s.season, open = !!state.open[key], multi = s.lines.length > 0;
+            const seasonCell = multi
+                ? `<button type="button" class="wca-season-btn" data-key="${esc(key)}" aria-expanded="${open}" aria-label="${open ? "Hide" : "Show"} the stages of ${esc(s.season)}">${open ? "▾" : "▸"} ${esc(s.season)}</button>`
+                : `<span class="wca-season-plain">${esc(s.season)}</span>`;
+            html += `<tr class="season"><td>${seasonCell}</td><td>${esc(s.stage)}</td><td class="num">${esc(s.pos)}</td><td class="num">${s.P}</td><td class="num">${s.W}</td>`
+                + `<td class="num">${s.L}</td><td class="num hide-sm">${s.NR}</td><td class="num hide-sm">${num(s.Pts)}</td><td class="num hide-sm">${num(s.NRR, 3)}</td>`
+                + `<td class="${s.title ? "title" : "dim"}">${esc(s.finish)}</td></tr>`;
+            if (multi && open) {
+                s.lines.forEach(l => {
+                    html += l.result
+                        ? `<tr class="stage"><td></td><td class="st">${esc(l.stage)}</td><td colspan="8">${esc(l.result)}</td></tr>`
+                        : `<tr class="stage"><td></td><td class="st">${esc(l.stage)}</td><td class="num">${l.pos ? esc(ordinal(l.pos)) : ""}</td><td class="num">${l.P ?? ""}</td>`
+                          + `<td class="num">${l.W ?? ""}</td><td class="num">${l.L ?? ""}</td><td class="num hide-sm">${l.NR ?? ""}</td><td class="num hide-sm">${num(l.Pts)}</td><td class="num hide-sm">${num(l.NRR, 3)}</td><td></td></tr>`;
+                });
+            }
+        });
+        pane.innerHTML = html + `</tbody></table></div>`;
+        pane.querySelectorAll(".wca-season-btn").forEach(b => b.addEventListener("click", () => {
+            state.open[b.dataset.key] = !state.open[b.dataset.key];
+            renderSeasons();
+            const again = panes.seasons.querySelector(`.wca-season-btn[data-key="${CSS.escape(b.dataset.key)}"]`);
+            if (again) again.focus();
+        }));
+    }
+    function ordinal(n) { return `${n}${(n % 100 >= 11 && n % 100 <= 13) ? "th" : ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th")}`; }
+
+    function renderMatches() {
+        const pane = panes.matches;
+        const ms = data.page.matches.filter(m => m.format === fmt);
+        if (!ms.length) { pane.innerHTML = `<div class="wca-empty-state">No ${esc(fmt)} matches recorded.</div>`; return; }
+        const seasons = [...new Set(ms.map(m => m.season))];
+        if (!seasons.includes(state.matchSeason)) state.matchSeason = seasons[0];
+        pane.innerHTML = `<div class="wca-text-row"><span class="lbl">Season</span><span id="matchSeasonOpts"></span></div><div id="matchTable"></div>`;
+        pane.querySelector("#matchSeasonOpts").appendChild(E.textOptions(seasons, state.matchSeason, s => { state.matchSeason = s; table(); }, { wrap: true, label: "Season" }));
+        function table() {
+            const rows = ms.filter(m => m.season === state.matchSeason);
+            pane.querySelector("#matchTable").innerHTML = `<div class="table-responsive"><table class="wca-plain-table"><thead><tr><th>Date</th><th>Opposition</th><th class="hide-sm"></th><th class="hide-sm">Venue</th><th>Result</th></tr></thead><tbody>`
+                + rows.map(m => `<tr><td class="nowrap"><a class="wca-entity-link" href="${WCA.matchUrl(m.slug)}">${esc(E.niceDate(m.date))}</a></td>`
+                    + `<td>${WCA.entityLink(m.opp, "team")}</td><td class="dim hide-sm">${m.home ? "Home" : "Away"}</td>`
+                    + `<td class="hide-sm">${m.venue ? WCA.entityLink(m.venue, "venue") : ""}</td><td${m.winner === teamName ? ' style="font-weight:600"' : ' class="dim"'}>${esc(E.resultText(m, teamName))}</td></tr>`).join("")
+                + `</tbody></table></div>`;
+        }
+        table();
+        const hg = data.page.homeGrounds || [];
+        if (hg.length) {
+            const p = document.createElement("p");
+            p.className = "wca-home-grounds";
+            p.innerHTML = `Home grounds, all formats: ` + hg.map(g => `${WCA.entityLink(g.venue, "venue")} ${g.matches} (${esc(g.from === g.to ? g.from : g.from + "–" + g.to)})`).join(", ");
+            pane.appendChild(p);
+        }
+    }
+
+    function renderH2H() {
+        const pane = panes.h2h;
+        const rows = (data.headToHead || []).filter(r => r.Format === fmt).sort((a, b) => b.Total_Matches - a.Total_Matches);
+        if (!rows.length) { pane.innerHTML = `<div class="wca-empty-state">No ${esc(fmt)} matches recorded.</div>`; return; }
+        pane.innerHTML = `<div class="table-responsive"><table class="wca-plain-table"><thead><tr><th>Opponent</th><th class="num">Matches</th><th class="num">Won</th><th class="num">Lost</th><th class="num hide-sm">Tied</th><th class="num hide-sm">NR</th><th class="num">Win %</th></tr></thead><tbody>`
+            + rows.map(r => `<tr><td>${WCA.entityLink(r.Opponent, "team")}</td><td class="num">${r.Total_Matches}</td><td class="num">${r.Matches_Won}</td><td class="num">${r.Matches_Lost}</td>`
+                + `<td class="num hide-sm">${r.Matches_Tied}</td><td class="num hide-sm">${r["No-Results/Aban."]}</td><td class="num">${r["Win %"] == null ? "-" : Number(r["Win %"]).toFixed(1)}</td></tr>`).join("")
+            + `</tbody></table></div>`;
+    }
+
+    function renderRecords() {
+        panes.records.innerHTML = `<h2 class="wca-rec-h2">Team</h2>${E.teamRecordCards(data.records, fmt, false)}`
+            + `<h2 class="wca-rec-h2">Individual</h2>${E.playerRecordCards(data.playerRecords, fmt)}`;
+    }
+
+    function renderPlayers() {
+        const pane = panes.players;
+        pane.innerHTML = `<h2 class="wca-rec-h2">Career leaders</h2>${E.leaderCards(data.careerRecords, fmt, "Type")}`
+            + `<h2 class="wca-rec-h2">Players by season</h2><div class="wca-text-row"><span class="lbl">Season</span><span id="squadOpts"></span></div><div id="squadList"></div>`
+            + `<p class="wca-rec-note mt-2">Everyone who played for ${esc(teamName)} that season, both formats.</p>`;
+        const sq = data.squads || {};
+        const seasons = Object.keys(sq).sort((a, b) => {
+            const k = s => { const y = +s.slice(0, 2); return y < 50 ? y + 100 : y; };
+            return k(b) - k(a);
+        });
+        if (!seasons.length) { pane.querySelector("#squadList").innerHTML = `<div class="wca-empty-state">No players recorded.</div>`; return; }
+        if (!seasons.includes(state.squadSeason)) state.squadSeason = seasons[0];
+        const list = () => {
+            const names = sq[state.squadSeason] || [];
+            pane.querySelector("#squadList").innerHTML = `<ul class="wca-squad-grid">${names.map(n => `<li>${WCA.entityLink(n, "player")}</li>`).join("")}</ul>`;
+        };
+        pane.querySelector("#squadOpts").appendChild(E.textOptions(seasons, state.squadSeason, s => { state.squadSeason = s; list(); }, { wrap: true, label: "Season" }));
+        list();
+    }
+
+    const RENDER = { seasons: renderSeasons, matches: renderMatches, h2h: renderH2H, records: renderRecords, players: renderPlayers };
+    function renderAll() { renderTiles(); Object.values(RENDER).forEach(f => f()); }
 
     async function load() {
         const tabList = document.getElementById("teamTabs");
         const tabContent = document.getElementById("teamTabContent");
-
         if (!teamName) {
             tabContent.innerHTML = `<div class="wca-empty-state">No team specified. Head back to the <a href="teams.html">teams list</a>.</div>`;
             return;
         }
-
-        const data = await WCA.fetchTeam(teamName);
-        if (!data) {
-            tabContent.innerHTML = `<div class="wca-empty-state">Couldn't find a record for "${WCA.escapeHtml(teamName)}".</div>`;
+        data = await WCA.fetchTeam(teamName);
+        if (!data || !data.page) {
+            tabContent.innerHTML = `<div class="wca-empty-state">Couldn't find a record for "${esc(teamName)}".</div>`;
             return;
         }
+        const p = data.page;
+        document.getElementById("teamMeta").innerHTML = [
+            p.first ? `${esc(E.niceDate(p.first))} – ${esc(E.niceDate(p.last))}` : "",
+            p.home ? `Home ground ${WCA.entityLink(p.home, "venue")}` : "",
+        ].filter(Boolean).join(" · ");
+        document.getElementById("formatToggle").appendChild(E.textOptions(["List A", "T20"], fmt, f => { fmt = f; renderAll(); }, { label: "Format" }));
 
-        // Same Date -> match link records.html uses; fetched once here and
-        // forwarded into every table render below. detectMatchDateLink
-        // (table-render.js) only activates it for sections that actually
-        // have clean Date+Opposition/Opponent columns, so passing it
-        // through to sections that don't (e.g. Averages) is a harmless
-        // no-op rather than something that needs to be scoped per-section.
-        const matchLookupIndex = await WCA.fetchMatchLookupIndex();
-        const matchDateLinkOpts = { linkMatchDate: true, matchDateLink: { index: matchLookupIndex || {} } };
-
-        // Results comes from the standings dataset (one row per team per
-        // season/format), not from the team's own JSON file, fetch and
-        // filter it once up front so the section-active check below and
-        // the render loop can both use it without re-fetching.
-        const allStandings = await WCA.fetchStandings() || [];
-        const teamResults = allStandings
-            .filter(r => r.Team === teamName)
-            .sort((a, b) => a.Season.localeCompare(b.Season))
-            .map(r => ({
-                Season: r.Season,
-                Division: r.Division,
-                Position: r.Position,
-                Result: WCA.finishTypeLabel(r.Finish_Type),
-                Pts: r.Points,
-                NRR: r.Net_Run_Rate,
-                Format: r.Format, // consumed by renderFormatToggleTable's own grouping, stripped before display
-            }));
-
-        const activeSections = SECTIONS.filter(sec =>
-            sec.key === "results" ? (teamResults.length || (data.bestFinish && data.bestFinish.length))
-            : sec.key === "squads" ? (data.squads && Object.keys(data.squads).length)
-            : (data[sec.key] && data[sec.key].length)
-        );
-
-        if (!activeSections.length) {
-            tabContent.innerHTML = `<div class="wca-empty-state">No records found for this team yet.</div>`;
-            return;
-        }
-
-        activeSections.forEach((sec, i) => {
+        TABS.forEach(([id, label], i) => {
             const li = document.createElement("li");
             li.className = "nav-item";
-            li.innerHTML = `<button class="nav-link ${i === 0 ? "active" : ""}" data-bs-toggle="tab" data-bs-target="#pane-${sec.key}" type="button">
-                ${sec.label}
-            </button>`;
+            li.innerHTML = `<button class="nav-link ${i === 0 ? "active" : ""}" data-bs-toggle="tab" data-bs-target="#pane-${id}" type="button">${label}</button>`;
             tabList.appendChild(li);
-
             const pane = document.createElement("div");
             pane.className = `tab-pane fade ${i === 0 ? "show active" : ""}`;
-            pane.id = `pane-${sec.key}`;
+            pane.id = `pane-${id}`;
             tabContent.appendChild(pane);
-
-            if (sec.key === "results") {
-                // Best Finishes (from the team's own JSON) stays as-is,
-                // followed by the full season-by-season breakdown from the
-                // standings dataset, not a replacement, an addition.
-                if (data.bestFinish && data.bestFinish.length) {
-                    const bfHeading = document.createElement("div");
-                    bfHeading.className = "wca-subtable-title";
-                    bfHeading.textContent = "Best Finishes";
-                    pane.appendChild(bfHeading);
-
-                    const bfRoot = document.createElement("div");
-                    pane.appendChild(bfRoot);
-                    WCA_TABLE.render(bfRoot, data.bestFinish, { compact: true, showStampColumns: true, noFilters: true });
-                }
-
-                if (teamResults.length) {
-                    // Season needs to stay a visible column (this table
-                    // spans many seasons), so showStampColumns+noFilters
-                    // keeps it shown rather than turned into a filter
-                    // dropdown, same reasoning the table above uses.
-                    WCA_TABLE.renderFormatToggleTable(pane, "Season by Season", teamResults, { compact: true, showStampColumns: true, noFilters: true });
-                }
-            } else if (sec.key === "squads") {
-                renderSquadsPane(pane, data.squads);
-            } else if (sec.formatToggle) {
-                // One row-type (one row per opponent), just needs the
-                // Format toggle - no renderRecordGroups splitKey involved.
-                WCA_TABLE.renderFormatToggleTable(pane, null, data[sec.key], { compact: true, noFilters: true, defaultSort: { col: "Total_Matches", dir: "desc" } });
-            } else if (sec.splitKey) {
-                // Multiple distinct record types interleaved under one
-                // column (e.g. "Most Runs"/"Most Wickets"/"Most Catches")
-                // split into one table per type, each defaulting to List A.
-                WCA_TABLE.renderRecordGroups(pane, data[sec.key], sec.splitKey, { compact: true, compact2col: sec.compact2col, ...matchDateLinkOpts });
-            } else {
-                const tableRoot = document.createElement("div");
-                pane.appendChild(tableRoot);
-                WCA_TABLE.render(tableRoot, data[sec.key], { compact: true, compact2col: sec.compact2col, ...matchDateLinkOpts });
-            }
+            panes[id] = pane;
         });
+        renderAll();
     }
 
     load();

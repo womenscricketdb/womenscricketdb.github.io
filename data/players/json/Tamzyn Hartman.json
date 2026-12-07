@@ -68,10 +68,10 @@
       {
         "Format": "T20",
         "Opposition": "Tuskers",
-        "Innings": "1",
-        "Runs": "45",
-        "Average": "45.00",
-        "Strike-Rate": "81.82"
+        "Innings": "2",
+        "Runs": "89",
+        "Average": "44.50",
+        "Strike-Rate": "83.96"
       },
       {
         "Format": "T20",
@@ -205,6 +205,14 @@
       },
       {
         "Format": "T20",
+        "Venue": "Potchefstroom Oval",
+        "Innings": "1",
+        "Runs": "44",
+        "Average": "44.00",
+        "Strike-Rate": "86.27"
+      },
+      {
+        "Format": "T20",
         "Venue": "Willowmoore Park Main Oval",
         "Innings": "2",
         "Runs": "19",
@@ -225,13 +233,13 @@
       },
       {
         "Format": "T20",
-        "Innings": "3",
-        "Runs": "64",
+        "Innings": "4",
+        "Runs": "108",
         "High Score": "45",
-        "Average": "21.33",
+        "Average": "27.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "71.11"
+        "Strike Rate*": "76.60"
       }
     ],
     "top5": [
@@ -303,6 +311,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/11/15",
+        "Opposition": "Tuskers",
+        "Position": "2",
+        "Runs": "44",
+        "Balls": "51",
+        "Fours": "6",
+        "Sixes": "0",
+        "Strike-Rate": "86.27"
+      },
+      {
+        "Format": "T20",
         "Date": "2023/11/12",
         "Opposition": "Limpopo Lillies",
         "Position": "3",
@@ -328,17 +347,6 @@
         "Date": "2025/10/26",
         "Opposition": "Tuskers",
         "Position": "4",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2026/02/15",
-        "Opposition": "Knights",
-        "Position": "6",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -414,6 +422,23 @@
         "6s": "0",
         "Teams": "Eastern Storm",
         "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "44",
+        "Highest Score": "44",
+        "Average": "44.00",
+        "Strike-Rate": "86.27",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "6",
+        "6s": "0",
+        "Teams": "Dragons",
+        "Format": "T20"
       }
     ]
   },
@@ -473,7 +498,7 @@
       },
       {
         "Format": "T20",
-        "Catches": "0",
+        "Catches": "1",
         "Stumpings": "1",
         "Matches as Wicketkeeper": "4",
         "Matches as Captain": "0"
@@ -490,18 +515,18 @@
       },
       {
         "Format": "T20",
-        "Teams Represented": "Eastern Storm",
-        "Total Matches": "5",
+        "Teams Represented": "Dragons, Eastern Storm",
+        "Total Matches": "6",
         "First Match": "2023/11/12",
-        "Last Match": "2026/02/15",
+        "Last Match": "2026/11/15",
         "Career Span": "2023 - 2026"
       },
       {
         "Format": "Overall",
-        "Teams Represented": "Eastern Storm",
-        "Total Matches": "19",
+        "Teams Represented": "Dragons, Eastern Storm",
+        "Total Matches": "20",
         "First Match": "2023/11/12",
-        "Last Match": "2026/03/07",
+        "Last Match": "2026/11/15",
         "Career Span": "2023 - 2026"
       }
     ]
@@ -509,9 +534,17 @@
   "matches": {
     "T20": [
       {
+        "Date": "2026/11/15",
+        "Opponent": "Tuskers",
+        "Batting": "44 (51)",
+        "Bowling": "–",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-11-15-dragons-tuskers"
+      },
+      {
         "Date": "2026/02/15",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-15-knights-eastern-storm"
@@ -519,7 +552,7 @@
       {
         "Date": "2025/10/26",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-10-26-tuskers-eastern-storm"
@@ -695,20 +728,11 @@
       },
       {
         "Innings": "4",
-        "Runs": "64",
-        "Average": "16.00",
-        "Strike-Rate": "71.11",
+        "Runs": "108",
+        "Average": "27.00",
+        "Strike-Rate": "76.60",
         "Opposition": "Tuskers",
-        "Date": "2025/10/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "64",
-        "Average": "12.80",
-        "Strike-Rate": "71.11",
-        "Opposition": "Knights",
-        "Date": "2026/02/15",
+        "Date": "2026/11/15",
         "Format": "T20"
       },
       {
@@ -965,50 +989,116 @@
       },
       {
         "Innings": "15",
-        "Runs": "376",
-        "Average": "28.92",
-        "Strike-Rate": "62.67",
-        "Opposition": "Tuskers",
-        "Date": "2025/10/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "16",
         "Runs": "405",
-        "Average": "28.93",
+        "Average": "31.15",
         "Strike-Rate": "64.08",
         "Opposition": "Rhinos",
         "Date": "2025/11/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
+        "Innings": "16",
         "Runs": "412",
-        "Average": "27.47",
+        "Average": "29.43",
         "Strike-Rate": "63.48",
         "Opposition": "Knights",
         "Date": "2026/02/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "18",
-        "Runs": "412",
-        "Average": "25.75",
-        "Strike-Rate": "63.48",
-        "Opposition": "Knights",
-        "Date": "2026/02/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "19",
+        "Innings": "17",
         "Runs": "414",
-        "Average": "24.35",
+        "Average": "27.60",
         "Strike-Rate": "61.61",
         "Opposition": "Limpopo Lillies",
         "Date": "2026/03/07",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "18",
+        "Runs": "458",
+        "Average": "28.62",
+        "Strike-Rate": "63.35",
+        "Opposition": "Tuskers",
+        "Date": "2026/11/15",
+        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "23/24",
+        "last": "25/26",
+        "captain": []
+      },
+      {
+        "team": "Dragons",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/11/12",
+      "team": "Eastern Storm",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2023-11-12-eastern-storm-limpopo-lillies",
+      "bat": {
+        "runs": "16",
+        "balls": 27
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/11/15",
+      "team": "Dragons",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2026-11-15-dragons-tuskers",
+      "bat": {
+        "runs": "44",
+        "balls": 51
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 20,
+        "List A": 14,
+        "T20": 6
+      },
+      "runs": {
+        "total": 458,
+        "hundreds": 1,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "100",
+        "format": "List A",
+        "date": "2025/01/25",
+        "slug": "2025-01-25-eastern-storm-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 15,
+        "caught": 9,
+        "stumped": 6
+      }
+    }
   }
 }

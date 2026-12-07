@@ -321,7 +321,7 @@
       {
         "Date": "2012/03/11",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/7",
         "Fielding": "",
         "Match_Slug": "2012-03-11-cobras-kei"
@@ -339,7 +339,7 @@
       {
         "Date": "2012/10/14",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/9",
         "Fielding": "",
         "Match_Slug": "2012-10-14-cobras-boland"
@@ -366,30 +366,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "4",
-        "Average": "2.00",
-        "Strike-Rate": "133.33",
-        "Opposition": "Kei",
-        "Date": "2012/03/11",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Badgers",
         "Date": "2012/10/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Boland",
-        "Date": "2012/10/14",
         "Format": "T20"
       },
       {
@@ -405,27 +387,9 @@
         "Innings": "2",
         "Runs": "4",
         "Average": "2.00",
-        "Strike-Rate": "133.33",
-        "Opposition": "Kei",
-        "Date": "2012/03/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "4",
-        "Average": "1.33",
         "Strike-Rate": "66.67",
         "Opposition": "Badgers",
         "Date": "2012/10/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "1.00",
-        "Strike-Rate": "66.67",
-        "Opposition": "Boland",
-        "Date": "2012/10/14",
         "Format": "OVERALL"
       }
     ],
@@ -511,5 +475,89 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "11/12",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/01/29",
+      "team": "Cobras",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2012-01-29-kei-cobras",
+      "bat": {
+        "runs": "4",
+        "balls": 3
+      },
+      "bowl": "1/3",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/01/29",
+      "team": "Cobras",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2012-01-29-kei-cobras",
+      "bat": {
+        "runs": "4",
+        "balls": 3
+      },
+      "bowl": "1/3",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/10/14",
+      "team": "Cobras",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2012-10-14-cobras-boland",
+      "bat": null,
+      "bowl": "1/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2012/01/29",
+        "slug": "2012-01-29-kei-cobras",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "2/10",
+        "format": "T20",
+        "date": "2012/10/07",
+        "slug": "2012-10-07-cobras-badgers",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

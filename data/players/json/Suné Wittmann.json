@@ -3,18 +3,18 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Lions",
+        "Innings": "2",
+        "Runs": "8",
+        "Average": "8.00",
+        "Strike-Rate": "47.06"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Cobras",
         "Innings": "1",
         "Runs": "7",
         "Average": "7.00",
-        "Strike-Rate": "33.33"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Lions",
-        "Innings": "1",
-        "Runs": "5",
-        "Average": "5.00",
         "Strike-Rate": "33.33"
       },
       {
@@ -24,6 +24,22 @@
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "33.33"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Lions",
+        "Innings": "1",
+        "Runs": "4",
+        "Average": "-",
+        "Strike-Rate": "80.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Warriors",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
       }
     ],
     "byVenue": [
@@ -42,18 +58,44 @@
         "Runs": "6",
         "Average": "3.00",
         "Strike-Rate": "33.33"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Recreation Ground",
+        "Innings": "1",
+        "Runs": "3",
+        "Average": "-",
+        "Strike-Rate": "150.00"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Recreation Ground",
+        "Innings": "1",
+        "Runs": "4",
+        "Average": "-",
+        "Strike-Rate": "80.00"
       }
     ],
     "career": [
       {
         "Format": "List A",
-        "Innings": "3",
-        "Runs": "13",
+        "Innings": "4",
+        "Runs": "16",
         "High Score": "7",
-        "Average": "4.33",
+        "Average": "5.33",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "33.33"
+        "Strike Rate*": "39.02"
+      },
+      {
+        "Format": "T20",
+        "Innings": "1",
+        "Runs": "4",
+        "High Score": "4",
+        "Average": "-",
+        "50s": "0",
+        "100s": "0",
+        "Strike Rate*": "80.00"
       }
     ],
     "top5": [
@@ -81,6 +123,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2026/11/28",
+        "Opposition": "Lions",
+        "Position": "8",
+        "Runs": "3*",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "150"
+      },
+      {
+        "Format": "List A",
         "Date": "2021/10/23",
         "Opposition": "Dolphins",
         "Position": "3",
@@ -89,6 +142,28 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "33.33"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/11/29",
+        "Opposition": "Lions",
+        "Position": "8",
+        "Runs": "4*",
+        "Balls": "5",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "80"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/12/06",
+        "Opposition": "Warriors",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -108,6 +183,40 @@
         "6s": "0",
         "Teams": "Dragons",
         "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "1",
+        "Runs": "3",
+        "Highest Score": "3*",
+        "Average": "-",
+        "Strike-Rate": "150.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Badgers",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "1",
+        "Not Out": "1",
+        "Runs": "4",
+        "Highest Score": "4*",
+        "Average": "",
+        "Strike-Rate": "80.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Badgers",
+        "Format": "T20"
       }
     ]
   },
@@ -132,10 +241,18 @@
       {
         "Format": "List A",
         "Opposition": "Lions",
+        "Innings": "2",
+        "Wickets": "1",
+        "Average": "56.00",
+        "Economy": "5.60"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Lions",
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
-        "Economy": "5.50"
+        "Economy": "6.33"
       }
     ],
     "byVenue": [
@@ -149,6 +266,14 @@
       },
       {
         "Format": "List A",
+        "Venue": "Recreation Ground",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "45.00",
+        "Economy": "5.63"
+      },
+      {
+        "Format": "List A",
         "Venue": "St. Stithians Baytopp",
         "Innings": "2",
         "Wickets": "1",
@@ -159,12 +284,22 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "3",
-        "Wickets": "5",
-        "Average": "12.80",
-        "Economy": "4.92",
+        "Innings": "4",
+        "Wickets": "6",
+        "Average": "18.17",
+        "Economy": "5.19",
         "Best Figures": "4/35",
         "3-fors": "1",
+        "5-fors": "0"
+      },
+      {
+        "Format": "T20",
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "6.33",
+        "Best Figures": "0/19",
+        "3-fors": "0",
         "5-fors": "0"
       }
     ],
@@ -187,11 +322,27 @@
       },
       {
         "Format": "List A",
+        "Date": "2026/11/28",
+        "Opposition": "Lions",
+        "Figures": "1-45",
+        "Overs": "8",
+        "Economy": "5.62"
+      },
+      {
+        "Format": "List A",
         "Date": "2021/10/27",
         "Opposition": "Lions",
         "Figures": "0-11",
         "Overs": "2",
         "Economy": "5.5"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/11/29",
+        "Opposition": "Lions",
+        "Figures": "0-19",
+        "Overs": "3",
+        "Economy": "6.33"
       }
     ],
     "bySeason": [
@@ -211,32 +362,90 @@
         "4 Wickets": "1",
         "5 Wickets": "0",
         "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Badgers",
+        "Matches": "1",
+        "Innings": "1",
+        "Overs": "8.0",
+        "Maidens": "0",
+        "Runs": "45",
+        "Wickets": "1",
+        "BBI": "1/45",
+        "Average": "45.00",
+        "Economy": "5.63",
+        "Strike-Rate": "48.00",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Badgers",
+        "Matches": "2",
+        "Innings": "1",
+        "Overs": "3.0",
+        "Maidens": "0",
+        "Runs": "19",
+        "Wickets": "0",
+        "BBI": "0/19",
+        "Average": "-",
+        "Economy": "6.33",
+        "Strike-Rate": "-",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
   "misc": {
-    "career": [],
+    "career": [
+      {
+        "Format": "T20",
+        "Catches": "2",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "0",
+        "Matches as Captain": "0"
+      }
+    ],
     "span": [
       {
         "Format": "List A",
-        "Teams Represented": "Dragons",
-        "Total Matches": "3",
+        "Teams Represented": "Badgers, Dragons",
+        "Total Matches": "4",
         "First Match": "2021/10/23",
-        "Last Match": "2021/10/27",
-        "Career Span": "2021 - 2021"
+        "Last Match": "2026/11/28",
+        "Career Span": "2021 - 2026"
+      },
+      {
+        "Format": "T20",
+        "Teams Represented": "Badgers",
+        "Total Matches": "2",
+        "First Match": "2026/11/29",
+        "Last Match": "2026/12/06",
+        "Career Span": "2026 - 2026"
       },
       {
         "Format": "Overall",
-        "Teams Represented": "Dragons",
-        "Total Matches": "3",
+        "Teams Represented": "Badgers, Dragons",
+        "Total Matches": "6",
         "First Match": "2021/10/23",
-        "Last Match": "2021/10/27",
-        "Career Span": "2021 - 2021"
+        "Last Match": "2026/12/06",
+        "Career Span": "2021 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/11/28",
+        "Opponent": "Lions",
+        "Batting": "3* (2)",
+        "Bowling": "1/45",
+        "Fielding": "",
+        "Match_Slug": "2026-11-28-badgers-lions"
+      },
       {
         "Date": "2021/10/27",
         "Opponent": "Lions",
@@ -260,6 +469,24 @@
         "Bowling": "1/18",
         "Fielding": "",
         "Match_Slug": "2021-10-23-dolphins-dragons"
+      }
+    ],
+    "T20": [
+      {
+        "Date": "2026/12/06",
+        "Opponent": "Warriors",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-12-06-warriors-badgers"
+      },
+      {
+        "Date": "2026/11/29",
+        "Opponent": "Lions",
+        "Batting": "4* (5)",
+        "Bowling": "0/19",
+        "Fielding": "2 ct",
+        "Match_Slug": "2026-11-29-badgers-lions"
       }
     ]
   },
@@ -293,6 +520,24 @@
         "Format": "List A"
       },
       {
+        "Innings": "4",
+        "Runs": "16",
+        "Average": "5.33",
+        "Strike-Rate": "39.02",
+        "Opposition": "Lions",
+        "Date": "2026/11/28",
+        "Format": "List A"
+      },
+      {
+        "Innings": "1",
+        "Runs": "4",
+        "Average": "-",
+        "Strike-Rate": "80.00",
+        "Opposition": "Lions",
+        "Date": "2026/11/29",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
@@ -317,6 +562,24 @@
         "Strike-Rate": "33.33",
         "Opposition": "Lions",
         "Date": "2021/10/27",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "4",
+        "Runs": "16",
+        "Average": "5.33",
+        "Strike-Rate": "39.02",
+        "Opposition": "Lions",
+        "Date": "2026/11/28",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "5",
+        "Runs": "20",
+        "Average": "6.67",
+        "Strike-Rate": "43.48",
+        "Opposition": "Lions",
+        "Date": "2026/11/29",
         "Format": "OVERALL"
       }
     ],
@@ -349,6 +612,24 @@
         "Format": "List A"
       },
       {
+        "Innings": "4",
+        "Wickets": "6",
+        "Average": "18.17",
+        "Economy": "5.19",
+        "Opposition": "Lions",
+        "Date": "2026/11/28",
+        "Format": "List A"
+      },
+      {
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "6.33",
+        "Opposition": "Lions",
+        "Date": "2026/11/29",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "1",
         "Average": "18.00",
@@ -374,6 +655,24 @@
         "Opposition": "Lions",
         "Date": "2021/10/27",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "4",
+        "Wickets": "6",
+        "Average": "18.17",
+        "Economy": "5.19",
+        "Opposition": "Lions",
+        "Date": "2026/11/28",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "5",
+        "Wickets": "6",
+        "Average": "21.33",
+        "Economy": "5.33",
+        "Opposition": "Lions",
+        "Date": "2026/11/29",
+        "Format": "OVERALL"
       }
     ]
   },
@@ -384,5 +683,95 @@
       "team": "Dragons",
       "finish_type": "LEAGUE_WINNER"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "21/22",
+        "last": "21/22",
+        "captain": []
+      },
+      {
+        "team": "Badgers",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/10/23",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2021-10-23-dolphins-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 3
+      },
+      "bowl": "1/18",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2021/10/23",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2021-10-23-dolphins-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 3
+      },
+      "bowl": "1/18",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/12/06",
+      "team": "Badgers",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2026-12-06-warriors-badgers",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 4,
+        "T20": 2
+      },
+      "runs": {
+        "total": 20,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2021/10/25",
+        "slug": "2021-10-25-dragons-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "4/35",
+        "format": "List A",
+        "date": "2021/10/25",
+        "slug": "2021-10-25-dragons-cobras",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
+  }
 }

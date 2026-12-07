@@ -293,17 +293,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2019/11/24",
-        "Opposition": "Lions",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2019/11/17",
         "Opposition": "Cobras",
         "Position": "4",
@@ -312,6 +301,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2019/11/24",
+        "Opposition": "Lions",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -544,7 +544,7 @@
       {
         "Date": "2020/02/02",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2020-02-02-titans-dolphins"
@@ -560,7 +560,7 @@
       {
         "Date": "2019/11/24",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-11-24-lions-titans"
@@ -686,35 +686,17 @@
       },
       {
         "Innings": "3",
-        "Runs": "26",
-        "Average": "13.00",
-        "Strike-Rate": "63.41",
-        "Opposition": "Lions",
-        "Date": "2019/11/24",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
         "Runs": "38",
-        "Average": "19.00",
+        "Average": "38.00",
         "Strike-Rate": "43.68",
         "Opposition": "Knights",
         "Date": "2020/01/26",
         "Format": "T20"
       },
       {
-        "Innings": "5",
-        "Runs": "38",
-        "Average": "12.67",
-        "Strike-Rate": "43.68",
-        "Opposition": "Dolphins",
-        "Date": "2020/02/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "6",
+        "Innings": "4",
         "Runs": "46",
-        "Average": "15.33",
+        "Average": "46.00",
         "Strike-Rate": "47.92",
         "Opposition": "Dragons",
         "Date": "2020/03/15",
@@ -767,89 +749,71 @@
       },
       {
         "Innings": "6",
-        "Runs": "41",
-        "Average": "8.20",
-        "Strike-Rate": "44.09",
-        "Opposition": "Lions",
-        "Date": "2019/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
         "Runs": "53",
-        "Average": "10.60",
+        "Average": "13.25",
         "Strike-Rate": "38.13",
         "Opposition": "Knights",
         "Date": "2020/01/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "78",
-        "Average": "13.00",
+        "Average": "15.60",
         "Strike-Rate": "34.82",
         "Opposition": "Dolphins",
         "Date": "2020/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
-        "Runs": "78",
-        "Average": "11.14",
-        "Strike-Rate": "34.82",
-        "Opposition": "Dolphins",
-        "Date": "2020/02/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "86",
-        "Average": "10.75",
+        "Average": "14.33",
         "Strike-Rate": "34.68",
         "Opposition": "Lions",
         "Date": "2020/02/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "9",
         "Runs": "94",
-        "Average": "10.44",
+        "Average": "13.43",
         "Strike-Rate": "31.54",
         "Opposition": "Knights",
         "Date": "2020/03/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "99",
-        "Average": "9.90",
+        "Average": "12.38",
         "Strike-Rate": "30.94",
         "Opposition": "Dragons",
         "Date": "2020/03/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "107",
-        "Average": "10.70",
+        "Average": "13.38",
         "Strike-Rate": "32.52",
         "Opposition": "Dragons",
         "Date": "2020/03/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "12",
         "Runs": "140",
-        "Average": "12.73",
+        "Average": "15.56",
         "Strike-Rate": "33.57",
         "Opposition": "Cobras",
         "Date": "2021/03/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "13",
         "Runs": "152",
-        "Average": "12.67",
+        "Average": "15.20",
         "Strike-Rate": "34.08",
         "Opposition": "Iinyathi",
         "Date": "2021/04/24",
@@ -857,5 +821,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "19/20",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/10/26",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2019-10-26-titans-dragons",
+      "bat": {
+        "runs": "11",
+        "balls": 36
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/10/26",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2019-10-26-titans-dragons",
+      "bat": {
+        "runs": "11",
+        "balls": 36
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2021/04/24",
+      "team": "Titans",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2021-04-24-iinyathi-titans",
+      "bat": {
+        "runs": "12",
+        "balls": 29
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 15,
+        "List A": 9,
+        "T20": 6
+      },
+      "runs": {
+        "total": 152,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "33",
+        "format": "List A",
+        "date": "2021/03/23",
+        "slug": "2021-03-23-cobras-titans",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 6,
+        "caught": 6,
+        "stumped": 0
+      }
+    }
   }
 }

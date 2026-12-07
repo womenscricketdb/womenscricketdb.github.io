@@ -501,5 +501,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/02/24",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2024-02-24-eastern-storm-rhinos",
+      "bat": {
+        "runs": "3",
+        "balls": 11
+      },
+      "bowl": "1/12",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/03/10",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2024-03-10-rhinos-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 7,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2024/02/24",
+        "slug": "2024-02-24-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/12",
+        "format": "List A",
+        "date": "2024/02/24",
+        "slug": "2024-02-24-eastern-storm-rhinos",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

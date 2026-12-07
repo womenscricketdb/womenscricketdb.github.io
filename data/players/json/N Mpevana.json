@@ -246,7 +246,7 @@
       {
         "Date": "2020/02/02",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/1",
         "Fielding": "",
         "Match_Slug": "2020-02-02-warriors-kei"
@@ -275,15 +275,6 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2020/02/02",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "19",
         "Average": "19.00",
         "Strike-Rate": "65.52",
@@ -293,17 +284,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "19",
-        "Average": "9.50",
-        "Strike-Rate": "65.52",
-        "Opposition": "Kei",
-        "Date": "2020/02/02",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "26",
-        "Average": "8.67",
+        "Average": "13.00",
         "Strike-Rate": "37.68",
         "Opposition": "Iinyathi",
         "Date": "2020/02/29",
@@ -330,5 +312,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2020/02/01",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2020-02-01-warriors-kei",
+      "bat": {
+        "runs": "19",
+        "balls": 29
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/02/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2020-02-29-warriors-iinyathi",
+      "bat": {
+        "runs": "7",
+        "balls": 40
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 26,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "19",
+        "format": "List A",
+        "date": "2020/02/01",
+        "slug": "2020-02-01-warriors-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 0,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/1",
+        "format": "T20",
+        "date": "2020/02/02",
+        "slug": "2020-02-02-warriors-kei",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

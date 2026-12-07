@@ -97,17 +97,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2005/11/27",
-        "Opposition": "Heat",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2005/11/26",
         "Opposition": "Knights",
         "Position": "11",
@@ -119,14 +108,25 @@
       },
       {
         "Format": "List A",
-        "Date": "2008/03/29",
-        "Opposition": "Rhinos",
-        "Position": "10",
+        "Date": "2005/11/27",
+        "Opposition": "Heat",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2008/03/27",
+        "Opposition": "Heat",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "4",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -255,7 +255,7 @@
       {
         "Date": "2008/03/29",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2008-03-29-rhinos-badgers"
@@ -279,7 +279,7 @@
       {
         "Date": "2005/11/27",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/7",
         "Fielding": "",
         "Match_Slug": "2005-11-27-badgers-heat"
@@ -326,36 +326,18 @@
         "Innings": "3",
         "Runs": "2",
         "Average": "2.00",
-        "Strike-Rate": "100.00",
-        "Opposition": "Heat",
-        "Date": "2005/11/27",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "1.00",
         "Strike-Rate": "33.33",
         "Opposition": "Heat",
         "Date": "2008/03/27",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "6",
-        "Average": "2.00",
+        "Average": "3.00",
         "Strike-Rate": "21.43",
         "Opposition": "Eastern Storm",
         "Date": "2008/03/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "6",
-        "Average": "1.50",
-        "Strike-Rate": "21.43",
-        "Opposition": "Rhinos",
-        "Date": "2008/03/29",
         "Format": "List A"
       },
       {
@@ -380,36 +362,18 @@
         "Innings": "3",
         "Runs": "2",
         "Average": "2.00",
-        "Strike-Rate": "100.00",
-        "Opposition": "Heat",
-        "Date": "2005/11/27",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "1.00",
         "Strike-Rate": "33.33",
         "Opposition": "Heat",
         "Date": "2008/03/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "6",
-        "Average": "2.00",
+        "Average": "3.00",
         "Strike-Rate": "21.43",
         "Opposition": "Eastern Storm",
         "Date": "2008/03/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "6",
-        "Average": "1.50",
-        "Strike-Rate": "21.43",
-        "Opposition": "Rhinos",
-        "Date": "2008/03/29",
         "Format": "OVERALL"
       }
     ],
@@ -433,5 +397,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/12",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "2*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/12",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "2*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2008/03/29",
+      "team": "Badgers",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2008-03-29-rhinos-badgers",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2008/03/28",
+        "slug": "2008-03-28-eastern-storm-badgers",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/7",
+        "format": "List A",
+        "date": "2005/11/27",
+        "slug": "2005-11-27-badgers-heat",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -239,6 +239,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2016/01/31",
+        "Opposition": "Boland",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
         "Date": "2016/10/23",
         "Opposition": "Boland",
         "Position": "8",
@@ -253,17 +264,6 @@
         "Date": "2017/01/15",
         "Opposition": "Warriors",
         "Position": "7",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2016/01/31",
-        "Opposition": "Boland",
-        "Position": "8",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -637,7 +637,7 @@
       {
         "Date": "2017/02/25",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "1 ct",
         "Match_Slug": "2017-02-25-lions-knights"
@@ -669,7 +669,7 @@
       {
         "Date": "2016/03/31",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-03-31-knights-warriors"
@@ -743,7 +743,7 @@
       {
         "Date": "2017/01/15",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-01-15-knights-warriors"
@@ -751,7 +751,7 @@
       {
         "Date": "2016/10/23",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-10-23-knights-boland"
@@ -759,7 +759,7 @@
       {
         "Date": "2016/01/31",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2016-01-31-boland-knights"
@@ -850,62 +850,44 @@
       },
       {
         "Innings": "9",
-        "Runs": "43",
-        "Average": "6.14",
-        "Strike-Rate": "24.02",
-        "Opposition": "Warriors",
-        "Date": "2016/03/31",
-        "Format": "List A"
-      },
-      {
-        "Innings": "10",
         "Runs": "65",
-        "Average": "8.12",
+        "Average": "9.29",
         "Strike-Rate": "29.68",
         "Opposition": "Warriors",
         "Date": "2016/04/02",
         "Format": "List A"
       },
       {
-        "Innings": "11",
+        "Innings": "10",
         "Runs": "86",
-        "Average": "9.56",
+        "Average": "10.75",
         "Strike-Rate": "31.97",
         "Opposition": "Boland",
         "Date": "2016/10/22",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "11",
         "Runs": "93",
-        "Average": "9.30",
+        "Average": "10.33",
         "Strike-Rate": "31.10",
         "Opposition": "Cobras",
         "Date": "2016/11/12",
         "Format": "List A"
       },
       {
-        "Innings": "13",
+        "Innings": "12",
         "Runs": "93",
-        "Average": "8.45",
-        "Strike-Rate": "31.10",
-        "Opposition": "Lions",
-        "Date": "2017/02/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "14",
-        "Runs": "93",
-        "Average": "7.75",
+        "Average": "9.30",
         "Strike-Rate": "31.00",
         "Opposition": "Boland",
         "Date": "2017/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "15",
+        "Innings": "13",
         "Runs": "93",
-        "Average": "7.15",
+        "Average": "8.45",
         "Strike-Rate": "29.81",
         "Opposition": "Dragons",
         "Date": "2017/04/01",
@@ -918,33 +900,6 @@
         "Strike-Rate": "45.95",
         "Opposition": "Cobras",
         "Date": "2015/10/18",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "17",
-        "Average": "8.50",
-        "Strike-Rate": "45.95",
-        "Opposition": "Boland",
-        "Date": "2016/01/31",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "17",
-        "Average": "5.67",
-        "Strike-Rate": "45.95",
-        "Opposition": "Boland",
-        "Date": "2016/10/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "17",
-        "Average": "4.25",
-        "Strike-Rate": "45.95",
-        "Opposition": "Warriors",
-        "Date": "2017/01/15",
         "Format": "T20"
       },
       {
@@ -1021,98 +976,53 @@
       },
       {
         "Innings": "9",
-        "Runs": "47",
-        "Average": "6.71",
-        "Strike-Rate": "25.97",
-        "Opposition": "Boland",
-        "Date": "2016/01/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
         "Runs": "60",
-        "Average": "7.50",
+        "Average": "8.57",
         "Strike-Rate": "27.78",
         "Opposition": "Dragons",
         "Date": "2016/03/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
-        "Runs": "60",
-        "Average": "6.67",
-        "Strike-Rate": "27.78",
-        "Opposition": "Warriors",
-        "Date": "2016/03/31",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
+        "Innings": "10",
         "Runs": "82",
-        "Average": "8.20",
+        "Average": "10.25",
         "Strike-Rate": "32.03",
         "Opposition": "Warriors",
         "Date": "2016/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "11",
         "Runs": "103",
-        "Average": "9.36",
+        "Average": "11.44",
         "Strike-Rate": "33.66",
         "Opposition": "Boland",
         "Date": "2016/10/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
-        "Runs": "103",
-        "Average": "8.58",
-        "Strike-Rate": "33.66",
-        "Opposition": "Boland",
-        "Date": "2016/10/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "15",
+        "Innings": "12",
         "Runs": "110",
-        "Average": "8.46",
+        "Average": "11.00",
         "Strike-Rate": "32.74",
         "Opposition": "Cobras",
         "Date": "2016/11/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "13",
         "Runs": "110",
-        "Average": "7.86",
-        "Strike-Rate": "32.74",
-        "Opposition": "Warriors",
-        "Date": "2017/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "17",
-        "Runs": "110",
-        "Average": "7.33",
-        "Strike-Rate": "32.74",
-        "Opposition": "Lions",
-        "Date": "2017/02/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "18",
-        "Runs": "110",
-        "Average": "6.88",
+        "Average": "10.00",
         "Strike-Rate": "32.64",
         "Opposition": "Boland",
         "Date": "2017/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "19",
+        "Innings": "14",
         "Runs": "110",
-        "Average": "6.47",
+        "Average": "9.17",
         "Strike-Rate": "31.52",
         "Opposition": "Dragons",
         "Date": "2017/04/01",
@@ -1283,5 +1193,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "13/14",
+        "last": "16/17",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/11/23",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2013-11-23-heat-knights",
+      "bat": {
+        "runs": "4",
+        "balls": 22
+      },
+      "bowl": "2/59",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2013/11/23",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2013-11-23-heat-knights",
+      "bat": {
+        "runs": "4",
+        "balls": 22
+      },
+      "bowl": "2/59",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2017/04/01",
+      "team": "Knights",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2017-04-01-knights-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 12
+      },
+      "bowl": "1/13",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 19,
+        "List A": 15,
+        "T20": 4
+      },
+      "runs": {
+        "total": 110,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "22",
+        "format": "List A",
+        "date": "2016/04/02",
+        "slug": "2016-04-02-knights-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/59",
+        "format": "List A",
+        "date": "2013/11/23",
+        "slug": "2013-11-23-heat-knights",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

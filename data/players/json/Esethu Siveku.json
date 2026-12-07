@@ -947,5 +947,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "19/20",
+        "last": "21/22",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/12/01",
+      "team": "Kei",
+      "opposition": "Boland",
+      "format": "T20",
+      "slug": "2019-12-01-boland-kei",
+      "bat": {
+        "runs": "5",
+        "balls": 29
+      },
+      "bowl": "0/9",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/02/06",
+      "team": "Kei",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2022-02-06-warriors-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 11,
+        "List A": 7,
+        "T20": 4
+      },
+      "runs": {
+        "total": 19,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "T20",
+        "date": "2019/12/01",
+        "slug": "2019-12-01-boland-kei",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/65",
+        "format": "List A",
+        "date": "2021/03/06",
+        "slug": "2021-03-06-boland-kei",
+        "opposition": "Boland"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -289,5 +289,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/11/05",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2006-11-05-lions-dolphins",
+      "bat": {
+        "runs": "25*",
+        "balls": 27
+      },
+      "bowl": "0/13",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2006/11/05",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2006-11-05-lions-dolphins",
+      "bat": {
+        "runs": "25*",
+        "balls": 27
+      },
+      "bowl": "0/13",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/02/04",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2007-02-04-titans-lions",
+      "bat": {
+        "runs": "2",
+        "balls": 9
+      },
+      "bowl": "3/33",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 27,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "25*",
+        "format": "List A",
+        "date": "2006/11/05",
+        "slug": "2006-11-05-lions-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/33",
+        "format": "List A",
+        "date": "2007/02/04",
+        "slug": "2007-02-04-titans-lions",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

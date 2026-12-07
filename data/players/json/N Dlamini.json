@@ -292,5 +292,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/10/14",
+      "team": "Tuskers",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2007-10-14-cobras-tuskers",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2007/11/10",
+      "team": "Tuskers",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2007-11-10-tuskers-warriors",
+      "bat": {
+        "runs": "1",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2007/11/10",
+        "slug": "2007-11-10-tuskers-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/17",
+        "format": "List A",
+        "date": "2007/11/03",
+        "slug": "2007-11-03-tuskers-dolphins",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

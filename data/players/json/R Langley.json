@@ -136,17 +136,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2014/02/09",
-        "Opposition": "Limpopo Lillies",
-        "Position": "8",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "List A",
         "Date": "2014/01/11",
         "Opposition": "Limpopo Lillies",
         "Position": "3",
@@ -155,6 +144,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2014/02/09",
+        "Opposition": "Limpopo Lillies",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       },
       {
         "Format": "List A",
@@ -611,7 +611,7 @@
       {
         "Date": "2014/02/15",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "4/11",
         "Fielding": "",
         "Match_Slug": "2014-02-15-eastern-storm-lions"
@@ -619,7 +619,7 @@
       {
         "Date": "2014/02/09",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2014-02-09-limpopo-lillies-lions"
@@ -695,32 +695,14 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2014/02/09",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2014/02/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Titans",
         "Date": "2018/02/10",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "0.60",
+        "Average": "1.00",
         "Strike-Rate": "20.00",
         "Opposition": "Rhinos",
         "Date": "2018/11/03",
@@ -755,62 +737,44 @@
       },
       {
         "Innings": "4",
-        "Runs": "16",
-        "Average": "4.00",
-        "Strike-Rate": "57.14",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2014/02/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "16",
-        "Average": "3.20",
-        "Strike-Rate": "57.14",
-        "Opposition": "Eastern Storm",
-        "Date": "2014/02/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
         "Runs": "19",
-        "Average": "3.17",
+        "Average": "4.75",
         "Strike-Rate": "61.29",
         "Opposition": "Titans",
         "Date": "2014/12/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "19",
-        "Average": "2.71",
+        "Average": "3.80",
         "Strike-Rate": "57.58",
         "Opposition": "Titans",
         "Date": "2018/02/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "6",
         "Runs": "23",
-        "Average": "2.88",
+        "Average": "3.83",
         "Strike-Rate": "60.53",
         "Opposition": "Titans",
         "Date": "2018/02/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "7",
         "Runs": "26",
-        "Average": "2.89",
+        "Average": "3.71",
         "Strike-Rate": "52.00",
         "Opposition": "Rhinos",
         "Date": "2018/11/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "8",
         "Runs": "40",
-        "Average": "4.44",
+        "Average": "5.71",
         "Strike-Rate": "60.61",
         "Opposition": "Rhinos",
         "Date": "2018/11/04",
@@ -891,5 +855,98 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "13/14",
+        "last": "17/18",
+        "captain": []
+      },
+      {
+        "team": "Eastern Storm",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/10/13",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2013-10-13-dragons-lions",
+      "bat": {
+        "runs": "16",
+        "balls": 25
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/10/13",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2013-10-13-dragons-lions",
+      "bat": {
+        "runs": "16",
+        "balls": 25
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2018/11/04",
+      "team": "Eastern Storm",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2018-11-04-eastern-storm-rhinos",
+      "bat": {
+        "runs": "14*",
+        "balls": 16
+      },
+      "bowl": "0/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 10,
+        "List A": 5,
+        "T20": 5
+      },
+      "runs": {
+        "total": 40,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "16",
+        "format": "T20",
+        "date": "2013/10/13",
+        "slug": "2013-10-13-dragons-lions",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "4/11",
+        "format": "List A",
+        "date": "2014/02/15",
+        "slug": "2014-02-15-eastern-storm-lions",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

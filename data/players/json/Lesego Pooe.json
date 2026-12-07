@@ -145,7 +145,7 @@
       {
         "Date": "2007/11/24",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2007-11-24-dragons-rhinos"
@@ -172,15 +172,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "5.56",
-        "Opposition": "Rhinos",
-        "Date": "2007/11/24",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
@@ -188,17 +179,74 @@
         "Opposition": "Titans",
         "Date": "2007/11/17",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "5.56",
-        "Opposition": "Rhinos",
-        "Date": "2007/11/24",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "07/08",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/11/17",
+      "team": "Dragons",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2007-11-17-dragons-titans",
+      "bat": {
+        "runs": "1",
+        "balls": 18
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2007/11/24",
+      "team": "Dragons",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2007-11-24-dragons-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2007/11/17",
+        "slug": "2007-11-17-dragons-titans",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

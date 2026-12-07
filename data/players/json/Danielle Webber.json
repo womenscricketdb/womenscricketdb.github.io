@@ -1015,5 +1015,88 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": [
+          "24/25"
+        ]
+      },
+      {
+        "team": "Knights",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/02/15",
+      "team": "Rhinos",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2025-02-15-dragons-rhinos",
+      "bat": {
+        "runs": "27*",
+        "balls": 19
+      },
+      "bowl": "1/57",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/04/03",
+      "team": "Knights",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2026-04-03-knights-iinyathi",
+      "bat": {
+        "runs": "19",
+        "balls": 20
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 18,
+        "List A": 13,
+        "T20": 5
+      },
+      "runs": {
+        "total": 237,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "35",
+        "format": "List A",
+        "date": "2025/03/31",
+        "slug": "2025-03-31-kei-rhinos",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/57",
+        "format": "List A",
+        "date": "2025/02/15",
+        "slug": "2025-02-15-dragons-rhinos",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 8,
+        "caught": 7,
+        "stumped": 1
+      }
+    }
   }
 }

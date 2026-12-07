@@ -80,11 +80,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2012/02/12",
-        "Opposition": "Dolphins",
-        "Position": "10",
+        "Date": "2011/11/12",
+        "Opposition": "Tuskers",
+        "Position": "4",
         "Runs": "0",
-        "Balls": "4",
+        "Balls": "1",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -113,11 +113,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/11/12",
-        "Opposition": "Tuskers",
-        "Position": "4",
+        "Date": "2012/02/12",
+        "Opposition": "Dolphins",
+        "Position": "10",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -535,5 +535,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "10/11",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/02/13",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2011-02-13-knights-dolphins",
+      "bat": {
+        "runs": "1",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/02/13",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2011-02-13-knights-dolphins",
+      "bat": {
+        "runs": "1",
+        "balls": 10
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/11/15",
+      "team": "Knights",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2015-11-15-knights-dragons",
+      "bat": {
+        "runs": "0*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 6,
+        "T20": 1
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2011/02/13",
+        "slug": "2011-02-13-knights-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/19",
+        "format": "List A",
+        "date": "2012/02/12",
+        "slug": "2012-02-12-dolphins-knights",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -7,32 +7,14 @@
       "Average Score": "74"
     },
     {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "74"
-    },
-    {
       "Format": "T20",
       "Timeframe": "Overall",
       "Record": "Average 1st Innings Score",
       "Average Score": "84"
     },
     {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "84"
-    },
-    {
       "Format": "List A",
       "Timeframe": "Overall",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "75"
-    },
-    {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
       "Average Score": "75"
     },
@@ -43,32 +25,14 @@
       "Average Score": "73"
     },
     {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "73"
-    },
-    {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
       "Average Score": "75"
     },
     {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average Winning Score",
-      "Average Score": "75"
-    },
-    {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average Winning Score",
-      "Average Score": "84"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
       "Average Score": "84"
     }
@@ -112,7 +76,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "1",
       "Value": "1",
-      "Player": "A Klingenberg"
+      "Player": "A Nqcobo"
     },
     {
       "Format": "List A",
@@ -120,7 +84,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "2",
       "Value": "1",
-      "Player": "A Nqcobo"
+      "Player": "Alacia Giles"
     },
     {
       "Format": "List A",
@@ -128,7 +92,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "3",
       "Value": "1",
-      "Player": "Alacia Giles"
+      "Player": "Alexandra Candler"
     },
     {
       "Format": "List A",
@@ -136,7 +100,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "4",
       "Value": "1",
-      "Player": "Alexandra Candler"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "List A",
@@ -240,7 +204,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "1",
       "Value": "1",
-      "Player": "A Klingenberg"
+      "Player": "A Ndlovu"
     },
     {
       "Format": "T20",
@@ -248,7 +212,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "2",
       "Value": "1",
-      "Player": "A Ndlovu"
+      "Player": "A Nqcobo"
     },
     {
       "Format": "T20",
@@ -256,7 +220,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "3",
       "Value": "1",
-      "Player": "A Nqcobo"
+      "Player": "Alacia Giles"
     },
     {
       "Format": "T20",
@@ -264,7 +228,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "4",
       "Value": "1",
-      "Player": "Alacia Giles"
+      "Player": "Alexandra Candler"
     },
     {
       "Format": "T20",
@@ -272,7 +236,7 @@
       "Career Span": "2022 - 2022",
       "Rank": "5",
       "Value": "1",
-      "Player": "Alexandra Candler"
+      "Player": "Angelic Klingenberg"
     },
     {
       "Format": "T20",
@@ -496,5 +460,63 @@
       "Metric": "Last Match",
       "Value": "2022/01/23"
     }
-  ]
+  ],
+  "page": {
+    "city": "Witbank",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Rhinos",
+        "matches": 2,
+        "from": "21/22",
+        "to": "21/22"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2022/01/22",
+        "last": "2022/01/22",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2022/01/23",
+        "last": "2022/01/23",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2022/01/23",
+        "season": "21/22",
+        "format": "T20",
+        "venue": "Union Cricket Ground",
+        "winner": "Tuskers",
+        "margin": "11",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-01-23-rhinos-tuskers",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Tuskers"
+      },
+      {
+        "date": "2022/01/22",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "Union Cricket Ground",
+        "winner": "Tuskers",
+        "margin": "4",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2022-01-22-rhinos-tuskers",
+        "no_scorecard": false,
+        "home_team": "Rhinos",
+        "away_team": "Tuskers"
+      }
+    ]
+  }
 }

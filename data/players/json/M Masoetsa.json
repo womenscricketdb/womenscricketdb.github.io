@@ -62,6 +62,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2005/11/20",
+        "Opposition": "Boland",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "8",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
         "Date": "2005/11/26",
         "Opposition": "Badgers",
         "Position": "11",
@@ -78,17 +89,6 @@
         "Position": "11",
         "Runs": "0*",
         "Balls": "1",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2005/11/20",
-        "Opposition": "Boland",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "8",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -191,7 +191,7 @@
       {
         "Date": "2005/11/26",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2005-11-26-badgers-knights"
@@ -222,23 +222,14 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Badgers",
-        "Date": "2005/11/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2006/01/07",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "7.69",
         "Opposition": "Iinyathi",
         "Date": "2006/01/29",
@@ -258,23 +249,14 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
-        "Opposition": "Badgers",
-        "Date": "2005/11/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2006/01/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "7.69",
         "Opposition": "Iinyathi",
         "Date": "2006/01/29",
@@ -282,5 +264,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/20",
+      "team": "Knights",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-20-knights-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/20",
+      "team": "Knights",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-20-knights-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/01/29",
+      "team": "Knights",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2006-01-29-knights-iinyathi",
+      "bat": {
+        "runs": "1*",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1*",
+        "format": "List A",
+        "date": "2006/01/29",
+        "slug": "2006-01-29-knights-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

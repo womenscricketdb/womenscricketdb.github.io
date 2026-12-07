@@ -221,19 +221,19 @@
       },
       {
         "Format": "List A",
-        "Venue": "Nirvana",
-        "Innings": "1",
-        "Runs": "14",
-        "Average": "14.00",
-        "Strike-Rate": "-"
-      },
-      {
-        "Format": "List A",
         "Venue": "Boland Park, Paarl",
         "Innings": "1",
         "Runs": "14",
         "Average": "14.00",
         "Strike-Rate": "35.00"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Nirvana",
+        "Innings": "1",
+        "Runs": "14",
+        "Average": "14.00",
+        "Strike-Rate": "-"
       },
       {
         "Format": "List A",
@@ -2058,5 +2058,94 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "05/06",
+        "last": "08/09",
+        "captain": [
+          "06/07"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "20*",
+        "balls": 31
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "20*",
+        "balls": 31
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2009/02/07",
+      "team": "Lions",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2009-02-07-lions-titans",
+      "bat": {
+        "runs": "43",
+        "balls": 75
+      },
+      "bowl": "2/8",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 34,
+        "List A": 34,
+        "T20": 0
+      },
+      "runs": {
+        "total": 1048,
+        "hundreds": 1,
+        "fifties": 7
+      },
+      "highest": {
+        "value": "113*",
+        "format": "List A",
+        "date": "2008/03/08",
+        "slug": "2008-03-08-iinyathi-lions",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 32,
+        "List A": 32,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "4/6",
+        "format": "List A",
+        "date": "2007/11/03",
+        "slug": "2007-11-03-heat-lions",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 17,
+        "caught": 13,
+        "stumped": 4
+      }
+    }
   }
 }

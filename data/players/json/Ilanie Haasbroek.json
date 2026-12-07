@@ -34,17 +34,6 @@
     "top5": [
       {
         "Format": "List A",
-        "Date": "2013/01/27",
-        "Opposition": "Kei",
-        "Position": "8",
-        "Runs": "0",
-        "Balls": "3",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2012/11/25",
         "Opposition": "Iinyathi",
         "Position": "11",
@@ -53,6 +42,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
+        "Date": "2013/01/27",
+        "Opposition": "Kei",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "3",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -144,7 +144,7 @@
       {
         "Date": "2012/11/25",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-11-25-cobras-iinyathi"
@@ -157,15 +157,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2012/11/25",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Kei",
         "Date": "2013/01/27",
@@ -173,15 +164,6 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2012/11/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -199,5 +181,80 @@
       "team": "Cobras",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Cobras",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/11/25",
+      "team": "Cobras",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2012-11-25-cobras-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/11/25",
+      "team": "Cobras",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2012-11-25-cobras-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/01/27",
+      "team": "Cobras",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2013-01-27-kei-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2013/01/27",
+        "slug": "2013-01-27-kei-cobras",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
+  }
 }

@@ -235,7 +235,7 @@
       {
         "Date": "2019/10/27",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
         "Match_Slug": "2019-10-27-dolphins-knights"
@@ -255,29 +255,11 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2019/10/27",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "12",
         "Average": "12.00",
         "Strike-Rate": "22.22",
         "Opposition": "Dolphins",
         "Date": "2019/10/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "12",
-        "Average": "6.00",
-        "Strike-Rate": "22.22",
-        "Opposition": "Dolphins",
-        "Date": "2019/10/27",
         "Format": "OVERALL"
       }
     ],
@@ -319,5 +301,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "19/20",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/10/26",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2019-10-26-dolphins-knights",
+      "bat": {
+        "runs": "12",
+        "balls": 54
+      },
+      "bowl": "0/16",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2019/10/26",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2019-10-26-dolphins-knights",
+      "bat": {
+        "runs": "12",
+        "balls": 54
+      },
+      "bowl": "0/16",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2019/10/27",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2019-10-27-dolphins-knights",
+      "bat": null,
+      "bowl": "0/17",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 12,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "12",
+        "format": "List A",
+        "date": "2019/10/26",
+        "slug": "2019-10-26-dolphins-knights",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/16",
+        "format": "List A",
+        "date": "2019/10/26",
+        "slug": "2019-10-26-dolphins-knights",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

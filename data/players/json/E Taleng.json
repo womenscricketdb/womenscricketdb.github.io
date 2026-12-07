@@ -202,7 +202,7 @@
       {
         "Date": "2013/10/12",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-10-12-knights-dolphins"
@@ -233,15 +233,6 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2013/10/12",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Tuskers",
         "Date": "2013/11/09",
@@ -260,22 +251,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2013/10/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Tuskers",
         "Date": "2013/11/09",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -304,5 +286,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "13/14",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/10/12",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2013-10-12-knights-dolphins",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/10/12",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2013-10-12-knights-dolphins",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/11/10",
+      "team": "Knights",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2013-11-10-dolphins-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 2,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2013/11/09",
+        "slug": "2013-11-09-tuskers-knights",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/19",
+        "format": "List A",
+        "date": "2013/11/09",
+        "slug": "2013-11-09-tuskers-knights",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

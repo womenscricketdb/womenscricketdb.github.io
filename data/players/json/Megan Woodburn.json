@@ -584,5 +584,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "12/13",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/10/07",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2012-10-07-tuskers-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/10/07",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2012-10-07-tuskers-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/11/10",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2013-11-10-tuskers-heat",
+      "bat": {
+        "runs": "13",
+        "balls": 43
+      },
+      "bowl": "0/26",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 4,
+        "T20": 2
+      },
+      "runs": {
+        "total": 18,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2013/11/10",
+        "slug": "2013-11-10-tuskers-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/15",
+        "format": "List A",
+        "date": "2013/03/23",
+        "slug": "2013-03-23-dolphins-tuskers",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -187,14 +187,25 @@
       },
       {
         "Format": "List A",
-        "Date": "2023/11/18",
+        "Date": "2019/11/30",
         "Opposition": "Boland",
-        "Position": "11",
+        "Position": "8",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "5",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2020/02/01",
+        "Opposition": "Warriors",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "5",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       },
       {
         "Format": "List A",
@@ -203,17 +214,6 @@
         "Position": "11",
         "Runs": "0*",
         "Balls": "3",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
-        "Date": "2022/02/19",
-        "Opposition": "Badgers",
-        "Position": "10",
-        "Runs": "0*",
-        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -253,22 +253,22 @@
       },
       {
         "Format": "T20",
-        "Date": "2023/11/26",
-        "Opposition": "Heat",
-        "Position": "5",
+        "Date": "2019/12/01",
+        "Opposition": "Boland",
+        "Position": "7",
         "Runs": "0",
-        "Balls": "5",
+        "Balls": "3",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "T20",
-        "Date": "2022/10/02",
-        "Opposition": "Boland",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "1",
+        "Date": "2020/02/02",
+        "Opposition": "Warriors",
+        "Position": "7",
+        "Runs": "0*",
+        "Balls": "0",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -816,7 +816,7 @@
       {
         "Date": "2023/11/18",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2023-11-18-kei-boland"
@@ -999,15 +999,6 @@
         "Strike-Rate": "29.27",
         "Opposition": "Knights",
         "Date": "2022/10/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "12",
-        "Average": "2.40",
-        "Strike-Rate": "29.27",
-        "Opposition": "Boland",
-        "Date": "2023/11/18",
         "Format": "List A"
       },
       {
@@ -1210,26 +1201,17 @@
       },
       {
         "Innings": "14",
-        "Runs": "14",
-        "Average": "1.27",
-        "Strike-Rate": "20.00",
-        "Opposition": "Boland",
-        "Date": "2023/11/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "15",
         "Runs": "15",
-        "Average": "1.36",
+        "Average": "1.50",
         "Strike-Rate": "17.86",
         "Opposition": "Boland",
         "Date": "2023/11/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "15",
         "Runs": "15",
-        "Average": "1.25",
+        "Average": "1.36",
         "Strike-Rate": "16.85",
         "Opposition": "Heat",
         "Date": "2023/11/26",
@@ -1418,5 +1400,82 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "15/16",
+        "last": "23/24",
+        "captain": [
+          "23/24"
+        ]
+      }
+    ],
+    "debut": {
+      "date": "2016/02/13",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2016-02-13-iinyathi-kei",
+      "bat": {
+        "runs": "8",
+        "balls": 17
+      },
+      "bowl": "2/22",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2023/11/26",
+      "team": "Kei",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2023-11-26-heat-kei",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 16,
+        "List A": 7,
+        "T20": 9
+      },
+      "runs": {
+        "total": 15,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2016/02/13",
+        "slug": "2016-02-13-iinyathi-kei",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 7,
+        "List A": 6,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "2/19",
+        "format": "List A",
+        "date": "2022/02/19",
+        "slug": "2022-02-19-badgers-kei",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -42,9 +42,9 @@
     "top5": [
       {
         "Format": "T20",
-        "Date": "2012/10/20",
-        "Opposition": "Rhinos",
-        "Position": "5",
+        "Date": "2012/10/06",
+        "Opposition": "Dragons",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -64,9 +64,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2012/10/06",
-        "Opposition": "Dragons",
-        "Position": "9",
+        "Date": "2012/10/20",
+        "Opposition": "Rhinos",
+        "Position": "5",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -136,7 +136,7 @@
       {
         "Date": "2012/10/20",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-10-20-rhinos-titans"
@@ -144,7 +144,7 @@
       {
         "Date": "2012/10/13",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-10-13-eastern-storm-titans"
@@ -152,70 +152,77 @@
       {
         "Date": "2012/10/06",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-10-06-dragons-titans"
       }
     ]
   },
-  "progression": {
-    "batting": [
+  "profile": {
+    "teams": [
       {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2012/10/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2012/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2012/10/20",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2012/10/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Eastern Storm",
-        "Date": "2012/10/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2012/10/20",
-        "Format": "OVERALL"
+        "team": "Titans",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
       }
     ],
-    "bowling": []
+    "debut": {
+      "date": "2012/10/06",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2012-10-06-dragons-titans",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/10/06",
+      "team": "Titans",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2012-10-06-dragons-titans",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/10/20",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2012-10-20-rhinos-titans",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 0,
+        "T20": 3
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

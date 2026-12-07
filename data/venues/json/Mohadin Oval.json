@@ -266,5 +266,49 @@
       "Metric": "Last Match",
       "Value": "2006/01/29"
     }
-  ]
+  ],
+  "page": {
+    "city": "Potchefstroom",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Dragons",
+        "matches": 1,
+        "from": "05/06",
+        "to": "05/06"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2006/01/29",
+        "last": "2006/01/29",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2006/01/29",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "Mohadin Oval",
+        "winner": "Lions",
+        "margin": "5",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2006-01-29-dragons-lions",
+        "no_scorecard": false,
+        "home_team": "Dragons",
+        "away_team": "Lions"
+      }
+    ]
+  }
 }

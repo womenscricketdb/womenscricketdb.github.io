@@ -43,6 +43,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Heat",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Rhinos",
         "Innings": "0",
         "Runs": "0",
@@ -172,6 +180,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Heat",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -247,6 +266,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Heat",
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "4.50"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Rhinos",
         "Innings": "1",
         "Wickets": "0",
@@ -285,10 +312,10 @@
       },
       {
         "Format": "T20",
-        "Innings": "2",
+        "Innings": "3",
         "Wickets": "1",
-        "Average": "28.00",
-        "Economy": "7.00",
+        "Average": "37.00",
+        "Economy": "6.17",
         "Best Figures": "1/7",
         "3-fors": "0",
         "5-fors": "0"
@@ -326,6 +353,14 @@
         "Figures": "1-7",
         "Overs": "1",
         "Economy": "7"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Heat",
+        "Figures": "0-9",
+        "Overs": "2",
+        "Economy": "4.5"
       },
       {
         "Format": "T20",
@@ -370,6 +405,23 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Knights",
+        "Matches": "1",
+        "Innings": "1",
+        "Overs": "2.0",
+        "Maidens": "0",
+        "Runs": "9",
+        "Wickets": "0",
+        "BBI": "0/9",
+        "Average": "-",
+        "Economy": "4.50",
+        "Strike-Rate": "-",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -395,17 +447,17 @@
       {
         "Format": "T20",
         "Teams Represented": "Knights",
-        "Total Matches": "3",
+        "Total Matches": "4",
         "First Match": "2025/10/19",
-        "Last Match": "2026/02/15",
+        "Last Match": "2026/10/25",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Knights",
-        "Total Matches": "6",
+        "Total Matches": "7",
         "First Match": "2025/10/18",
-        "Last Match": "2026/02/15",
+        "Last Match": "2026/10/25",
         "Career Span": "2025 - 2026"
       }
     ]
@@ -439,6 +491,14 @@
     ],
     "T20": [
       {
+        "Date": "2026/10/25",
+        "Opponent": "Heat",
+        "Batting": "–",
+        "Bowling": "0/9",
+        "Fielding": "",
+        "Match_Slug": "2026-10-25-heat-knights"
+      },
+      {
         "Date": "2026/02/15",
         "Opponent": "Eastern Storm",
         "Batting": "10 (14)",
@@ -457,7 +517,7 @@
       {
         "Date": "2025/10/19",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
         "Match_Slug": "2025-10-19-rhinos-knights"
@@ -495,26 +555,17 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2025/10/19",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "25.00",
         "Opposition": "Tuskers",
         "Date": "2026/02/08",
         "Format": "T20"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "11",
-        "Average": "3.67",
+        "Average": "5.50",
         "Strike-Rate": "61.11",
         "Opposition": "Eastern Storm",
         "Date": "2026/02/15",
@@ -531,44 +582,35 @@
       },
       {
         "Innings": "2",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "25.00",
-        "Opposition": "Rhinos",
-        "Date": "2025/10/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "14",
-        "Average": "7.00",
+        "Average": "14.00",
         "Strike-Rate": "31.11",
         "Opposition": "Tuskers",
         "Date": "2026/02/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "15",
-        "Average": "5.00",
+        "Average": "7.50",
         "Strike-Rate": "30.61",
         "Opposition": "Tuskers",
         "Date": "2026/02/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "15",
-        "Average": "3.75",
+        "Average": "5.00",
         "Strike-Rate": "26.32",
         "Opposition": "Eastern Storm",
         "Date": "2026/02/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "25",
-        "Average": "5.00",
+        "Average": "6.25",
         "Strike-Rate": "35.21",
         "Opposition": "Eastern Storm",
         "Date": "2026/02/15",
@@ -622,6 +664,15 @@
         "Format": "T20"
       },
       {
+        "Innings": "3",
+        "Wickets": "1",
+        "Average": "37.00",
+        "Economy": "6.17",
+        "Opposition": "Heat",
+        "Date": "2026/10/25",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "1",
         "Average": "25.00",
@@ -665,7 +716,88 @@
         "Opposition": "Eastern Storm",
         "Date": "2026/02/14",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "6",
+        "Wickets": "2",
+        "Average": "61.00",
+        "Economy": "5.30",
+        "Opposition": "Heat",
+        "Date": "2026/10/25",
+        "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "25/26",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/10/18",
+      "team": "Knights",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2025-10-18-rhinos-knights",
+      "bat": {
+        "runs": "5",
+        "balls": 20
+      },
+      "bowl": "1/25",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/25",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2026-10-25-heat-knights",
+      "bat": null,
+      "bowl": "0/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "runs": {
+        "total": 25,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "10",
+        "format": "T20",
+        "date": "2026/02/15",
+        "slug": "2026-02-15-knights-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/7",
+        "format": "T20",
+        "date": "2026/02/08",
+        "slug": "2026-02-08-tuskers-knights",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

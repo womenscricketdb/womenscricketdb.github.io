@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/venue.html">
     <meta name="description" content="Scoring history and records for South African women's domestic cricket venues.">
@@ -34,12 +35,6 @@
     <link rel="stylesheet" href="assets/css/site.css">
 
     <style>
-        .wca-entity-hero {
-            background: linear-gradient(180deg, #0e2c1e 0%, var(--wca-bg) 100%);
-            border-bottom: 1px solid var(--wca-border);
-            padding: 2rem 0 1.5rem;
-        }
-        .wca-entity-hero h1 { font-weight: 700; color: #fff; font-size: clamp(1.6rem, 3.5vw, 2.3rem); margin-bottom: 0.25rem; }
         .wca-venue-hero-row {
             display: flex;
             align-items: center;
@@ -51,22 +46,10 @@
             height: 140px;
             width: 140px;
         }
+        /* phones: a small map beside the name */
         @media (max-width: 767px) {
-            .wca-venue-hero-row {
-                flex-direction: column-reverse;
-                align-items: flex-start;
-            }
-            .wca-venue-hero-map { height: 120px; width: 120px; }
-        }
-        .wca-tab-nav .nav-link {
-            font-family: var(--wca-font-body);
-            font-weight: 600;
-            color: var(--wca-text-dim);
-        }
-        .wca-tab-nav .nav-link.active {
-            background-color: var(--wca-surface);
-            color: var(--wca-gold);
-            border-color: var(--wca-border) var(--wca-border) var(--wca-surface);
+            .wca-venue-hero-row { gap: 0.9rem; }
+            .wca-venue-hero-map { height: 80px; width: 80px; }
         }
     </style>
 </head>
@@ -80,9 +63,12 @@
         <div class="wca-venue-hero-row">
             <div class="wca-venue-hero-text">
                 <h1 id="venueName">Loading venue…</h1>
+                <div id="venueMeta" class="wca-entity-meta"></div>
             </div>
             <div class="wca-venue-hero-map" id="venueLocationMap"></div>
         </div>
+        <div class="wca-entity-format"><span class="lbl">Format</span><span id="formatToggle"></span></div>
+        <div id="venueTiles"></div>
     </div>
 </section>
 
@@ -103,103 +89,105 @@
 <script src="assets/js/data-loader.js"></script>
 <script src="assets/js/table-render.js"></script>
 <script src="assets/js/union-map.js"></script>
+<script src="assets/js/entity-page.js"></script>
 <script>
     WCA_NAV.render("venues");
     WCA_NAV.renderFooter();
 
+    const E = WCA_ENTITY, esc = E.esc;
     const params = new URLSearchParams(location.search);
     const venueName = params.get("name") || "";
+    let fmt = "List A";
+    let data = null;
 
     document.getElementById("venueName").textContent = venueName || "Unknown venue";
     document.getElementById("crumbName").textContent = venueName || "Unknown";
     document.title = `${venueName || "Venue"} - Women's Provincial Cricket Database`;
 
-    // Section order doubles as tab order, first section with data becomes
-    // the default-open tab.
-    // splitKey names the column that identifies WHICH record a row belongs
-    // to, for sections that interleave multiple distinct record types under
-    // one flat table, see the matching comment in team.html, kept
-    // standardized between the two pages.
-    const SECTIONS = [
-        { key: "summary", label: "Summary", compact2col: true },
-        { key: "records", label: "Records", splitKey: "Record", linkMatchDate: true },
-        { key: "averages", label: "Averages", splitKey: "Record", compact2col: true },
-        { key: "playerRecords", label: "Player Records", splitKey: "Record", linkMatchDate: true },
-        { key: "careerRecords", label: "Career Records", splitKey: "Record" },
-    ];
+    const TABS = [["matches", "Matches"], ["records", "Records"], ["players", "Players"]];
+    const panes = {};
+    const state = { season: null };
 
-    // Loaded once, reused by every table render on this page (same pattern
-    // as records.html), a single-match record row's Date cell links to its
-    // match via this Date+Opposition lookup.
-    let matchLookupIndex = null;
+    function renderTiles() {
+        const f = data.page.fmt[fmt];
+        const avg = (data.averages || []).find(a => a.Format === fmt && a.Timeframe === "Overall" && a.Record === "Average 1st Innings Score");
+        const hi = (data.records || []).find(r => r.Format === fmt && r.Record === "Highest Total");
+        document.getElementById("venueTiles").innerHTML = E.tiles([
+            ["Matches", f.matches], ["First match", f.first ? E.niceDate(f.first) : "-", true], ["Latest match", f.last ? E.niceDate(f.last) : "-", true],
+            ["Average first-innings score", avg ? avg["Average Score"] : "-"], ["Highest total", hi ? hi.Value : "-"],
+            ["Won batting first – chasing", f.matches ? `${f.bf} – ${f.ch}` : "-"]]);
+    }
+
+    function renderMatches() {
+        const pane = panes.matches;
+        const ms = data.page.matches.filter(m => m.format === fmt);
+        const hm = data.page.homeMatches || [];
+        const homeLine = hm.length ? `<p class="wca-home-grounds">Home matches here, all formats: `
+            + hm.map(h => `${WCA.entityLink(h.team, "team")} ${h.matches} (${esc(h.from === h.to ? h.from : h.from + "–" + h.to)})`).join(", ") + `</p>` : "";
+        if (!ms.length) { pane.innerHTML = `<div class="wca-empty-state">No ${esc(fmt)} matches played here.</div>${homeLine}`; return; }
+        const seasons = [...new Set(ms.map(m => m.season))];
+        if (!seasons.includes(state.season)) state.season = seasons[0];
+        pane.innerHTML = `<div class="wca-text-row"><span class="lbl">Season</span><span id="seasonOpts"></span></div><div id="matchTable"></div>${homeLine}`;
+        pane.querySelector("#seasonOpts").appendChild(E.textOptions(seasons, state.season, s => { state.season = s; table(); }, { wrap: true, label: "Season" }));
+        function table() {
+            const rows = ms.filter(m => m.season === state.season);
+            pane.querySelector("#matchTable").innerHTML = `<div class="table-responsive"><table class="wca-plain-table"><thead><tr><th>Date</th><th>Home</th><th>Away</th><th>Result</th></tr></thead><tbody>`
+                + rows.map(m => `<tr><td class="nowrap"><a class="wca-entity-link" href="${WCA.matchUrl(m.slug)}">${esc(E.niceDate(m.date))}</a></td>`
+                    + `<td>${WCA.entityLink(m.home_team, "team")}</td><td>${WCA.entityLink(m.away_team, "team")}</td><td>${esc(E.resultText(m, null))}</td></tr>`).join("")
+                + `</tbody></table></div>`;
+        }
+        table();
+    }
+
+    function renderRecords() {
+        panes.records.innerHTML = `<h2 class="wca-rec-h2">Team</h2>${E.teamRecordCards(data.records, fmt, true)}`
+            + `<h2 class="wca-rec-h2">Individual</h2>${E.playerRecordCards(data.playerRecords, fmt)}`;
+    }
+
+    function renderPlayers() {
+        panes.players.innerHTML = `<h2 class="wca-rec-h2">Leaders at this ground</h2>${E.leaderCards(data.careerRecords, fmt, "Record")}`;
+    }
+
+    function renderAll() { renderTiles(); renderMatches(); renderRecords(); renderPlayers(); }
 
     async function load() {
         const tabList = document.getElementById("venueTabs");
         const tabContent = document.getElementById("venueTabContent");
-
         if (!venueName) {
             tabContent.innerHTML = `<div class="wca-empty-state">No venue specified. Head back to the <a href="venues.html">venues list</a>.</div>`;
             return;
         }
-
-        const [data, lookupIndex] = await Promise.all([
-            WCA.fetchVenue(venueName),
-            WCA.fetchMatchLookupIndex(),
-        ]);
-        matchLookupIndex = lookupIndex;
-        if (!data) {
-            tabContent.innerHTML = `<div class="wca-empty-state">Couldn't find a record for "${WCA.escapeHtml(venueName)}".</div>`;
+        data = await WCA.fetchVenue(venueName);
+        if (!data || !data.page) {
+            tabContent.innerHTML = `<div class="wca-empty-state">Couldn't find a record for "${esc(venueName)}".</div>`;
             return;
         }
-
-        // Wrapped defensively - a map-rendering failure (bad coords, a
-        // missing dependency, anything) should never be able to take down
-        // the records/tabs below it, the way it did here. The rest of the
-        // page's data doesn't depend on the map succeeding.
+        // a map failure must never take the rest of the page down
         try {
             const coordsByName = await WCA.fetchVenueCoords();
-            const coords = coordsByName[venueName];
-            renderVenueHighlight("#venueLocationMap", coords || {}, { geojsonUrl: "assets/geo/CricketUnions.geojson" });
+            renderVenueHighlight("#venueLocationMap", coordsByName[venueName] || {}, { geojsonUrl: "assets/geo/CricketUnions.geojson" });
         } catch (err) {
             console.error("Venue location map failed to render:", err);
         }
+        const p = data.page;
+        document.getElementById("venueMeta").innerHTML = [
+            p.city ? esc(p.city) : "",
+            p.homeOf.length ? `Home ground of ${p.homeOf.map(t => WCA.entityLink(t, "team")).join(" and ")}` : "",
+        ].filter(Boolean).join(" · ");
+        document.getElementById("formatToggle").appendChild(E.textOptions(["List A", "T20"], fmt, f => { fmt = f; renderAll(); }, { label: "Format" }));
 
-        const activeSections = SECTIONS.filter(sec => data[sec.key] && data[sec.key].length);
-
-        if (!activeSections.length) {
-            tabContent.innerHTML = `<div class="wca-empty-state">No records found for this venue yet.</div>`;
-            return;
-        }
-
-        activeSections.forEach((sec, i) => {
+        TABS.forEach(([id, label], i) => {
             const li = document.createElement("li");
             li.className = "nav-item";
-            li.innerHTML = `<button class="nav-link ${i === 0 ? "active" : ""}" data-bs-toggle="tab" data-bs-target="#pane-${sec.key}" type="button">
-                ${sec.label}
-            </button>`;
+            li.innerHTML = `<button class="nav-link ${i === 0 ? "active" : ""}" data-bs-toggle="tab" data-bs-target="#pane-${id}" type="button">${label}</button>`;
             tabList.appendChild(li);
-
             const pane = document.createElement("div");
             pane.className = `tab-pane fade ${i === 0 ? "show active" : ""}`;
-            pane.id = `pane-${sec.key}`;
+            pane.id = `pane-${id}`;
             tabContent.appendChild(pane);
-
-            if (sec.splitKey) {
-                // Multiple distinct record types interleaved under one
-                // column (e.g. "Most Runs"/"Most Wickets"/"Most Catches")
-                // split into one table per type, each defaulting to List A.
-                WCA_TABLE.renderRecordGroups(pane, data[sec.key], sec.splitKey, {
-                    compact: true,
-                    compact2col: sec.compact2col,
-                    linkMatchDate: !!sec.linkMatchDate,
-                    matchDateLink: { index: matchLookupIndex || {} },
-                });
-            } else {
-                const tableRoot = document.createElement("div");
-                pane.appendChild(tableRoot);
-                WCA_TABLE.render(tableRoot, data[sec.key], { compact: true, compact2col: sec.compact2col });
-            }
+            panes[id] = pane;
         });
+        renderAll();
     }
 
     load();

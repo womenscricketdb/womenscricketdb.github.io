@@ -399,5 +399,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/12",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "2",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/12",
+      "team": "Badgers",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "2",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/11/19",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2006-11-19-badgers-cobras",
+      "bat": {
+        "runs": "3",
+        "balls": 26
+      },
+      "bowl": "2/17",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 43,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "30",
+        "format": "List A",
+        "date": "2006/10/21",
+        "slug": "2006-10-21-badgers-knights",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/17",
+        "format": "List A",
+        "date": "2006/11/19",
+        "slug": "2006-11-19-badgers-cobras",
+        "opposition": "Cobras"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

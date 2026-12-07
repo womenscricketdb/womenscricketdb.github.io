@@ -421,7 +421,7 @@
       {
         "Date": "2019/11/03",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2019-11-03-tuskers-rhinos"
@@ -485,17 +485,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Rhinos",
-        "Date": "2019/11/03",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "3.12",
         "Opposition": "Heat",
         "Date": "2019/11/17",
@@ -541,24 +532,15 @@
         "Innings": "5",
         "Runs": "20",
         "Average": "6.67",
-        "Strike-Rate": "39.22",
-        "Opposition": "Rhinos",
-        "Date": "2019/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "20",
-        "Average": "5.00",
         "Strike-Rate": "38.46",
         "Opposition": "Heat",
         "Date": "2019/11/16",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "21",
-        "Average": "4.20",
+        "Average": "5.25",
         "Strike-Rate": "28.38",
         "Opposition": "Heat",
         "Date": "2019/11/17",
@@ -603,5 +585,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "18/19",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/01/19",
+      "team": "Tuskers",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2019-01-19-tuskers-dolphins",
+      "bat": {
+        "runs": "0*",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/11/17",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2019-11-17-heat-tuskers",
+      "bat": {
+        "runs": "1",
+        "balls": 22
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "runs": {
+        "total": 21,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "20",
+        "format": "List A",
+        "date": "2019/11/02",
+        "slug": "2019-11-02-tuskers-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/9",
+        "format": "T20",
+        "date": "2019/02/24",
+        "slug": "2019-02-24-tuskers-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -295,7 +295,7 @@
       {
         "Date": "2018/02/11",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-02-11-heat-kei"
@@ -324,17 +324,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2018/02/11",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "23.53",
         "Opposition": "Iinyathi",
         "Date": "2022/10/23",
@@ -351,26 +342,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "2",
-        "Average": "1.00",
-        "Strike-Rate": "40.00",
-        "Opposition": "Heat",
-        "Date": "2018/02/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "5",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "29.41",
         "Opposition": "Knights",
         "Date": "2018/11/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "2.25",
+        "Average": "3.00",
         "Strike-Rate": "26.47",
         "Opposition": "Iinyathi",
         "Date": "2022/10/23",
@@ -378,5 +360,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Kei",
+        "first": "17/18",
+        "last": "22/23",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/02/10",
+      "team": "Kei",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2018-02-10-heat-kei",
+      "bat": {
+        "runs": "2",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2022/10/23",
+      "team": "Kei",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2022-10-23-kei-iinyathi",
+      "bat": {
+        "runs": "4",
+        "balls": 17
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "T20",
+        "date": "2022/10/23",
+        "slug": "2022-10-23-kei-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

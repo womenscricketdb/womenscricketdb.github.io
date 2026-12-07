@@ -62,22 +62,22 @@
       },
       {
         "Format": "List A",
-        "Date": "2010/01/10",
-        "Opposition": "Titans",
-        "Position": "6",
-        "Runs": "0",
-        "Balls": "4",
+        "Date": "2009/11/01",
+        "Opposition": "Lions",
+        "Position": "10",
+        "Runs": "0*",
+        "Balls": "2",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
       },
       {
         "Format": "List A",
-        "Date": "2009/11/01",
-        "Opposition": "Lions",
-        "Position": "10",
-        "Runs": "0*",
-        "Balls": "2",
+        "Date": "2010/01/10",
+        "Opposition": "Titans",
+        "Position": "6",
+        "Runs": "0",
+        "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -368,5 +368,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "09/10",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2009/11/01",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2009-11-01-rhinos-lions",
+      "bat": {
+        "runs": "0*",
+        "balls": 2
+      },
+      "bowl": "1/12",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2009/11/01",
+      "team": "Rhinos",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2009-11-01-rhinos-lions",
+      "bat": {
+        "runs": "0*",
+        "balls": 2
+      },
+      "bowl": "1/12",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2010/10/10",
+      "team": "Rhinos",
+      "opposition": "Eastern Storm",
+      "format": "List A",
+      "slug": "2010-10-10-rhinos-eastern-storm",
+      "bat": {
+        "runs": "8",
+        "balls": 41
+      },
+      "bowl": "1/30",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 8,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2010/10/10",
+        "slug": "2010-10-10-rhinos-eastern-storm",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/12",
+        "format": "List A",
+        "date": "2009/11/01",
+        "slug": "2009-11-01-rhinos-lions",
+        "opposition": "Lions"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

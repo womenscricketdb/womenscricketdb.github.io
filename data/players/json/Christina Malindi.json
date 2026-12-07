@@ -392,7 +392,7 @@
       {
         "Date": "2006/02/19",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/6",
         "Fielding": "",
         "Match_Slug": "2006-02-19-lions-titans"
@@ -454,35 +454,26 @@
       },
       {
         "Innings": "4",
-        "Runs": "6",
-        "Average": "3.00",
-        "Strike-Rate": "14.63",
-        "Opposition": "Titans",
-        "Date": "2006/02/19",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
         "Runs": "15",
-        "Average": "5.00",
+        "Average": "7.50",
         "Strike-Rate": "23.44",
         "Opposition": "Titans",
         "Date": "2006/03/12",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "21",
-        "Average": "5.25",
+        "Average": "7.00",
         "Strike-Rate": "25.30",
         "Opposition": "Dragons",
         "Date": "2006/10/07",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "21",
-        "Average": "4.20",
+        "Average": "5.25",
         "Strike-Rate": "25.00",
         "Opposition": "Rhinos",
         "Date": "2006/10/21",
@@ -517,35 +508,26 @@
       },
       {
         "Innings": "4",
-        "Runs": "6",
-        "Average": "3.00",
-        "Strike-Rate": "14.63",
-        "Opposition": "Titans",
-        "Date": "2006/02/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "15",
-        "Average": "5.00",
+        "Average": "7.50",
         "Strike-Rate": "23.44",
         "Opposition": "Titans",
         "Date": "2006/03/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "21",
-        "Average": "5.25",
+        "Average": "7.00",
         "Strike-Rate": "25.30",
         "Opposition": "Dragons",
         "Date": "2006/10/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "21",
-        "Average": "4.20",
+        "Average": "5.25",
         "Strike-Rate": "25.00",
         "Opposition": "Rhinos",
         "Date": "2006/10/21",
@@ -680,5 +662,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "05/06",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/09",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2005-10-09-lions-dolphins",
+      "bat": {
+        "runs": "2*",
+        "balls": 4
+      },
+      "bowl": "1/45",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/09",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2005-10-09-lions-dolphins",
+      "bat": {
+        "runs": "2*",
+        "balls": 4
+      },
+      "bowl": "1/45",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/10/21",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2006-10-21-rhinos-lions",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "2/28",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 21,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "9",
+        "format": "List A",
+        "date": "2006/03/12",
+        "slug": "2006-03-12-titans-lions",
+        "opposition": "Titans"
+      },
+      "wickets": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/12",
+        "format": "List A",
+        "date": "2006/01/29",
+        "slug": "2006-01-29-dragons-lions",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

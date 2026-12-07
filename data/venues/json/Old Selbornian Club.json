@@ -476,5 +476,63 @@
       "Metric": "Last Match",
       "Value": "2020/01/26"
     }
-  ]
+  ],
+  "page": {
+    "city": "East London",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Iinyathi",
+        "matches": 2,
+        "from": "19/20",
+        "to": "19/20"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2020/01/25",
+        "last": "2020/01/25",
+        "bf": 0,
+        "ch": 1
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2020/01/26",
+        "last": "2020/01/26",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2020/01/26",
+        "season": "19/20",
+        "format": "T20",
+        "venue": "Old Selbornian Club",
+        "winner": "Iinyathi",
+        "margin": "10",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2020-01-26-iinyathi-boland",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Boland"
+      },
+      {
+        "date": "2020/01/25",
+        "season": "19/20",
+        "format": "List A",
+        "venue": "Old Selbornian Club",
+        "winner": "Iinyathi",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2020-01-25-iinyathi-boland",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Boland"
+      }
+    ]
+  }
 }

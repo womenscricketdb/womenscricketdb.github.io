@@ -866,7 +866,7 @@
       {
         "Date": "2014/01/26",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/9",
         "Fielding": "",
         "Match_Slug": "2014-01-26-titans-rhinos"
@@ -882,7 +882,7 @@
       {
         "Date": "2013/11/24",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2013-11-24-titans-eastern-storm"
@@ -890,7 +890,7 @@
       {
         "Date": "2013/11/23",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/8",
         "Fielding": "",
         "Match_Slug": "2013-11-23-limpopo-lillies-titans"
@@ -898,7 +898,7 @@
       {
         "Date": "2013/11/17",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "3/29",
         "Fielding": "",
         "Match_Slug": "2013-11-17-titans-lions"
@@ -930,7 +930,7 @@
       {
         "Date": "2012/01/29",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/8",
         "Fielding": "1 ct",
         "Match_Slug": "2012-01-29-titans-limpopo-lillies"
@@ -938,7 +938,7 @@
       {
         "Date": "2012/01/15",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2012-01-15-titans-rhinos"
@@ -948,7 +948,7 @@
       {
         "Date": "2014/12/07",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/15",
         "Fielding": "",
         "Match_Slug": "2014-12-07-titans-lions"
@@ -988,7 +988,7 @@
       {
         "Date": "2013/10/12",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/19",
         "Fielding": "",
         "Match_Slug": "2013-10-12-lions-titans"
@@ -996,7 +996,7 @@
       {
         "Date": "2013/10/06",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "4/9",
         "Fielding": "",
         "Match_Slug": "2013-10-06-limpopo-lillies-titans"
@@ -1012,7 +1012,7 @@
       {
         "Date": "2012/10/20",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
         "Match_Slug": "2012-10-20-rhinos-titans"
@@ -1036,7 +1036,7 @@
       {
         "Date": "2012/10/07",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/9",
         "Fielding": "",
         "Match_Slug": "2012-10-07-titans-limpopo-lillies"
@@ -1044,7 +1044,7 @@
       {
         "Date": "2012/10/06",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/20",
         "Fielding": "",
         "Match_Slug": "2012-10-06-dragons-titans"
@@ -1055,107 +1055,116 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2012/01/15",
-        "Format": "List A"
+        "Runs": "1",
+        "Average": "1.00",
+        "Strike-Rate": "16.67",
+        "Opposition": "Eastern Storm",
+        "Date": "2012/10/13",
+        "Format": "T20"
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/01/29",
-        "Format": "List A"
+        "Runs": "2",
+        "Average": "1.00",
+        "Strike-Rate": "18.18",
+        "Opposition": "Lions",
+        "Date": "2012/10/14",
+        "Format": "T20"
       },
       {
         "Innings": "3",
+        "Runs": "3",
+        "Average": "1.00",
+        "Strike-Rate": "20.00",
+        "Opposition": "Dragons",
+        "Date": "2013/09/29",
+        "Format": "T20"
+      },
+      {
+        "Innings": "4",
+        "Runs": "8",
+        "Average": "2.00",
+        "Strike-Rate": "36.36",
+        "Opposition": "Eastern Storm",
+        "Date": "2013/10/13",
+        "Format": "T20"
+      },
+      {
+        "Innings": "5",
+        "Runs": "8",
+        "Average": "1.60",
+        "Strike-Rate": "34.78",
+        "Opposition": "Dolphins",
+        "Date": "2013/10/26",
+        "Format": "T20"
+      },
+      {
+        "Innings": "6",
+        "Runs": "10",
+        "Average": "1.67",
+        "Strike-Rate": "35.71",
+        "Opposition": "Boland",
+        "Date": "2013/10/27",
+        "Format": "T20"
+      },
+      {
+        "Innings": "7",
+        "Runs": "12",
+        "Average": "1.71",
+        "Strike-Rate": "38.71",
+        "Opposition": "Cobras",
+        "Date": "2014/11/16",
+        "Format": "T20"
+      },
+      {
+        "Innings": "1",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "1.00",
         "Strike-Rate": "25.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2013/01/27",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "25.00",
         "Opposition": "Eastern Storm",
         "Date": "2013/02/10",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "7",
-        "Average": "1.40",
+        "Average": "2.33",
         "Strike-Rate": "50.00",
         "Opposition": "Rhinos",
         "Date": "2013/11/16",
         "Format": "List A"
       },
       {
-        "Innings": "6",
-        "Runs": "7",
-        "Average": "1.17",
-        "Strike-Rate": "50.00",
-        "Opposition": "Lions",
-        "Date": "2013/11/17",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "7",
-        "Average": "1.00",
-        "Strike-Rate": "50.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2013/11/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
-        "Runs": "7",
-        "Average": "0.88",
-        "Strike-Rate": "50.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2013/11/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
+        "Innings": "4",
         "Runs": "17",
-        "Average": "2.12",
+        "Average": "5.67",
         "Strike-Rate": "45.95",
         "Opposition": "Eastern Storm",
         "Date": "2014/01/19",
         "Format": "List A"
       },
       {
-        "Innings": "10",
-        "Runs": "17",
-        "Average": "1.89",
-        "Strike-Rate": "45.95",
-        "Opposition": "Rhinos",
-        "Date": "2014/01/26",
-        "Format": "List A"
-      },
-      {
-        "Innings": "11",
+        "Innings": "5",
         "Runs": "18",
-        "Average": "1.80",
+        "Average": "4.50",
         "Strike-Rate": "45.00",
         "Opposition": "Lions",
         "Date": "2014/02/01",
         "Format": "List A"
       },
       {
-        "Innings": "12",
+        "Innings": "6",
         "Runs": "19",
-        "Average": "1.73",
+        "Average": "3.80",
         "Strike-Rate": "42.22",
         "Opposition": "Cobras",
         "Date": "2014/03/08",
@@ -1163,344 +1172,119 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2012/10/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/10/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
-        "Strike-Rate": "16.67",
-        "Opposition": "Eastern Storm",
-        "Date": "2012/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "0.50",
-        "Strike-Rate": "18.18",
-        "Opposition": "Lions",
-        "Date": "2012/10/14",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "2",
-        "Average": "0.40",
-        "Strike-Rate": "18.18",
-        "Opposition": "Rhinos",
-        "Date": "2012/10/20",
-        "Format": "T20"
-      },
-      {
-        "Innings": "6",
-        "Runs": "3",
-        "Average": "0.50",
-        "Strike-Rate": "20.00",
-        "Opposition": "Dragons",
-        "Date": "2013/09/29",
-        "Format": "T20"
-      },
-      {
-        "Innings": "7",
-        "Runs": "3",
-        "Average": "0.43",
-        "Strike-Rate": "20.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2013/10/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "8",
-        "Runs": "3",
-        "Average": "0.38",
-        "Strike-Rate": "20.00",
-        "Opposition": "Lions",
-        "Date": "2013/10/12",
-        "Format": "T20"
-      },
-      {
-        "Innings": "9",
-        "Runs": "8",
-        "Average": "0.89",
-        "Strike-Rate": "36.36",
-        "Opposition": "Eastern Storm",
-        "Date": "2013/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "10",
-        "Runs": "8",
-        "Average": "0.80",
-        "Strike-Rate": "34.78",
-        "Opposition": "Dolphins",
-        "Date": "2013/10/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "11",
-        "Runs": "10",
-        "Average": "0.91",
-        "Strike-Rate": "35.71",
-        "Opposition": "Boland",
-        "Date": "2013/10/27",
-        "Format": "T20"
-      },
-      {
-        "Innings": "12",
-        "Runs": "12",
         "Average": "1.00",
-        "Strike-Rate": "38.71",
-        "Opposition": "Cobras",
-        "Date": "2014/11/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "13",
-        "Runs": "12",
-        "Average": "0.92",
-        "Strike-Rate": "38.71",
-        "Opposition": "Lions",
-        "Date": "2014/12/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2012/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/01/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2012/10/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2012/10/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "1",
-        "Average": "0.20",
         "Strike-Rate": "16.67",
         "Opposition": "Eastern Storm",
         "Date": "2012/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "0.33",
+        "Average": "1.00",
         "Strike-Rate": "18.18",
         "Opposition": "Lions",
         "Date": "2012/10/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
-        "Runs": "2",
-        "Average": "0.29",
-        "Strike-Rate": "18.18",
-        "Opposition": "Rhinos",
-        "Date": "2012/10/20",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
+        "Innings": "3",
         "Runs": "3",
-        "Average": "0.38",
+        "Average": "1.00",
         "Strike-Rate": "20.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2013/01/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "4",
         "Runs": "4",
-        "Average": "0.44",
+        "Average": "1.00",
         "Strike-Rate": "21.05",
         "Opposition": "Eastern Storm",
         "Date": "2013/02/10",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
+        "Innings": "5",
         "Runs": "5",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "21.74",
         "Opposition": "Dragons",
         "Date": "2013/09/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
-        "Runs": "5",
-        "Average": "0.45",
-        "Strike-Rate": "21.74",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2013/10/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "5",
-        "Average": "0.42",
-        "Strike-Rate": "21.74",
-        "Opposition": "Lions",
-        "Date": "2013/10/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "13",
+        "Innings": "6",
         "Runs": "10",
-        "Average": "0.77",
+        "Average": "1.67",
         "Strike-Rate": "33.33",
         "Opposition": "Eastern Storm",
         "Date": "2013/10/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
+        "Innings": "7",
         "Runs": "10",
-        "Average": "0.71",
+        "Average": "1.43",
         "Strike-Rate": "32.26",
         "Opposition": "Dolphins",
         "Date": "2013/10/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
+        "Innings": "8",
         "Runs": "12",
-        "Average": "0.80",
+        "Average": "1.50",
         "Strike-Rate": "33.33",
         "Opposition": "Boland",
         "Date": "2013/10/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
+        "Innings": "9",
         "Runs": "17",
-        "Average": "1.06",
+        "Average": "1.89",
         "Strike-Rate": "40.48",
         "Opposition": "Rhinos",
         "Date": "2013/11/16",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
-        "Runs": "17",
-        "Average": "1.00",
-        "Strike-Rate": "40.48",
-        "Opposition": "Lions",
-        "Date": "2013/11/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "18",
-        "Runs": "17",
-        "Average": "0.94",
-        "Strike-Rate": "40.48",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2013/11/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "19",
-        "Runs": "17",
-        "Average": "0.89",
-        "Strike-Rate": "40.48",
-        "Opposition": "Eastern Storm",
-        "Date": "2013/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "20",
+        "Innings": "10",
         "Runs": "27",
-        "Average": "1.42",
+        "Average": "3.00",
         "Strike-Rate": "41.54",
         "Opposition": "Eastern Storm",
         "Date": "2014/01/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "21",
-        "Runs": "27",
-        "Average": "1.35",
-        "Strike-Rate": "41.54",
-        "Opposition": "Rhinos",
-        "Date": "2014/01/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "22",
+        "Innings": "11",
         "Runs": "28",
-        "Average": "1.33",
+        "Average": "2.80",
         "Strike-Rate": "41.18",
         "Opposition": "Lions",
         "Date": "2014/02/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "23",
+        "Innings": "12",
         "Runs": "29",
-        "Average": "1.32",
+        "Average": "2.64",
         "Strike-Rate": "39.73",
         "Opposition": "Cobras",
         "Date": "2014/03/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "24",
+        "Innings": "13",
         "Runs": "31",
-        "Average": "1.35",
+        "Average": "2.58",
         "Strike-Rate": "40.79",
         "Opposition": "Cobras",
         "Date": "2014/11/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "25",
-        "Runs": "31",
-        "Average": "1.29",
-        "Strike-Rate": "40.79",
-        "Opposition": "Lions",
-        "Date": "2014/12/07",
         "Format": "OVERALL"
       }
     ],
@@ -1928,5 +1712,83 @@
       "team": "Titans",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "11/12",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/01/15",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2012-01-15-titans-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/01/15",
+      "team": "Titans",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2012-01-15-titans-rhinos",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2014/12/07",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "T20",
+      "slug": "2014-12-07-titans-lions",
+      "bat": null,
+      "bowl": "1/15",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 25,
+        "List A": 12,
+        "T20": 13
+      },
+      "runs": {
+        "total": 31,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "10*",
+        "format": "List A",
+        "date": "2014/01/19",
+        "slug": "2014-01-19-eastern-storm-titans",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 33,
+        "List A": 19,
+        "T20": 14
+      },
+      "best_bowling": {
+        "value": "4/9",
+        "format": "T20",
+        "date": "2013/10/06",
+        "slug": "2013-10-06-limpopo-lillies-titans",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
+  }
 }

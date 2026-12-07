@@ -423,5 +423,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "22/23",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/10/02",
+      "team": "Eastern Storm",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2022-10-02-eastern-storm-tuskers",
+      "bat": {
+        "runs": "55",
+        "balls": 55
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2023/10/07",
+      "team": "Eastern Storm",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2023-10-07-dragons-eastern-storm",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 102,
+        "hundreds": 0,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "55",
+        "format": "T20",
+        "date": "2022/10/02",
+        "slug": "2022-10-02-eastern-storm-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

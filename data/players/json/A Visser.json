@@ -302,7 +302,7 @@
       {
         "Date": "2006/01/07",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-01-07-boland-knights"
@@ -398,35 +398,26 @@
       },
       {
         "Innings": "6",
-        "Runs": "32",
-        "Average": "6.40",
-        "Strike-Rate": "68.09",
-        "Opposition": "Knights",
-        "Date": "2006/01/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
         "Runs": "37",
-        "Average": "6.17",
+        "Average": "7.40",
         "Strike-Rate": "52.11",
         "Opposition": "Warriors",
         "Date": "2006/01/28",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "45",
-        "Average": "6.43",
+        "Average": "7.50",
         "Strike-Rate": "46.39",
         "Opposition": "Iinyathi",
         "Date": "2006/02/18",
         "Format": "List A"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "45",
-        "Average": "5.62",
+        "Average": "6.43",
         "Strike-Rate": "44.12",
         "Opposition": "Cobras",
         "Date": "2006/04/08",
@@ -479,35 +470,26 @@
       },
       {
         "Innings": "6",
-        "Runs": "32",
-        "Average": "6.40",
-        "Strike-Rate": "68.09",
-        "Opposition": "Knights",
-        "Date": "2006/01/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
         "Runs": "37",
-        "Average": "6.17",
+        "Average": "7.40",
         "Strike-Rate": "52.11",
         "Opposition": "Warriors",
         "Date": "2006/01/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
+        "Innings": "7",
         "Runs": "45",
-        "Average": "6.43",
+        "Average": "7.50",
         "Strike-Rate": "46.39",
         "Opposition": "Iinyathi",
         "Date": "2006/02/18",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
+        "Innings": "8",
         "Runs": "45",
-        "Average": "5.62",
+        "Average": "6.43",
         "Strike-Rate": "44.12",
         "Opposition": "Cobras",
         "Date": "2006/04/08",
@@ -534,5 +516,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/11/12",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "6",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/11/12",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2005-11-12-badgers-boland",
+      "bat": {
+        "runs": "6",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/04/08",
+      "team": "Boland",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2006-04-08-boland-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 9,
+        "List A": 9,
+        "T20": 0
+      },
+      "runs": {
+        "total": 45,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "19*",
+        "format": "List A",
+        "date": "2005/12/10",
+        "slug": "2005-12-10-iinyathi-boland",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/0",
+        "format": "List A",
+        "date": "2005/12/11",
+        "slug": "2005-12-11-warriors-boland",
+        "opposition": "Warriors"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

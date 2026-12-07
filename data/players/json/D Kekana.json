@@ -128,10 +128,10 @@
       },
       {
         "Format": "List A",
-        "Date": "2015/04/11",
-        "Opposition": "Cobras",
-        "Position": "10",
-        "Runs": "0",
+        "Date": "2014/12/06",
+        "Opposition": "Lions",
+        "Position": "11",
+        "Runs": "0*",
         "Balls": "4",
         "Fours": "0",
         "Sixes": "0",
@@ -139,8 +139,8 @@
       },
       {
         "Format": "List A",
-        "Date": "2015/11/07",
-        "Opposition": "Cobras",
+        "Date": "2015/02/07",
+        "Opposition": "Dolphins",
         "Position": "10",
         "Runs": "0",
         "Balls": "0",
@@ -150,14 +150,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2015/04/08",
-        "Opposition": "Warriors",
-        "Position": "11",
+        "Date": "2015/03/07",
+        "Opposition": "Boland",
+        "Position": "10",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       },
       {
         "Format": "List A",
@@ -183,6 +183,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2014/12/07",
+        "Opposition": "Lions",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
         "Date": "2015/03/08",
         "Opposition": "Boland",
         "Position": "10",
@@ -195,17 +206,6 @@
       {
         "Format": "T20",
         "Date": "2015/11/22",
-        "Opposition": "Lions",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2014/12/07",
         "Opposition": "Lions",
         "Position": "10",
         "Runs": "0",
@@ -571,7 +571,7 @@
       {
         "Date": "2015/11/07",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-11-07-titans-cobras"
@@ -587,7 +587,7 @@
       {
         "Date": "2015/04/08",
         "Opponent": "Warriors",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2015-04-08-warriors-titans"
@@ -595,7 +595,7 @@
       {
         "Date": "2015/04/07",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/1",
         "Fielding": "",
         "Match_Slug": "2015-04-07-knights-titans"
@@ -611,7 +611,7 @@
       {
         "Date": "2015/02/07",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
         "Match_Slug": "2015-02-07-titans-dolphins"
@@ -637,7 +637,7 @@
       {
         "Date": "2015/11/22",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "1 ct",
         "Match_Slug": "2015-11-22-lions-titans"
@@ -645,7 +645,7 @@
       {
         "Date": "2015/03/08",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
         "Match_Slug": "2015-03-08-titans-boland"
@@ -653,7 +653,7 @@
       {
         "Date": "2014/12/07",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2014-12-07-titans-lions"
@@ -692,69 +692,33 @@
         "Innings": "3",
         "Runs": "1",
         "Average": "0.50",
-        "Strike-Rate": "8.33",
-        "Opposition": "Dolphins",
-        "Date": "2015/02/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.33",
         "Strike-Rate": "5.56",
         "Opposition": "Boland",
         "Date": "2015/03/07",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "5.56",
-        "Opposition": "Knights",
-        "Date": "2015/04/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "1",
-        "Average": "0.20",
-        "Strike-Rate": "5.56",
-        "Opposition": "Warriors",
-        "Date": "2015/04/08",
-        "Format": "List A"
-      },
-      {
-        "Innings": "7",
-        "Runs": "1",
-        "Average": "0.17",
+        "Average": "0.33",
         "Strike-Rate": "4.55",
         "Opposition": "Cobras",
         "Date": "2015/04/11",
         "Format": "List A"
       },
       {
-        "Innings": "8",
+        "Innings": "5",
         "Runs": "1",
-        "Average": "0.14",
-        "Strike-Rate": "4.55",
-        "Opposition": "Cobras",
-        "Date": "2015/11/07",
-        "Format": "List A"
-      },
-      {
-        "Innings": "9",
-        "Runs": "1",
-        "Average": "0.14",
+        "Average": "0.33",
         "Strike-Rate": "4.17",
         "Opposition": "Lions",
         "Date": "2015/11/21",
         "Format": "List A"
       },
       {
-        "Innings": "10",
+        "Innings": "6",
         "Runs": "1",
-        "Average": "0.12",
+        "Average": "0.25",
         "Strike-Rate": "3.23",
         "Opposition": "Knights",
         "Date": "2016/02/27",
@@ -767,33 +731,6 @@
         "Strike-Rate": "33.33",
         "Opposition": "Cobras",
         "Date": "2014/11/16",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "2",
-        "Average": "2.00",
-        "Strike-Rate": "33.33",
-        "Opposition": "Lions",
-        "Date": "2014/12/07",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "2",
-        "Average": "1.00",
-        "Strike-Rate": "33.33",
-        "Opposition": "Boland",
-        "Date": "2015/03/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "2",
-        "Average": "0.67",
-        "Strike-Rate": "33.33",
-        "Opposition": "Lions",
-        "Date": "2015/11/22",
         "Format": "T20"
       },
       {
@@ -827,96 +764,33 @@
         "Innings": "4",
         "Runs": "3",
         "Average": "1.50",
-        "Strike-Rate": "16.67",
-        "Opposition": "Lions",
-        "Date": "2014/12/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "3",
-        "Average": "1.00",
-        "Strike-Rate": "16.67",
-        "Opposition": "Dolphins",
-        "Date": "2015/02/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "3",
-        "Average": "0.75",
         "Strike-Rate": "12.50",
         "Opposition": "Boland",
         "Date": "2015/03/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "5",
         "Runs": "3",
-        "Average": "0.60",
-        "Strike-Rate": "12.50",
-        "Opposition": "Boland",
-        "Date": "2015/03/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "3",
-        "Average": "0.50",
-        "Strike-Rate": "12.50",
-        "Opposition": "Knights",
-        "Date": "2015/04/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "9",
-        "Runs": "3",
-        "Average": "0.43",
-        "Strike-Rate": "12.50",
-        "Opposition": "Warriors",
-        "Date": "2015/04/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "10",
-        "Runs": "3",
-        "Average": "0.38",
+        "Average": "1.00",
         "Strike-Rate": "10.71",
         "Opposition": "Cobras",
         "Date": "2015/04/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
+        "Innings": "6",
         "Runs": "3",
-        "Average": "0.33",
-        "Strike-Rate": "10.71",
-        "Opposition": "Cobras",
-        "Date": "2015/11/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "12",
-        "Runs": "3",
-        "Average": "0.33",
+        "Average": "1.00",
         "Strike-Rate": "10.00",
         "Opposition": "Lions",
         "Date": "2015/11/21",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
+        "Innings": "7",
         "Runs": "3",
-        "Average": "0.30",
-        "Strike-Rate": "10.00",
-        "Opposition": "Lions",
-        "Date": "2015/11/22",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "14",
-        "Runs": "3",
-        "Average": "0.27",
+        "Average": "0.75",
         "Strike-Rate": "8.11",
         "Opposition": "Knights",
         "Date": "2016/02/27",
@@ -1105,5 +979,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "14/15",
+        "last": "15/16",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2014/11/15",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2014-11-15-cobras-titans",
+      "bat": {
+        "runs": "1",
+        "balls": 8
+      },
+      "bowl": "0/31",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2014/11/15",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2014-11-15-cobras-titans",
+      "bat": {
+        "runs": "1",
+        "balls": 8
+      },
+      "bowl": "0/31",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2016/02/27",
+      "team": "Titans",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2016-02-27-titans-knights",
+      "bat": {
+        "runs": "0",
+        "balls": 7
+      },
+      "bowl": "0/11",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 14,
+        "List A": 10,
+        "T20": 4
+      },
+      "runs": {
+        "total": 3,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2*",
+        "format": "T20",
+        "date": "2014/11/16",
+        "slug": "2014-11-16-cobras-titans",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/1",
+        "format": "List A",
+        "date": "2015/04/07",
+        "slug": "2015-04-07-knights-titans",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -126,28 +126,6 @@
       },
       {
         "Format": "T20",
-        "Date": "2018/11/18",
-        "Opposition": "Eastern Storm",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
-        "Date": "2019/01/20",
-        "Opposition": "Tuskers",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
-        "Format": "T20",
         "Date": "2017/11/12",
         "Opposition": "Limpopo Lillies",
         "Position": "9",
@@ -162,6 +140,28 @@
         "Date": "2018/01/14",
         "Opposition": "Rhinos",
         "Position": "9",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2018/11/18",
+        "Opposition": "Eastern Storm",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2019/01/20",
+        "Opposition": "Tuskers",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -443,7 +443,7 @@
       {
         "Date": "2019/01/20",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "1 ct",
         "Match_Slug": "2019-01-20-tuskers-dolphins"
@@ -451,7 +451,7 @@
       {
         "Date": "2018/11/18",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "1 ct",
         "Match_Slug": "2018-11-18-dolphins-eastern-storm"
@@ -467,7 +467,7 @@
       {
         "Date": "2018/01/14",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/5",
         "Fielding": "",
         "Match_Slug": "2018-01-14-dolphins-rhinos"
@@ -475,7 +475,7 @@
       {
         "Date": "2017/11/12",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/2",
         "Fielding": "",
         "Match_Slug": "2017-11-12-limpopo-lillies-dolphins"
@@ -485,7 +485,7 @@
       {
         "Date": "2019/01/19",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/10",
         "Fielding": "",
         "Match_Slug": "2019-01-19-tuskers-dolphins"
@@ -504,47 +504,20 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2017/11/12",
-        "Format": "T20"
+        "Runs": "6",
+        "Average": "6.00",
+        "Strike-Rate": "30.00",
+        "Opposition": "Eastern Storm",
+        "Date": "2018/02/17",
+        "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2018/01/14",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
+        "Innings": "1",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "-",
         "Strike-Rate": "80.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2018/10/28",
-        "Format": "T20"
-      },
-      {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "1.33",
-        "Strike-Rate": "80.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2018/11/18",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "4",
-        "Average": "1.00",
-        "Strike-Rate": "80.00",
-        "Opposition": "Tuskers",
-        "Date": "2019/01/20",
         "Format": "T20"
       },
       {
@@ -554,78 +527,15 @@
         "Strike-Rate": "30.00",
         "Opposition": "Eastern Storm",
         "Date": "2018/02/17",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "6",
-        "Average": "3.00",
-        "Strike-Rate": "30.00",
-        "Opposition": "Tuskers",
-        "Date": "2019/01/19",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2017/11/12",
         "Format": "OVERALL"
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2018/01/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "6",
-        "Average": "2.00",
-        "Strike-Rate": "30.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2018/02/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "10",
-        "Average": "3.33",
+        "Average": "10.00",
         "Strike-Rate": "40.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2018/10/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "10",
-        "Average": "2.50",
-        "Strike-Rate": "40.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2018/11/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "10",
-        "Average": "2.00",
-        "Strike-Rate": "40.00",
-        "Opposition": "Tuskers",
-        "Date": "2019/01/19",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "10",
-        "Average": "1.67",
-        "Strike-Rate": "40.00",
-        "Opposition": "Tuskers",
-        "Date": "2019/01/20",
         "Format": "OVERALL"
       }
     ],
@@ -739,5 +649,74 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "17/18",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/11/12",
+      "team": "Dolphins",
+      "opposition": "Limpopo Lillies",
+      "format": "T20",
+      "slug": "2017-11-12-limpopo-lillies-dolphins",
+      "bat": null,
+      "bowl": "1/2",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/01/20",
+      "team": "Dolphins",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2019-01-20-tuskers-dolphins",
+      "bat": null,
+      "bowl": "0/11",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 2,
+        "T20": 5
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2018/02/17",
+        "slug": "2018-02-17-eastern-storm-dolphins",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 1,
+        "T20": 3
+      },
+      "best_bowling": {
+        "value": "1/2",
+        "format": "T20",
+        "date": "2017/11/12",
+        "slug": "2017-11-12-limpopo-lillies-dolphins",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

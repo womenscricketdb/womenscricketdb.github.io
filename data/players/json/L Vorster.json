@@ -470,7 +470,7 @@
       {
         "Date": "2019/11/16",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/35",
         "Fielding": "",
         "Match_Slug": "2019-11-16-boland-warriors"
@@ -488,7 +488,7 @@
       {
         "Date": "2019/11/17",
         "Opponent": "Boland",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/16",
         "Fielding": "",
         "Match_Slug": "2019-11-17-boland-warriors"
@@ -516,17 +516,8 @@
       },
       {
         "Innings": "2",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "16.67",
-        "Opposition": "Boland",
-        "Date": "2019/11/16",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
         "Runs": "16",
-        "Average": "8.00",
+        "Average": "16.00",
         "Strike-Rate": "80.00",
         "Opposition": "Iinyathi",
         "Date": "2020/02/29",
@@ -539,15 +530,6 @@
         "Strike-Rate": "16.00",
         "Opposition": "Knights",
         "Date": "2019/02/24",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "4",
-        "Average": "2.00",
-        "Strike-Rate": "16.00",
-        "Opposition": "Boland",
-        "Date": "2019/11/17",
         "Format": "T20"
       },
       {
@@ -570,26 +552,8 @@
       },
       {
         "Innings": "3",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "16.13",
-        "Opposition": "Boland",
-        "Date": "2019/11/16",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "16.13",
-        "Opposition": "Boland",
-        "Date": "2019/11/17",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
         "Runs": "20",
-        "Average": "5.00",
+        "Average": "10.00",
         "Strike-Rate": "44.44",
         "Opposition": "Iinyathi",
         "Date": "2020/02/29",
@@ -688,5 +652,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "18/19",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2019/02/23",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2019-02-23-knights-warriors",
+      "bat": {
+        "runs": "1*",
+        "balls": 6
+      },
+      "bowl": "2/6",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/02/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2020-02-29-warriors-iinyathi",
+      "bat": {
+        "runs": "15",
+        "balls": 14
+      },
+      "bowl": "0/31",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 3,
+        "T20": 2
+      },
+      "runs": {
+        "total": 20,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "15",
+        "format": "List A",
+        "date": "2020/02/29",
+        "slug": "2020-02-29-warriors-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "wickets": {
+        "total": 7,
+        "List A": 3,
+        "T20": 4
+      },
+      "best_bowling": {
+        "value": "2/6",
+        "format": "List A",
+        "date": "2019/02/23",
+        "slug": "2019-02-23-knights-warriors",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

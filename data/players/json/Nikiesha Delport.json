@@ -208,5 +208,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "20/21",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/06",
+      "team": "Boland",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2021-03-06-boland-kei",
+      "bat": {
+        "runs": "4",
+        "balls": 24
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2021/03/07",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2021-03-07-badgers-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2021/03/06",
+        "slug": "2021-03-06-boland-kei",
+        "opposition": "Kei"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

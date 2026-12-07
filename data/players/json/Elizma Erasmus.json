@@ -48,6 +48,14 @@
         "Runs": "6",
         "Average": "-",
         "Strike-Rate": "33.33"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Heat",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
       }
     ],
     "byVenue": [
@@ -123,6 +131,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2026/03/30",
+        "Opposition": "Heat",
+        "Position": "10",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "List A",
         "Date": "2026/03/31",
         "Opposition": "Boland",
         "Position": "8",
@@ -144,17 +163,6 @@
         "Strike-Rate": "0"
       },
       {
-        "Format": "List A",
-        "Date": "2026/03/30",
-        "Opposition": "Heat",
-        "Position": "10",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
-      },
-      {
         "Format": "T20",
         "Date": "2026/02/08",
         "Opposition": "Tuskers",
@@ -164,6 +172,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "33.33"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Heat",
+        "Position": "9",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -247,6 +266,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Heat",
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "7.00"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Tuskers",
         "Innings": "1",
         "Wickets": "0",
@@ -301,10 +328,10 @@
       },
       {
         "Format": "T20",
-        "Innings": "1",
+        "Innings": "2",
         "Wickets": "0",
         "Average": "-",
-        "Economy": "4.00",
+        "Economy": "6.00",
         "Best Figures": "0/4",
         "3-fors": "0",
         "5-fors": "0"
@@ -358,6 +385,14 @@
         "Figures": "0-4",
         "Overs": "1",
         "Economy": "4"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Heat",
+        "Figures": "0-14",
+        "Overs": "2",
+        "Economy": "7"
       }
     ],
     "bySeason": [
@@ -394,6 +429,23 @@
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Knights",
+        "Matches": "1",
+        "Innings": "1",
+        "Overs": "2.0",
+        "Maidens": "0",
+        "Runs": "14",
+        "Wickets": "0",
+        "BBI": "0/14",
+        "Average": "-",
+        "Economy": "7.00",
+        "Strike-Rate": "-",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "T20"
       }
     ]
   },
@@ -419,23 +471,31 @@
       {
         "Format": "T20",
         "Teams Represented": "Knights",
-        "Total Matches": "1",
+        "Total Matches": "2",
         "First Match": "2026/02/08",
-        "Last Match": "2026/02/08",
+        "Last Match": "2026/10/25",
         "Career Span": "2026 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Knights",
-        "Total Matches": "6",
+        "Total Matches": "7",
         "First Match": "2026/02/08",
-        "Last Match": "2026/04/03",
+        "Last Match": "2026/10/25",
         "Career Span": "2026 - 2026"
       }
     ]
   },
   "matches": {
     "T20": [
+      {
+        "Date": "2026/10/25",
+        "Opponent": "Heat",
+        "Batting": "–",
+        "Bowling": "0/14",
+        "Fielding": "",
+        "Match_Slug": "2026-10-25-heat-knights"
+      },
       {
         "Date": "2026/02/08",
         "Opponent": "Tuskers",
@@ -481,7 +541,7 @@
       {
         "Date": "2026/03/30",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/7",
         "Fielding": "1 ct",
         "Match_Slug": "2026-03-30-knights-heat"
@@ -503,22 +563,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2026/03/30",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2026/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -527,18 +578,18 @@
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "1.33",
         "Strike-Rate": "80.00",
         "Opposition": "Kei",
         "Date": "2026/04/02",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "5",
-        "Average": "1.00",
+        "Average": "1.25",
         "Strike-Rate": "18.52",
         "Opposition": "Iinyathi",
         "Date": "2026/04/03",
@@ -557,42 +608,33 @@
         "Innings": "2",
         "Runs": "6",
         "Average": "6.00",
-        "Strike-Rate": "33.33",
-        "Opposition": "Heat",
-        "Date": "2026/03/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "6",
-        "Average": "3.00",
         "Strike-Rate": "30.00",
         "Opposition": "Boland",
         "Date": "2026/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "6",
-        "Average": "2.00",
+        "Average": "3.00",
         "Strike-Rate": "28.57",
         "Opposition": "Warriors",
         "Date": "2026/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "10",
-        "Average": "2.50",
+        "Average": "3.33",
         "Strike-Rate": "43.48",
         "Opposition": "Kei",
         "Date": "2026/04/02",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "11",
-        "Average": "2.20",
+        "Average": "2.75",
         "Strike-Rate": "24.44",
         "Opposition": "Iinyathi",
         "Date": "2026/04/03",
@@ -607,6 +649,15 @@
         "Economy": "4.00",
         "Opposition": "Tuskers",
         "Date": "2026/02/08",
+        "Format": "T20"
+      },
+      {
+        "Innings": "2",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "6.00",
+        "Opposition": "Heat",
+        "Date": "2026/10/25",
         "Format": "T20"
       },
       {
@@ -707,7 +758,88 @@
         "Opposition": "Iinyathi",
         "Date": "2026/04/03",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "7",
+        "Wickets": "14",
+        "Average": "11.50",
+        "Economy": "4.93",
+        "Opposition": "Heat",
+        "Date": "2026/10/25",
+        "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "25/26",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/02/08",
+      "team": "Knights",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2026-02-08-tuskers-knights",
+      "bat": {
+        "runs": "6*",
+        "balls": 18
+      },
+      "bowl": "0/4",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/10/25",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "T20",
+      "slug": "2026-10-25-heat-knights",
+      "bat": null,
+      "bowl": "0/14",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 5,
+        "T20": 2
+      },
+      "runs": {
+        "total": 11,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6*",
+        "format": "T20",
+        "date": "2026/02/08",
+        "slug": "2026-02-08-tuskers-knights",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 14,
+        "List A": 14,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "4/22",
+        "format": "List A",
+        "date": "2026/04/03",
+        "slug": "2026-04-03-knights-iinyathi",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
   }
 }

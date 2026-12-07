@@ -528,5 +528,63 @@
       "Metric": "Last Match",
       "Value": "2022/12/04"
     }
-  ]
+  ],
+  "page": {
+    "city": "Cape Town",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Cobras",
+        "matches": 2,
+        "from": "22/23",
+        "to": "22/23"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2022/12/03",
+        "last": "2022/12/03",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2022/12/04",
+        "last": "2022/12/04",
+        "bf": 1,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2022/12/04",
+        "season": "22/23",
+        "format": "T20",
+        "venue": "RJE Burt Oval",
+        "winner": "Cobras",
+        "margin": "50",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-12-04-cobras-dragons",
+        "no_scorecard": false,
+        "home_team": "Cobras",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2022/12/03",
+        "season": "22/23",
+        "format": "List A",
+        "venue": "RJE Burt Oval",
+        "winner": "Cobras",
+        "margin": "24",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-12-03-cobras-dragons",
+        "no_scorecard": false,
+        "home_team": "Cobras",
+        "away_team": "Dragons"
+      }
+    ]
+  }
 }

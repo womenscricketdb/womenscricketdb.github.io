@@ -421,5 +421,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/02",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "44*",
+        "balls": 67
+      },
+      "bowl": "1/19",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/02",
+      "team": "Lions",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2005-10-02-rhinos-lions",
+      "bat": {
+        "runs": "44*",
+        "balls": 67
+      },
+      "bowl": "1/19",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2005/10/29",
+      "team": "Lions",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2005-10-29-lions-limpopo-lillies",
+      "bat": {
+        "runs": "12",
+        "balls": 37
+      },
+      "bowl": "1/33",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 91,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "44*",
+        "format": "List A",
+        "date": "2005/10/02",
+        "slug": "2005-10-02-rhinos-lions",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/19",
+        "format": "List A",
+        "date": "2005/10/02",
+        "slug": "2005-10-02-rhinos-lions",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

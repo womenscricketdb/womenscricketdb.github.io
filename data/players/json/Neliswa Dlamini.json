@@ -153,9 +153,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2023/10/15",
-        "Opposition": "Tuskers",
-        "Position": "11",
+        "Date": "2022/02/06",
+        "Opposition": "Limpopo Lillies",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -186,9 +186,9 @@
       },
       {
         "Format": "T20",
-        "Date": "2022/02/06",
-        "Opposition": "Limpopo Lillies",
-        "Position": "9",
+        "Date": "2023/10/15",
+        "Opposition": "Tuskers",
+        "Position": "11",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -528,7 +528,7 @@
       {
         "Date": "2023/10/15",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
         "Match_Slug": "2023-10-15-rhinos-tuskers"
@@ -552,7 +552,7 @@
       {
         "Date": "2022/02/06",
         "Opponent": "Limpopo Lillies",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
         "Match_Slug": "2022-02-06-limpopo-lillies-rhinos"
@@ -608,36 +608,18 @@
         "Innings": "2",
         "Runs": "1",
         "Average": "1.00",
-        "Strike-Rate": "100.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/02/06",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "1",
-        "Average": "0.50",
         "Strike-Rate": "50.00",
         "Opposition": "Knights",
         "Date": "2022/03/20",
         "Format": "T20"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "11.11",
         "Opposition": "Heat",
         "Date": "2022/03/27",
-        "Format": "T20"
-      },
-      {
-        "Innings": "5",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "11.11",
-        "Opposition": "Tuskers",
-        "Date": "2023/10/15",
         "Format": "T20"
       },
       {
@@ -687,56 +669,38 @@
       },
       {
         "Innings": "3",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "10.00",
-        "Opposition": "Limpopo Lillies",
-        "Date": "2022/02/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "14.29",
         "Opposition": "Knights",
         "Date": "2022/03/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "2",
-        "Average": "0.50",
+        "Average": "0.67",
         "Strike-Rate": "13.33",
         "Opposition": "Knights",
         "Date": "2022/03/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "2",
-        "Average": "0.40",
+        "Average": "0.50",
         "Strike-Rate": "9.09",
         "Opposition": "Heat",
         "Date": "2022/03/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "4",
-        "Average": "0.80",
+        "Average": "1.00",
         "Strike-Rate": "15.38",
         "Opposition": "Tuskers",
         "Date": "2023/10/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
-        "Runs": "4",
-        "Average": "0.67",
-        "Strike-Rate": "15.38",
-        "Opposition": "Tuskers",
-        "Date": "2023/10/15",
         "Format": "OVERALL"
       }
     ],
@@ -886,5 +850,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "21/22",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2022/01/23",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2022-01-23-rhinos-tuskers",
+      "bat": {
+        "runs": "1*",
+        "balls": 1
+      },
+      "bowl": "0/17",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2023/10/15",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2023-10-15-rhinos-tuskers",
+      "bat": null,
+      "bowl": "0/12",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 3,
+        "T20": 5
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2*",
+        "format": "List A",
+        "date": "2023/10/14",
+        "slug": "2023-10-14-rhinos-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/40",
+        "format": "List A",
+        "date": "2022/02/05",
+        "slug": "2022-02-05-limpopo-lillies-rhinos",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

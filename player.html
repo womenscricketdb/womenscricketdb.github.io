@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/player.html">
     <meta name="description" content="Career batting, bowling and fielding statistics for South African women's domestic cricket players.">
@@ -34,27 +35,6 @@
     <link rel="stylesheet" href="assets/css/site.css">
 
     <style>
-        .wca-entity-hero {
-            background: linear-gradient(180deg, #0e2c1e 0%, var(--wca-bg) 100%);
-            border-bottom: 1px solid var(--wca-border);
-            padding: 2rem 0 1.5rem;
-        }
-        .wca-entity-hero h1 {
-            font-weight: 700;
-            color: #fff;
-            font-size: clamp(1.6rem, 3.5vw, 2.3rem);
-            margin-bottom: 0.25rem;
-        }
-        .wca-tab-nav .nav-link {
-            font-family: var(--wca-font-body);
-            font-weight: 600;
-            color: var(--wca-text-dim);
-        }
-        .wca-tab-nav .nav-link.active {
-            background-color: var(--wca-surface);
-            color: var(--wca-gold);
-            border-color: var(--wca-border) var(--wca-border) var(--wca-surface);
-        }
 
         .wca-player-heading {
             display: flex;
@@ -82,32 +62,6 @@
             opacity: 0.75;
         }
 
-        .wca-record-badges {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin-top: 1rem;
-        }
-        .wca-record-badge {
-            font-family: var(--wca-font-body);
-            font-size: 0.82rem;
-            font-weight: 600;
-            color: var(--wca-text);
-            background: var(--wca-surface-raised);
-            border-left: 3px solid var(--wca-gold);
-            border-radius: 5px;
-            padding: 0.4rem 0.75rem;
-        }
-        .wca-record-badge .value {
-            color: var(--wca-gold);
-        }
-        .wca-record-badges-note {
-            font-family: var(--wca-font-body);
-            font-size: 0.78rem;
-            color: var(--wca-text-dim);
-            font-style: italic;
-            margin-top: 0.5rem;
-        }
         .wca-compare-link {
             display: inline-flex;
             align-items: center;
@@ -115,13 +69,25 @@
             font-family: var(--wca-font-body);
             font-size: 0.82rem;
             font-weight: 600;
-            color: var(--wca-text-dim);
+            color: var(--wca-link);
             text-decoration: none;
-            border: 1px solid var(--wca-border);
-            border-radius: 6px;
-            padding: 0.25rem 0.6rem;
         }
-        .wca-compare-link:hover { color: var(--wca-gold); border-color: var(--wca-gold); text-decoration: none; }
+        .wca-compare-link:hover { color: var(--wca-link-hover); text-decoration: underline; }
+
+        /* Player header (profile) */
+        .wca-player-teams { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin-top: 0.6rem; font-family: var(--wca-font-body); font-size: 0.95rem; }
+        .wca-player-teams .team { display: inline-flex; align-items: center; gap: 0.45rem; }
+        .wca-player-teams img { height: 26px; width: auto; }
+        .wca-player-teams .dim, .wca-player-dates .dim { color: var(--wca-text-dim); }
+        .wca-player-dates { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; margin-top: 0.6rem; font-family: var(--wca-font-body); font-size: 0.9rem; }
+        .wca-player-dates .item { display: inline-flex; align-items: center; gap: 0.35rem; }
+        .wca-info { position: relative; width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--wca-link); background: var(--wca-surface);
+                    color: var(--wca-link); font: 700 12px/1 var(--wca-font-body); padding: 0; cursor: help; display: inline-flex; align-items: center; justify-content: center; }
+        .wca-info .tip { display: none; position: absolute; left: 50%; top: 26px; transform: translateX(-50%); width: 280px; z-index: 20;
+                         background: var(--wca-text); color: var(--wca-bg); font: 400 13px/1.4 var(--wca-font-body); padding: 0.6rem 0.75rem; text-align: left; }
+        .wca-info:hover .tip, .wca-info:focus .tip, .wca-info.open .tip { display: block; }
+        @media (max-width: 575px) { .wca-info .tip { left: auto; right: 0; transform: none; width: min(280px, 85vw); } }
+        /* tiles, record cards and record tables: shared, in site.css */
     </style>
 </head>
 <body>
@@ -173,6 +139,131 @@
     // (single-innings grain, eligible for the Date -> match link same as
     // records.html's innings-grain record files).
     let matchLookupIndex = null;
+
+
+    // ---------------------------------------------------------------- display helpers (player page)
+    const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    /** "2018/02/10" -> "10 Feb 2018" */
+    function niceDate(d) {
+        const m = /^(\d{4})[\/-](\d{2})[\/-](\d{2})$/.exec(String(d || ""));
+        return m ? `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}` : (d || "");
+    }
+    /** "05/06" -> "2005/06" */
+    function fullSeason(s) {
+        const m = /^(\d{2})\/(\d{2})$/.exec(String(s || ""));
+        return m ? `20${m[1]}/${m[2]}` : (s || "");
+    }
+    /** ["05/06","07/08","08/09"] -> "2005/06, 2007/08 – 2008/09" */
+    function seasonRanges(list) {
+        const ys = list.map(x => +String(x).slice(0, 2)).sort((a, b) => a - b);
+        const out = [];
+        ys.forEach(y => {
+            const last = out[out.length - 1];
+            if (last && y === last[1] + 1) last[1] = y; else out.push([y, y]);
+        });
+        const s = y => `20${String(y).padStart(2, "0")}/${String((y + 1) % 100).padStart(2, "0")}`;
+        return out.map(([a, b]) => a === b ? s(a) : `${s(a)} – ${s(b)}`).join(", ");
+    }
+    function plural(n, one, many) { return `${n} ${n === 1 ? one : many}`; }
+    function thousands(v) { return /^\d{4,}$/.test(String(v)) ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ",") : String(v); }
+
+    /** One consistent look for every stats table on the page: "7-18" -> "7/18", rates to two decimals,
+     *  "Strike Rate*" -> "Strike Rate", "50s" (which counts hundreds too) -> "50+". */
+    function tidyRows(rows) {
+        if (!rows) return rows;
+        return rows.map(r => {
+            const o = {};
+            Object.keys(r).forEach(k => {
+                let v = r[k];
+                let key = k === "Strike Rate*" ? "Strike Rate" : (k === "50s" ? "50+" : k);
+                if (/figures|bbi/i.test(k) && /^\d+-\d+$/.test(String(v))) v = String(v).replace("-", "/");
+                if (/strike|economy|average/i.test(k) && v !== null && v !== "" && v !== "-" && !isNaN(+v)) v = (+v).toFixed(2);
+                o[key] = v;
+            });
+            return o;
+        });
+    }
+    /** Career rows: the highest score gets its not-out star back from the Top 5 innings (same format, same runs). */
+    function starHighScores(career, top5) {
+        if (!career || !top5) return career;
+        return career.map(r => {
+            const best = top5.find(t => t.Format === r.Format);
+            const hs = r["High Score"];
+            if (best && hs !== undefined && String(best.Runs).replace("*", "") === String(hs) && String(best.Runs).endsWith("*")) {
+                return Object.assign({}, r, { "High Score": best.Runs });
+            }
+            return r;
+        });
+    }
+
+    const NOTES = {
+        archive: "The archive starts in 2005/06. She may have played before that.",
+        no_divisions: "2020/21 was played in bio-bubble groups during the pandemic, with no divisions, so this match isn't counted as a Division 1 debut.",
+    };
+    function infoButton(text, label) {
+        return `<button type="button" class="wca-info" aria-label="${WCA.escapeHtml(label)}">i<span class="tip" role="tooltip">${WCA.escapeHtml(text)}</span></button>`;
+    }
+    /** "36 off 20 and 3/36", "6 off 15", "3 ct, 1 st" */
+    function performance(m) {
+        const parts = [];
+        if (m.bat) parts.push(m.bat.balls !== null && m.bat.balls !== undefined ? `${m.bat.runs} off ${m.bat.balls}` : m.bat.runs);
+        if (m.bowl) parts.push(m.bowl);
+        let text = parts.join(" and ");
+        if (!text && m.field) text = m.field;
+        return text;
+    }
+    function matchItem(label, m, note) {
+        const perf = performance(m);
+        const info = note && NOTES[note] ? infoButton(NOTES[note], "About this debut") : "";
+        return `<span class="item"><span><span class="dim">${label}</span> <a href="${WCA.matchUrl(m.slug)}"><strong>${niceDate(m.date)}</strong></a>`
+             + ` · ${WCA.escapeHtml(m.team)} v ${WCA.escapeHtml(m.opposition)} (${m.format})${perf ? ", " + WCA.escapeHtml(perf) : ""}</span>${info}</span>`;
+    }
+
+    /** The page header: teams with seasons and captaincy, the dates line, and six tiles - the same six for every player. */
+    function renderProfile(p) {
+        const host = document.getElementById("playerSummary");
+        // teams
+        const teams = document.createElement("div");
+        teams.className = "wca-player-teams";
+        teams.innerHTML = p.teams.map(t => {
+            const span = t.first === t.last ? fullSeason(t.first) : `${fullSeason(t.first)} – ${fullSeason(t.last)}`;
+            let cap = "";
+            if (t.captain && t.captain.length) {
+                const all = [];
+                for (let y = +t.first.slice(0, 2); y <= +t.last.slice(0, 2); y++) all.push(y);
+                const capYs = new Set(t.captain.map(x => +x.slice(0, 2)));
+                cap = all.every(y => capYs.has(y)) ? " (captain throughout)" : ` (captain ${seasonRanges(t.captain)})`;
+            }
+            return `<span class="team"><a href="${WCA.teamUrl(t.team)}"><img src="assets/images/thumb/${encodeURIComponent(t.team)}.png" alt="" onerror="this.remove()"></a>`
+                 + `<a href="${WCA.teamUrl(t.team)}">${WCA.escapeHtml(t.team)}</a> <span class="dim">${span}${cap}</span></span>`;
+        }).join("");
+        host.appendChild(teams);
+        // dates
+        const dates = document.createElement("div");
+        dates.className = "wca-player-dates";
+        const items = [];
+        if (p.debut) items.push(matchItem(p.same ? "Debut, Division 1" : "Debut", p.debut, p.debut.note));
+        if (p.div1 && !p.same) items.push(matchItem("Division 1 debut", p.div1, null));
+        if (p.latest && !(p.latest.slug === (p.debut && p.debut.slug))) items.push(matchItem("Latest", p.latest, null));
+        dates.innerHTML = items.join("");
+        host.appendChild(dates);
+        // tiles
+        const t = p.tiles;
+        const vs = x => x ? `v ${WCA.escapeHtml(x.opposition)}, ${niceDate(x.date)}` : "";
+        const tiles = [
+            ["Matches", thousands(t.matches.total), `${t.matches["List A"]} List A · ${t.matches.T20} T20`, false],
+            ["Runs", thousands(t.runs.total), `${plural(t.runs.hundreds, "hundred", "hundreds")} · ${plural(t.runs.fifties, "fifty", "fifties")}`, false],
+            ["Highest score", t.highest ? t.highest.value : "–", t.highest ? vs(t.highest) : "did not bat", true],
+            ["Wickets", thousands(t.wickets.total), `${t.wickets["List A"]} List A · ${t.wickets.T20} T20`, false],
+            ["Best bowling", t.best_bowling ? t.best_bowling.value : "–", t.best_bowling ? vs(t.best_bowling) : "did not bowl", true],
+            ["Dismissals", thousands(t.dismissals.total), `${t.dismissals.caught} caught · ${t.dismissals.stumped} stumped`, false],
+        ];
+        const grid = document.createElement("div");
+        grid.className = "wca-tiles";
+        grid.innerHTML = tiles.map(([label, value, sub, accent]) =>
+            `<div class="wca-tile"><div class="label">${label}</div><div class="value${accent && value !== "–" ? " accent" : ""}">${value}</div><div class="sub">${sub}</div></div>`).join("");
+        host.appendChild(grid);
+    }
 
     /** Career/Opposition/Venue-style subtable: one table, no format split. */
     function renderPlainSubtable(container, title, rows) {
@@ -262,10 +353,11 @@
             container.innerHTML = `<div class="wca-empty-state">No data recorded for this section.</div>`;
             return;
         }
-        renderFormatColumnSubtable(container, "Career", sectionData.career);
-        renderSplitByFormat(container, "Top 5 Innings", sectionData.top5);
-        WCA_TABLE.renderFormatToggleTable(container, "By Opposition", sectionData.byOpposition, { compact: true });
-        WCA_TABLE.renderFormatToggleTable(container, "By Venue", sectionData.byVenue, { compact: true });
+        const listAFirst = rows => (rows || []).slice().sort((a, b) => (a.Format === "List A" ? 0 : 1) - (b.Format === "List A" ? 0 : 1));
+        renderFormatColumnSubtable(container, "Career", tidyRows(starHighScores(sectionData.career, sectionData.top5)));
+        renderSplitByFormat(container, "Top 5 Innings", tidyRows(listAFirst(sectionData.top5)));
+        WCA_TABLE.renderFormatToggleTable(container, "By Opposition", tidyRows(listAFirst(sectionData.byOpposition)), { compact: true });
+        WCA_TABLE.renderFormatToggleTable(container, "By Venue", tidyRows(listAFirst(sectionData.byVenue)), { compact: true });
     }
 
     function renderMiscSection(containerId, sectionData) {
@@ -343,8 +435,9 @@
      * hide/filter in the first place.
      */
     function renderProgressionTab(container, data) {
-        const battingRows = (data.progression && data.progression.batting) || [];
-        const bowlingRows = (data.progression && data.progression.bowling) || [];
+        // List A and T20 only: a combined progression mixes two formats with different scoring
+        const battingRows = ((data.progression && data.progression.batting) || []).filter(r => r.Format !== "OVERALL");
+        const bowlingRows = ((data.progression && data.progression.bowling) || []).filter(r => r.Format !== "OVERALL");
 
         if (!battingRows.length && !bowlingRows.length) {
             container.innerHTML = `<div class="wca-empty-state">No career progression data recorded for this player.</div>`;
@@ -459,113 +552,94 @@
         WCA_TABLE.render(tableRoot, rows, { compact: true, showStampColumns: true, noFilters: true });
     }
 
-    /**
-     * Headline records: every real (single-format) career record this
-     * player holds, i.e. the same set the "Career Records (by format)"
-     * table below shows, just as compact badges rather than a table.
-     * Deliberately the same underlying data as that table, not a
-     * separately-curated subset - two visual treatments of one set,
-     * rather than two different-looking things that turn out to mean
-     * different, disconnected things.
-     */
-    function renderHeadlineRecords(container, recordEntries) {
-        if (!recordEntries || !recordEntries.length) return;
-        const headline = recordEntries.filter(r => r.season === "OVERALL");
-        if (!headline.length) return;
-
-        const badges = document.createElement("div");
-        badges.className = "wca-record-badges";
-
-        const heading = document.createElement("div");
-        heading.className = "wca-subtable-title";
-        heading.style.marginTop = "1.25rem";
-        heading.textContent = "Records Held";
-        container.appendChild(heading);
-
-        headline.forEach(r => {
-            const badge = document.createElement("div");
-            badge.className = "wca-record-badge";
-            const shared = r.tied ? ` <span class="text-secondary">(shared, ${r.tiedCount})</span>` : "";
-            badge.innerHTML = `${WCA.escapeHtml(r.label)} (${WCA.escapeHtml(r.format)}): <span class="value">${WCA.escapeHtml(r.value)}</span>${shared}`;
-            badges.appendChild(badge);
-        });
-        container.appendChild(badges);
-
-        const note = document.createElement("div");
-        note.className = "wca-record-badges-note";
-        note.textContent = "Career totals - see the Records tab below for season-by-season detail.";
-        container.appendChild(note);
+    /** Records tab: all-time records (cards by section), season records (record x format -> seasons),
+     *  all-round matches and hat-tricks (one row per match). */
+    const SECTION_NAMES = { batting: "Batting", bowling: "Bowling", fielding: "Fielding", partnerships: "Partnerships", misc: "Other" };
+    const LABEL_FIX = { "Highest PercentTotal": "Highest share of team total" };
+    function recordValue(r) {
+        let v = String(r.value);
+        if (/^Fastest (50|100|150|200)$/.test(r.label)) return `${v} balls`;
+        if (r.file === "Highest_PercentTotal" || /Boundary/.test(r.label)) return `${v}%`;
+        if (/Streak|innings\)/.test(r.label)) return `${v} innings`;
+        if (/^\d+-\d+$/.test(v)) return v.replace("-", "/");
+        return thousands(v);
     }
-
-    /** Career (per-format, season = OVERALL) and season-specific records, the Records tab. */
-    function renderRecordsTab(container, recordEntries, doublesEntries) {
+    function renderRecordsTab(container, recordEntries, doublesEntries, hattricks) {
         const career = (recordEntries || []).filter(r => r.season === "OVERALL");
         const seasonal = (recordEntries || []).filter(r => r.season !== "OVERALL");
-
-        // Group by record type (alphabetical), oldest season first within
-        // each group, reads as a chronological history in that stat.
-        seasonal.sort((a, b) => a.label.localeCompare(b.label) || a.season.localeCompare(b.season));
-
-        function toRows(entries) {
-            return entries.map(r => ({
-                Season: r.season,
-                Format: r.format,
-                Record: r.label,
-                Value: r.value,
-                Held: r.tied ? `Shared (×${r.tiedCount})` : "Outright",
-            }));
-        }
-
-        let renderedAny = false;
+        let html = "";
 
         if (career.length) {
-            renderedAny = true;
-            const heading = document.createElement("div");
-            heading.className = "wca-subtable-title";
-            heading.textContent = "Career Records (by format)";
-            container.appendChild(heading);
-            const root = document.createElement("div");
-            container.appendChild(root);
-            const rows = career.map(r => ({ Format: r.format, Record: r.label, Value: r.value, Held: r.tied ? `Shared (×${r.tiedCount})` : "Outright" }));
-            WCA_TABLE.render(root, rows, { compact: true, showStampColumns: true, noFilters: true });
-        }
-
-        if (seasonal.length) {
-            renderedAny = true;
-            const heading = document.createElement("div");
-            heading.className = "wca-subtable-title";
-            heading.textContent = "Season Records";
-            container.appendChild(heading);
-            const root = document.createElement("div");
-            container.appendChild(root);
-            // A prolific player can hold 50+ individual season records
-            // stacked into one flat list - splitting by Record (same
-            // WCA_TABLE.renderRecordGroups already used on venue.html for
-            // this exact problem) turns that into one short, independently
-            // scannable table per stat, each still showing every season
-            // she's held it, with a Format toggle only appearing where a
-            // given stat genuinely spans both formats across her career.
-            WCA_TABLE.renderRecordGroups(root, toRows(seasonal), "Record", { compact: true, showStampColumns: true, noFilters: true });
-        }
-
-        if (doublesEntries && Object.keys(doublesEntries).length) {
-            renderedAny = true;
-            Object.entries(doublesEntries).forEach(([label, info]) => {
-                const heading = document.createElement("div");
-                heading.className = "wca-subtable-title";
-                heading.textContent = `${label} (${info.count})`;
-                container.appendChild(heading);
-                const root = document.createElement("div");
-                container.appendChild(root);
-                const rows = info.instances.map(i => ({
-                    Date: i.date, Opposition: i.opposition, Bat: i.bat, Bowl: i.bowl, Format: i.format,
-                }));
-                WCA_TABLE.render(root, rows, { compact: true, showStampColumns: true, noFilters: true });
+            html += `<h2 class="wca-rec-h2">All-time records</h2>`;
+            Object.keys(SECTION_NAMES).forEach(sec => {
+                const items = career.filter(r => r.section === sec);
+                if (!items.length) return;
+                html += `<div class="wca-subtable-title">${SECTION_NAMES[sec]}</div><div class="wca-rec-cards">`;
+                html += items.map(r => `<div class="wca-rec-card"><div class="what">${WCA.escapeHtml(LABEL_FIX[r.label] || r.label)}<span class="fmt">${WCA.escapeHtml(r.format)}</span></div>`
+                    + `<div class="val">${WCA.escapeHtml(recordValue(r))}${r.tied ? ` <span class="shared">shared with ${r.tiedCount - 1} other${r.tiedCount > 2 ? "s" : ""}</span>` : ""}</div></div>`).join("");
+                html += `</div>`;
             });
         }
 
-        if (!renderedAny) {
-            container.innerHTML = `<div class="wca-empty-state">No further records to show.</div>`;
+        let seasonHtml = "";
+        if (seasonal.length) {
+            const groups = {};
+            seasonal.forEach(r => {
+                const key = `${r.section}|${LABEL_FIX[r.label] || r.label}|${r.format}`;
+                (groups[key] = groups[key] || []).push(r);
+            });
+            const keys = Object.keys(groups).sort((x, y) => {
+                const [sx, lx, fx] = x.split("|"), [sy, ly, fy] = y.split("|");
+                const order = Object.keys(SECTION_NAMES);
+                return order.indexOf(sx) - order.indexOf(sy) || lx.localeCompare(ly) || (fx === "List A" ? -1 : 1);
+            });
+            let rows = "", lastSec = null, lastLabel = null, n = 0;
+            keys.forEach(k => {
+                const [sec, label, fmt] = k.split("|");
+                if (sec !== lastSec) { rows += `<tr class="grp" data-row="${n}"><td colspan="3">${SECTION_NAMES[sec] || sec}</td></tr>`; lastSec = sec; lastLabel = null; }
+                const seasons = groups[k].sort((a, b) => a.season.localeCompare(b.season)).map(r => fullSeason(r.season) + (r.tied ? "=" : "")).join(" · ");
+                rows += `<tr data-row="${n}"><td><strong>${label === lastLabel ? "" : WCA.escapeHtml(label)}</strong></td><td class="dim">${fmt}</td><td>${seasons}</td></tr>`;
+                lastLabel = label; n++;
+            });
+            seasonHtml = `<div><h2 class="wca-rec-h2">Season records</h2><div class="wca-rec-note">Seasons she topped the list. = shared.</div>`
+                + `<div class="wca-rec-table-wrap"><table class="wca-rec-table" data-limit="14"><tbody>${rows}</tbody></table></div>`
+                + (n > 14 ? `<button type="button" class="wca-rec-more">Show all ${n} season records</button>` : "") + `</div>`;
+        }
+
+        const allround = [];
+        Object.values(doublesEntries || {}).forEach(info => (info.instances || []).forEach(i => allround.push(i)));
+        const seen = new Set();
+        const matchesHtml = [];
+        const uniq = allround.filter(i => { const k = `${i.date}|${i.opposition}`; if (seen.has(k)) return false; seen.add(k); return true; })
+                             .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+        if (uniq.length) {
+            matchesHtml.push(`<div><h2 class="wca-rec-h2">All-round matches</h2><div class="wca-rec-note">50+ runs and 3+ wickets in the same match.</div>`
+                + `<div class="wca-rec-table-wrap"><table class="wca-rec-table"><thead><tr><th>Date</th><th>Opposition</th><th>Format</th><th class="num">Runs</th><th class="num">Bowling</th></tr></thead><tbody>`
+                + uniq.map(i => `<tr><td>${niceDate(i.date)}</td><td>${WCA.escapeHtml(i.opposition)}</td><td class="dim">${i.format}</td><td class="num">${WCA.escapeHtml(i.bat)}</td><td class="num">${WCA.escapeHtml(String(i.bowl).replace("-", "/"))}</td></tr>`).join("")
+                + `</tbody></table></div></div>`);
+        }
+        if (hattricks && hattricks.length) {
+            matchesHtml.push(`<div><h2 class="wca-rec-h2">Hat-tricks</h2>`
+                + `<div class="wca-rec-table-wrap"><table class="wca-rec-table"><thead><tr><th>Date</th><th>Opposition</th><th>Format</th><th class="num">Figures</th><th>Batters</th></tr></thead><tbody>`
+                + hattricks.slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).map(h =>
+                    `<tr><td>${niceDate(h.date)}</td><td>${WCA.escapeHtml(h.opposition)}</td><td class="dim">${h.format}</td><td class="num">${WCA.escapeHtml(String(h.figures).replace("-", "/"))}</td><td class="dim victims">${WCA.escapeHtml(h.victims || "")}</td></tr>`).join("")
+                + `</tbody></table></div></div>`);
+        }
+
+        const right = matchesHtml.join("");
+        if (seasonHtml || right) html += `<div class="wca-rec-cols">${seasonHtml}<div>${right}</div></div>`;
+        if (!html) html = `<div class="wca-empty-state">No records to show.</div>`;
+        container.innerHTML = html;
+
+        // season records: first 14 rows, the rest behind "Show all"
+        const table = container.querySelector("table[data-limit]");
+        if (table) {
+            const limit = +table.dataset.limit;
+            const rowsEls = [...table.querySelectorAll("tr")];
+            const hide = on => rowsEls.forEach(tr => { tr.style.display = on && +tr.dataset.row >= limit ? "none" : ""; });
+            hide(true);
+            const btn = container.querySelector(".wca-rec-more");
+            if (btn) btn.addEventListener("click", () => { hide(false); btn.remove(); });
         }
     }
 
@@ -600,8 +674,12 @@
         const recordEntries = ((holders && holders.records && holders.records[playerName]) || []).filter(r => r.format !== "OVERALL");
         const doublesEntries = (holders && holders.doubles && holders.doubles[playerName]) || {};
 
-        renderSummary(data);
-        renderHeadlineRecords(document.getElementById("playerSummary"), recordEntries);
+        if (data.profile) {
+            renderProfile(data.profile);
+        } else {
+            renderSummary(data);       // a player file from before profiles existed
+        }
+        const hattricks = (holders && holders.hattricks && holders.hattricks[playerName]) || [];
 
         // Build tabs only for sections that actually have data.
         const tabs = [];
@@ -640,7 +718,7 @@
         // held records are the combined-format ones (already shown as
         // badges above) still gets a Records tab now, since that's their
         // one and only view of those records at all.
-        const hasMoreRecords = recordEntries.length > 0 || Object.keys(doublesEntries).length;
+        const hasMoreRecords = recordEntries.length > 0 || Object.keys(doublesEntries).length || hattricks.length;
         if (hasMoreRecords) tabs.push({ id: "records", label: "Records" });
 
         const tabList = document.getElementById("playerTabs");
@@ -673,8 +751,15 @@
         if (tabs.some(t => t.id === "misc")) renderMiscSection("content-misc", data.misc);
         if (tabs.some(t => t.id === "matches")) renderMatchesTab(document.getElementById("content-matches"), data.matches);
         if (tabs.some(t => t.id === "titles")) renderTitlesTab(document.getElementById("content-titles"), titleEntries);
-        if (tabs.some(t => t.id === "records")) renderRecordsTab(document.getElementById("content-records"), recordEntries, doublesEntries);
+        if (tabs.some(t => t.id === "records")) renderRecordsTab(document.getElementById("content-records"), recordEntries, doublesEntries, hattricks);
     }
+
+    // the "i" notes: hover on a desktop, tap on a phone (tap elsewhere closes)
+    document.addEventListener("click", e => {
+        const btn = e.target.closest(".wca-info");
+        document.querySelectorAll(".wca-info.open").forEach(b => { if (b !== btn) b.classList.remove("open"); });
+        if (btn) btn.classList.toggle("open");
+    });
 
     load();
 </script>

@@ -54,9 +54,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/01/29",
-        "Opposition": "Heat",
-        "Position": "11",
+        "Date": "2011/01/15",
+        "Opposition": "Knights",
+        "Position": "10",
         "Runs": "0",
         "Balls": "2",
         "Fours": "0",
@@ -65,9 +65,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2011/01/15",
-        "Opposition": "Knights",
-        "Position": "10",
+        "Date": "2011/01/29",
+        "Opposition": "Heat",
+        "Position": "11",
         "Runs": "0",
         "Balls": "2",
         "Fours": "0",
@@ -312,5 +312,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/01/15",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2011-01-15-knights-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/01/15",
+      "team": "Dragons",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2011-01-15-knights-dragons",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/03/12",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2011-03-12-heat-dragons",
+      "bat": {
+        "runs": "1",
+        "balls": 7
+      },
+      "bowl": "0/28",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2011/03/12",
+        "slug": "2011-03-12-heat-dragons",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/28",
+        "format": "List A",
+        "date": "2011/03/12",
+        "slug": "2011-03-12-heat-dragons",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

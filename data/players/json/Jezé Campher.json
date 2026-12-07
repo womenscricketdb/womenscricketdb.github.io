@@ -3,6 +3,14 @@
     "byOpposition": [
       {
         "Format": "T20",
+        "Opposition": "Warriors",
+        "Innings": "1",
+        "Runs": "14",
+        "Average": "-",
+        "Strike-Rate": "107.69"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Lions",
         "Innings": "1",
         "Runs": "8",
@@ -29,34 +37,45 @@
     "byVenue": [
       {
         "Format": "T20",
+        "Venue": "Recreation Ground",
+        "Innings": "2",
+        "Runs": "15",
+        "Average": "15.00",
+        "Strike-Rate": "65.22"
+      },
+      {
+        "Format": "T20",
         "Venue": "Braam Fisherville Ground",
         "Innings": "1",
         "Runs": "8",
         "Average": "8.00",
         "Strike-Rate": "42.11"
-      },
-      {
-        "Format": "T20",
-        "Venue": "Recreation Ground",
-        "Innings": "1",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "10.00"
       }
     ],
     "career": [
       {
         "Format": "T20",
-        "Innings": "2",
-        "Runs": "9",
-        "High Score": "8",
-        "Average": "4.50",
+        "Innings": "3",
+        "Runs": "23",
+        "High Score": "14",
+        "Average": "11.50",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "31.03"
+        "Strike Rate*": "54.76"
       }
     ],
     "top5": [
+      {
+        "Format": "T20",
+        "Date": "2026/10/25",
+        "Opposition": "Warriors",
+        "Position": "6",
+        "Runs": "14*",
+        "Balls": "13",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "107.69"
+      },
       {
         "Format": "T20",
         "Date": "2026/02/15",
@@ -105,6 +124,23 @@
         "50s": "0",
         "0s": "0",
         "4s": "1",
+        "6s": "0",
+        "Teams": "Badgers",
+        "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "1",
+        "Runs": "14",
+        "Highest Score": "14*",
+        "Average": "-",
+        "Strike-Rate": "107.69",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
         "6s": "0",
         "Teams": "Badgers",
         "Format": "T20"
@@ -180,23 +216,31 @@
       {
         "Format": "T20",
         "Teams Represented": "Badgers",
-        "Total Matches": "3",
+        "Total Matches": "4",
         "First Match": "2026/02/08",
-        "Last Match": "2026/03/08",
+        "Last Match": "2026/10/25",
         "Career Span": "2026 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Badgers",
-        "Total Matches": "3",
+        "Total Matches": "4",
         "First Match": "2026/02/08",
-        "Last Match": "2026/03/08",
+        "Last Match": "2026/10/25",
         "Career Span": "2026 - 2026"
       }
     ]
   },
   "matches": {
     "T20": [
+      {
+        "Date": "2026/10/25",
+        "Opponent": "Warriors",
+        "Batting": "14* (13)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-25-badgers-warriors"
+      },
       {
         "Date": "2026/03/08",
         "Opponent": "Titans",
@@ -216,7 +260,7 @@
       {
         "Date": "2026/02/08",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-08-cobras-badgers"
@@ -227,56 +271,56 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2026/02/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "8",
-        "Average": "4.00",
+        "Average": "8.00",
         "Strike-Rate": "42.11",
         "Opposition": "Lions",
         "Date": "2026/02/15",
         "Format": "T20"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "9",
-        "Average": "3.00",
+        "Average": "4.50",
         "Strike-Rate": "31.03",
         "Opposition": "Titans",
         "Date": "2026/03/08",
+        "Format": "T20"
+      },
+      {
+        "Innings": "3",
+        "Runs": "23",
+        "Average": "11.50",
+        "Strike-Rate": "54.76",
+        "Opposition": "Warriors",
+        "Date": "2026/10/25",
         "Format": "T20"
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Cobras",
-        "Date": "2026/02/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "8",
-        "Average": "4.00",
+        "Average": "8.00",
         "Strike-Rate": "42.11",
         "Opposition": "Lions",
         "Date": "2026/02/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "9",
-        "Average": "3.00",
+        "Average": "4.50",
         "Strike-Rate": "31.03",
         "Opposition": "Titans",
         "Date": "2026/03/08",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "3",
+        "Runs": "23",
+        "Average": "11.50",
+        "Strike-Rate": "54.76",
+        "Opposition": "Warriors",
+        "Date": "2026/10/25",
         "Format": "OVERALL"
       }
     ],
@@ -300,5 +344,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "25/26",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2026/02/08",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "T20",
+      "slug": "2026-02-08-cobras-badgers",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2026/02/08",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "T20",
+      "slug": "2026-02-08-cobras-badgers",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2026/10/25",
+      "team": "Badgers",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2026-10-25-badgers-warriors",
+      "bat": {
+        "runs": "14*",
+        "balls": 13
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 0,
+        "T20": 4
+      },
+      "runs": {
+        "total": 23,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "14*",
+        "format": "T20",
+        "date": "2026/10/25",
+        "slug": "2026-10-25-badgers-warriors",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 0,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/19",
+        "format": "T20",
+        "date": "2026/03/08",
+        "slug": "2026-03-08-badgers-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

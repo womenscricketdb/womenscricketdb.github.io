@@ -304,5 +304,63 @@
       "Metric": "Last Match",
       "Value": "2023/03/26"
     }
-  ]
+  ],
+  "page": {
+    "city": "Johannesburg",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 2,
+        "from": "16/17",
+        "to": "22/23"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2016/11/26",
+        "last": "2016/11/26",
+        "bf": 0,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2023/03/26",
+        "last": "2023/03/26",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2023/03/26",
+        "season": "22/23",
+        "format": "T20",
+        "venue": "UJ Main Oval",
+        "winner": "Lions",
+        "margin": "7",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2023-03-26-lions-dragons",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Dragons"
+      },
+      {
+        "date": "2016/11/26",
+        "season": "16/17",
+        "format": "List A",
+        "venue": "UJ Main Oval",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2016-11-26-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      }
+    ]
+  }
 }

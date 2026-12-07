@@ -97,17 +97,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/02/11",
-        "Opposition": "Knights",
-        "Position": "8",
-        "Runs": "0",
-        "Balls": "2",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2007/02/10",
         "Opposition": "Heat",
         "Position": "7",
@@ -119,9 +108,20 @@
       },
       {
         "Format": "List A",
-        "Date": "2007/11/17",
+        "Date": "2007/02/11",
+        "Opposition": "Knights",
+        "Position": "8",
+        "Runs": "0",
+        "Balls": "2",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2007/03/11",
         "Opposition": "Badgers",
-        "Position": "9",
+        "Position": "6",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -279,7 +279,7 @@
       {
         "Date": "2007/11/17",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/23",
         "Fielding": "",
         "Match_Slug": "2007-11-17-warriors-badgers"
@@ -295,7 +295,7 @@
       {
         "Date": "2007/03/11",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2007-03-11-badgers-warriors"
@@ -319,7 +319,7 @@
       {
         "Date": "2007/02/10",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2007-02-10-heat-warriors"
@@ -332,108 +332,54 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2007/02/10",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2007/02/11",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "14.29",
         "Opposition": "Boland",
         "Date": "2007/02/25",
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "14.29",
-        "Opposition": "Badgers",
-        "Date": "2007/03/11",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "5",
-        "Average": "1.00",
+        "Average": "1.67",
         "Strike-Rate": "33.33",
         "Opposition": "Cobras",
         "Date": "2007/11/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
-        "Runs": "5",
-        "Average": "0.83",
-        "Strike-Rate": "33.33",
-        "Opposition": "Badgers",
-        "Date": "2007/11/17",
         "Format": "List A"
       },
       {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2007/02/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2007/02/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "1",
-        "Average": "0.33",
+        "Average": "0.50",
         "Strike-Rate": "14.29",
         "Opposition": "Boland",
         "Date": "2007/02/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "1",
-        "Average": "0.25",
-        "Strike-Rate": "14.29",
-        "Opposition": "Badgers",
-        "Date": "2007/03/11",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "3",
         "Runs": "5",
-        "Average": "1.00",
+        "Average": "1.67",
         "Strike-Rate": "33.33",
         "Opposition": "Cobras",
         "Date": "2007/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "5",
-        "Average": "0.83",
-        "Strike-Rate": "33.33",
-        "Opposition": "Badgers",
-        "Date": "2007/11/17",
         "Format": "OVERALL"
       }
     ],
@@ -475,5 +421,83 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "06/07",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/02/10",
+      "team": "Warriors",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2007-02-10-heat-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2007/02/10",
+      "team": "Warriors",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2007-02-10-heat-warriors",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/11/17",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2007-11-17-warriors-badgers",
+      "bat": null,
+      "bowl": "2/23",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 5,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2007/11/03",
+        "slug": "2007-11-03-warriors-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/23",
+        "format": "List A",
+        "date": "2007/11/17",
+        "slug": "2007-11-17-warriors-badgers",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

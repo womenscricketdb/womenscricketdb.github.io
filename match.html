@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="canonical" href="https://womenscricketdb.github.io/match.html">
     <meta name="description" content="Match summaries derived from ball-by-ball archive data for South African women's domestic cricket.">
@@ -33,39 +34,34 @@
     <link rel="stylesheet" href="assets/css/site.css">
 
     <style>
-        .wca-entity-hero {
-            background: linear-gradient(180deg, #0e2c1e 0%, var(--wca-bg) 100%);
-            border-bottom: 1px solid var(--wca-border);
-            padding: 2rem 0 1.5rem;
-        }
-        .wca-entity-hero h1 { font-weight: 700; color: #fff; font-size: clamp(1.4rem, 3.2vw, 2rem); margin-bottom: 0.25rem; }
+        .wca-entity-hero h1 { font-size: clamp(1.4rem, 3.2vw, 2rem); }
         .wca-match-meta-line {
             font-family: var(--wca-font-body);
             color: var(--wca-text-dim);
             font-size: 0.9rem;
         }
         .wca-match-season-badge {
-            color: var(--wca-gold);
+            color: var(--wca-accent);
             font-weight: 700;
         }
         .wca-match-headline {
             font-family: var(--wca-font-body);
             font-weight: 600;
-            color: var(--wca-gold);
+            color: var(--wca-accent);
             font-size: 1.05rem;
             margin-top: 0.5rem;
         }
         .wca-innings-card {
             background: var(--wca-surface);
             border: 1px solid var(--wca-border);
-            border-radius: 10px;
+            border-radius: var(--wca-radius);
             padding: 1.25rem 1.5rem;
             margin-bottom: 1.25rem;
         }
         .wca-innings-score {
             font-family: var(--wca-font-display);
             font-weight: 700;
-            color: #fff;
+            color: var(--wca-text);
             font-size: 1.6rem;
         }
         .wca-innings-team {
@@ -73,8 +69,6 @@
             font-weight: 600;
             color: var(--wca-text-dim);
             font-size: 0.95rem;
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
         }
         .wca-perf-list {
             font-family: var(--wca-font-body);
@@ -102,14 +96,14 @@
         .wca-weather-card {
             background: var(--wca-surface);
             border: 1px solid var(--wca-border);
-            border-radius: 10px;
+            border-radius: var(--wca-radius);
             padding: 1.25rem 1.5rem;
             font-family: var(--wca-font-body);
         }
         .wca-weather-title {
             font-family: var(--wca-font-body);
             font-weight: 700;
-            color: #fff;
+            color: var(--wca-text);
             font-size: 1rem;
             margin-bottom: 1rem;
         }
@@ -136,7 +130,7 @@
         .wca-weather-stat { flex: 1; min-width: 0; }
         .wca-weather-stat-value {
             font-weight: 600;
-            color: #fff;
+            color: var(--wca-text);
             font-size: 1rem;
             margin-bottom: 0.15rem;
         }
@@ -188,7 +182,7 @@
         <div class="wca-breadcrumb"><a href="index.html">Home</a> / <a href="seasons.html">Seasons</a> / <span id="crumbSeason">…</span></div>
         <h1 id="matchTitle">Loading match…</h1>
         <p class="wca-match-meta-line" id="matchMetaLine"></p>
-        <p class="wca-match-headline" id="matchToss"></p>
+        <p class="wca-match-meta-line mt-1" id="matchToss"></p>
         <p class="wca-match-headline" id="matchResult"></p>
     </div>
 </section>
@@ -219,8 +213,8 @@
 
         return `
         <div class="wca-innings-card">
-            <div class="wca-innings-team">${WCA.entityLink(innings.batting_team, "team")}</div>
-            <div class="wca-innings-score">${WCA.escapeHtml(innings.runs)}/${WCA.escapeHtml(innings.wickets)} <small style="font-size:1rem; color: var(--wca-text-dim);">(${WCA.escapeHtml(innings.overs)} overs)</small></div>
+            ${innings.batting_team ? `<div class="wca-innings-team">${WCA.entityLink(innings.batting_team, "team")}</div>` : `<div class="wca-innings-team">Innings ${WCA.escapeHtml(innings.innings_number)}</div>`}
+            ${innings.runs != null && innings.runs !== "" ? `<div class="wca-innings-score">${WCA.escapeHtml(innings.runs)}/${WCA.escapeHtml(innings.wickets ?? "")}${innings.overs ? ` <small style="font-size:1rem; color: var(--wca-text-dim);">(${WCA.escapeHtml(innings.overs)} overs)</small>` : ""}</div>` : ""}
             ${batters ? `<p class="wca-perf-heading">Top Batting</p><ul class="wca-perf-list">${batters}</ul>` : ""}
             ${bowlers ? `<p class="wca-perf-heading">Top Bowling</p><ul class="wca-perf-list">${bowlers}</ul>` : ""}
         </div>`;
@@ -414,7 +408,7 @@
 
         renderBody(
             innings.map(inningsCard).join("") ||
-                `<p class="wca-not-played-note">Scorecard detail is not available for this match.</p>`,
+                `<p class="wca-not-played-note">The scorecard for this match is not currently available.</p>`,
             weatherCard(match.weather, meta.Match_Date)
         );
     }
@@ -432,6 +426,21 @@
      * back to showing only the (still-correct) top batters/bowlers with
      * no team score line for that case.
      */
+    // First choice: the team of the batters in innings 1 (allPlayers carries
+    // each player's team). The toss is only the fallback: matches from the
+    // CSA scorecards have no toss, and without this their team, score and
+    // overs came out as "null".
+    function battingOrderFromPlayers(match) {
+        const teams = Array.isArray(match.teams) ? match.teams : [];
+        if (teams.length !== 2) return null;
+        const teamOf = {};
+        (match.allPlayers || []).forEach(p => { if (p.Known_Name && p.Team_Name) teamOf[p.Known_Name] = p.Team_Name; });
+        const first = (match.topBatting || []).filter(b => String(b.Innings_Number) === "1").map(b => teamOf[b.Player]).find(Boolean);
+        const battedFirst = teams.find(t => t.Team_Name === first);
+        if (!battedFirst) return null;
+        return [battedFirst, teams.find(t => t !== battedFirst)];
+    }
+
     function battingOrder(teams) {
         if (!Array.isArray(teams) || teams.length !== 2) return null;
         const tossWinner = teams.find(t => t.Won_Toss === "1" || t.Won_Toss === 1);
@@ -445,7 +454,7 @@
     /** Merge team totals (from `teams`) with per-innings top performers (from topBatting/topBowling) into one array, ordered by Innings_Number. */
     function buildInningsFromParts(match) {
         const teams = Array.isArray(match.teams) ? match.teams : [];
-        const order = battingOrder(teams);
+        const order = battingOrderFromPlayers(match) || battingOrder(teams);
         const battingByInnings = groupBy(match.topBatting || [], "Innings_Number");
         const bowlingByInnings = groupBy(match.topBowling || [], "Innings_Number");
         const inningsNumbers = Array.from(new Set([

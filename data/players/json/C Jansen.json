@@ -395,7 +395,7 @@
       {
         "Date": "2020/03/08",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/7",
         "Fielding": "",
         "Match_Slug": "2020-03-08-eastern-storm-tuskers"
@@ -470,15 +470,6 @@
         "Strike-Rate": "75.00",
         "Opposition": "Dolphins",
         "Date": "2018/11/18",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "9",
-        "Average": "3.00",
-        "Strike-Rate": "75.00",
-        "Opposition": "Tuskers",
-        "Date": "2020/03/08",
         "Format": "T20"
       },
       {
@@ -570,15 +561,6 @@
         "Opposition": "Heat",
         "Date": "2019/11/30",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "59",
-        "Average": "8.43",
-        "Strike-Rate": "88.06",
-        "Opposition": "Tuskers",
-        "Date": "2020/03/08",
-        "Format": "OVERALL"
       }
     ],
     "bowling": [
@@ -619,5 +601,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "18/19",
+        "last": "19/20",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/11/04",
+      "team": "Eastern Storm",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2018-11-04-eastern-storm-rhinos",
+      "bat": {
+        "runs": "4",
+        "balls": 3
+      },
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2020/03/08",
+      "team": "Eastern Storm",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2020-03-08-eastern-storm-tuskers",
+      "bat": null,
+      "bowl": "0/7",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 4,
+        "T20": 3
+      },
+      "runs": {
+        "total": 59,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "33",
+        "format": "List A",
+        "date": "2019/10/26",
+        "slug": "2019-10-26-limpopo-lillies-eastern-storm",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "3/44",
+        "format": "List A",
+        "date": "2019/11/30",
+        "slug": "2019-11-30-eastern-storm-heat",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

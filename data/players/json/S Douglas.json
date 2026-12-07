@@ -70,9 +70,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2006/01/15",
-        "Opposition": "Heat",
-        "Position": "8",
+        "Date": "2005/10/29",
+        "Opposition": "Iinyathi",
+        "Position": "10",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -81,9 +81,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2005/10/29",
-        "Opposition": "Iinyathi",
-        "Position": "10",
+        "Date": "2006/01/15",
+        "Opposition": "Heat",
+        "Position": "8",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -262,7 +262,7 @@
       {
         "Date": "2006/02/18",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2006-02-18-heat-warriors"
@@ -278,7 +278,7 @@
       {
         "Date": "2006/01/15",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/8",
         "Fielding": "",
         "Match_Slug": "2006-01-15-warriors-heat"
@@ -286,7 +286,7 @@
       {
         "Date": "2005/10/29",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2005-10-29-warriors-iinyathi"
@@ -299,42 +299,15 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2005/10/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2006/01/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2006/01/28",
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Heat",
-        "Date": "2006/02/18",
-        "Format": "List A"
-      },
-      {
-        "Innings": "5",
+        "Innings": "2",
         "Runs": "26",
-        "Average": "5.20",
+        "Average": "13.00",
         "Strike-Rate": "113.04",
         "Opposition": "Badgers",
         "Date": "2006/03/05",
@@ -344,42 +317,15 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2005/10/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2006/01/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Boland",
         "Date": "2006/01/28",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Heat",
-        "Date": "2006/02/18",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
+        "Innings": "2",
         "Runs": "26",
-        "Average": "5.20",
+        "Average": "13.00",
         "Strike-Rate": "113.04",
         "Opposition": "Badgers",
         "Date": "2006/03/05",
@@ -442,5 +388,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2005-10-29-warriors-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2005-10-29-warriors-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/03/05",
+      "team": "Warriors",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2006-03-05-badgers-warriors",
+      "bat": {
+        "runs": "26",
+        "balls": 19
+      },
+      "bowl": "2/7",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 26,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "26",
+        "format": "List A",
+        "date": "2006/03/05",
+        "slug": "2006-03-05-badgers-warriors",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "2/7",
+        "format": "List A",
+        "date": "2006/03/05",
+        "slug": "2006-03-05-badgers-warriors",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

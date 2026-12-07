@@ -196,7 +196,7 @@
       {
         "Date": "2024/11/16",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/26",
         "Fielding": "2 ct",
         "Match_Slug": "2024-11-16-tuskers-rhinos"
@@ -223,30 +223,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Tuskers",
-        "Date": "2024/11/16",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Limpopo Lillies",
         "Date": "2024/10/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Tuskers",
-        "Date": "2024/11/16",
         "Format": "OVERALL"
       }
     ],
@@ -288,5 +270,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "24/25",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2024/10/26",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2024-10-26-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 4
+      },
+      "bowl": "1/2",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2024/11/16",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2024-11-16-tuskers-rhinos",
+      "bat": null,
+      "bowl": "1/26",
+      "field": "2 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "0",
+        "format": "List A",
+        "date": "2024/10/26",
+        "slug": "2024-10-26-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/2",
+        "format": "List A",
+        "date": "2024/10/26",
+        "slug": "2024-10-26-rhinos-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

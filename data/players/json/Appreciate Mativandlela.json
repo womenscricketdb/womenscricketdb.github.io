@@ -465,7 +465,7 @@
       {
         "Date": "2017/03/12",
         "Opponent": "Rhinos",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "",
         "Match_Slug": "2017-03-12-rhinos-limpopo-lillies"
@@ -494,26 +494,17 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Rhinos",
-        "Date": "2017/03/12",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "16.67",
         "Opposition": "Dolphins",
         "Date": "2017/11/12",
         "Format": "T20"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "14.29",
         "Opposition": "Rhinos",
         "Date": "2018/01/28",
@@ -530,35 +521,26 @@
       },
       {
         "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "20.00",
-        "Opposition": "Rhinos",
-        "Date": "2017/03/12",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "2",
-        "Average": "0.67",
+        "Average": "1.00",
         "Strike-Rate": "8.33",
         "Opposition": "Dolphins",
         "Date": "2017/11/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "1.33",
         "Strike-Rate": "11.11",
         "Opposition": "Dolphins",
         "Date": "2017/11/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "4",
-        "Average": "1.00",
+        "Average": "1.33",
         "Strike-Rate": "10.53",
         "Opposition": "Rhinos",
         "Date": "2018/01/28",
@@ -657,5 +639,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "16/17",
+        "last": "17/18",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/03/11",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2017-03-11-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "1",
+        "balls": 5
+      },
+      "bowl": "0/13",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2018/01/28",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "T20",
+      "slug": "2018-01-28-rhinos-limpopo-lillies",
+      "bat": {
+        "runs": "0*",
+        "balls": 2
+      },
+      "bowl": "1/10",
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 2,
+        "T20": 3
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "2",
+        "format": "T20",
+        "date": "2017/11/12",
+        "slug": "2017-11-12-limpopo-lillies-dolphins",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 3,
+        "List A": 1,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "1/10",
+        "format": "T20",
+        "date": "2018/01/28",
+        "slug": "2018-01-28-rhinos-limpopo-lillies",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

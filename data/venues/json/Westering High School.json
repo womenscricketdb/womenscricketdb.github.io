@@ -7,20 +7,8 @@
       "Average Score": "285"
     },
     {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "285"
-    },
-    {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average 1st Innings Score",
-      "Average Score": "70"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
       "Average Score": "70"
     },
@@ -31,20 +19,8 @@
       "Average Score": "52"
     },
     {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "52"
-    },
-    {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average 2nd Innings Score",
-      "Average Score": "75"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
       "Average Score": "75"
     },
@@ -55,20 +31,8 @@
       "Average Score": "285"
     },
     {
-      "Format": "List A",
-      "Timeframe": "Recent (Last 5 Seasons)",
-      "Record": "Average Winning Score",
-      "Average Score": "285"
-    },
-    {
       "Format": "T20",
       "Timeframe": "Overall",
-      "Record": "Average Winning Score",
-      "Average Score": "75"
-    },
-    {
-      "Format": "T20",
-      "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
       "Average Score": "75"
     }
@@ -512,5 +476,69 @@
       "Metric": "Last Match",
       "Value": "2022/02/06"
     }
-  ]
+  ],
+  "page": {
+    "city": "Gqeberha",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Kei",
+        "matches": 1,
+        "from": "21/22",
+        "to": "21/22"
+      },
+      {
+        "team": "Warriors",
+        "matches": 1,
+        "from": "21/22",
+        "to": "21/22"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2022/02/05",
+        "last": "2022/02/05",
+        "bf": 1,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 1,
+        "first": "2022/02/06",
+        "last": "2022/02/06",
+        "bf": 0,
+        "ch": 1
+      }
+    },
+    "matches": [
+      {
+        "date": "2022/02/06",
+        "season": "21/22",
+        "format": "T20",
+        "venue": "Westering High School",
+        "winner": "Warriors",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2022-02-06-warriors-kei",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Kei"
+      },
+      {
+        "date": "2022/02/05",
+        "season": "21/22",
+        "format": "List A",
+        "venue": "Westering High School",
+        "winner": "Warriors",
+        "margin": "198",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2022-02-05-kei-warriors",
+        "no_scorecard": false,
+        "home_team": "Kei",
+        "away_team": "Warriors"
+      }
+    ]
+  }
 }

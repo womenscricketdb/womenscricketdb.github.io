@@ -126,8 +126,8 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/01/13",
-        "Opposition": "Kei",
+        "Date": "2005/10/29",
+        "Opposition": "Iinyathi",
         "Position": "9",
         "Runs": "0",
         "Balls": "0",
@@ -137,9 +137,9 @@
       },
       {
         "Format": "List A",
-        "Date": "2014/11/15",
+        "Date": "2013/01/13",
         "Opposition": "Kei",
-        "Position": "8",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -466,7 +466,7 @@
       {
         "Date": "2014/11/15",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/7",
         "Fielding": "",
         "Match_Slug": "2014-11-15-warriors-kei"
@@ -482,7 +482,7 @@
       {
         "Date": "2013/01/13",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2013-01-13-warriors-kei"
@@ -498,7 +498,7 @@
       {
         "Date": "2005/10/29",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2005-10-29-warriors-iinyathi"
@@ -508,7 +508,7 @@
       {
         "Date": "2015/02/08",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/8",
         "Fielding": "",
         "Match_Slug": "2015-02-08-warriors-iinyathi"
@@ -519,53 +519,26 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2005/10/29",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "35.29",
         "Opposition": "Boland",
         "Date": "2005/12/11",
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Runs": "6",
-        "Average": "2.00",
-        "Strike-Rate": "35.29",
-        "Opposition": "Kei",
-        "Date": "2013/01/13",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "7",
-        "Average": "1.75",
+        "Average": "3.50",
         "Strike-Rate": "36.84",
         "Opposition": "Badgers",
         "Date": "2013/01/27",
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Runs": "7",
-        "Average": "1.40",
-        "Strike-Rate": "36.84",
-        "Opposition": "Kei",
-        "Date": "2014/11/15",
-        "Format": "List A"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "1.80",
+        "Average": "4.50",
         "Strike-Rate": "42.86",
         "Opposition": "Iinyathi",
         "Date": "2015/02/07",
@@ -573,74 +546,29 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2015/02/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Iinyathi",
-        "Date": "2005/10/29",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "6",
-        "Average": "3.00",
+        "Average": "6.00",
         "Strike-Rate": "35.29",
         "Opposition": "Boland",
         "Date": "2005/12/11",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
-        "Runs": "6",
-        "Average": "2.00",
-        "Strike-Rate": "35.29",
-        "Opposition": "Kei",
-        "Date": "2013/01/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
+        "Innings": "2",
         "Runs": "7",
-        "Average": "1.75",
+        "Average": "3.50",
         "Strike-Rate": "36.84",
         "Opposition": "Badgers",
         "Date": "2013/01/27",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "7",
-        "Average": "1.40",
-        "Strike-Rate": "36.84",
-        "Opposition": "Kei",
-        "Date": "2014/11/15",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "9",
-        "Average": "1.80",
+        "Average": "4.50",
         "Strike-Rate": "42.86",
         "Opposition": "Iinyathi",
         "Date": "2015/02/07",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "7",
-        "Runs": "9",
-        "Average": "1.50",
-        "Strike-Rate": "42.86",
-        "Opposition": "Iinyathi",
-        "Date": "2015/02/08",
         "Format": "OVERALL"
       }
     ],
@@ -736,5 +664,83 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "05/06",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2005-10-29-warriors-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct",
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/29",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2005-10-29-warriors-iinyathi",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/02/08",
+      "team": "Warriors",
+      "opposition": "Iinyathi",
+      "format": "T20",
+      "slug": "2015-02-08-warriors-iinyathi",
+      "bat": null,
+      "bowl": "1/8",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 6,
+        "T20": 1
+      },
+      "runs": {
+        "total": 9,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "6",
+        "format": "List A",
+        "date": "2005/12/11",
+        "slug": "2005-12-11-warriors-boland",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 5,
+        "List A": 4,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "2/7",
+        "format": "List A",
+        "date": "2014/11/15",
+        "slug": "2014-11-15-warriors-kei",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

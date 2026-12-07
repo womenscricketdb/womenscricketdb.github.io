@@ -315,5 +315,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "22/23",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/03/18",
+      "team": "Limpopo Lillies",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2023-03-18-limpopo-lillies-heat",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "0/33",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2023/10/28",
+      "team": "Limpopo Lillies",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2023-10-28-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "29*",
+        "balls": 50
+      },
+      "bowl": "1/35",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 29,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "29*",
+        "format": "List A",
+        "date": "2023/10/28",
+        "slug": "2023-10-28-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/35",
+        "format": "List A",
+        "date": "2023/10/28",
+        "slug": "2023-10-28-limpopo-lillies-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -218,7 +218,7 @@
       {
         "Date": "2006/02/05",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2006-02-05-limpopo-lillies-lions"
@@ -296,15 +296,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Runs": "59",
-        "Average": "11.80",
-        "Strike-Rate": "59.00",
-        "Opposition": "Lions",
-        "Date": "2006/02/05",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "12",
         "Average": "12.00",
@@ -339,17 +330,86 @@
         "Opposition": "Titans",
         "Date": "2006/01/29",
         "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "59",
-        "Average": "11.80",
-        "Strike-Rate": "59.00",
-        "Opposition": "Lions",
-        "Date": "2006/02/05",
-        "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "05/06",
+        "last": "05/06",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/23",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-23-titans-limpopo-lillies",
+      "bat": {
+        "runs": "12",
+        "balls": 19
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/23",
+      "team": "Limpopo Lillies",
+      "opposition": "Titans",
+      "format": "List A",
+      "slug": "2005-10-23-titans-limpopo-lillies",
+      "bat": {
+        "runs": "12",
+        "balls": 19
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2006/02/05",
+      "team": "Limpopo Lillies",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2006-02-05-limpopo-lillies-lions",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 59,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "22",
+        "format": "List A",
+        "date": "2005/10/29",
+        "slug": "2005-10-29-lions-limpopo-lillies",
+        "opposition": "Lions"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

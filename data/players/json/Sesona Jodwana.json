@@ -384,5 +384,74 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "24/25",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/03/08",
+      "team": "Warriors",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2025-03-08-boland-warriors",
+      "bat": {
+        "runs": "25*",
+        "balls": 61
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2026/02/28",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2026-02-28-kei-warriors",
+      "bat": {
+        "runs": "5",
+        "balls": 29
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 38,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "25*",
+        "format": "List A",
+        "date": "2025/03/08",
+        "slug": "2025-03-08-boland-warriors",
+        "opposition": "Boland"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

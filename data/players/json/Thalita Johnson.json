@@ -270,5 +270,86 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "10/11",
+        "last": "11/12",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/01/15",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2011-01-15-badgers-cobras",
+      "bat": {
+        "runs": "7",
+        "balls": 21
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/01/15",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2011-01-15-badgers-cobras",
+      "bat": {
+        "runs": "7",
+        "balls": 21
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/02/25",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2012-02-25-badgers-cobras",
+      "bat": {
+        "runs": "20",
+        "balls": 56
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 44,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "20",
+        "format": "List A",
+        "date": "2012/02/25",
+        "slug": "2012-02-25-badgers-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

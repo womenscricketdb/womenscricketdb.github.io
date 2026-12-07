@@ -38,5 +38,49 @@
       "Metric": "Last Match",
       "Value": "2006/01/08"
     }
-  ]
+  ],
+  "page": {
+    "city": "East London",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Iinyathi",
+        "matches": 1,
+        "from": "05/06",
+        "to": "05/06"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 1,
+        "first": "2006/01/08",
+        "last": "2006/01/08",
+        "bf": 0,
+        "ch": 0
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2006/01/08",
+        "season": "05/06",
+        "format": "List A",
+        "venue": "East London",
+        "winner": null,
+        "margin": null,
+        "type": null,
+        "outcome": "Abandoned",
+        "slug": "2006-01-08-iinyathi-badgers",
+        "no_scorecard": false,
+        "home_team": "Iinyathi",
+        "away_team": "Badgers"
+      }
+    ]
+  }
 }

@@ -164,7 +164,7 @@
       {
         "Date": "2021/03/07",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2021-03-07-warriors-kei"
@@ -191,30 +191,12 @@
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "6.25",
-        "Opposition": "Kei",
-        "Date": "2021/03/07",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "6.25",
         "Opposition": "Knights",
         "Date": "2021/03/05",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "6.25",
-        "Opposition": "Kei",
-        "Date": "2021/03/07",
         "Format": "OVERALL"
       }
     ],
@@ -238,5 +220,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Warriors",
+        "first": "20/21",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/05",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2021-03-05-warriors-knights",
+      "bat": {
+        "runs": "1",
+        "balls": 16
+      },
+      "bowl": "0/12",
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2021/03/07",
+      "team": "Warriors",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2021-03-07-warriors-kei",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2021/03/05",
+        "slug": "2021-03-05-warriors-knights",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/12",
+        "format": "List A",
+        "date": "2021/03/05",
+        "slug": "2021-03-05-warriors-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

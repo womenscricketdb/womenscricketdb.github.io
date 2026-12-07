@@ -126,7 +126,7 @@
       {
         "Date": "2013/10/13",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/13",
         "Fielding": "",
         "Match_Slug": "2013-10-13-iinyathi-kei"
@@ -134,26 +134,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2013/10/13",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2013/10/13",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -174,5 +155,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "13/14",
+        "last": "13/14",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2013/10/13",
+      "team": "Iinyathi",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2013-10-13-iinyathi-kei",
+      "bat": null,
+      "bowl": "2/13",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2013/10/13",
+      "team": "Iinyathi",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2013-10-13-iinyathi-kei",
+      "bat": null,
+      "bowl": "2/13",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/10/13",
+      "team": "Iinyathi",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2013-10-13-iinyathi-kei",
+      "bat": null,
+      "bowl": "2/13",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 2,
+        "List A": 0,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/13",
+        "format": "T20",
+        "date": "2013/10/13",
+        "slug": "2013-10-13-iinyathi-kei",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

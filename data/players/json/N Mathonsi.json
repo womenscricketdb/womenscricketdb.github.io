@@ -313,7 +313,7 @@
       {
         "Date": "2018/02/25",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2018-02-25-tuskers-limpopo-lillies"
@@ -342,17 +342,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Tuskers",
-        "Date": "2018/02/25",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
         "Runs": "2",
-        "Average": "1.00",
+        "Average": "2.00",
         "Strike-Rate": "40.00",
         "Opposition": "Eastern Storm",
         "Date": "2019/01/20",
@@ -369,26 +360,17 @@
       },
       {
         "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Tuskers",
-        "Date": "2018/02/25",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
         "Runs": "17",
-        "Average": "5.67",
+        "Average": "8.50",
         "Strike-Rate": "48.57",
         "Opposition": "Eastern Storm",
         "Date": "2019/01/19",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "19",
-        "Average": "4.75",
+        "Average": "6.33",
         "Strike-Rate": "47.50",
         "Opposition": "Eastern Storm",
         "Date": "2019/01/20",
@@ -415,5 +397,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Limpopo Lillies",
+        "first": "17/18",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2018/02/24",
+      "team": "Limpopo Lillies",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2018-02-24-tuskers-limpopo-lillies",
+      "bat": {
+        "runs": "0",
+        "balls": 3
+      },
+      "bowl": "0/7",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/01/20",
+      "team": "Limpopo Lillies",
+      "opposition": "Eastern Storm",
+      "format": "T20",
+      "slug": "2019-01-20-eastern-storm-limpopo-lillies",
+      "bat": {
+        "runs": "2",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": "1 st"
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 2,
+        "T20": 2
+      },
+      "runs": {
+        "total": 19,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "17",
+        "format": "List A",
+        "date": "2019/01/19",
+        "slug": "2019-01-19-eastern-storm-limpopo-lillies",
+        "opposition": "Eastern Storm"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/7",
+        "format": "List A",
+        "date": "2018/02/24",
+        "slug": "2018-02-24-tuskers-limpopo-lillies",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 1,
+        "stumped": 1
+      }
+    }
   }
 }

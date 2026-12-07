@@ -76,10 +76,10 @@
       {
         "Format": "List A",
         "Opposition": "Tuskers",
-        "Innings": "1",
-        "Runs": "1",
-        "Average": "1.00",
-        "Strike-Rate": "11.11"
+        "Innings": "2",
+        "Runs": "4",
+        "Average": "2.00",
+        "Strike-Rate": "14.29"
       },
       {
         "Format": "List A",
@@ -88,6 +88,14 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Tuskers",
+        "Innings": "2",
+        "Runs": "29",
+        "Average": "14.50",
+        "Strike-Rate": "70.73"
       },
       {
         "Format": "T20",
@@ -136,14 +144,6 @@
         "Runs": "0",
         "Average": "-",
         "Strike-Rate": "-"
-      },
-      {
-        "Format": "T20",
-        "Opposition": "Tuskers",
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00"
       }
     ],
     "byVenue": [
@@ -213,11 +213,27 @@
       },
       {
         "Format": "List A",
+        "Venue": "City Oval",
+        "Innings": "1",
+        "Runs": "3",
+        "Average": "3.00",
+        "Strike-Rate": "15.79"
+      },
+      {
+        "Format": "List A",
         "Venue": "Willowmoore Park A Field",
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "9.09"
+      },
+      {
+        "Format": "T20",
+        "Venue": "City Oval",
+        "Innings": "1",
+        "Runs": "29",
+        "Average": "29.00",
+        "Strike-Rate": "72.50"
       },
       {
         "Format": "T20",
@@ -255,23 +271,23 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "16",
-        "Runs": "116",
+        "Innings": "17",
+        "Runs": "119",
         "High Score": "16",
-        "Average": "7.25",
+        "Average": "7.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "33.33"
+        "Strike Rate*": "32.43"
       },
       {
         "Format": "T20",
-        "Innings": "5",
-        "Runs": "12",
-        "High Score": "8",
-        "Average": "2.40",
+        "Innings": "6",
+        "Runs": "41",
+        "High Score": "29",
+        "Average": "6.83",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "42.86"
+        "Strike Rate*": "60.29"
       }
     ],
     "top5": [
@@ -332,6 +348,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/10/18",
+        "Opposition": "Tuskers",
+        "Position": "4",
+        "Runs": "29",
+        "Balls": "40",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "72.5"
+      },
+      {
+        "Format": "T20",
         "Date": "2023/10/29",
         "Opposition": "Rhinos",
         "Position": "3",
@@ -373,17 +400,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "14.29"
-      },
-      {
-        "Format": "T20",
-        "Date": "2023/12/03",
-        "Opposition": "Tuskers",
-        "Position": "4",
-        "Runs": "0",
-        "Balls": "1",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -488,6 +504,40 @@
         "6s": "0",
         "Teams": "Titans",
         "Format": "T20"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "3",
+        "Highest Score": "3",
+        "Average": "3.00",
+        "Strike-Rate": "15.79",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Rhinos",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "1",
+        "Innings": "1",
+        "Not Out": "0",
+        "Runs": "29",
+        "Highest Score": "29",
+        "Average": "29.00",
+        "Strike-Rate": "72.50",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Teams": "Rhinos",
+        "Format": "T20"
       }
     ]
   },
@@ -542,7 +592,7 @@
         "Format": "List A",
         "Catches": "3",
         "Stumpings": "5",
-        "Matches as Wicketkeeper": "9",
+        "Matches as Wicketkeeper": "10",
         "Matches as Captain": "1"
       },
       {
@@ -556,32 +606,40 @@
     "span": [
       {
         "Format": "List A",
-        "Teams Represented": "Limpopo Lillies, Titans",
-        "Total Matches": "16",
+        "Teams Represented": "Limpopo Lillies, Rhinos, Titans",
+        "Total Matches": "17",
         "First Match": "2021/03/18",
-        "Last Match": "2025/12/06",
-        "Career Span": "2021 - 2025"
+        "Last Match": "2026/10/17",
+        "Career Span": "2021 - 2026"
       },
       {
         "Format": "T20",
-        "Teams Represented": "Limpopo Lillies, Titans",
-        "Total Matches": "7",
+        "Teams Represented": "Limpopo Lillies, Rhinos, Titans",
+        "Total Matches": "8",
         "First Match": "2023/10/29",
-        "Last Match": "2026/02/15",
+        "Last Match": "2026/10/18",
         "Career Span": "2023 - 2026"
       },
       {
         "Format": "Overall",
-        "Teams Represented": "Limpopo Lillies, Titans",
-        "Total Matches": "23",
+        "Teams Represented": "Limpopo Lillies, Rhinos, Titans",
+        "Total Matches": "25",
         "First Match": "2021/03/18",
-        "Last Match": "2026/02/15",
+        "Last Match": "2026/10/18",
         "Career Span": "2021 - 2026"
       }
     ]
   },
   "matches": {
     "List A": [
+      {
+        "Date": "2026/10/17",
+        "Opponent": "Tuskers",
+        "Batting": "3 (19)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-17-tuskers-rhinos"
+      },
       {
         "Date": "2025/12/06",
         "Opponent": "Dolphins",
@@ -713,9 +771,17 @@
     ],
     "T20": [
       {
+        "Date": "2026/10/18",
+        "Opponent": "Tuskers",
+        "Batting": "29 (40)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-10-18-tuskers-rhinos"
+      },
+      {
         "Date": "2026/02/15",
         "Opponent": "Cobras",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-15-titans-cobras"
@@ -731,7 +797,7 @@
       {
         "Date": "2025/03/23",
         "Opponent": "Lions",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2025-03-23-lions-titans"
@@ -917,6 +983,15 @@
         "Format": "List A"
       },
       {
+        "Innings": "17",
+        "Runs": "119",
+        "Average": "7.00",
+        "Strike-Rate": "32.43",
+        "Opposition": "Tuskers",
+        "Date": "2026/10/17",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Runs": "8",
         "Average": "8.00",
@@ -954,29 +1029,20 @@
       },
       {
         "Innings": "5",
-        "Runs": "11",
-        "Average": "2.20",
-        "Strike-Rate": "52.38",
-        "Opposition": "Lions",
-        "Date": "2025/03/23",
-        "Format": "T20"
-      },
-      {
-        "Innings": "6",
         "Runs": "12",
-        "Average": "2.00",
+        "Average": "2.40",
         "Strike-Rate": "42.86",
         "Opposition": "Dolphins",
         "Date": "2025/12/07",
         "Format": "T20"
       },
       {
-        "Innings": "7",
-        "Runs": "12",
-        "Average": "1.71",
-        "Strike-Rate": "42.86",
-        "Opposition": "Cobras",
-        "Date": "2026/02/15",
+        "Innings": "6",
+        "Runs": "41",
+        "Average": "6.83",
+        "Strike-Rate": "60.29",
+        "Opposition": "Tuskers",
+        "Date": "2026/10/18",
         "Format": "T20"
       },
       {
@@ -1152,41 +1218,136 @@
       },
       {
         "Innings": "20",
-        "Runs": "120",
-        "Average": "6.00",
-        "Strike-Rate": "34.29",
-        "Opposition": "Lions",
-        "Date": "2025/03/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "21",
         "Runs": "127",
-        "Average": "6.05",
+        "Average": "6.35",
         "Strike-Rate": "34.42",
         "Opposition": "Dolphins",
         "Date": "2025/12/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "22",
+        "Innings": "21",
         "Runs": "128",
-        "Average": "5.82",
+        "Average": "6.10",
         "Strike-Rate": "34.04",
         "Opposition": "Dolphins",
         "Date": "2025/12/07",
         "Format": "OVERALL"
       },
       {
+        "Innings": "22",
+        "Runs": "131",
+        "Average": "5.95",
+        "Strike-Rate": "33.16",
+        "Opposition": "Tuskers",
+        "Date": "2026/10/17",
+        "Format": "OVERALL"
+      },
+      {
         "Innings": "23",
-        "Runs": "128",
-        "Average": "5.57",
-        "Strike-Rate": "34.04",
-        "Opposition": "Cobras",
-        "Date": "2026/02/15",
+        "Runs": "160",
+        "Average": "6.96",
+        "Strike-Rate": "36.78",
+        "Opposition": "Tuskers",
+        "Date": "2026/10/18",
         "Format": "OVERALL"
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Titans",
+        "first": "20/21",
+        "last": "25/26",
+        "captain": []
+      },
+      {
+        "team": "Limpopo Lillies",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": [
+          "23/24"
+        ]
+      },
+      {
+        "team": "Rhinos",
+        "first": "26/27",
+        "last": "26/27",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/18",
+      "team": "Titans",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2021-03-18-lions-titans",
+      "bat": {
+        "runs": "9",
+        "balls": 38
+      },
+      "bowl": null,
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": {
+      "date": "2021/10/23",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2021-10-23-titans-cobras",
+      "bat": {
+        "runs": "0",
+        "balls": 2
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2026/10/18",
+      "team": "Rhinos",
+      "opposition": "Tuskers",
+      "format": "T20",
+      "slug": "2026-10-18-tuskers-rhinos",
+      "bat": {
+        "runs": "29",
+        "balls": 40
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 25,
+        "List A": 17,
+        "T20": 8
+      },
+      "runs": {
+        "total": 160,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "29",
+        "format": "T20",
+        "date": "2026/10/18",
+        "slug": "2026-10-18-tuskers-rhinos",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 11,
+        "caught": 6,
+        "stumped": 5
+      }
+    }
   }
 }

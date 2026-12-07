@@ -70,17 +70,6 @@
       },
       {
         "Format": "List A",
-        "Date": "2013/01/13",
-        "Opposition": "Dragons",
-        "Position": "7",
-        "Runs": "0",
-        "Balls": "1",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "0"
-      },
-      {
-        "Format": "List A",
         "Date": "2012/11/24",
         "Opposition": "Heat",
         "Position": "9",
@@ -95,6 +84,17 @@
         "Date": "2012/11/25",
         "Opposition": "Knights",
         "Position": "9",
+        "Runs": "0",
+        "Balls": "1",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
+      },
+      {
+        "Format": "List A",
+        "Date": "2013/01/13",
+        "Opposition": "Dragons",
+        "Position": "7",
         "Runs": "0",
         "Balls": "1",
         "Fours": "0",
@@ -234,7 +234,7 @@
       {
         "Date": "2012/11/24",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
         "Match_Slug": "2012-11-24-heat-tuskers"
@@ -247,22 +247,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2012/11/24",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2012/11/25",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -271,7 +262,7 @@
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -280,9 +271,9 @@
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "7",
-        "Average": "1.40",
+        "Average": "1.75",
         "Strike-Rate": "58.33",
         "Opposition": "Knights",
         "Date": "2013/02/09",
@@ -292,22 +283,13 @@
         "Innings": "1",
         "Runs": "0",
         "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Heat",
-        "Date": "2012/11/24",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
         "Strike-Rate": "0.00",
         "Opposition": "Knights",
         "Date": "2012/11/25",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -316,7 +298,7 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00",
@@ -325,9 +307,9 @@
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "7",
-        "Average": "1.40",
+        "Average": "1.75",
         "Strike-Rate": "58.33",
         "Opposition": "Knights",
         "Date": "2013/02/09",
@@ -335,5 +317,80 @@
       }
     ],
     "bowling": []
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Tuskers",
+        "first": "12/13",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/11/24",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2012-11-24-heat-tuskers",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2012/11/24",
+      "team": "Tuskers",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2012-11-24-heat-tuskers",
+      "bat": null,
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/02/09",
+      "team": "Tuskers",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2013-02-09-tuskers-knights",
+      "bat": {
+        "runs": "7",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": "1 ct"
+    },
+    "tiles": {
+      "matches": {
+        "total": 5,
+        "List A": 5,
+        "T20": 0
+      },
+      "runs": {
+        "total": 7,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2013/02/09",
+        "slug": "2013-02-09-tuskers-knights",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": null,
+      "dismissals": {
+        "total": 4,
+        "caught": 2,
+        "stumped": 2
+      }
+    }
   }
 }

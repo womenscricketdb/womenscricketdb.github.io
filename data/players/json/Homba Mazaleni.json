@@ -383,7 +383,7 @@
       {
         "Date": "2019/02/10",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/9",
         "Fielding": "",
         "Match_Slug": "2019-02-10-kei-warriors"
@@ -391,7 +391,7 @@
       {
         "Date": "2017/01/08",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2017-01-08-iinyathi-badgers"
@@ -401,7 +401,7 @@
       {
         "Date": "2019/02/09",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/7",
         "Fielding": "2 ct",
         "Match_Slug": "2019-02-09-kei-warriors"
@@ -428,33 +428,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2017/01/08",
-        "Format": "T20"
-      },
-      {
-        "Innings": "2",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2019/02/10",
-        "Format": "T20"
-      },
-      {
-        "Innings": "3",
-        "Runs": "1",
-        "Average": "0.50",
-        "Strike-Rate": "50.00",
-        "Opposition": "Knights",
-        "Date": "2019/02/24",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "4",
         "Average": "4.00",
         "Strike-Rate": "28.57",
@@ -472,63 +445,36 @@
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Runs": "5",
-        "Average": "1.67",
-        "Strike-Rate": "17.24",
-        "Opposition": "Kei",
-        "Date": "2019/02/09",
-        "Format": "List A"
+        "Innings": "1",
+        "Runs": "1",
+        "Average": "-",
+        "Strike-Rate": "50.00",
+        "Opposition": "Knights",
+        "Date": "2019/02/24",
+        "Format": "T20"
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2017/01/08",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "4",
-        "Average": "2.00",
+        "Average": "4.00",
         "Strike-Rate": "28.57",
         "Opposition": "Dragons",
         "Date": "2017/10/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "5",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "17.24",
         "Opposition": "Titans",
         "Date": "2018/01/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "5",
-        "Average": "1.25",
-        "Strike-Rate": "17.24",
-        "Opposition": "Kei",
-        "Date": "2019/02/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "5",
-        "Runs": "5",
-        "Average": "1.00",
-        "Strike-Rate": "17.24",
-        "Opposition": "Kei",
-        "Date": "2019/02/10",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
+        "Innings": "3",
         "Runs": "6",
-        "Average": "1.20",
+        "Average": "3.00",
         "Strike-Rate": "19.35",
         "Opposition": "Knights",
         "Date": "2019/02/24",
@@ -591,5 +537,95 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Iinyathi",
+        "first": "16/17",
+        "last": "17/18",
+        "captain": []
+      },
+      {
+        "team": "Warriors",
+        "first": "18/19",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2017/01/08",
+      "team": "Iinyathi",
+      "opposition": "Badgers",
+      "format": "T20",
+      "slug": "2017-01-08-iinyathi-badgers",
+      "bat": null,
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2017/10/14",
+      "team": "Iinyathi",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2017-10-14-dragons-iinyathi",
+      "bat": {
+        "runs": "4",
+        "balls": 14
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": false,
+    "latest": {
+      "date": "2019/02/24",
+      "team": "Warriors",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2019-02-24-knights-warriors",
+      "bat": {
+        "runs": "1*",
+        "balls": 2
+      },
+      "bowl": "0/4",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 3,
+        "T20": 3
+      },
+      "runs": {
+        "total": 6,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "4",
+        "format": "List A",
+        "date": "2017/10/14",
+        "slug": "2017-10-14-dragons-iinyathi",
+        "opposition": "Dragons"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/7",
+        "format": "List A",
+        "date": "2019/02/09",
+        "slug": "2019-02-09-kei-warriors",
+        "opposition": "Kei"
+      },
+      "dismissals": {
+        "total": 2,
+        "caught": 2,
+        "stumped": 0
+      }
+    }
   }
 }

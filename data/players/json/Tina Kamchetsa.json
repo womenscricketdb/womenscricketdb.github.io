@@ -119,11 +119,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2012/02/12",
+        "Date": "2011/11/05",
         "Opposition": "Titans",
         "Position": "1",
         "Runs": "0",
-        "Balls": "6",
+        "Balls": "8",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -526,5 +526,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Eastern Storm",
+        "first": "11/12",
+        "last": "11/12",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2011/10/09",
+      "team": "Eastern Storm",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2011-10-09-eastern-storm-rhinos",
+      "bat": {
+        "runs": "7",
+        "balls": 9
+      },
+      "bowl": "5/27",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2011/10/09",
+      "team": "Eastern Storm",
+      "opposition": "Rhinos",
+      "format": "List A",
+      "slug": "2011-10-09-eastern-storm-rhinos",
+      "bat": {
+        "runs": "7",
+        "balls": 9
+      },
+      "bowl": "5/27",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2012/02/25",
+      "team": "Eastern Storm",
+      "opposition": "Lions",
+      "format": "List A",
+      "slug": "2012-02-25-eastern-storm-lions",
+      "bat": {
+        "runs": "2",
+        "balls": 9
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 6,
+        "T20": 0
+      },
+      "runs": {
+        "total": 21,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "10",
+        "format": "List A",
+        "date": "2012/01/28",
+        "slug": "2012-01-28-eastern-storm-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "5/27",
+        "format": "List A",
+        "date": "2011/10/09",
+        "slug": "2011-10-09-eastern-storm-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

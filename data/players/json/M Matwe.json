@@ -151,11 +151,11 @@
       },
       {
         "Format": "List A",
-        "Date": "2009/11/01",
-        "Opposition": "Dragons",
-        "Position": "10",
+        "Date": "2009/10/04",
+        "Opposition": "Dolphins",
+        "Position": "8",
         "Runs": "0",
-        "Balls": "1",
+        "Balls": "6",
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
@@ -541,5 +541,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "05/06",
+        "last": "09/10",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2005/10/30",
+      "team": "Heat",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2005-10-30-heat-cobras",
+      "bat": {
+        "runs": "2",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2005/10/30",
+      "team": "Heat",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2005-10-30-heat-cobras",
+      "bat": {
+        "runs": "2",
+        "balls": 12
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2009/11/21",
+      "team": "Heat",
+      "opposition": "Knights",
+      "format": "List A",
+      "slug": "2009-11-21-heat-knights",
+      "bat": {
+        "runs": "0*",
+        "balls": 6
+      },
+      "bowl": "0/11",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 17,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "8",
+        "format": "List A",
+        "date": "2009/01/14",
+        "slug": "2009-01-14-heat-tuskers",
+        "opposition": "Tuskers"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/11",
+        "format": "List A",
+        "date": "2009/11/21",
+        "slug": "2009-11-21-heat-knights",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

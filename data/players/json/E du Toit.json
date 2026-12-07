@@ -126,7 +126,7 @@
       {
         "Date": "2007/01/28",
         "Opponent": "Badgers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/13",
         "Fielding": "",
         "Match_Slug": "2007-01-28-boland-badgers"
@@ -134,26 +134,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2007/01/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Badgers",
-        "Date": "2007/01/28",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -174,5 +155,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Boland",
+        "first": "06/07",
+        "last": "06/07",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2007/01/28",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2007-01-28-boland-badgers",
+      "bat": null,
+      "bowl": "1/13",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2007/01/28",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2007-01-28-boland-badgers",
+      "bat": null,
+      "bowl": "1/13",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/01/28",
+      "team": "Boland",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2007-01-28-boland-badgers",
+      "bat": null,
+      "bowl": "1/13",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 1,
+        "List A": 1,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/13",
+        "format": "List A",
+        "date": "2007/01/28",
+        "slug": "2007-01-28-boland-badgers",
+        "opposition": "Badgers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

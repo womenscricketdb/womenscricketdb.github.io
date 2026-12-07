@@ -260,7 +260,7 @@
       {
         "Date": "2015/01/17",
         "Opponent": "Tuskers",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
         "Match_Slug": "2015-01-17-dragons-tuskers"
@@ -321,15 +321,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "16",
-        "Average": "4.00",
-        "Strike-Rate": "37.21",
-        "Opposition": "Tuskers",
-        "Date": "2015/01/17",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "13",
         "Average": "13.00",
@@ -354,15 +345,6 @@
         "Strike-Rate": "37.21",
         "Opposition": "Heat",
         "Date": "2013/03/09",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "16",
-        "Average": "4.00",
-        "Strike-Rate": "37.21",
-        "Opposition": "Tuskers",
-        "Date": "2015/01/17",
         "Format": "OVERALL"
       }
     ],
@@ -422,5 +404,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "11/12",
+        "last": "14/15",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2012/03/10",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2012-03-10-dragons-heat",
+      "bat": {
+        "runs": "13",
+        "balls": 23
+      },
+      "bowl": "0/28",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2012/03/10",
+      "team": "Dragons",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2012-03-10-dragons-heat",
+      "bat": {
+        "runs": "13",
+        "balls": 23
+      },
+      "bowl": "0/28",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2015/01/17",
+      "team": "Dragons",
+      "opposition": "Tuskers",
+      "format": "List A",
+      "slug": "2015-01-17-dragons-tuskers",
+      "bat": null,
+      "bowl": "0/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 16,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "13",
+        "format": "List A",
+        "date": "2012/03/10",
+        "slug": "2012-03-10-dragons-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/9",
+        "format": "List A",
+        "date": "2015/01/17",
+        "slug": "2015-01-17-dragons-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

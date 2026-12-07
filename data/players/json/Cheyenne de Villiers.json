@@ -201,7 +201,7 @@
       {
         "Date": "2023/11/26",
         "Opponent": "Knights",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/22",
         "Fielding": "",
         "Match_Slug": "2023-11-26-knights-badgers"
@@ -222,15 +222,6 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2023/11/26",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
         "Strike-Rate": "2.86",
@@ -240,17 +231,8 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Knights",
-        "Date": "2023/11/26",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "2.86",
         "Opposition": "Cobras",
         "Date": "2024/02/10",
@@ -277,5 +259,86 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Badgers",
+        "first": "23/24",
+        "last": "23/24",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2023/11/26",
+      "team": "Badgers",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2023-11-26-knights-badgers",
+      "bat": null,
+      "bowl": "2/22",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2023/11/26",
+      "team": "Badgers",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2023-11-26-knights-badgers",
+      "bat": null,
+      "bowl": "2/22",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2024/02/10",
+      "team": "Badgers",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2024-02-10-badgers-cobras",
+      "bat": {
+        "runs": "1",
+        "balls": 35
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "runs": {
+        "total": 1,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "1",
+        "format": "List A",
+        "date": "2024/02/10",
+        "slug": "2024-02-10-badgers-cobras",
+        "opposition": "Cobras"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 0,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/22",
+        "format": "T20",
+        "date": "2023/11/26",
+        "slug": "2023-11-26-knights-badgers",
+        "opposition": "Knights"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

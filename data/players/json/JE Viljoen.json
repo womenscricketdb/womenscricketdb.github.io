@@ -135,14 +135,14 @@
       },
       {
         "Format": "List A",
-        "Date": "2010/11/06",
-        "Opposition": "Eastern Storm",
-        "Position": "5",
+        "Date": "2008/02/02",
+        "Opposition": "Boland",
+        "Position": "4",
         "Runs": "0",
-        "Balls": "0",
+        "Balls": "5",
         "Fours": "0",
         "Sixes": "0",
-        "Strike-Rate": ""
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -401,7 +401,7 @@
       {
         "Date": "2010/11/06",
         "Opponent": "Eastern Storm",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
         "Match_Slug": "2010-11-06-eastern-storm-titans"
@@ -446,44 +446,35 @@
       },
       {
         "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2010/11/06",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
         "Runs": "12",
-        "Average": "3.00",
+        "Average": "4.00",
         "Strike-Rate": "38.71",
         "Opposition": "Rhinos",
         "Date": "2013/02/17",
         "Format": "List A"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "140",
-        "Average": "35.00",
+        "Average": "46.67",
         "Strike-Rate": "90.32",
         "Opposition": "Limpopo Lillies",
         "Date": "2013/02/24",
         "Format": "List A"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "210",
-        "Average": "42.00",
+        "Average": "52.50",
         "Strike-Rate": "89.74",
         "Opposition": "Lions",
         "Date": "2013/03/23",
         "Format": "List A"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "211",
-        "Average": "35.17",
+        "Average": "42.20",
         "Strike-Rate": "89.41",
         "Opposition": "Cobras",
         "Date": "2013/04/06",
@@ -509,44 +500,35 @@
       },
       {
         "Innings": "3",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
-        "Opposition": "Eastern Storm",
-        "Date": "2010/11/06",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
         "Runs": "12",
-        "Average": "3.00",
+        "Average": "4.00",
         "Strike-Rate": "38.71",
         "Opposition": "Rhinos",
         "Date": "2013/02/17",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "140",
-        "Average": "35.00",
+        "Average": "46.67",
         "Strike-Rate": "90.32",
         "Opposition": "Limpopo Lillies",
         "Date": "2013/02/24",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
+        "Innings": "5",
         "Runs": "210",
-        "Average": "42.00",
+        "Average": "52.50",
         "Strike-Rate": "89.74",
         "Opposition": "Lions",
         "Date": "2013/03/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
+        "Innings": "6",
         "Runs": "211",
-        "Average": "35.17",
+        "Average": "42.20",
         "Strike-Rate": "89.41",
         "Opposition": "Cobras",
         "Date": "2013/04/06",
@@ -635,5 +617,98 @@
       "team": "Titans",
       "finish_type": "CHAMPION"
     }
-  ]
+  ],
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "07/08",
+        "last": "08/09",
+        "captain": []
+      },
+      {
+        "team": "Titans",
+        "first": "10/11",
+        "last": "12/13",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2008/02/02",
+      "team": "Dolphins",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2008-02-02-dolphins-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2008/02/02",
+      "team": "Dolphins",
+      "opposition": "Boland",
+      "format": "List A",
+      "slug": "2008-02-02-dolphins-boland",
+      "bat": {
+        "runs": "0",
+        "balls": 5
+      },
+      "bowl": null,
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2013/04/06",
+      "team": "Titans",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2013-04-06-cobras-titans",
+      "bat": {
+        "runs": "1",
+        "balls": 2
+      },
+      "bowl": "0/10",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 7,
+        "List A": 7,
+        "T20": 0
+      },
+      "runs": {
+        "total": 211,
+        "hundreds": 1,
+        "fifties": 1
+      },
+      "highest": {
+        "value": "128*",
+        "format": "List A",
+        "date": "2013/02/24",
+        "slug": "2013-02-24-titans-limpopo-lillies",
+        "opposition": "Limpopo Lillies"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 2,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/5",
+        "format": "List A",
+        "date": "2013/02/17",
+        "slug": "2013-02-17-titans-rhinos",
+        "opposition": "Rhinos"
+      },
+      "dismissals": {
+        "total": 3,
+        "caught": 3,
+        "stumped": 0
+      }
+    }
+  }
 }

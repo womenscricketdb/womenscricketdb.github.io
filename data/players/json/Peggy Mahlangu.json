@@ -455,5 +455,80 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Rhinos",
+        "first": "20/21",
+        "last": "24/25",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/03/05",
+      "team": "Rhinos",
+      "opposition": "Limpopo Lillies",
+      "format": "List A",
+      "slug": "2021-03-05-limpopo-lillies-rhinos",
+      "bat": {
+        "runs": "0",
+        "balls": 1
+      },
+      "bowl": "0/8",
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2025/03/30",
+      "team": "Rhinos",
+      "opposition": "Warriors",
+      "format": "List A",
+      "slug": "2025-03-30-warriors-rhinos",
+      "bat": {
+        "runs": "5*",
+        "balls": 8
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 7,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5*",
+        "format": "List A",
+        "date": "2025/03/30",
+        "slug": "2025-03-30-warriors-rhinos",
+        "opposition": "Warriors"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/2",
+        "format": "List A",
+        "date": "2022/01/22",
+        "slug": "2022-01-22-rhinos-tuskers",
+        "opposition": "Tuskers"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

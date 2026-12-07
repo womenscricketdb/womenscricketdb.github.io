@@ -408,7 +408,7 @@
       {
         "Date": "2007/11/03",
         "Opponent": "Heat",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "4/16",
         "Fielding": "",
         "Match_Slug": "2007-11-03-heat-lions"
@@ -521,17 +521,8 @@
       },
       {
         "Innings": "7",
-        "Runs": "96",
-        "Average": "19.20",
-        "Strike-Rate": "43.44",
-        "Opposition": "Heat",
-        "Date": "2007/11/03",
-        "Format": "List A"
-      },
-      {
-        "Innings": "8",
         "Runs": "110",
-        "Average": "18.33",
+        "Average": "22.00",
         "Strike-Rate": "45.27",
         "Opposition": "Dragons",
         "Date": "2007/11/10",
@@ -593,17 +584,8 @@
       },
       {
         "Innings": "7",
-        "Runs": "96",
-        "Average": "19.20",
-        "Strike-Rate": "43.44",
-        "Opposition": "Heat",
-        "Date": "2007/11/03",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "8",
         "Runs": "110",
-        "Average": "18.33",
+        "Average": "22.00",
         "Strike-Rate": "45.27",
         "Opposition": "Dragons",
         "Date": "2007/11/10",
@@ -738,5 +720,92 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Lions",
+        "first": "05/06",
+        "last": "07/08",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2006/01/08",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2006-01-08-dolphins-lions",
+      "bat": {
+        "runs": "14",
+        "balls": 50
+      },
+      "bowl": "0/11",
+      "field": null,
+      "note": "archive"
+    },
+    "div1": {
+      "date": "2006/01/08",
+      "team": "Lions",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2006-01-08-dolphins-lions",
+      "bat": {
+        "runs": "14",
+        "balls": 50
+      },
+      "bowl": "0/11",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2007/11/10",
+      "team": "Lions",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2007-11-10-lions-dragons",
+      "bat": {
+        "runs": "14",
+        "balls": 22
+      },
+      "bowl": "1/24",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "runs": {
+        "total": 110,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "42*",
+        "format": "List A",
+        "date": "2007/10/27",
+        "slug": "2007-10-27-lions-knights",
+        "opposition": "Knights"
+      },
+      "wickets": {
+        "total": 8,
+        "List A": 8,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "4/16",
+        "format": "List A",
+        "date": "2007/11/03",
+        "slug": "2007-11-03-heat-lions",
+        "opposition": "Heat"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

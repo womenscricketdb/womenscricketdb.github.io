@@ -1,22 +1,65 @@
 /* ==========================================================================
    WCA Women's Domestic Cricket Archive, shared site tokens
-   Extends the palette/type system already established in Archive_Viewer.html
-   so every page (menu, player/team/venue, records) reads as one site.
+
+   Light, paper-ground theme. Every colour on the site should come from a
+   token below; one job per colour:
+     paper / surface .... the page and card grounds
+     ink ................ text and the occasional outline
+     blue (header, link)  structure: header band and every clickable word
+     rust (accent) ...... selected state, emphasised figures, the one primary
+                          button per page
+     orange ............. bright version of rust, for large display type and
+                          data fills only (3.7:1 on paper, so never small text)
+     mustard (highlight)  fills and bars only (1.6:1 on paper, never text);
+                          "this one matters": active nav underline, rank 1
+     sage ............... second data colour
+   Contrast on paper: ink 13.3, text-dim 6.4, blue 5.9, rust 5.1.
    ========================================================================== */
 
 :root {
-    --wca-bg: #121212;
-    --wca-surface: #1e1e1e;
-    --wca-surface-raised: #232323;
-    --wca-header: #0b3622;      /* deep pitch green */
-    --wca-header-alt: #1a5c38;  /* lighter green, active/hover state */
-    --wca-gold: #ffc107;        /* stumps / bails accent */
-    --wca-text: #e0e0e0;
-    --wca-text-dim: #9c9c9c;
-    --wca-border: rgba(255,255,255,0.08);
+    --wca-bg: #F4EFE2;              /* paper */
+    --wca-surface: #FBF8F0;         /* cards, table ground */
+    --wca-surface-raised: #EBE4D2;  /* stripes, hover */
+    --wca-hero-top: #DCE7EA;        /* pale blue wash at the top of entity heroes */
 
+    --wca-text: #2B2420;            /* ink */
+    --wca-text-dim: #5E554C;
+    --wca-border: #D9D0BC;          /* hairline */
+    --wca-border-strong: #2B2420;
+
+    --wca-header: #26617E;          /* blue */
+    --wca-header-alt: #1E4F66;
+    --wca-on-header: #F4EFE2;
+    --wca-on-header-dim: #D6E3E8;
+
+    --wca-link: #26617E;
+    --wca-link-hover: #1B4A60;
+    --wca-accent: #A8461C;          /* rust */
+    --wca-orange: #C85B2B;
+    --wca-highlight: #E5B853;       /* mustard */
+    --wca-sage: #53716C;
+
+    --wca-radius: 8px;              /* every card, tile, table box and panel: slightly rounded */
+    --wca-radius-sm: 6px;           /* inputs, list rows */
     --wca-font-display: 'Comfortaa', cursive;
     --wca-font-body: 'Manrope', sans-serif;
+}
+
+/* Point Bootstrap's own light-theme variables at the same tokens, so form
+   controls, tables, tooltips and nav-tabs inherit the palette instead of
+   Bootstrap's default white/blue. */
+:root, [data-bs-theme="light"] {
+    --bs-body-bg: var(--wca-bg);
+    --bs-body-color: var(--wca-text);
+    --bs-secondary-color: var(--wca-text-dim);
+    --bs-emphasis-color: var(--wca-text);
+    --bs-tertiary-bg: var(--wca-surface-raised);
+    --bs-border-color: var(--wca-border);
+    --bs-link-color: var(--wca-link);
+    --bs-link-hover-color: var(--wca-link-hover);
+    --bs-link-color-rgb: 38, 97, 126;
+    --bs-link-hover-color-rgb: 27, 74, 96;
+    --bs-focus-ring-color: rgba(38, 97, 126, 0.25);
 }
 
 body {
@@ -25,8 +68,8 @@ body {
     font-family: var(--wca-font-display);
 }
 
-a { color: var(--wca-gold); text-decoration: none; }
-a:hover { color: #ffd54a; text-decoration: underline; }
+a { color: var(--wca-link); text-decoration: none; }
+a:hover { color: var(--wca-link-hover); text-decoration: underline; }
 
 /* Data-dense areas (tables, forms, filters) use the utility face */
 .wca-data, .dataTables_wrapper, table, form, input, select, button {
@@ -39,12 +82,12 @@ a:hover { color: #ffd54a; text-decoration: underline; }
 .wca-header {
     position: relative;
     background-color: var(--wca-header);
-    border-bottom: 4px solid var(--wca-gold);
+    border-bottom: 2px solid var(--wca-border-strong);
     padding: 0.6rem 0;
 }
 
-/* Low-poly triangle mosaic, redrawn with fresh random shades on every
-   page load (see WCA_NAV in nav.js). Purely decorative texture, so it
+/* Quarter-circle arc pattern, redrawn once per day (see WCA_NAV in nav.js).
+   Purely decorative texture, so it
    sits behind the logo/nav and never intercepts clicks. Faded out toward
    the centre (via mask) so it stays a background detail, not noise
    behind the wordmark and links. */
@@ -81,7 +124,7 @@ a:hover { color: #ffd54a; text-decoration: underline; }
 .wca-logo {
     height: 55px;
     width: auto;
-    /* source file is black strokes on transparent, invert for the dark header */
+    /* source file is black strokes on transparent, invert for the blue header */
     filter: invert(1);
 }
 
@@ -92,31 +135,33 @@ a:hover { color: #ffd54a; text-decoration: underline; }
 .wca-nav {
     display: flex;
     flex-wrap: nowrap;
-    gap: 0.35rem;
+    gap: 1.5rem;
     font-family: var(--wca-font-body);
     flex: 1 1 auto;
     justify-content: flex-end;
 }
 
+/* Plain text links; the current page is marked with a mustard underline
+   rather than a filled pill. */
 .wca-nav a {
-    color: rgba(255,255,255,0.85);
+    color: var(--wca-on-header-dim);
     text-decoration: none;
-    padding: 0.4rem 0.75rem;
-    border-radius: 6px;
+    padding: 0.3rem 0;
+    border-bottom: 3px solid transparent;
     font-size: 0.85rem;
     font-weight: 600;
     white-space: nowrap;
-    transition: background-color 0.15s, color 0.15s;
+    transition: border-color 0.15s, color 0.15s;
 }
 
 .wca-nav a:hover {
-    background-color: rgba(255,255,255,0.08);
-    color: #fff;
+    color: var(--wca-on-header);
+    border-bottom-color: rgba(244, 239, 226, 0.45);
 }
 
 .wca-nav a.active {
-    background-color: var(--wca-gold);
-    color: #101010;
+    color: var(--wca-on-header);
+    border-bottom-color: var(--wca-highlight);
 }
 
 .wca-nav-toggle {
@@ -135,7 +180,7 @@ a:hover { color: #ffd54a; text-decoration: underline; }
         flex-direction: column;
         gap: 0.15rem;
         background: var(--wca-header);
-        border-bottom: 4px solid var(--wca-gold);
+        border-bottom: 2px solid var(--wca-border-strong);
         padding: 0.5rem 1rem 0.75rem;
         z-index: 50;
     }
@@ -144,14 +189,16 @@ a:hover { color: #ffd54a; text-decoration: underline; }
     }
     .wca-nav a {
         text-align: left;
+        align-self: flex-start;
+        padding: 0.45rem 0;
     }
     .wca-nav-toggle {
         display: inline-flex;
         align-items: center;
         gap: 0.4rem;
-        background: rgba(255,255,255,0.08);
-        border: 1px solid rgba(255,255,255,0.2);
-        color: #fff;
+        background: rgba(244, 239, 226, 0.1);
+        border: 1px solid rgba(244, 239, 226, 0.4);
+        color: var(--wca-on-header);
         border-radius: 6px;
         padding: 0.4rem 0.7rem;
         font-size: 0.8rem;
@@ -165,9 +212,8 @@ a:hover { color: #ffd54a; text-decoration: underline; }
 /* -------------------------------------------------------------------- */
 .wca-card {
     background: var(--wca-surface);
-    border-radius: 8px;
+    border-radius: 10px;
     padding: 1.5rem;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
     border: 1px solid var(--wca-border);
 }
 
@@ -178,8 +224,8 @@ a:hover { color: #ffd54a; text-decoration: underline; }
 .wca-section-title {
     font-family: var(--wca-font-display);
     font-weight: 700;
-    color: #fff;
-    border-left: 4px solid var(--wca-gold);
+    color: var(--wca-text);
+    border-left: 4px solid var(--wca-highlight);
     padding-left: 0.65rem;
     margin-bottom: 1rem;
 }
@@ -194,25 +240,106 @@ a:hover { color: #ffd54a; text-decoration: underline; }
     margin: 1.5rem 0 0.5rem;
 }
 
+/* -------------------------------------------------------------------- */
+/* Text tabs. One shared treatment for every "pick one of these" control: */
+/* plain clickable words, the selected one set in ink with a rust         */
+/* underline. No fills, no pills. (The class names still say "pills" in   */
+/* places - archive/records markup and JS key off them - but they are     */
+/* plain text now.)                                                       */
+/* -------------------------------------------------------------------- */
+.wca-format-toggle,
+.wca-mode-toggle,
+.wca-section-pills,
+.wca-type-list,
+.wca-type-group-pills,
+.wca-alpha-strip {
+    display: flex;
+    flex-wrap: wrap;
+    font-family: var(--wca-font-body);
+}
+
+.wca-format-toggle button,
+.wca-mode-toggle button,
+.wca-section-pills a,
+.wca-type-list a,
+.wca-type-group-pills a,
+.wca-alpha-strip a {
+    font-family: var(--wca-font-body);
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    color: var(--wca-link);
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0.25rem 0;
+    transition: color 0.12s, border-color 0.12s;
+}
+.wca-format-toggle button:hover,
+.wca-mode-toggle button:hover,
+.wca-section-pills a:hover,
+.wca-type-list a:hover,
+.wca-type-group-pills a:hover,
+.wca-alpha-strip a:hover {
+    color: var(--wca-link-hover);
+    border-bottom-color: var(--wca-border);
+    text-decoration: none;
+}
+.wca-format-toggle button.active,
+.wca-mode-toggle button.active,
+.wca-section-pills a.active,
+.wca-type-list a.active,
+.wca-type-group-pills a.active,
+.wca-alpha-strip a.active {
+    color: var(--wca-text);
+    font-weight: 700;
+}
+
 .wca-format-toggle {
     display: inline-flex;
-    gap: 0.3rem;
+    gap: 1.25rem;
     margin: 0.5rem 0 0.75rem;
 }
 .wca-format-toggle button {
-    font-family: var(--wca-font-body);
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     font-weight: 600;
-    padding: 0.2rem 0.65rem;
-    border-radius: 5px;
-    border: 1px solid var(--wca-border);
-    background: transparent;
-    color: var(--wca-text-dim);
 }
-.wca-format-toggle button.active {
-    background: var(--wca-gold);
-    color: #101010;
-    border-color: var(--wca-gold);
+
+.wca-mode-toggle {
+    display: inline-flex;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+.wca-mode-toggle button {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Primary section strip (Batting / Bowling / ... , Archive tables): a tab
+   row sitting on a hairline. */
+.wca-section-pills {
+    gap: 0.25rem 1.75rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid var(--wca-border);
+}
+.wca-section-pills a {
+    padding: 0.5rem 0;
+    margin-bottom: -1px;
+    border-bottom-width: 3px;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+/* Record-type picker: a wrapped run of plain links. */
+.wca-type-list,
+.wca-type-group-pills {
+    gap: 0.4rem 1.2rem;
+}
+.wca-type-list { margin-bottom: 1.5rem; }
+.wca-type-list a,
+.wca-type-group-pills a {
+    font-size: 0.85rem;
+    font-weight: 500;
 }
 
 /* Row that holds a format toggle and/or a Table/Chart view toggle
@@ -309,38 +436,86 @@ a:hover { color: #ffd54a; text-decoration: underline; }
     margin-bottom: 1rem;
 }
 .wca-breadcrumb a { color: var(--wca-text-dim); text-decoration: underline; }
-.wca-breadcrumb a:hover { color: var(--wca-gold); }
+.wca-breadcrumb a:hover { color: var(--wca-link); }
 
 /* Player/Team/Venue name links inside data tables */
 .wca-entity-link {
-    color: var(--wca-gold);
+    color: var(--wca-link);
     font-weight: 600;
     text-decoration: none;
     white-space: nowrap;
 }
 .wca-entity-link:hover { text-decoration: underline; }
 
-/* Alphabet jump strip (players browse page) */
+/* Alphabet jump strip (players browse page); item styling is in the shared
+   text-tab block above. */
 .wca-alpha-strip {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.3rem;
+    gap: 0.35rem 0.95rem;
     margin-bottom: 1.25rem;
-    font-family: var(--wca-font-body);
 }
 .wca-alpha-strip a {
-    background: var(--wca-surface);
-    border: 1px solid var(--wca-border);
-    color: var(--wca-text);
-    padding: 0.3rem 0.65rem;
-    border-radius: 5px;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     font-weight: 600;
 }
-.wca-alpha-strip a:hover, .wca-alpha-strip a.active {
-    background: var(--wca-gold);
-    color: #101010;
-    text-decoration: none;
+
+/* The one filled button on a page (e.g. Next / Copy result in the quiz).
+   Everything else that is clickable is plain text. */
+.wca-btn-primary {
+    font-family: var(--wca-font-body);
+    font-weight: 600;
+    font-size: 0.9rem;
+    background: var(--wca-accent);
+    color: var(--wca-on-header);
+    border: 0;
+    border-radius: 8px;
+    padding: 0.5rem 1.15rem;
+    cursor: pointer;
+    transition: background-color 0.12s;
+}
+.wca-btn-primary:hover { background: #8E3A16; }
+.wca-btn-primary:disabled { opacity: 0.5; cursor: default; }
+
+.wca-info-icon { color: var(--wca-link); }
+
+/* Team crests: no outline. The crest images themselves are light-mode
+   versions, so they read on paper as they are. */
+
+/* Entity pages (player / team / venue / match): hero band and tab strip.
+   Previously copy-pasted into each page's own <style>. */
+.wca-entity-hero {
+    background: linear-gradient(180deg, var(--wca-hero-top) 0%, var(--wca-bg) 100%);
+    border-bottom: 1px solid var(--wca-border);
+    padding: 2rem 0 1.5rem;
+}
+.wca-entity-hero h1 {
+    font-weight: 700;
+    color: var(--wca-text);
+    font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+    margin-bottom: 0.25rem;
+}
+.wca-tab-nav {
+    gap: 1.5rem;
+    border-bottom: 1px solid var(--wca-border);
+}
+.wca-tab-nav .nav-link {
+    font-family: var(--wca-font-body);
+    font-weight: 600;
+    color: var(--wca-link);
+    background: none;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    padding: 0.5rem 0;
+    margin-bottom: -1px;
+}
+.wca-tab-nav .nav-link:hover {
+    color: var(--wca-link-hover);
+    border-bottom-color: var(--wca-border);
+}
+.wca-tab-nav .nav-link.active {
+    color: var(--wca-text);
+    font-weight: 700;
+    background: none;
 }
 
 /* Footer */
@@ -370,8 +545,8 @@ a:hover { color: #ffd54a; text-decoration: underline; }
 .wca-table-container {
     background: var(--wca-surface);
     padding: 1.5rem;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    border: 1px solid var(--wca-border);
     margin-bottom: 1.75rem;
 }
 @media (max-width: 767px) {
@@ -383,10 +558,34 @@ a:hover { color: #ffd54a; text-decoration: underline; }
     -webkit-overflow-scrolling: touch;
 }
 
+/* Tables stay quiet: ink on paper, hairline rules, soft stripes. Digits use
+   tabular figures so numbers line up column by column (Manrope has them,
+   but they are off unless asked for; Comfortaa has none, which is one more
+   reason tables use the body face). */
+.wca-datatable {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--wca-text);
+    --bs-table-striped-bg: var(--wca-surface-raised);
+    --bs-table-striped-color: var(--wca-text);
+    --bs-table-hover-bg: #E3DAC3;
+    --bs-table-hover-color: var(--wca-text);
+    --bs-table-border-color: var(--wca-border);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Not-out asterisk: zero width, so it hangs into the cell padding. */
+.wca-hang {
+    display: inline-block;
+    width: 0;
+    overflow: visible;
+}
+
 .wca-datatable thead th {
-    background-color: var(--wca-header);
-    color: #fff;
+    background-color: transparent;
+    color: var(--wca-text);
+    font-weight: 700;
     white-space: nowrap;
+    border-bottom: 2px solid var(--wca-border-strong);
 }
 
 @media (min-width: 768px) {
@@ -396,11 +595,10 @@ a:hover { color: #ffd54a; text-decoration: underline; }
         left: 0;
         background-color: var(--wca-surface);
         z-index: 10;
-        border-right: 2px solid var(--wca-header);
+        border-right: 1px solid var(--wca-border);
     }
     .wca-datatable thead th:first-child {
         z-index: 12;
-        background-color: var(--wca-header);
     }
 }
 
@@ -444,8 +642,51 @@ table.dataTable td { vertical-align: middle; }
 
 .wca-datatable thead th.sorting_asc,
 .wca-datatable thead th.sorting_desc {
-    background-color: var(--wca-header-alt) !important;
-    color: var(--wca-gold) !important;
+    color: var(--wca-accent) !important;
+}
+
+/* DataTables chrome (search, page length, entry count, pager): same quiet
+   treatment, pager rendered as text rather than boxed buttons. */
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+    background-color: var(--wca-bg);
+    border: 1px solid var(--wca-border);
+    color: var(--wca-text);
+}
+.dataTables_wrapper .dataTables_filter input:focus,
+.dataTables_wrapper .dataTables_length select:focus {
+    border-color: var(--wca-link);
+    box-shadow: none;
+    outline: 0;
+}
+.dataTables_wrapper .dataTables_info {
+    color: var(--wca-text-dim);
+    font-size: 0.85rem;
+}
+.dataTables_wrapper .pagination { gap: 1rem; }
+.dataTables_wrapper .page-link {
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    box-shadow: none;
+    color: var(--wca-link);
+    padding: 0.2rem 0;
+}
+.dataTables_wrapper .page-link:hover {
+    background: none;
+    color: var(--wca-link-hover);
+    border-bottom-color: var(--wca-border);
+}
+.dataTables_wrapper .page-item.active .page-link {
+    background: none;
+    color: var(--wca-text);
+    font-weight: 700;
+}
+.dataTables_wrapper .page-item.disabled .page-link {
+    background: none;
+    color: var(--wca-text-dim);
+    opacity: 0.6;
 }
 
 .wca-filter-line {
@@ -494,19 +735,19 @@ table.dataTable td { vertical-align: middle; }
     background: transparent;
     border: none;
     border-bottom: 1px dotted var(--wca-text-dim);
-    color: var(--wca-gold);
+    color: var(--wca-link);
     font-family: var(--wca-font-body);
     font-weight: 600;
     font-size: 0.9rem;
     padding: 0 1.1rem 0.1rem 0.1rem;
     cursor: pointer;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'><path d='M0 0l5 6 5-6z' fill='%23ffc107'/></svg>");
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'><path d='M0 0l5 6 5-6z' fill='%2326617E'/></svg>");
     background-repeat: no-repeat;
     background-position: right center;
     background-size: 0.6rem;
 }
 .wca-inline-select:hover, .wca-inline-select:focus {
-    color: #ffd54a;
+    color: var(--wca-link-hover);
     outline: none;
 }
 .wca-inline-select option { color: #101010; }
@@ -516,13 +757,13 @@ table.dataTable td { vertical-align: middle; }
     background: transparent;
     border: none;
     border-bottom: 1px dotted var(--wca-text-dim);
-    color: var(--wca-gold);
+    color: var(--wca-link);
     font-family: var(--wca-font-body);
     font-weight: 600;
     font-size: 0.9rem;
     padding: 0 0.1rem 0.1rem;
 }
-.wca-inline-number:focus { outline: none; color: #ffd54a; }
+.wca-inline-number:focus { outline: none; color: var(--wca-link-hover); }
 
 /* Compact tables (Player/Team/Venue), no DataTables chrome, just the grid */
 .wca-datatable.dataTable {
@@ -550,13 +791,13 @@ table.dataTable td { vertical-align: middle; }
     height: 2.5rem;
     border-radius: 50%;
     background-color: var(--wca-header);
-    border: 2px solid var(--wca-gold);
-    color: var(--wca-gold);
+    border: 2px solid var(--wca-border-strong);
+    color: var(--wca-on-header);
     font-size: 1rem;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    box-shadow: 0 2px 8px rgba(43, 36, 32, 0.25);
     transition: opacity 0.2s;
 }
 #wcaBackToTop:hover { background-color: var(--wca-header-alt); }
@@ -575,9 +816,155 @@ table.dataTable td { vertical-align: middle; }
 .wca-spinner {
     width: 1.1rem;
     height: 1.1rem;
-    border: 2px solid rgba(255,255,255,0.2);
-    border-top-color: var(--wca-gold);
+    border: 2px solid rgba(43, 36, 32, 0.15);
+    border-top-color: var(--wca-accent);
     border-radius: 50%;
     animation: wca-spin 0.7s linear infinite;
 }
 @keyframes wca-spin { to { transform: rotate(360deg); } }
+
+/* Filter choices (Format, Opposition) as plain text options, like the site's other toggles: link blue,
+   the selected one bold and dark. The "Show all N" button under a top-N table. */
+.wca-seg { display: inline-flex; gap: 0.9rem; vertical-align: middle; }
+.wca-seg-btn { white-space: nowrap; font: 600 0.9rem var(--wca-font-body); border: 0; border-bottom: 2px solid transparent; border-radius: 0;
+               background: none; color: var(--wca-link); padding: 0.15rem 0; cursor: pointer; transition: color 0.12s, border-color 0.12s; }
+.wca-seg-btn:hover { color: var(--wca-link-hover); border-bottom-color: var(--wca-border); }
+.wca-seg-btn.active { color: var(--wca-text); font-weight: 700; }
+.wca-seg-btn:focus-visible { outline: 2px solid var(--wca-link); outline-offset: 2px; }
+.wca-show-all { display: inline-block; margin-top: 0.6rem; background: none; border: 0; padding: 0.3rem 0; font: 600 0.9rem var(--wca-font-body); color: var(--wca-link); cursor: pointer; }
+.wca-show-all:hover { text-decoration: underline; }
+@media (max-width: 575px) { .wca-seg-btn { padding: 0.5rem 0; } }
+
+/* Tables on phones: the first column (the player / team) stays put while the rest scroll sideways,
+   with a fade on the right while there is more to see. Tighter text and cells on narrow screens. */
+.wca-scroll-wrap { position: relative; }
+.wca-scroll-fade { position: absolute; top: 0; right: 0; bottom: 0; width: 28px; pointer-events: none; opacity: 0;
+                   background: linear-gradient(to right, rgba(251, 248, 240, 0), var(--wca-surface)); transition: opacity 0.15s; }
+.wca-scroll-fade.on { opacity: 1; }
+@media (max-width: 767px) {
+    .wca-datatable { font-size: 0.85rem; }
+    .wca-datatable > :not(caption) > * > * { padding: 0.45rem 0.5rem; }
+    .wca-datatable th:first-child, .wca-datatable td:first-child {
+        position: sticky; left: 0; z-index: 2; background: var(--wca-surface); box-shadow: 1px 0 0 var(--wca-border);
+    }
+    .wca-datatable td:first-child { max-width: 9.5rem; white-space: normal; }
+    .wca-filter-line { line-height: 2.4; }
+    .wca-filter-line .wca-filter-line-sep { display: none; }
+}
+
+.wca-filter-item { display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap; margin-right: 0.35rem; }
+
+/* Tiles and record cards: player, team and venue pages share these (entity-page.js; player.html). */
+.wca-entity-meta { font-family: var(--wca-font-body); font-size: 0.95rem; color: var(--wca-text-dim); margin-top: 0.35rem; }
+.wca-entity-format { display: flex; align-items: baseline; gap: 1rem; margin-top: 1.1rem; font-family: var(--wca-font-body); }
+.wca-entity-format .lbl { font-size: 0.85rem; color: var(--wca-text-dim); }
+.wca-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.75rem; margin-top: 1.25rem; }
+@media (max-width: 991px) { .wca-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 575px) { .wca-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; } }
+.wca-tile { background: var(--wca-surface); border: 1px solid var(--wca-border); border-radius: var(--wca-radius); padding: 0.8rem 1rem; font-family: var(--wca-font-body); }
+.wca-tile .label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--wca-text-dim); }
+.wca-tile .value { font-family: var(--wca-font-display); font-weight: 700; font-size: 1.75rem; line-height: 1.2; margin-top: 0.2rem; color: var(--wca-text); }
+.wca-tile .value.accent { color: var(--wca-accent); }
+.wca-tile .sub { font-size: 0.8rem; color: var(--wca-text-dim); margin-top: 0.1rem; }
+@media (max-width: 575px) { .wca-tile .value { font-size: 1.4rem; } }
+.wca-rec-h2 { font-family: var(--wca-font-display); font-weight: 700; font-size: 1.3rem; color: var(--wca-text); margin: 1.75rem 0 0.6rem; }
+.wca-rec-h2:first-child { margin-top: 0.25rem; }
+.wca-rec-note { font-family: var(--wca-font-body); font-size: 0.88rem; color: var(--wca-text-dim); }
+.wca-rec-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem; }
+@media (max-width: 991px) { .wca-rec-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575px) { .wca-rec-cards { grid-template-columns: minmax(0, 1fr); } }
+.wca-rec-card { background: var(--wca-surface); border: 1px solid var(--wca-border); border-radius: var(--wca-radius); padding: 0.7rem 0.85rem; font-family: var(--wca-font-body); }
+.wca-rec-card .what { font-size: 0.82rem; color: var(--wca-text-dim); }
+.wca-rec-card .fmt { font-size: 0.68rem; font-weight: 700; border: 1px solid var(--wca-border); border-radius: 3px; padding: 0 0.3rem; margin-left: 0.25rem; white-space: nowrap; }
+.wca-rec-card .val { font-family: var(--wca-font-display); font-weight: 700; font-size: 1.3rem; margin-top: 0.15rem; }
+.wca-rec-card .shared { font-size: 0.75rem; color: var(--wca-text-dim); font-family: var(--wca-font-body); font-weight: 400; }
+.wca-rec-card .sub { font-size: 0.85rem; line-height: 1.4; margin-top: 0.15rem; }
+.wca-rec-card .sub.dim { color: var(--wca-text-dim); }
+.wca-rec-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+@media (max-width: 991px) { .wca-rec-cols { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+.wca-rec-table { width: 100%; border-collapse: collapse; font-family: var(--wca-font-body); font-size: 0.9rem; margin-top: 0.4rem; font-variant-numeric: tabular-nums; }
+.wca-rec-table th { font-size: 0.9rem; font-weight: 700; color: var(--wca-text); border-bottom: 2px solid var(--wca-border-strong); padding: 0.4rem 0.6rem; text-align: left; white-space: nowrap; }
+.wca-rec-table td { border-bottom: 1px solid var(--wca-border); padding: 0.4rem 0.6rem; vertical-align: top; }
+.wca-rec-table .num { text-align: right; font-weight: 600; white-space: nowrap; }
+.wca-rec-table .grp td { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--wca-text-dim); padding-top: 0.9rem; border-bottom: 1px solid var(--wca-border); }
+.wca-rec-table .dim { color: var(--wca-text-dim); white-space: nowrap; }
+.wca-rec-table td.victims { white-space: normal; }
+.wca-rec-table-wrap { overflow-x: auto; }
+.wca-rec-more { background: none; border: 0; padding: 0; margin-top: 0.5rem; font: 600 0.88rem var(--wca-font-body); color: var(--wca-link); cursor: pointer; }
+.wca-leaders .title { font-family: var(--wca-font-display); font-weight: 700; font-size: 1rem; margin-bottom: 0.35rem; }
+.wca-leaders .row1 { display: flex; gap: 0.5rem; align-items: baseline; font-size: 0.88rem; padding: 0.15rem 0; }
+.wca-leaders .rk { width: 1.1rem; color: var(--wca-text-dim); }
+.wca-leaders .nm { flex: 1; min-width: 0; }
+.wca-leaders .span { font-size: 0.75rem; color: var(--wca-text-dim); white-space: nowrap; }
+.wca-leaders .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.wca-text-options.wrap { flex-wrap: wrap; gap: 0.35rem 1.1rem; }
+.wca-text-row { display: flex; align-items: baseline; gap: 0.9rem; margin: 0 0 0.9rem; font-family: var(--wca-font-body); }
+.wca-text-row .lbl { font-size: 0.85rem; color: var(--wca-text-dim); flex: none; }
+.wca-plain-table { width: 100%; border-collapse: collapse; font-family: var(--wca-font-body); font-size: 0.9rem; background: var(--wca-surface); }
+.wca-plain-table th { text-align: left; font-weight: 700; padding: 0.5rem 0.6rem; border-bottom: 2px solid var(--wca-border-strong); white-space: nowrap; }
+.wca-plain-table td { padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--wca-border); vertical-align: top; }
+.wca-plain-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wca-plain-table .nowrap { white-space: nowrap; }
+.wca-plain-table .dim { color: var(--wca-text-dim); }
+.wca-plain-table tr.season td { border-top: 2px solid var(--wca-border); }
+.wca-plain-table tr.stage td { background: var(--wca-bg); color: var(--wca-text-dim); border-bottom-color: var(--wca-surface-raised); }
+.wca-plain-table tr.stage td.st { padding-left: 1.6rem; }
+.wca-plain-table .title { font-weight: 700; color: var(--wca-accent); }
+.wca-season-btn { background: none; border: 0; padding: 0; font: 700 0.9rem var(--wca-font-body); color: var(--wca-link); cursor: pointer; white-space: nowrap; }
+.wca-season-btn:hover { color: var(--wca-link-hover); }
+.wca-season-plain { font-weight: 700; padding-left: 1rem; white-space: nowrap; }
+.wca-home-grounds { font-family: var(--wca-font-body); font-size: 0.88rem; color: var(--wca-text-dim); margin: 1.25rem 0 0; }
+.wca-tile .value.sm { font-size: 1.15rem; padding-top: 0.3rem; }
+@media (max-width: 575px) { .wca-plain-table .hide-sm { display: none; } .wca-plain-table { font-size: 0.85rem; } .wca-plain-table th, .wca-plain-table td { padding: 0.4rem 0.4rem; } }
+/* phones too: the header row can only stay in view while the table scrolls inside its own box (a sideways-scrolling
+   box can't hold a header against the page); the box is shorter, and the page takes over at its top / bottom */
+.wca-scroll-tall .table-responsive { max-height: 72svh; overflow: auto; overscroll-behavior-y: auto; }
+.wca-scroll-tall table.dataTable.wca-datatable > thead > tr > th { position: sticky !important; top: 0; z-index: 3; background: var(--wca-surface); }
+.wca-scroll-tall table.dataTable.wca-datatable > thead > tr > th:first-child { left: 0; z-index: 12; }
+@media (min-width: 768px) {
+    .wca-scroll-tall .table-responsive { max-height: min(78vh, 980px); overflow: auto; }
+    /* DataTables sets thead th { position: relative }, so these need the extra weight */
+    .wca-scroll-tall table.dataTable.wca-datatable > thead > tr > th { position: sticky !important; top: 0; z-index: 3; background: var(--wca-surface); }
+    .wca-scroll-tall table.dataTable.wca-datatable > thead > tr > th:first-child { left: 0; z-index: 12; }
+}
+@media (hover: hover) and (pointer: fine) {
+    .wca-draggable { cursor: grab; }
+    .wca-draggable.dragging { cursor: grabbing; user-select: none; }
+    .wca-draggable a, .wca-draggable th { cursor: pointer; }
+}
+
+/* ==================================================================== */
+/* House rules (consistency pass, 30 Nov 2026). One answer each:        */
+/*  - page titles: .wca-section-title on list pages, the tinted hero on  */
+/*    profile pages (player, team, venue, match)                         */
+/*  - the line under a title: .wca-intro                                 */
+/*  - section headings: Comfortaa, ink, no bar or colour (.wca-h2,       */
+/*    .wca-rec-h2); small capitals (.wca-subtable-title) only to label a  */
+/*    table or group inside a section                                    */
+/*  - choices: tabs 1rem; every other option 0.9rem; selected = ink bold */
+/*  - tables 0.9rem, headers bold ink in normal case over a 2px rule     */
+/*  - corners var(--wca-radius); inputs var(--wca-radius-sm)             */
+/*  - one search box, one drop-down (the underlined .wca-inline-select)  */
+/*  - names are links, in link blue                                      */
+/* ==================================================================== */
+.wca-card, .wca-table-container { border-radius: var(--wca-radius); }
+@media (max-width: 767px) { .wca-card, .wca-table-container { border-radius: var(--wca-radius); } }
+
+.wca-intro { font-family: var(--wca-font-body); font-size: 0.95rem; color: var(--wca-text-dim); margin: -0.35rem 0 1.25rem; }
+.wca-h2 { font-family: var(--wca-font-display); font-weight: 700; font-size: 1.35rem; color: var(--wca-text); margin: 2rem 0 0.75rem; }
+
+.wca-format-toggle button, .wca-mode-toggle button, .wca-type-list a, .wca-type-group-pills a, .wca-alpha-strip a { font-size: 0.9rem; font-weight: 600; }
+.wca-section-pills a { font-size: 1rem; }
+
+.wca-datatable { font-size: 0.9rem; }
+
+.wca-search, .dataTables_wrapper .dataTables_filter input {
+    background: var(--wca-surface); border: 1px solid var(--wca-border); border-radius: var(--wca-radius-sm);
+    color: var(--wca-text); font: 400 0.9rem var(--wca-font-body); padding: 0.45rem 0.7rem; box-shadow: none;
+}
+.wca-search:focus, .dataTables_wrapper .dataTables_filter input:focus { outline: 2px solid var(--wca-link); outline-offset: 0; border-color: var(--wca-link); box-shadow: none; }
+.wca-search::placeholder { color: var(--wca-text-dim); }
+
+.wca-compare-link { color: var(--wca-link); }
+.wca-compare-link:hover { color: var(--wca-link-hover); }
+.wca-text-row .wca-format-toggle { margin: 0; flex-wrap: wrap; row-gap: 0.35rem; }

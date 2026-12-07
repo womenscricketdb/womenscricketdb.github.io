@@ -207,7 +207,7 @@
       {
         "Date": "2011/02/26",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2011-02-26-dragons-knights"
@@ -251,15 +251,6 @@
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Runs": "7",
-        "Average": "2.33",
-        "Strike-Rate": "58.33",
-        "Opposition": "Dragons",
-        "Date": "2011/02/26",
-        "Format": "List A"
-      },
-      {
         "Innings": "1",
         "Runs": "7",
         "Average": "7.00",
@@ -275,15 +266,6 @@
         "Strike-Rate": "58.33",
         "Opposition": "Dolphins",
         "Date": "2011/02/13",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "3",
-        "Runs": "7",
-        "Average": "2.33",
-        "Strike-Rate": "58.33",
-        "Opposition": "Dragons",
-        "Date": "2011/02/26",
         "Format": "OVERALL"
       }
     ],
@@ -325,5 +307,89 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Knights",
+        "first": "10/11",
+        "last": "10/11",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2010/10/09",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2010-10-09-knights-heat",
+      "bat": {
+        "runs": "7",
+        "balls": 10
+      },
+      "bowl": "0/30",
+      "field": "1 ct",
+      "note": null
+    },
+    "div1": {
+      "date": "2010/10/09",
+      "team": "Knights",
+      "opposition": "Heat",
+      "format": "List A",
+      "slug": "2010-10-09-knights-heat",
+      "bat": {
+        "runs": "7",
+        "balls": 10
+      },
+      "bowl": "0/30",
+      "field": "1 ct"
+    },
+    "same": true,
+    "latest": {
+      "date": "2011/02/26",
+      "team": "Knights",
+      "opposition": "Dragons",
+      "format": "List A",
+      "slug": "2011-02-26-dragons-knights",
+      "bat": null,
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 3,
+        "List A": 3,
+        "T20": 0
+      },
+      "runs": {
+        "total": 7,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "7",
+        "format": "List A",
+        "date": "2010/10/09",
+        "slug": "2010-10-09-knights-heat",
+        "opposition": "Heat"
+      },
+      "wickets": {
+        "total": 0,
+        "List A": 0,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "0/11",
+        "format": "List A",
+        "date": "2011/02/13",
+        "slug": "2011-02-13-knights-dolphins",
+        "opposition": "Dolphins"
+      },
+      "dismissals": {
+        "total": 1,
+        "caught": 1,
+        "stumped": 0
+      }
+    }
   }
 }

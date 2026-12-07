@@ -475,7 +475,7 @@
       {
         "Date": "2015/11/28",
         "Opponent": "Kei",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "0/26",
         "Fielding": "",
         "Match_Slug": "2015-11-28-kei-heat"
@@ -485,7 +485,7 @@
       {
         "Date": "2016/10/30",
         "Opponent": "Titans",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/30",
         "Fielding": "",
         "Match_Slug": "2016-10-30-heat-titans"
@@ -504,35 +504,26 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2015/11/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "14.29",
         "Opposition": "Badgers",
         "Date": "2016/02/13",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "5",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "55.56",
         "Opposition": "Titans",
         "Date": "2016/10/29",
         "Format": "List A"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "5",
-        "Average": "1.25",
+        "Average": "1.67",
         "Strike-Rate": "33.33",
         "Opposition": "Badgers",
         "Date": "2019/02/23",
@@ -548,63 +539,36 @@
         "Format": "T20"
       },
       {
-        "Innings": "2",
-        "Runs": "5",
-        "Average": "2.50",
-        "Strike-Rate": "38.46",
-        "Opposition": "Titans",
-        "Date": "2016/10/30",
-        "Format": "T20"
-      },
-      {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Kei",
-        "Date": "2015/11/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "14.29",
         "Opposition": "Badgers",
         "Date": "2016/02/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "6",
-        "Average": "2.00",
+        "Average": "3.00",
         "Strike-Rate": "30.00",
         "Opposition": "Badgers",
         "Date": "2016/02/14",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
+        "Innings": "3",
         "Runs": "10",
-        "Average": "2.50",
+        "Average": "3.33",
         "Strike-Rate": "45.45",
         "Opposition": "Titans",
         "Date": "2016/10/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
+        "Innings": "4",
         "Runs": "10",
-        "Average": "2.00",
-        "Strike-Rate": "45.45",
-        "Opposition": "Titans",
-        "Date": "2016/10/30",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "6",
-        "Runs": "10",
-        "Average": "1.67",
+        "Average": "2.50",
         "Strike-Rate": "35.71",
         "Opposition": "Badgers",
         "Date": "2019/02/23",
@@ -703,5 +667,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Heat",
+        "first": "15/16",
+        "last": "18/19",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2015/11/28",
+      "team": "Heat",
+      "opposition": "Kei",
+      "format": "List A",
+      "slug": "2015-11-28-kei-heat",
+      "bat": null,
+      "bowl": "0/26",
+      "field": null,
+      "note": null
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2019/02/23",
+      "team": "Heat",
+      "opposition": "Badgers",
+      "format": "List A",
+      "slug": "2019-02-23-heat-badgers",
+      "bat": {
+        "runs": "0",
+        "balls": 6
+      },
+      "bowl": null,
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 6,
+        "List A": 4,
+        "T20": 2
+      },
+      "runs": {
+        "total": 10,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "5",
+        "format": "T20",
+        "date": "2016/02/14",
+        "slug": "2016-02-14-heat-badgers",
+        "opposition": "Badgers"
+      },
+      "wickets": {
+        "total": 2,
+        "List A": 1,
+        "T20": 1
+      },
+      "best_bowling": {
+        "value": "1/30",
+        "format": "T20",
+        "date": "2016/10/30",
+        "slug": "2016-10-30-heat-titans",
+        "opposition": "Titans"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

@@ -274,5 +274,117 @@
       "Metric": "Last Match",
       "Value": "2016/04/02"
     }
-  ]
+  ],
+  "page": {
+    "city": "Bloemfontein",
+    "homeOf": [],
+    "homeMatches": [
+      {
+        "team": "Lions",
+        "matches": 3,
+        "from": "15/16",
+        "to": "15/16"
+      },
+      {
+        "team": "Warriors",
+        "matches": 1,
+        "from": "15/16",
+        "to": "15/16"
+      },
+      {
+        "team": "Boland",
+        "matches": 1,
+        "from": "15/16",
+        "to": "15/16"
+      }
+    ],
+    "fmt": {
+      "List A": {
+        "matches": 5,
+        "first": "2016/03/29",
+        "last": "2016/04/02",
+        "bf": 2,
+        "ch": 3
+      },
+      "T20": {
+        "matches": 0,
+        "first": null,
+        "last": null,
+        "bf": 0,
+        "ch": 0
+      }
+    },
+    "matches": [
+      {
+        "date": "2016/04/02",
+        "season": "15/16",
+        "format": "List A",
+        "venue": "Johan Volsteedt Oval",
+        "winner": "Cobras",
+        "margin": "98",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2016-04-02-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2016/04/01",
+        "season": "15/16",
+        "format": "List A",
+        "venue": "Johan Volsteedt Oval",
+        "winner": "Lions",
+        "margin": "90",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2016-04-01-boland-lions",
+        "no_scorecard": false,
+        "home_team": "Boland",
+        "away_team": "Lions"
+      },
+      {
+        "date": "2016/03/31",
+        "season": "15/16",
+        "format": "List A",
+        "venue": "Johan Volsteedt Oval",
+        "winner": "Cobras",
+        "margin": "8",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2016-03-31-lions-cobras",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Cobras"
+      },
+      {
+        "date": "2016/03/30",
+        "season": "15/16",
+        "format": "List A",
+        "venue": "Johan Volsteedt Oval",
+        "winner": "Lions",
+        "margin": "4",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2016-03-30-lions-titans",
+        "no_scorecard": false,
+        "home_team": "Lions",
+        "away_team": "Titans"
+      },
+      {
+        "date": "2016/03/29",
+        "season": "15/16",
+        "format": "List A",
+        "venue": "Johan Volsteedt Oval",
+        "winner": "Dragons",
+        "margin": "5",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2016-03-29-warriors-dragons",
+        "no_scorecard": false,
+        "home_team": "Warriors",
+        "away_team": "Dragons"
+      }
+    ]
+  }
 }

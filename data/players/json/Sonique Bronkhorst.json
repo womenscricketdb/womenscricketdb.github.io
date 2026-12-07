@@ -227,7 +227,7 @@
       {
         "Date": "2021/03/01",
         "Opponent": "Iinyathi",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/24",
         "Fielding": "",
         "Match_Slug": "2021-03-01-iinyathi-dragons"
@@ -251,7 +251,7 @@
       {
         "Date": "2021/02/23",
         "Opponent": "Dolphins",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "1/26",
         "Fielding": "",
         "Match_Slug": "2021-02-23-dolphins-dragons"
@@ -262,74 +262,38 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2021/02/23",
-        "Format": "List A"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "25.00",
         "Opposition": "Iinyathi",
         "Date": "2021/02/26",
         "Format": "List A"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "26.67",
         "Opposition": "Dolphins",
         "Date": "2021/02/28",
-        "Format": "List A"
-      },
-      {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "1.00",
-        "Strike-Rate": "26.67",
-        "Opposition": "Iinyathi",
-        "Date": "2021/03/01",
         "Format": "List A"
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dolphins",
-        "Date": "2021/02/23",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "2",
         "Runs": "1",
-        "Average": "0.50",
+        "Average": "1.00",
         "Strike-Rate": "25.00",
         "Opposition": "Iinyathi",
         "Date": "2021/02/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
+        "Innings": "2",
         "Runs": "4",
-        "Average": "1.33",
+        "Average": "2.00",
         "Strike-Rate": "26.67",
         "Opposition": "Dolphins",
         "Date": "2021/02/28",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "4",
-        "Runs": "4",
-        "Average": "1.00",
-        "Strike-Rate": "26.67",
-        "Opposition": "Iinyathi",
-        "Date": "2021/03/01",
         "Format": "OVERALL"
       }
     ],
@@ -407,5 +371,74 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dragons",
+        "first": "20/21",
+        "last": "20/21",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2021/02/23",
+      "team": "Dragons",
+      "opposition": "Dolphins",
+      "format": "List A",
+      "slug": "2021-02-23-dolphins-dragons",
+      "bat": null,
+      "bowl": "1/26",
+      "field": null,
+      "note": "no_divisions"
+    },
+    "div1": null,
+    "same": false,
+    "latest": {
+      "date": "2021/03/01",
+      "team": "Dragons",
+      "opposition": "Iinyathi",
+      "format": "List A",
+      "slug": "2021-03-01-iinyathi-dragons",
+      "bat": null,
+      "bowl": "1/24",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "runs": {
+        "total": 4,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": {
+        "value": "3",
+        "format": "List A",
+        "date": "2021/02/28",
+        "slug": "2021-02-28-dolphins-dragons",
+        "opposition": "Dolphins"
+      },
+      "wickets": {
+        "total": 4,
+        "List A": 4,
+        "T20": 0
+      },
+      "best_bowling": {
+        "value": "1/14",
+        "format": "List A",
+        "date": "2021/02/26",
+        "slug": "2021-02-26-iinyathi-dragons",
+        "opposition": "Iinyathi"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }

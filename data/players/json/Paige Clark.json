@@ -126,7 +126,7 @@
       {
         "Date": "2025/11/09",
         "Opponent": "Dragons",
-        "Batting": "0 (0)",
+        "Batting": "–",
         "Bowling": "2/9",
         "Fielding": "",
         "Match_Slug": "2025-11-09-dolphins-dragons"
@@ -134,26 +134,7 @@
     ]
   },
   "progression": {
-    "batting": [
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2025/11/09",
-        "Format": "T20"
-      },
-      {
-        "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "-",
-        "Opposition": "Dragons",
-        "Date": "2025/11/09",
-        "Format": "OVERALL"
-      }
-    ],
+    "batting": [],
     "bowling": [
       {
         "Innings": "1",
@@ -174,5 +155,77 @@
         "Format": "OVERALL"
       }
     ]
+  },
+  "profile": {
+    "teams": [
+      {
+        "team": "Dolphins",
+        "first": "25/26",
+        "last": "25/26",
+        "captain": []
+      }
+    ],
+    "debut": {
+      "date": "2025/11/09",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2025-11-09-dolphins-dragons",
+      "bat": null,
+      "bowl": "2/9",
+      "field": null,
+      "note": null
+    },
+    "div1": {
+      "date": "2025/11/09",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2025-11-09-dolphins-dragons",
+      "bat": null,
+      "bowl": "2/9",
+      "field": null
+    },
+    "same": true,
+    "latest": {
+      "date": "2025/11/09",
+      "team": "Dolphins",
+      "opposition": "Dragons",
+      "format": "T20",
+      "slug": "2025-11-09-dolphins-dragons",
+      "bat": null,
+      "bowl": "2/9",
+      "field": null
+    },
+    "tiles": {
+      "matches": {
+        "total": 1,
+        "List A": 0,
+        "T20": 1
+      },
+      "runs": {
+        "total": 0,
+        "hundreds": 0,
+        "fifties": 0
+      },
+      "highest": null,
+      "wickets": {
+        "total": 2,
+        "List A": 0,
+        "T20": 2
+      },
+      "best_bowling": {
+        "value": "2/9",
+        "format": "T20",
+        "date": "2025/11/09",
+        "slug": "2025-11-09-dolphins-dragons",
+        "opposition": "Dragons"
+      },
+      "dismissals": {
+        "total": 0,
+        "caught": 0,
+        "stumped": 0
+      }
+    }
   }
 }
