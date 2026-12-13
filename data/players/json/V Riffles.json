@@ -395,7 +395,8 @@
         "Batting": "0 (20)",
         "Bowling": "0/64",
         "Fielding": "",
-        "Match_Slug": "2007-11-25-knights-heat"
+        "Match_Slug": "2007-11-25-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2007/11/10",
@@ -403,7 +404,8 @@
         "Batting": "3 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-10-heat-eastern-storm"
+        "Match_Slug": "2007-11-10-heat-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2007/11/03",
@@ -411,7 +413,8 @@
         "Batting": "4 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-03-heat-lions"
+        "Match_Slug": "2007-11-03-heat-lions",
+        "Role": ""
       },
       {
         "Date": "2007/03/25",
@@ -419,7 +422,8 @@
         "Batting": "1 (9)",
         "Bowling": "0/21",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-03-25-heat-knights"
+        "Match_Slug": "2007-03-25-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2007/03/17",
@@ -427,7 +431,8 @@
         "Batting": "0 (7)",
         "Bowling": "2/26",
         "Fielding": "",
-        "Match_Slug": "2007-03-17-heat-badgers"
+        "Match_Slug": "2007-03-17-heat-badgers",
+        "Role": ""
       },
       {
         "Date": "2007/02/24",
@@ -435,7 +440,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-02-24-heat-cobras"
+        "Match_Slug": "2007-02-24-heat-cobras",
+        "Role": ""
       },
       {
         "Date": "2007/02/10",
@@ -443,7 +449,8 @@
         "Batting": "0 (6)",
         "Bowling": "0/4",
         "Fielding": "",
-        "Match_Slug": "2007-02-10-heat-warriors"
+        "Match_Slug": "2007-02-10-heat-warriors",
+        "Role": ""
       },
       {
         "Date": "2007/01/28",
@@ -451,7 +458,8 @@
         "Batting": "0* (4)",
         "Bowling": "1/28",
         "Fielding": "",
-        "Match_Slug": "2007-01-28-iinyathi-heat"
+        "Match_Slug": "2007-01-28-iinyathi-heat",
+        "Role": ""
       },
       {
         "Date": "2007/01/14",
@@ -459,7 +467,8 @@
         "Batting": "–",
         "Bowling": "1/23",
         "Fielding": "",
-        "Match_Slug": "2007-01-14-boland-heat"
+        "Match_Slug": "2007-01-14-boland-heat",
+        "Role": ""
       }
     ]
   },
@@ -752,6 +761,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/25",
       "team": "Heat",

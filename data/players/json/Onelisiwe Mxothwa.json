@@ -501,7 +501,8 @@
         "Batting": "1 (2)",
         "Bowling": "1/6",
         "Fielding": "",
-        "Match_Slug": "2026-04-03-knights-iinyathi"
+        "Match_Slug": "2026-04-03-knights-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2026/04/02",
@@ -509,7 +510,8 @@
         "Batting": "6 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-02-iinyathi-tuskers"
+        "Match_Slug": "2026-04-02-iinyathi-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/04/01",
@@ -517,7 +519,8 @@
         "Batting": "4 (13)",
         "Bowling": "0/72",
         "Fielding": "2 ct",
-        "Match_Slug": "2026-04-01-iinyathi-rhinos"
+        "Match_Slug": "2026-04-01-iinyathi-rhinos",
+        "Role": ""
       },
       {
         "Date": "2026/03/31",
@@ -525,7 +528,8 @@
         "Batting": "8 (21)",
         "Bowling": "0/21",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-03-31-iinyathi-limpopo-lillies"
+        "Match_Slug": "2026-03-31-iinyathi-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/11/01",
@@ -533,7 +537,8 @@
         "Batting": "3 (10)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2025-11-01-boland-iinyathi"
+        "Match_Slug": "2025-11-01-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2025/10/18",
@@ -541,7 +546,8 @@
         "Batting": "20* (48)",
         "Bowling": "0/28",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-iinyathi-warriors"
+        "Match_Slug": "2025-10-18-iinyathi-warriors",
+        "Role": ""
       }
     ],
     "T20": [
@@ -551,7 +557,8 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2025-10-31-boland-iinyathi"
+        "Match_Slug": "2025-10-31-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2025/10/19",
@@ -559,7 +566,8 @@
         "Batting": "1* (6)",
         "Bowling": "1/10",
         "Fielding": "",
-        "Match_Slug": "2025-10-19-iinyathi-warriors"
+        "Match_Slug": "2025-10-19-iinyathi-warriors",
+        "Role": ""
       }
     ]
   },
@@ -846,6 +854,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/04/03",
       "team": "Iinyathi",

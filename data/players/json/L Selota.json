@@ -418,7 +418,8 @@
         "Batting": "0* (0)",
         "Bowling": "1/10",
         "Fielding": "",
-        "Match_Slug": "2020-02-22-limpopo-lillies-heat"
+        "Match_Slug": "2020-02-22-limpopo-lillies-heat",
+        "Role": ""
       },
       {
         "Date": "2020/02/01",
@@ -426,7 +427,8 @@
         "Batting": "0 (3)",
         "Bowling": "1/10",
         "Fielding": "1 ct",
-        "Match_Slug": "2020-02-01-tuskers-limpopo-lillies"
+        "Match_Slug": "2020-02-01-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/10/26",
@@ -434,7 +436,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/30",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-10-26-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2019-10-26-limpopo-lillies-eastern-storm",
+        "Role": ""
       }
     ],
     "T20": [
@@ -444,7 +447,8 @@
         "Batting": "–",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2020-02-23-limpopo-lillies-heat"
+        "Match_Slug": "2020-02-23-limpopo-lillies-heat",
+        "Role": ""
       },
       {
         "Date": "2020/02/02",
@@ -452,7 +456,8 @@
         "Batting": "–",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2020-02-02-tuskers-limpopo-lillies"
+        "Match_Slug": "2020-02-02-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/24",
@@ -460,7 +465,8 @@
         "Batting": "1 (2)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies"
+        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -675,6 +681,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2020/02/23",
       "team": "Limpopo Lillies",

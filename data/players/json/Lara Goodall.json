@@ -67,19 +67,19 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Warriors",
+        "Innings": "5",
+        "Runs": "47",
+        "Average": "11.75",
+        "Strike-Rate": "65.28"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Kei",
         "Innings": "3",
         "Runs": "18",
         "Average": "6.00",
         "Strike-Rate": "45.00"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Warriors",
-        "Innings": "4",
-        "Runs": "15",
-        "Average": "5.00",
-        "Strike-Rate": "51.72"
       },
       {
         "Format": "T20",
@@ -144,6 +144,14 @@
         "Runs": "3",
         "Average": "3.00",
         "Strike-Rate": "50.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Warriors",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "-",
+        "Strike-Rate": "16.67"
       }
     ],
     "byVenue": [
@@ -277,6 +285,14 @@
       },
       {
         "Format": "List A",
+        "Venue": "UCT Bowl",
+        "Innings": "1",
+        "Runs": "32",
+        "Average": "32.00",
+        "Strike-Rate": "74.42"
+      },
+      {
+        "Format": "List A",
         "Venue": "St. Andrews Vossie",
         "Innings": "2",
         "Runs": "31",
@@ -325,14 +341,6 @@
       },
       {
         "Format": "List A",
-        "Venue": "Sinovich Park",
-        "Innings": "1",
-        "Runs": "16",
-        "Average": "16.00",
-        "Strike-Rate": "59.26"
-      },
-      {
-        "Format": "List A",
         "Venue": "St Andrews A",
         "Innings": "3",
         "Runs": "14",
@@ -350,10 +358,10 @@
       {
         "Format": "T20",
         "Venue": "Newlands Stadium",
-        "Innings": "13",
-        "Runs": "254",
-        "Average": "21.17",
-        "Strike-Rate": "111.89"
+        "Innings": "14",
+        "Runs": "256",
+        "Average": "21.33",
+        "Strike-Rate": "107.11"
       },
       {
         "Format": "T20",
@@ -479,23 +487,23 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "82",
-        "Runs": "1857",
+        "Innings": "83",
+        "Runs": "1889",
         "High Score": "111",
-        "Average": "25.79",
+        "Average": "25.88",
         "50s": "12",
         "100s": "1",
-        "Strike Rate*": "67.06"
+        "Strike Rate*": "67.18"
       },
       {
         "Format": "T20",
-        "Innings": "53",
-        "Runs": "922",
+        "Innings": "54",
+        "Runs": "924",
         "High Score": "60",
-        "Average": "18.82",
+        "Average": "18.86",
         "50s": "2",
         "100s": "0",
-        "Strike Rate*": "99.46"
+        "Strike Rate*": "98.40"
       }
     ],
     "top5": [
@@ -1038,30 +1046,30 @@
       },
       {
         "Season": "26/27",
-        "Matches": "4",
-        "Innings": "4",
+        "Matches": "5",
+        "Innings": "5",
         "Not Out": "1",
-        "Runs": "84",
+        "Runs": "116",
         "Highest Score": "58*",
-        "Average": "28.00",
-        "Strike-Rate": "53.50",
+        "Average": "29.00",
+        "Strike-Rate": "58.00",
         "100s": "0",
         "50s": "1",
         "0s": "0",
-        "4s": "8",
-        "6s": "1",
+        "4s": "10",
+        "6s": "2",
         "Teams": "Cobras",
         "Format": "List A"
       },
       {
         "Season": "26/27",
-        "Matches": "4",
-        "Innings": "4",
-        "Not Out": "0",
-        "Runs": "60",
+        "Matches": "5",
+        "Innings": "5",
+        "Not Out": "1",
+        "Runs": "62",
         "Highest Score": "17",
-        "Average": "15.00",
-        "Strike-Rate": "92.31",
+        "Average": "15.50",
+        "Strike-Rate": "80.52",
         "100s": "0",
         "50s": "0",
         "0s": "0",
@@ -1664,7 +1672,7 @@
     "career": [
       {
         "Format": "List A",
-        "Catches": "33",
+        "Catches": "34",
         "Stumpings": "0",
         "Matches as Wicketkeeper": "0",
         "Matches as Captain": "0"
@@ -1681,25 +1689,25 @@
       {
         "Format": "List A",
         "Teams Represented": "Cobras",
-        "Total Matches": "96",
+        "Total Matches": "97",
         "First Match": "2011/10/08",
-        "Last Match": "2026/11/21",
+        "Last Match": "2026/12/12",
         "Career Span": "2011 - 2026"
       },
       {
         "Format": "T20",
         "Teams Represented": "Cobras",
-        "Total Matches": "55",
+        "Total Matches": "56",
         "First Match": "2012/10/07",
-        "Last Match": "2026/11/22",
+        "Last Match": "2026/12/13",
         "Career Span": "2012 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Cobras",
-        "Total Matches": "151",
+        "Total Matches": "153",
         "First Match": "2011/10/08",
-        "Last Match": "2026/11/22",
+        "Last Match": "2026/12/13",
         "Career Span": "2011 - 2026"
       }
     ]
@@ -1707,12 +1715,22 @@
   "matches": {
     "List A": [
       {
+        "Date": "2026/12/12",
+        "Opponent": "Warriors",
+        "Batting": "32 (43)",
+        "Bowling": "–",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-12-12-cobras-warriors",
+        "Role": ""
+      },
+      {
         "Date": "2026/11/21",
         "Opponent": "Dolphins",
         "Batting": "17 (35)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-11-21-cobras-dolphins"
+        "Match_Slug": "2026-11-21-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2026/10/24",
@@ -1720,7 +1738,8 @@
         "Batting": "58* (91)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-24-titans-cobras"
+        "Match_Slug": "2026-10-24-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/17",
@@ -1728,7 +1747,8 @@
         "Batting": "3 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-17-lions-cobras"
+        "Match_Slug": "2026-10-17-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/03",
@@ -1736,7 +1756,8 @@
         "Batting": "6 (17)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-03-cobras-badgers"
+        "Match_Slug": "2026-10-03-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/03/15",
@@ -1744,7 +1765,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-15-lions-cobras"
+        "Match_Slug": "2026-03-15-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/03/07",
@@ -1752,7 +1774,8 @@
         "Batting": "42 (65)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-07-dolphins-cobras"
+        "Match_Slug": "2026-03-07-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/11/22",
@@ -1760,7 +1783,8 @@
         "Batting": "26 (36)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-22-lions-cobras"
+        "Match_Slug": "2025-11-22-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/11/15",
@@ -1768,7 +1792,8 @@
         "Batting": "1 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-15-cobras-dolphins"
+        "Match_Slug": "2025-11-15-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2025/11/01",
@@ -1776,7 +1801,8 @@
         "Batting": "26 (27)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-11-01-dragons-cobras"
+        "Match_Slug": "2025-11-01-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/10/25",
@@ -1784,7 +1810,8 @@
         "Batting": "111 (145)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-25-cobras-titans"
+        "Match_Slug": "2025-10-25-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2025/03/22",
@@ -1792,7 +1819,8 @@
         "Batting": "31* (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-22-cobras-dolphins"
+        "Match_Slug": "2025-03-22-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2025/03/08",
@@ -1800,7 +1828,8 @@
         "Batting": "13 (31)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-08-cobras-badgers"
+        "Match_Slug": "2025-03-08-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2025/03/01",
@@ -1808,7 +1837,8 @@
         "Batting": "75 (80)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-01-dolphins-cobras"
+        "Match_Slug": "2025-03-01-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2024/11/23",
@@ -1816,7 +1846,8 @@
         "Batting": "53* (81)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-23-knights-cobras"
+        "Match_Slug": "2024-11-23-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2024/11/16",
@@ -1824,7 +1855,8 @@
         "Batting": "31 (31)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-16-lions-cobras"
+        "Match_Slug": "2024-11-16-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2024/10/19",
@@ -1832,7 +1864,8 @@
         "Batting": "58 (58)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-10-19-titans-cobras"
+        "Match_Slug": "2024-10-19-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2024/10/12",
@@ -1840,7 +1873,8 @@
         "Batting": "2 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-10-12-cobras-knights"
+        "Match_Slug": "2024-10-12-cobras-knights",
+        "Role": ""
       },
       {
         "Date": "2024/03/23",
@@ -1848,7 +1882,8 @@
         "Batting": "20 (29)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-03-23-cobras-lions"
+        "Match_Slug": "2024-03-23-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2023/04/01",
@@ -1856,7 +1891,8 @@
         "Batting": "9 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-04-01-lions-cobras"
+        "Match_Slug": "2023-04-01-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2023/03/18",
@@ -1864,7 +1900,8 @@
         "Batting": "2 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-03-18-cobras-lions"
+        "Match_Slug": "2023-03-18-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2022/12/03",
@@ -1872,7 +1909,8 @@
         "Batting": "70 (81)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-12-03-cobras-dragons"
+        "Match_Slug": "2022-12-03-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2022/11/26",
@@ -1880,7 +1918,8 @@
         "Batting": "5 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-11-26-badgers-cobras"
+        "Match_Slug": "2022-11-26-badgers-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/10/22",
@@ -1888,7 +1927,8 @@
         "Batting": "33 (47)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-10-22-cobras-badgers"
+        "Match_Slug": "2022-10-22-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2022/10/01",
@@ -1896,7 +1936,8 @@
         "Batting": "24 (32)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-10-01-dragons-cobras"
+        "Match_Slug": "2022-10-01-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/09/24",
@@ -1904,7 +1945,8 @@
         "Batting": "38 (45)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-09-24-titans-cobras"
+        "Match_Slug": "2022-09-24-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2021/10/24",
@@ -1912,7 +1954,8 @@
         "Batting": "80 (78)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2021-10-24-dolphins-cobras"
+        "Match_Slug": "2021-10-24-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2021/10/23",
@@ -1920,7 +1963,8 @@
         "Batting": "10 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2021-10-23-titans-cobras"
+        "Match_Slug": "2021-10-23-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2020/03/07",
@@ -1928,7 +1972,8 @@
         "Batting": "62 (91)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-03-07-dolphins-cobras"
+        "Match_Slug": "2020-03-07-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2020/02/29",
@@ -1936,7 +1981,8 @@
         "Batting": "32 (28)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-02-29-dragons-cobras"
+        "Match_Slug": "2020-02-29-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2020/02/08",
@@ -1944,7 +1990,8 @@
         "Batting": "1 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-02-08-cobras-lions"
+        "Match_Slug": "2020-02-08-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2019/11/30",
@@ -1952,7 +1999,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-30-knights-cobras"
+        "Match_Slug": "2019-11-30-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/11/23",
@@ -1960,7 +2008,8 @@
         "Batting": "2 (5)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2019-11-23-cobras-dolphins"
+        "Match_Slug": "2019-11-23-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2019/11/16",
@@ -1968,7 +2017,8 @@
         "Batting": "43 (69)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2019-11-16-cobras-titans"
+        "Match_Slug": "2019-11-16-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2019/11/02",
@@ -1976,7 +2026,8 @@
         "Batting": "1 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-02-cobras-dragons"
+        "Match_Slug": "2019-11-02-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2019/03/29",
@@ -1984,7 +2035,8 @@
         "Batting": "29 (54)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-03-29-dragons-cobras"
+        "Match_Slug": "2019-03-29-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/03/28",
@@ -1992,7 +2044,8 @@
         "Batting": "31 (51)",
         "Bowling": "3/22",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-03-28-titans-cobras"
+        "Match_Slug": "2019-03-28-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/03/26",
@@ -2000,7 +2053,8 @@
         "Batting": "2 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-03-26-boland-cobras"
+        "Match_Slug": "2019-03-26-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/03/25",
@@ -2008,7 +2062,8 @@
         "Batting": "8 (13)",
         "Bowling": "0/25",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-03-25-knights-cobras"
+        "Match_Slug": "2019-03-25-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/01/12",
@@ -2016,7 +2071,8 @@
         "Batting": "3 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-01-12-boland-cobras"
+        "Match_Slug": "2019-01-12-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/12/01",
@@ -2024,7 +2080,8 @@
         "Batting": "10 (21)",
         "Bowling": "3/9",
         "Fielding": "3 ct",
-        "Match_Slug": "2018-12-01-cobras-lions"
+        "Match_Slug": "2018-12-01-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2018/11/17",
@@ -2032,7 +2089,8 @@
         "Batting": "15 (31)",
         "Bowling": "2/26",
         "Fielding": "",
-        "Match_Slug": "2018-11-17-cobras-titans"
+        "Match_Slug": "2018-11-17-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2018/10/27",
@@ -2040,7 +2098,8 @@
         "Batting": "33 (29)",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2018-10-27-dragons-cobras"
+        "Match_Slug": "2018-10-27-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/08",
@@ -2048,7 +2107,8 @@
         "Batting": "6 (18)",
         "Bowling": "2/32",
         "Fielding": "",
-        "Match_Slug": "2018-04-08-lions-cobras"
+        "Match_Slug": "2018-04-08-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/07",
@@ -2056,7 +2116,8 @@
         "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2018-04-07-titans-cobras"
+        "Match_Slug": "2018-04-07-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/06",
@@ -2064,7 +2125,8 @@
         "Batting": "23 (62)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2018-04-06-dragons-cobras"
+        "Match_Slug": "2018-04-06-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/05",
@@ -2072,7 +2134,8 @@
         "Batting": "2* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-04-05-boland-cobras"
+        "Match_Slug": "2018-04-05-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/04",
@@ -2080,7 +2143,8 @@
         "Batting": "15 (36)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-04-04-knights-cobras"
+        "Match_Slug": "2018-04-04-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/02/24",
@@ -2088,7 +2152,8 @@
         "Batting": "31 (82)",
         "Bowling": "3/12",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-02-24-cobras-dragons"
+        "Match_Slug": "2018-02-24-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/02/10",
@@ -2096,7 +2161,8 @@
         "Batting": "16 (32)",
         "Bowling": "0/6",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-02-10-cobras-knights"
+        "Match_Slug": "2018-02-10-cobras-knights",
+        "Role": ""
       },
       {
         "Date": "2018/01/27",
@@ -2104,7 +2170,8 @@
         "Batting": "11 (23)",
         "Bowling": "0/34",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-01-27-titans-cobras"
+        "Match_Slug": "2018-01-27-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/01/20",
@@ -2112,7 +2179,8 @@
         "Batting": "19 (31)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2018-01-20-lions-cobras"
+        "Match_Slug": "2018-01-20-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2017/11/25",
@@ -2120,7 +2188,8 @@
         "Batting": "42 (43)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2017-11-25-iinyathi-cobras"
+        "Match_Slug": "2017-11-25-iinyathi-cobras",
+        "Role": ""
       },
       {
         "Date": "2017/04/03",
@@ -2128,7 +2197,8 @@
         "Batting": "4 (5)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2017-04-03-titans-cobras"
+        "Match_Slug": "2017-04-03-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2017/03/31",
@@ -2136,7 +2206,8 @@
         "Batting": "4 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-03-31-warriors-cobras"
+        "Match_Slug": "2017-03-31-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2017/03/30",
@@ -2144,7 +2215,8 @@
         "Batting": "74 (63)",
         "Bowling": "1/39",
         "Fielding": "",
-        "Match_Slug": "2017-03-30-iinyathi-cobras"
+        "Match_Slug": "2017-03-30-iinyathi-cobras",
+        "Role": ""
       },
       {
         "Date": "2017/02/25",
@@ -2152,7 +2224,8 @@
         "Batting": "24 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-25-boland-cobras"
+        "Match_Slug": "2017-02-25-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2016/04/02",
@@ -2160,7 +2233,8 @@
         "Batting": "2 (11)",
         "Bowling": "2/1",
         "Fielding": "",
-        "Match_Slug": "2016-04-02-lions-cobras"
+        "Match_Slug": "2016-04-02-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2016/04/01",
@@ -2168,7 +2242,8 @@
         "Batting": "86* (74)",
         "Bowling": "2/33",
         "Fielding": "",
-        "Match_Slug": "2016-04-01-dragons-cobras"
+        "Match_Slug": "2016-04-01-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2016/03/31",
@@ -2176,7 +2251,8 @@
         "Batting": "7 (23)",
         "Bowling": "1/21",
         "Fielding": "",
-        "Match_Slug": "2016-03-31-lions-cobras"
+        "Match_Slug": "2016-03-31-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2016/03/30",
@@ -2184,7 +2260,8 @@
         "Batting": "46* (41)",
         "Bowling": "3/6",
         "Fielding": "2 ct",
-        "Match_Slug": "2016-03-30-dolphins-cobras"
+        "Match_Slug": "2016-03-30-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2016/03/29",
@@ -2192,7 +2269,8 @@
         "Batting": "23 (56)",
         "Bowling": "0/1",
         "Fielding": "",
-        "Match_Slug": "2016-03-29-titans-cobras"
+        "Match_Slug": "2016-03-29-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2016/02/27",
@@ -2200,7 +2278,8 @@
         "Batting": "35 (89)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2016-02-27-cobras-boland"
+        "Match_Slug": "2016-02-27-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2016/01/16",
@@ -2208,7 +2287,8 @@
         "Batting": "60 (103)",
         "Bowling": "1/21",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-01-16-dragons-cobras"
+        "Match_Slug": "2016-01-16-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/11/07",
@@ -2216,7 +2296,8 @@
         "Batting": "16 (27)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2015-11-07-titans-cobras"
+        "Match_Slug": "2015-11-07-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/10/17",
@@ -2224,7 +2305,8 @@
         "Batting": "42 (99)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-10-17-knights-cobras"
+        "Match_Slug": "2015-10-17-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/04/11",
@@ -2232,7 +2314,8 @@
         "Batting": "27 (58)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-04-11-titans-cobras"
+        "Match_Slug": "2015-04-11-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/04/10",
@@ -2240,7 +2323,8 @@
         "Batting": "2 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-04-10-boland-cobras"
+        "Match_Slug": "2015-04-10-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/04/09",
@@ -2248,7 +2332,8 @@
         "Batting": "6* (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-04-09-titans-cobras"
+        "Match_Slug": "2015-04-09-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/04/07",
@@ -2256,7 +2341,8 @@
         "Batting": "11 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-04-07-warriors-cobras"
+        "Match_Slug": "2015-04-07-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2014/12/06",
@@ -2264,7 +2350,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-12-06-boland-cobras"
+        "Match_Slug": "2014-12-06-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2014/11/15",
@@ -2272,7 +2359,8 @@
         "Batting": "53 (62)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-15-cobras-titans"
+        "Match_Slug": "2014-11-15-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2014/03/15",
@@ -2280,7 +2368,8 @@
         "Batting": "4 (13)",
         "Bowling": "1/21",
         "Fielding": "",
-        "Match_Slug": "2014-03-15-dolphins-cobras"
+        "Match_Slug": "2014-03-15-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2014/03/08",
@@ -2288,7 +2377,8 @@
         "Batting": "1 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-03-08-cobras-titans"
+        "Match_Slug": "2014-03-08-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2014/02/02",
@@ -2296,7 +2386,8 @@
         "Batting": "12 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-02-cobras-badgers"
+        "Match_Slug": "2014-02-02-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2014/02/01",
@@ -2304,7 +2395,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2014-02-01-cobras-warriors"
+        "Match_Slug": "2014-02-01-cobras-warriors",
+        "Role": ""
       },
       {
         "Date": "2014/01/26",
@@ -2312,7 +2404,8 @@
         "Batting": "10* (11)",
         "Bowling": "1/24",
         "Fielding": "",
-        "Match_Slug": "2014-01-26-boland-cobras"
+        "Match_Slug": "2014-01-26-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2014/01/12",
@@ -2320,7 +2413,8 @@
         "Batting": "8 (17)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2014-01-12-cobras-iinyathi"
+        "Match_Slug": "2014-01-12-cobras-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2014/01/11",
@@ -2328,7 +2422,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-01-11-cobras-kei"
+        "Match_Slug": "2014-01-11-cobras-kei",
+        "Role": ""
       },
       {
         "Date": "2013/11/03",
@@ -2336,7 +2431,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/51",
         "Fielding": "",
-        "Match_Slug": "2013-11-03-cobras-boland"
+        "Match_Slug": "2013-11-03-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2013/04/13",
@@ -2344,7 +2440,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-04-13-lions-cobras"
+        "Match_Slug": "2013-04-13-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2013/04/06",
@@ -2352,7 +2449,8 @@
         "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2013-04-06-cobras-titans"
+        "Match_Slug": "2013-04-06-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2013/03/23",
@@ -2360,7 +2458,8 @@
         "Batting": "1 (3)",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2013-03-23-cobras-boland"
+        "Match_Slug": "2013-03-23-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2013/03/10",
@@ -2368,7 +2467,8 @@
         "Batting": "–",
         "Bowling": "2/0",
         "Fielding": "",
-        "Match_Slug": "2013-03-10-cobras-kei"
+        "Match_Slug": "2013-03-10-cobras-kei",
+        "Role": ""
       },
       {
         "Date": "2013/02/23",
@@ -2376,7 +2476,8 @@
         "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2013-02-23-badgers-cobras"
+        "Match_Slug": "2013-02-23-badgers-cobras",
+        "Role": ""
       },
       {
         "Date": "2013/02/10",
@@ -2384,7 +2485,8 @@
         "Batting": "–",
         "Bowling": "3/34",
         "Fielding": "",
-        "Match_Slug": "2013-02-10-iinyathi-cobras"
+        "Match_Slug": "2013-02-10-iinyathi-cobras",
+        "Role": ""
       },
       {
         "Date": "2013/02/09",
@@ -2392,7 +2494,8 @@
         "Batting": "–",
         "Bowling": "4/27",
         "Fielding": "2 ct",
-        "Match_Slug": "2013-02-09-warriors-cobras"
+        "Match_Slug": "2013-02-09-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2013/01/27",
@@ -2400,7 +2503,8 @@
         "Batting": "16 (28)",
         "Bowling": "1/8",
         "Fielding": "2 ct",
-        "Match_Slug": "2013-01-27-kei-cobras"
+        "Match_Slug": "2013-01-27-kei-cobras",
+        "Role": ""
       },
       {
         "Date": "2013/01/12",
@@ -2408,7 +2512,8 @@
         "Batting": "–",
         "Bowling": "1/1",
         "Fielding": "",
-        "Match_Slug": "2013-01-12-cobras-badgers"
+        "Match_Slug": "2013-01-12-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2012/11/24",
@@ -2416,7 +2521,8 @@
         "Batting": "0 (0)",
         "Bowling": "1/23",
         "Fielding": "",
-        "Match_Slug": "2012-11-24-cobras-warriors"
+        "Match_Slug": "2012-11-24-cobras-warriors",
+        "Role": ""
       },
       {
         "Date": "2012/11/10",
@@ -2424,7 +2530,8 @@
         "Batting": "0* (0)",
         "Bowling": "0/18",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-11-10-boland-cobras"
+        "Match_Slug": "2012-11-10-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2012/03/11",
@@ -2432,7 +2539,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-03-11-cobras-kei"
+        "Match_Slug": "2012-03-11-cobras-kei",
+        "Role": ""
       },
       {
         "Date": "2012/01/29",
@@ -2440,7 +2548,8 @@
         "Batting": "1 (8)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2012-01-29-kei-cobras"
+        "Match_Slug": "2012-01-29-kei-cobras",
+        "Role": ""
       },
       {
         "Date": "2012/01/14",
@@ -2448,7 +2557,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-01-14-cobras-badgers"
+        "Match_Slug": "2012-01-14-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2011/11/06",
@@ -2456,7 +2566,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-11-06-cobras-iinyathi"
+        "Match_Slug": "2011-11-06-cobras-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2011/11/05",
@@ -2464,7 +2575,8 @@
         "Batting": "0* (2)",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2011-11-05-cobras-warriors"
+        "Match_Slug": "2011-11-05-cobras-warriors",
+        "Role": ""
       },
       {
         "Date": "2011/10/08",
@@ -2472,17 +2584,28 @@
         "Batting": "–",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2011-10-08-boland-cobras"
+        "Match_Slug": "2011-10-08-boland-cobras",
+        "Role": ""
       }
     ],
     "T20": [
+      {
+        "Date": "2026/12/13",
+        "Opponent": "Warriors",
+        "Batting": "2* (12)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-12-13-cobras-warriors",
+        "Role": ""
+      },
       {
         "Date": "2026/11/22",
         "Opponent": "Dolphins",
         "Batting": "15 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-22-cobras-dolphins"
+        "Match_Slug": "2026-11-22-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2026/10/25",
@@ -2490,7 +2613,8 @@
         "Batting": "17 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-25-titans-cobras"
+        "Match_Slug": "2026-10-25-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/18",
@@ -2498,7 +2622,8 @@
         "Batting": "16 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-18-lions-cobras"
+        "Match_Slug": "2026-10-18-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/04",
@@ -2506,7 +2631,8 @@
         "Batting": "12 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-04-cobras-badgers"
+        "Match_Slug": "2026-10-04-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/03/13",
@@ -2514,7 +2640,8 @@
         "Batting": "20 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-13-lions-cobras"
+        "Match_Slug": "2026-03-13-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/03/08",
@@ -2522,7 +2649,8 @@
         "Batting": "30 (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-08-dolphins-cobras"
+        "Match_Slug": "2026-03-08-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/11/23",
@@ -2530,7 +2658,8 @@
         "Batting": "4 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-23-lions-cobras"
+        "Match_Slug": "2025-11-23-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/11/16",
@@ -2538,7 +2667,8 @@
         "Batting": "22 (21)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-11-16-cobras-dolphins"
+        "Match_Slug": "2025-11-16-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2025/11/02",
@@ -2546,7 +2676,8 @@
         "Batting": "60 (37)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-02-dragons-cobras"
+        "Match_Slug": "2025-11-02-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/10/26",
@@ -2554,7 +2685,8 @@
         "Batting": "8 (6)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-10-26-cobras-titans"
+        "Match_Slug": "2025-10-26-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2025/03/23",
@@ -2562,7 +2694,8 @@
         "Batting": "7 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-23-cobras-dolphins"
+        "Match_Slug": "2025-03-23-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2025/03/09",
@@ -2570,7 +2703,8 @@
         "Batting": "20 (12)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-09-cobras-badgers"
+        "Match_Slug": "2025-03-09-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2025/02/23",
@@ -2578,7 +2712,8 @@
         "Batting": "18 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-02-23-cobras-lions"
+        "Match_Slug": "2025-02-23-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2024/11/24",
@@ -2586,7 +2721,8 @@
         "Batting": "13 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-24-knights-cobras"
+        "Match_Slug": "2024-11-24-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2024/11/17",
@@ -2594,7 +2730,8 @@
         "Batting": "9 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-17-lions-cobras"
+        "Match_Slug": "2024-11-17-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2024/10/20",
@@ -2602,7 +2739,8 @@
         "Batting": "38 (27)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-10-20-titans-cobras"
+        "Match_Slug": "2024-10-20-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2024/10/13",
@@ -2610,7 +2748,8 @@
         "Batting": "48 (34)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-10-13-cobras-knights"
+        "Match_Slug": "2024-10-13-cobras-knights",
+        "Role": ""
       },
       {
         "Date": "2024/03/24",
@@ -2618,7 +2757,8 @@
         "Batting": "5 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-03-24-cobras-lions"
+        "Match_Slug": "2024-03-24-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2023/04/02",
@@ -2626,7 +2766,8 @@
         "Batting": "6 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-04-02-lions-cobras"
+        "Match_Slug": "2023-04-02-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2023/03/19",
@@ -2634,7 +2775,8 @@
         "Batting": "23 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-03-19-cobras-lions"
+        "Match_Slug": "2023-03-19-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2022/12/04",
@@ -2642,7 +2784,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-12-04-cobras-dragons"
+        "Match_Slug": "2022-12-04-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2022/11/27",
@@ -2650,7 +2793,8 @@
         "Batting": "25 (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-11-27-badgers-cobras"
+        "Match_Slug": "2022-11-27-badgers-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/11/20",
@@ -2658,7 +2802,8 @@
         "Batting": "26 (27)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-11-20-dolphins-cobras"
+        "Match_Slug": "2022-11-20-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/10/23",
@@ -2666,7 +2811,8 @@
         "Batting": "42* (38)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-10-23-cobras-badgers"
+        "Match_Slug": "2022-10-23-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2022/10/02",
@@ -2674,7 +2820,8 @@
         "Batting": "36 (38)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-10-02-dragons-cobras"
+        "Match_Slug": "2022-10-02-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/09/25",
@@ -2682,7 +2829,8 @@
         "Batting": "40 (35)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-09-25-titans-cobras"
+        "Match_Slug": "2022-09-25-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2020/03/08",
@@ -2690,7 +2838,8 @@
         "Batting": "8 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-03-08-dolphins-cobras"
+        "Match_Slug": "2020-03-08-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2020/03/01",
@@ -2698,7 +2847,8 @@
         "Batting": "3 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-03-01-dragons-cobras"
+        "Match_Slug": "2020-03-01-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2020/02/09",
@@ -2706,7 +2856,8 @@
         "Batting": "4 (6)",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2020-02-09-cobras-lions"
+        "Match_Slug": "2020-02-09-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2020/01/12",
@@ -2714,7 +2865,8 @@
         "Batting": "14 (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-12-lions-cobras"
+        "Match_Slug": "2020-01-12-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/12/01",
@@ -2722,7 +2874,8 @@
         "Batting": "17* (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-12-01-knights-cobras"
+        "Match_Slug": "2019-12-01-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/11/24",
@@ -2730,7 +2883,8 @@
         "Batting": "14 (19)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-11-24-cobras-dolphins"
+        "Match_Slug": "2019-11-24-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2019/11/17",
@@ -2738,7 +2892,8 @@
         "Batting": "9 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-17-cobras-titans"
+        "Match_Slug": "2019-11-17-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2019/11/03",
@@ -2746,7 +2901,8 @@
         "Batting": "21 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-03-cobras-dragons"
+        "Match_Slug": "2019-11-03-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2019/01/13",
@@ -2754,7 +2910,8 @@
         "Batting": "33 (39)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-01-13-boland-cobras"
+        "Match_Slug": "2019-01-13-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/12/02",
@@ -2762,7 +2919,8 @@
         "Batting": "10 (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-12-02-cobras-lions"
+        "Match_Slug": "2018-12-02-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2018/11/18",
@@ -2770,7 +2928,8 @@
         "Batting": "18 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-11-18-cobras-titans"
+        "Match_Slug": "2018-11-18-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2018/10/28",
@@ -2778,7 +2937,8 @@
         "Batting": "12 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-28-dragons-cobras"
+        "Match_Slug": "2018-10-28-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/02/25",
@@ -2786,7 +2946,8 @@
         "Batting": "1 (4)",
         "Bowling": "2/8",
         "Fielding": "",
-        "Match_Slug": "2018-02-25-cobras-dragons"
+        "Match_Slug": "2018-02-25-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/02/11",
@@ -2794,7 +2955,8 @@
         "Batting": "3 (5)",
         "Bowling": "1/5",
         "Fielding": "2 ct",
-        "Match_Slug": "2018-02-11-cobras-knights"
+        "Match_Slug": "2018-02-11-cobras-knights",
+        "Role": ""
       },
       {
         "Date": "2018/01/28",
@@ -2802,7 +2964,8 @@
         "Batting": "35 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-01-28-titans-cobras"
+        "Match_Slug": "2018-01-28-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/01/21",
@@ -2810,7 +2973,8 @@
         "Batting": "8 (16)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2018-01-21-lions-cobras"
+        "Match_Slug": "2018-01-21-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2017/11/26",
@@ -2818,7 +2982,8 @@
         "Batting": "3 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-11-26-iinyathi-cobras"
+        "Match_Slug": "2017-11-26-iinyathi-cobras",
+        "Role": ""
       },
       {
         "Date": "2017/02/26",
@@ -2826,7 +2991,8 @@
         "Batting": "53 (42)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-26-boland-cobras"
+        "Match_Slug": "2017-02-26-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2016/02/28",
@@ -2834,7 +3000,8 @@
         "Batting": "2 (5)",
         "Bowling": "2/6",
         "Fielding": "2 ct",
-        "Match_Slug": "2016-02-28-cobras-boland"
+        "Match_Slug": "2016-02-28-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2016/01/17",
@@ -2842,7 +3009,8 @@
         "Batting": "20 (16)",
         "Bowling": "1/22",
         "Fielding": "",
-        "Match_Slug": "2016-01-17-dragons-cobras"
+        "Match_Slug": "2016-01-17-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/11/08",
@@ -2850,7 +3018,8 @@
         "Batting": "49 (52)",
         "Bowling": "0/33",
         "Fielding": "",
-        "Match_Slug": "2015-11-08-titans-cobras"
+        "Match_Slug": "2015-11-08-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/10/18",
@@ -2858,7 +3027,8 @@
         "Batting": "6 (19)",
         "Bowling": "2/11",
         "Fielding": "",
-        "Match_Slug": "2015-10-18-knights-cobras"
+        "Match_Slug": "2015-10-18-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/03/29",
@@ -2866,7 +3036,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-03-29-cobras-dolphins"
+        "Match_Slug": "2015-03-29-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2014/12/07",
@@ -2874,7 +3045,8 @@
         "Batting": "1* (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-12-07-boland-cobras"
+        "Match_Slug": "2014-12-07-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2014/11/16",
@@ -2882,7 +3054,8 @@
         "Batting": "13 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-16-cobras-titans"
+        "Match_Slug": "2014-11-16-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2012/10/28",
@@ -2890,7 +3063,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2012-10-28-lions-cobras"
+        "Match_Slug": "2012-10-28-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2012/10/27",
@@ -2898,7 +3072,8 @@
         "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-10-27-iinyathi-cobras"
+        "Match_Slug": "2012-10-27-iinyathi-cobras",
+        "Role": ""
       },
       {
         "Date": "2012/10/14",
@@ -2906,7 +3081,8 @@
         "Batting": "1* (1)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-cobras-boland"
+        "Match_Slug": "2012-10-14-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -2914,7 +3090,8 @@
         "Batting": "4 (2)",
         "Bowling": "3/15",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-cobras-badgers"
+        "Match_Slug": "2012-10-07-cobras-badgers",
+        "Role": ""
       }
     ]
   },
@@ -3659,6 +3836,15 @@
         "Format": "List A"
       },
       {
+        "Innings": "83",
+        "Runs": "1889",
+        "Average": "25.88",
+        "Strike-Rate": "67.18",
+        "Opposition": "Warriors",
+        "Date": "2026/12/12",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Runs": "4",
         "Average": "4.00",
@@ -4133,6 +4319,15 @@
         "Strike-Rate": "99.46",
         "Opposition": "Dolphins",
         "Date": "2026/11/22",
+        "Format": "T20"
+      },
+      {
+        "Innings": "54",
+        "Runs": "924",
+        "Average": "18.86",
+        "Strike-Rate": "98.40",
+        "Opposition": "Warriors",
+        "Date": "2026/12/13",
         "Format": "T20"
       },
       {
@@ -5349,6 +5544,24 @@
         "Opposition": "Dolphins",
         "Date": "2026/11/22",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "136",
+        "Runs": "2811",
+        "Average": "23.04",
+        "Strike-Rate": "75.18",
+        "Opposition": "Warriors",
+        "Date": "2026/12/12",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "137",
+        "Runs": "2813",
+        "Average": "23.06",
+        "Strike-Rate": "74.99",
+        "Opposition": "Warriors",
+        "Date": "2026/12/13",
+        "Format": "OVERALL"
       }
     ],
     "bowling": [
@@ -6383,27 +6596,218 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 11,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 10,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
-      "date": "2026/11/22",
+      "date": "2026/12/13",
       "team": "Cobras",
-      "opposition": "Dolphins",
+      "opposition": "Warriors",
       "format": "T20",
-      "slug": "2026-11-22-cobras-dolphins",
+      "slug": "2026-12-13-cobras-warriors",
       "bat": {
-        "runs": "15",
-        "balls": 14
+        "runs": "2*",
+        "balls": 12
       },
       "bowl": null,
       "field": null
     },
     "tiles": {
       "matches": {
-        "total": 151,
-        "List A": 96,
-        "T20": 55
+        "total": 153,
+        "List A": 97,
+        "T20": 56
       },
       "runs": {
-        "total": 2779,
+        "total": 2813,
         "hundreds": 1,
         "fifties": 13
       },
@@ -6427,8 +6831,8 @@
         "opposition": "Warriors"
       },
       "dismissals": {
-        "total": 43,
-        "caught": 43,
+        "total": 44,
+        "caught": 44,
         "stumped": 0
       }
     }

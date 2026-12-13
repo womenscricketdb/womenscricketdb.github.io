@@ -158,7 +158,8 @@
         "Batting": "0* (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-24-dragons-rhinos"
+        "Match_Slug": "2007-11-24-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/10/20",
@@ -166,7 +167,8 @@
         "Batting": "0* (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-20-heat-rhinos"
+        "Match_Slug": "2007-10-20-heat-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/10/13",
@@ -174,7 +176,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-13-rhinos-knights"
+        "Match_Slug": "2007-10-13-rhinos-knights",
+        "Role": ""
       }
     ]
   },
@@ -262,6 +265,15 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/24",
       "team": "Rhinos",

@@ -367,7 +367,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-02-02-warriors-kei"
+        "Match_Slug": "2020-02-02-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2019/02/10",
@@ -375,7 +376,8 @@
         "Batting": "–",
         "Bowling": "0/3",
         "Fielding": "",
-        "Match_Slug": "2019-02-10-kei-warriors"
+        "Match_Slug": "2019-02-10-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2018/10/21",
@@ -383,7 +385,8 @@
         "Batting": "4 (5)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-10-21-warriors-badgers"
+        "Match_Slug": "2018-10-21-warriors-badgers",
+        "Role": ""
       },
       {
         "Date": "2018/02/04",
@@ -391,7 +394,8 @@
         "Batting": "0* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-04-warriors-boland"
+        "Match_Slug": "2018-02-04-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2018/01/21",
@@ -399,7 +403,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-01-21-warriors-kei"
+        "Match_Slug": "2018-01-21-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2017/11/26",
@@ -407,7 +412,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-11-26-heat-warriors"
+        "Match_Slug": "2017-11-26-heat-warriors",
+        "Role": "wk"
       },
       {
         "Date": "2017/10/22",
@@ -415,7 +421,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-10-22-badgers-warriors"
+        "Match_Slug": "2017-10-22-badgers-warriors",
+        "Role": "wk"
       }
     ],
     "List A": [
@@ -425,7 +432,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-02-01-warriors-kei"
+        "Match_Slug": "2020-02-01-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2018/01/20",
@@ -433,7 +441,8 @@
         "Batting": "14 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-01-20-warriors-kei"
+        "Match_Slug": "2018-01-20-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2017/11/25",
@@ -441,7 +450,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "3 ct, 1 st",
-        "Match_Slug": "2017-11-25-heat-warriors"
+        "Match_Slug": "2017-11-25-heat-warriors",
+        "Role": "wk"
       }
     ]
   },
@@ -563,6 +573,43 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2020/02/02",
       "team": "Warriors",

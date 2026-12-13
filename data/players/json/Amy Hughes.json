@@ -347,7 +347,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-12-02-limpopo-lillies-tuskers"
+        "Match_Slug": "2023-12-02-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2023/11/25",
@@ -355,7 +356,8 @@
         "Batting": "4 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-25-tuskers-dragons"
+        "Match_Slug": "2023-11-25-tuskers-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2023/11/18",
@@ -363,7 +365,8 @@
         "Batting": "21 (79)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-18-tuskers-eastern-storm"
+        "Match_Slug": "2023-11-18-tuskers-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2023/10/14",
@@ -371,7 +374,8 @@
         "Batting": "23 (65)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-10-14-rhinos-tuskers"
+        "Match_Slug": "2023-10-14-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2022/11/12",
@@ -379,7 +383,8 @@
         "Batting": "14 (55)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-11-12-tuskers-rhinos"
+        "Match_Slug": "2022-11-12-tuskers-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -389,7 +394,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct, 1 st",
-        "Match_Slug": "2023-12-03-limpopo-lillies-tuskers"
+        "Match_Slug": "2023-12-03-limpopo-lillies-tuskers",
+        "Role": "wk"
       },
       {
         "Date": "2023/11/19",
@@ -397,7 +403,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-19-tuskers-eastern-storm"
+        "Match_Slug": "2023-11-19-tuskers-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2023/10/15",
@@ -405,7 +412,8 @@
         "Batting": "10 (24)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-10-15-rhinos-tuskers"
+        "Match_Slug": "2023-10-15-rhinos-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -547,6 +555,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 2,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2023/12/03",
       "team": "Tuskers",

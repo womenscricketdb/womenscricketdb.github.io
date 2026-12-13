@@ -76,10 +76,10 @@
       {
         "Format": "List A",
         "Opposition": "Cobras",
-        "Innings": "1",
-        "Runs": "4",
-        "Average": "4.00",
-        "Strike-Rate": "30.77"
+        "Innings": "2",
+        "Runs": "10",
+        "Average": "5.00",
+        "Strike-Rate": "31.25"
       },
       {
         "Format": "List A",
@@ -160,6 +160,14 @@
         "Runs": "4",
         "Average": "4.00",
         "Strike-Rate": "33.33"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Cobras",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "13.33"
       },
       {
         "Format": "T20",
@@ -309,6 +317,14 @@
       },
       {
         "Format": "List A",
+        "Venue": "UCT Bowl",
+        "Innings": "1",
+        "Runs": "6",
+        "Average": "6.00",
+        "Strike-Rate": "31.58"
+      },
+      {
+        "Format": "List A",
         "Venue": "Uplands College",
         "Innings": "1",
         "Runs": "5",
@@ -413,6 +429,14 @@
       },
       {
         "Format": "T20",
+        "Venue": "Newlands Stadium",
+        "Innings": "1",
+        "Runs": "2",
+        "Average": "2.00",
+        "Strike-Rate": "13.33"
+      },
+      {
+        "Format": "T20",
         "Venue": "St Benedict's Main Oval",
         "Innings": "1",
         "Runs": "2",
@@ -431,23 +455,23 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "32",
-        "Runs": "411",
+        "Innings": "33",
+        "Runs": "417",
         "High Score": "66",
-        "Average": "13.70",
+        "Average": "13.45",
         "50s": "1",
         "100s": "0",
-        "Strike Rate*": "62.08"
+        "Strike Rate*": "61.23"
       },
       {
         "Format": "T20",
-        "Innings": "18",
-        "Runs": "248",
+        "Innings": "19",
+        "Runs": "250",
         "High Score": "66",
-        "Average": "20.67",
+        "Average": "19.23",
         "50s": "2",
         "100s": "0",
-        "Strike Rate*": "84.64"
+        "Strike Rate*": "81.17"
       }
     ],
     "top5": [
@@ -735,30 +759,30 @@
       },
       {
         "Season": "26/27",
-        "Matches": "1",
-        "Innings": "1",
+        "Matches": "2",
+        "Innings": "2",
         "Not Out": "1",
-        "Runs": "12",
+        "Runs": "18",
         "Highest Score": "12*",
-        "Average": "-",
-        "Strike-Rate": "57.14",
+        "Average": "18.00",
+        "Strike-Rate": "45.00",
         "100s": "0",
         "50s": "0",
         "0s": "0",
-        "4s": "1",
+        "4s": "2",
         "6s": "0",
         "Teams": "Warriors",
         "Format": "List A"
       },
       {
         "Season": "26/27",
-        "Matches": "1",
-        "Innings": "1",
+        "Matches": "2",
+        "Innings": "2",
         "Not Out": "0",
-        "Runs": "4",
+        "Runs": "6",
         "Highest Score": "4",
-        "Average": "4.00",
-        "Strike-Rate": "33.33",
+        "Average": "3.00",
+        "Strike-Rate": "22.22",
         "100s": "0",
         "50s": "0",
         "0s": "0",
@@ -846,7 +870,7 @@
     "career": [
       {
         "Format": "List A",
-        "Catches": "12",
+        "Catches": "14",
         "Stumpings": "0",
         "Matches as Wicketkeeper": "3",
         "Matches as Captain": "1"
@@ -863,25 +887,25 @@
       {
         "Format": "List A",
         "Teams Represented": "Eastern Storm, Titans, Warriors",
-        "Total Matches": "32",
+        "Total Matches": "33",
         "First Match": "2021/10/23",
-        "Last Match": "2026/10/17",
+        "Last Match": "2026/12/12",
         "Career Span": "2021 - 2026"
       },
       {
         "Format": "T20",
         "Teams Represented": "Eastern Storm, Titans, Warriors",
-        "Total Matches": "19",
+        "Total Matches": "20",
         "First Match": "2022/01/23",
-        "Last Match": "2026/12/06",
+        "Last Match": "2026/12/13",
         "Career Span": "2022 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Eastern Storm, Titans, Warriors",
-        "Total Matches": "51",
+        "Total Matches": "53",
         "First Match": "2021/10/23",
-        "Last Match": "2026/12/06",
+        "Last Match": "2026/12/13",
         "Career Span": "2021 - 2026"
       }
     ]
@@ -889,12 +913,22 @@
   "matches": {
     "List A": [
       {
+        "Date": "2026/12/12",
+        "Opponent": "Cobras",
+        "Batting": "6 (19)",
+        "Bowling": "–",
+        "Fielding": "2 ct",
+        "Match_Slug": "2026-12-12-cobras-warriors",
+        "Role": ""
+      },
+      {
         "Date": "2026/10/17",
         "Opponent": "Dolphins",
         "Batting": "12* (21)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-17-dolphins-warriors"
+        "Match_Slug": "2026-10-17-dolphins-warriors",
+        "Role": ""
       },
       {
         "Date": "2026/04/03",
@@ -902,7 +936,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-03-kei-eastern-storm"
+        "Match_Slug": "2026-04-03-kei-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/04/02",
@@ -910,7 +945,8 @@
         "Batting": "2 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-02-warriors-eastern-storm"
+        "Match_Slug": "2026-04-02-warriors-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/04/01",
@@ -918,7 +954,8 @@
         "Batting": "2 (8)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-04-01-boland-eastern-storm"
+        "Match_Slug": "2026-04-01-boland-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/03/30",
@@ -926,7 +963,8 @@
         "Batting": "17 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-30-iinyathi-eastern-storm"
+        "Match_Slug": "2026-03-30-iinyathi-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/07",
@@ -934,7 +972,8 @@
         "Batting": "12 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-07-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2026-03-07-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2026/02/14",
@@ -942,7 +981,8 @@
         "Batting": "20 (25)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-14-knights-eastern-storm"
+        "Match_Slug": "2026-02-14-knights-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -950,7 +990,8 @@
         "Batting": "13 (44)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-07-titans-dragons"
+        "Match_Slug": "2026-02-07-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/11/08",
@@ -958,7 +999,8 @@
         "Batting": "19 (25)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2025-11-08-eastern-storm-rhinos"
+        "Match_Slug": "2025-11-08-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/10/25",
@@ -966,7 +1008,8 @@
         "Batting": "66* (55)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-25-tuskers-eastern-storm"
+        "Match_Slug": "2025-10-25-tuskers-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2025/04/02",
@@ -974,7 +1017,8 @@
         "Batting": "0 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-eastern-storm-kei"
+        "Match_Slug": "2025-04-02-eastern-storm-kei",
+        "Role": "c"
       },
       {
         "Date": "2025/03/30",
@@ -982,7 +1026,8 @@
         "Batting": "13 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-30-boland-eastern-storm"
+        "Match_Slug": "2025-03-30-boland-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2025/03/01",
@@ -990,7 +1035,8 @@
         "Batting": "5 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-01-rhinos-eastern-storm"
+        "Match_Slug": "2025-03-01-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2025/01/25",
@@ -998,7 +1044,8 @@
         "Batting": "14 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-01-25-eastern-storm-tuskers"
+        "Match_Slug": "2025-01-25-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2024/11/23",
@@ -1006,7 +1053,8 @@
         "Batting": "7 (15)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2024-11-23-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2024-11-23-limpopo-lillies-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2024/11/02",
@@ -1014,7 +1062,8 @@
         "Batting": "4 (4)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-11-02-eastern-storm-dragons"
+        "Match_Slug": "2024-11-02-eastern-storm-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2024/04/06",
@@ -1022,7 +1071,8 @@
         "Batting": "4 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-06-eastern-storm-kei"
+        "Match_Slug": "2024-04-06-eastern-storm-kei",
+        "Role": ""
       },
       {
         "Date": "2024/04/05",
@@ -1030,7 +1080,8 @@
         "Batting": "18 (36)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-05-warriors-eastern-storm"
+        "Match_Slug": "2024-04-05-warriors-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2024/04/04",
@@ -1038,7 +1089,8 @@
         "Batting": "25 (47)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-04-iinyathi-eastern-storm"
+        "Match_Slug": "2024-04-04-iinyathi-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2024/04/03",
@@ -1046,7 +1098,8 @@
         "Batting": "35 (63)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-03-boland-eastern-storm"
+        "Match_Slug": "2024-04-03-boland-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2024/04/02",
@@ -1054,7 +1107,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-02-eastern-storm-heat"
+        "Match_Slug": "2024-04-02-eastern-storm-heat",
+        "Role": ""
       },
       {
         "Date": "2024/02/24",
@@ -1062,7 +1116,8 @@
         "Batting": "7 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-02-24-eastern-storm-rhinos"
+        "Match_Slug": "2024-02-24-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2023/11/18",
@@ -1070,7 +1125,8 @@
         "Batting": "47 (68)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-18-tuskers-eastern-storm"
+        "Match_Slug": "2023-11-18-tuskers-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2023/11/11",
@@ -1078,7 +1134,8 @@
         "Batting": "26 (50)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2023-11-11-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2023-11-11-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2023/10/07",
@@ -1086,7 +1143,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-10-07-dragons-eastern-storm"
+        "Match_Slug": "2023-10-07-dragons-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2022/11/26",
@@ -1094,7 +1152,8 @@
         "Batting": "4 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-11-26-rhinos-eastern-storm"
+        "Match_Slug": "2022-11-26-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2022/10/08",
@@ -1102,7 +1161,8 @@
         "Batting": "23 (31)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-10-08-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2022-10-08-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2022/01/22",
@@ -1110,7 +1170,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-01-22-eastern-storm-titans"
+        "Match_Slug": "2022-01-22-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2021/10/28",
@@ -1118,7 +1179,8 @@
         "Batting": "10 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2021-10-28-eastern-storm-dolphins"
+        "Match_Slug": "2021-10-28-eastern-storm-dolphins",
+        "Role": ""
       },
       {
         "Date": "2021/10/27",
@@ -1126,7 +1188,8 @@
         "Batting": "4 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2021-10-27-eastern-storm-cobras"
+        "Match_Slug": "2021-10-27-eastern-storm-cobras",
+        "Role": ""
       },
       {
         "Date": "2021/10/25",
@@ -1134,7 +1197,8 @@
         "Batting": "2 (4)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2021-10-25-eastern-storm-titans"
+        "Match_Slug": "2021-10-25-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2021/10/23",
@@ -1142,17 +1206,28 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2021-10-23-lions-eastern-storm"
+        "Match_Slug": "2021-10-23-lions-eastern-storm",
+        "Role": ""
       }
     ],
     "T20": [
+      {
+        "Date": "2026/12/13",
+        "Opponent": "Cobras",
+        "Batting": "2 (15)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-12-13-cobras-warriors",
+        "Role": ""
+      },
       {
         "Date": "2026/12/06",
         "Opponent": "Badgers",
         "Batting": "4 (12)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-12-06-warriors-badgers"
+        "Match_Slug": "2026-12-06-warriors-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/03/08",
@@ -1160,7 +1235,8 @@
         "Batting": "12 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-08-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2026-03-08-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2026/02/15",
@@ -1168,7 +1244,8 @@
         "Batting": "10* (10)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-15-knights-eastern-storm"
+        "Match_Slug": "2026-02-15-knights-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/02/08",
@@ -1176,7 +1253,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-08-titans-dragons"
+        "Match_Slug": "2026-02-08-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/11/09",
@@ -1184,7 +1262,8 @@
         "Batting": "2 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-09-eastern-storm-rhinos"
+        "Match_Slug": "2025-11-09-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/10/26",
@@ -1192,7 +1271,8 @@
         "Batting": "6* (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-26-tuskers-eastern-storm"
+        "Match_Slug": "2025-10-26-tuskers-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2025/03/02",
@@ -1200,7 +1280,8 @@
         "Batting": "5* (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-02-rhinos-eastern-storm"
+        "Match_Slug": "2025-03-02-rhinos-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2025/01/26",
@@ -1208,7 +1289,8 @@
         "Batting": "66 (55)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-01-26-eastern-storm-tuskers"
+        "Match_Slug": "2025-01-26-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2024/11/24",
@@ -1216,7 +1298,8 @@
         "Batting": "39* (28)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-24-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2024-11-24-limpopo-lillies-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2024/11/03",
@@ -1224,7 +1307,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-03-eastern-storm-dragons"
+        "Match_Slug": "2024-11-03-eastern-storm-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2024/02/25",
@@ -1232,7 +1316,8 @@
         "Batting": "52* (59)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-02-25-eastern-storm-rhinos"
+        "Match_Slug": "2024-02-25-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2023/11/19",
@@ -1240,7 +1325,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2023-11-19-tuskers-eastern-storm"
+        "Match_Slug": "2023-11-19-tuskers-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2023/11/12",
@@ -1248,7 +1334,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-12-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2023-11-12-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2023/10/08",
@@ -1256,7 +1343,8 @@
         "Batting": "44 (65)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-10-08-dragons-eastern-storm"
+        "Match_Slug": "2023-10-08-dragons-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2022/10/09",
@@ -1264,7 +1352,8 @@
         "Batting": "4 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-10-09-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2022-10-09-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2022/02/27",
@@ -1272,7 +1361,8 @@
         "Batting": "2 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-02-27-dolphins-eastern-storm"
+        "Match_Slug": "2022-02-27-dolphins-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2022/02/13",
@@ -1280,7 +1370,8 @@
         "Batting": "0 (3)",
         "Bowling": "1/9",
         "Fielding": "",
-        "Match_Slug": "2022-02-13-lions-eastern-storm"
+        "Match_Slug": "2022-02-13-lions-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2022/02/06",
@@ -1288,7 +1379,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-02-06-eastern-storm-dragons"
+        "Match_Slug": "2022-02-06-eastern-storm-dragons",
+        "Role": ""
       },
       {
         "Date": "2022/01/23",
@@ -1296,7 +1388,8 @@
         "Batting": "1* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-01-23-eastern-storm-titans"
+        "Match_Slug": "2022-01-23-eastern-storm-titans",
+        "Role": ""
       }
     ]
   },
@@ -1591,6 +1684,15 @@
         "Format": "List A"
       },
       {
+        "Innings": "33",
+        "Runs": "417",
+        "Average": "13.45",
+        "Strike-Rate": "61.23",
+        "Opposition": "Cobras",
+        "Date": "2026/12/12",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Runs": "1",
         "Average": "-",
@@ -1750,6 +1852,15 @@
         "Strike-Rate": "84.64",
         "Opposition": "Badgers",
         "Date": "2026/12/06",
+        "Format": "T20"
+      },
+      {
+        "Innings": "19",
+        "Runs": "250",
+        "Average": "19.23",
+        "Strike-Rate": "81.17",
+        "Opposition": "Cobras",
+        "Date": "2026/12/13",
         "Format": "T20"
       },
       {
@@ -2201,6 +2312,24 @@
         "Opposition": "Badgers",
         "Date": "2026/12/06",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "51",
+        "Runs": "665",
+        "Average": "15.47",
+        "Strike-Rate": "68.28",
+        "Opposition": "Cobras",
+        "Date": "2026/12/12",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "52",
+        "Runs": "667",
+        "Average": "15.16",
+        "Strike-Rate": "67.44",
+        "Opposition": "Cobras",
+        "Date": "2026/12/13",
+        "Format": "OVERALL"
       }
     ],
     "bowling": [
@@ -2275,27 +2404,113 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 2,
+        "captain": 1
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 3,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
-      "date": "2026/12/06",
+      "date": "2026/12/13",
       "team": "Warriors",
-      "opposition": "Badgers",
+      "opposition": "Cobras",
       "format": "T20",
-      "slug": "2026-12-06-warriors-badgers",
+      "slug": "2026-12-13-cobras-warriors",
       "bat": {
-        "runs": "4",
-        "balls": 12
+        "runs": "2",
+        "balls": 15
       },
       "bowl": null,
-      "field": "1 ct"
+      "field": null
     },
     "tiles": {
       "matches": {
-        "total": 51,
-        "List A": 32,
-        "T20": 19
+        "total": 53,
+        "List A": 33,
+        "T20": 20
       },
       "runs": {
-        "total": 659,
+        "total": 667,
         "hundreds": 0,
         "fifties": 3
       },
@@ -2319,8 +2534,8 @@
         "opposition": "Lions"
       },
       "dismissals": {
-        "total": 17,
-        "caught": 17,
+        "total": 19,
+        "caught": 19,
         "stumped": 0
       }
     }

@@ -200,7 +200,8 @@
         "Batting": "2 (9)",
         "Bowling": "3/33",
         "Fielding": "",
-        "Match_Slug": "2007-02-04-titans-lions"
+        "Match_Slug": "2007-02-04-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2006/11/05",
@@ -208,7 +209,8 @@
         "Batting": "25* (27)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2006-11-05-lions-dolphins"
+        "Match_Slug": "2006-11-05-lions-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -327,6 +329,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/02/04",
       "team": "Lions",

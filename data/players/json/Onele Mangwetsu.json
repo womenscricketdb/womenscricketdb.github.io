@@ -544,7 +544,8 @@
         "Batting": "6 (8)",
         "Bowling": "3/62",
         "Fielding": "",
-        "Match_Slug": "2015-03-07-heat-kei"
+        "Match_Slug": "2015-03-07-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2013/03/10",
@@ -552,7 +553,8 @@
         "Batting": "1* (13)",
         "Bowling": "0/35",
         "Fielding": "",
-        "Match_Slug": "2013-03-10-cobras-kei"
+        "Match_Slug": "2013-03-10-cobras-kei",
+        "Role": ""
       },
       {
         "Date": "2013/03/09",
@@ -560,7 +562,8 @@
         "Batting": "0 (6)",
         "Bowling": "1/36",
         "Fielding": "",
-        "Match_Slug": "2013-03-09-boland-kei"
+        "Match_Slug": "2013-03-09-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2013/02/24",
@@ -568,7 +571,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/43",
         "Fielding": "",
-        "Match_Slug": "2013-02-24-kei-warriors"
+        "Match_Slug": "2013-02-24-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2013/02/23",
@@ -576,7 +580,8 @@
         "Batting": "7 (13)",
         "Bowling": "0/44",
         "Fielding": "",
-        "Match_Slug": "2013-02-23-kei-iinyathi"
+        "Match_Slug": "2013-02-23-kei-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2013/01/26",
@@ -584,7 +589,8 @@
         "Batting": "1 (5)",
         "Bowling": "0/68",
         "Fielding": "2 ct",
-        "Match_Slug": "2013-01-26-kei-boland"
+        "Match_Slug": "2013-01-26-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2012/03/10",
@@ -592,7 +598,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/36",
         "Fielding": "",
-        "Match_Slug": "2012-03-10-boland-kei"
+        "Match_Slug": "2012-03-10-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2012/01/28",
@@ -600,7 +607,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/54",
         "Fielding": "",
-        "Match_Slug": "2012-01-28-kei-boland"
+        "Match_Slug": "2012-01-28-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2012/01/15",
@@ -608,7 +616,8 @@
         "Batting": "1* (9)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2012-01-15-warriors-kei"
+        "Match_Slug": "2012-01-15-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2012/01/14",
@@ -616,7 +625,8 @@
         "Batting": "1 (14)",
         "Bowling": "0/30",
         "Fielding": "",
-        "Match_Slug": "2012-01-14-iinyathi-kei"
+        "Match_Slug": "2012-01-14-iinyathi-kei",
+        "Role": ""
       }
     ],
     "T20": [
@@ -626,7 +636,8 @@
         "Batting": "–",
         "Bowling": "2/21",
         "Fielding": "",
-        "Match_Slug": "2015-03-08-heat-kei"
+        "Match_Slug": "2015-03-08-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2015/02/22",
@@ -634,7 +645,8 @@
         "Batting": "–",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2015-02-22-kei-iinyathi"
+        "Match_Slug": "2015-02-22-kei-iinyathi",
+        "Role": ""
       }
     ]
   },
@@ -1077,6 +1089,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/03/08",
       "team": "Kei",

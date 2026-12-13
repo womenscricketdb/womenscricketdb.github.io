@@ -220,7 +220,8 @@
         "Batting": "1 (5)",
         "Bowling": "0/27",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-11-09-eastern-storm-rhinos"
+        "Match_Slug": "2025-11-09-eastern-storm-rhinos",
+        "Role": ""
       }
     ],
     "List A": [
@@ -230,7 +231,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-07-rhinos-eastern-storm"
+        "Match_Slug": "2026-11-07-rhinos-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -319,6 +321,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/07",
       "team": "Rhinos",

@@ -120,7 +120,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-13-titans-dolphins"
+        "Match_Slug": "2005-11-13-titans-dolphins",
+        "Role": ""
       },
       {
         "Date": "2005/11/12",
@@ -128,7 +129,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-12-rhinos-dolphins"
+        "Match_Slug": "2005-11-12-rhinos-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -163,6 +165,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2005/11/13",
       "team": "Dolphins",

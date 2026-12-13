@@ -496,7 +496,8 @@
         "Batting": "12 (33)",
         "Bowling": "–",
         "Fielding": "3 ct",
-        "Match_Slug": "2026-10-10-kei-heat"
+        "Match_Slug": "2026-10-10-kei-heat",
+        "Role": "wk"
       },
       {
         "Date": "2026/04/03",
@@ -504,7 +505,8 @@
         "Batting": "5 (21)",
         "Bowling": "–",
         "Fielding": "4 ct",
-        "Match_Slug": "2026-04-03-kei-eastern-storm"
+        "Match_Slug": "2026-04-03-kei-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2026/04/02",
@@ -512,7 +514,8 @@
         "Batting": "11 (24)",
         "Bowling": "–",
         "Fielding": "5 ct",
-        "Match_Slug": "2026-04-02-knights-kei"
+        "Match_Slug": "2026-04-02-knights-kei",
+        "Role": "wk"
       },
       {
         "Date": "2026/04/01",
@@ -520,7 +523,8 @@
         "Batting": "11 (52)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-01-kei-tuskers"
+        "Match_Slug": "2026-04-01-kei-tuskers",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/31",
@@ -528,7 +532,8 @@
         "Batting": "9 (34)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-03-31-kei-rhinos"
+        "Match_Slug": "2026-03-31-kei-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/30",
@@ -536,7 +541,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-03-30-kei-limpopo-lillies"
+        "Match_Slug": "2026-03-30-kei-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2026/02/28",
@@ -544,7 +550,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-28-kei-warriors"
+        "Match_Slug": "2026-02-28-kei-warriors",
+        "Role": "wk"
       },
       {
         "Date": "2026/02/14",
@@ -552,7 +559,8 @@
         "Batting": "13 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-14-iinyathi-kei"
+        "Match_Slug": "2026-02-14-iinyathi-kei",
+        "Role": "wk"
       },
       {
         "Date": "2025/11/15",
@@ -560,7 +568,8 @@
         "Batting": "14 (33)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-15-kei-boland"
+        "Match_Slug": "2025-11-15-kei-boland",
+        "Role": "wk"
       },
       {
         "Date": "2025/04/02",
@@ -568,7 +577,8 @@
         "Batting": "1 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-eastern-storm-kei"
+        "Match_Slug": "2025-04-02-eastern-storm-kei",
+        "Role": ""
       },
       {
         "Date": "2025/04/01",
@@ -576,7 +586,8 @@
         "Batting": "10 (47)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-04-01-kei-dragons"
+        "Match_Slug": "2025-04-01-kei-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/03/30",
@@ -584,7 +595,8 @@
         "Batting": "2* (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-30-kei-limpopo-lillies"
+        "Match_Slug": "2025-03-30-kei-limpopo-lillies",
+        "Role": ""
       }
     ],
     "T20": [
@@ -594,7 +606,8 @@
         "Batting": "3 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-kei-heat"
+        "Match_Slug": "2026-10-11-kei-heat",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/01",
@@ -602,7 +615,8 @@
         "Batting": "10 (27)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2026-03-01-kei-warriors"
+        "Match_Slug": "2026-03-01-kei-warriors",
+        "Role": "wk"
       },
       {
         "Date": "2026/02/15",
@@ -610,7 +624,8 @@
         "Batting": "6 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-iinyathi-kei"
+        "Match_Slug": "2026-02-15-iinyathi-kei",
+        "Role": "wk"
       },
       {
         "Date": "2025/11/16",
@@ -618,7 +633,8 @@
         "Batting": "3 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-16-kei-boland"
+        "Match_Slug": "2025-11-16-kei-boland",
+        "Role": "wk"
       }
     ]
   },
@@ -940,6 +956,43 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 8,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 3,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/10/11",
       "team": "Kei",

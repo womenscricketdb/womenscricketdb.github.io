@@ -61,7 +61,7 @@
       },
       {
         "Format": "List A",
-        "Venue": "Potchefstroom Oval",
+        "Venue": "Witrand Cricket Field",
         "Innings": "1",
         "Runs": "14",
         "Average": "14.00",
@@ -69,7 +69,7 @@
       },
       {
         "Format": "T20",
-        "Venue": "Potchefstroom Oval",
+        "Venue": "Witrand Cricket Field",
         "Innings": "1",
         "Runs": "4",
         "Average": "4.00",
@@ -285,7 +285,8 @@
         "Batting": "14 (38)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-14-dragons-tuskers"
+        "Match_Slug": "2026-11-14-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/10/24",
@@ -293,7 +294,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-24-limpopo-lillies-dragons"
+        "Match_Slug": "2026-10-24-limpopo-lillies-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/10/10",
@@ -301,7 +303,8 @@
         "Batting": "33 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-10-eastern-storm-dragons"
+        "Match_Slug": "2026-10-10-eastern-storm-dragons",
+        "Role": ""
       }
     ],
     "T20": [
@@ -311,7 +314,8 @@
         "Batting": "4 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-15-dragons-tuskers"
+        "Match_Slug": "2026-11-15-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/10/25",
@@ -319,7 +323,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-25-limpopo-lillies-dragons"
+        "Match_Slug": "2026-10-25-limpopo-lillies-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/10/11",
@@ -327,7 +332,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-eastern-storm-dragons"
+        "Match_Slug": "2026-10-11-eastern-storm-dragons",
+        "Role": ""
       }
     ]
   },
@@ -415,6 +421,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/15",
       "team": "Dragons",

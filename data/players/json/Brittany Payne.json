@@ -418,7 +418,8 @@
         "Batting": "–",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2014-03-15-dolphins-cobras"
+        "Match_Slug": "2014-03-15-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2014/03/08",
@@ -426,7 +427,8 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "1 ct",
-        "Match_Slug": "2014-03-08-dolphins-lions"
+        "Match_Slug": "2014-03-08-dolphins-lions",
+        "Role": ""
       },
       {
         "Date": "2014/03/02",
@@ -434,7 +436,8 @@
         "Batting": "1* (8)",
         "Bowling": "3/24",
         "Fielding": "2 ct",
-        "Match_Slug": "2014-03-02-tuskers-dolphins"
+        "Match_Slug": "2014-03-02-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2014/02/22",
@@ -442,7 +445,8 @@
         "Batting": "–",
         "Bowling": "3/32",
         "Fielding": "",
-        "Match_Slug": "2014-02-22-dolphins-dragons"
+        "Match_Slug": "2014-02-22-dolphins-dragons",
+        "Role": ""
       },
       {
         "Date": "2014/02/02",
@@ -450,7 +454,8 @@
         "Batting": "–",
         "Bowling": "3/6",
         "Fielding": "2 ct",
-        "Match_Slug": "2014-02-02-heat-dolphins"
+        "Match_Slug": "2014-02-02-heat-dolphins",
+        "Role": ""
       },
       {
         "Date": "2013/03/23",
@@ -458,7 +463,8 @@
         "Batting": "–",
         "Bowling": "1/22",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-03-23-dolphins-tuskers"
+        "Match_Slug": "2013-03-23-dolphins-tuskers",
+        "Role": ""
       },
       {
         "Date": "2013/03/16",
@@ -466,7 +472,8 @@
         "Batting": "0 (3)",
         "Bowling": "1/22",
         "Fielding": "",
-        "Match_Slug": "2013-03-16-dragons-dolphins"
+        "Match_Slug": "2013-03-16-dragons-dolphins",
+        "Role": ""
       }
     ],
     "T20": [
@@ -476,7 +483,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-12-knights-dolphins"
+        "Match_Slug": "2013-10-12-knights-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -685,6 +693,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/03/15",
       "team": "Dolphins",

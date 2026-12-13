@@ -158,7 +158,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-05-badgers-warriors"
+        "Match_Slug": "2006-03-05-badgers-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/01/28",
@@ -166,7 +167,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-28-boland-warriors"
+        "Match_Slug": "2006-01-28-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/01/21",
@@ -174,7 +176,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-21-warriors-knights"
+        "Match_Slug": "2006-01-21-warriors-knights",
+        "Role": ""
       }
     ]
   },
@@ -250,6 +253,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/03/05",
       "team": "Warriors",

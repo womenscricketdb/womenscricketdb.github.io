@@ -539,7 +539,8 @@
         "Batting": "–",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2020-01-19-knights-lions"
+        "Match_Slug": "2020-01-19-knights-lions",
+        "Role": ""
       },
       {
         "Date": "2018/12/02",
@@ -547,7 +548,8 @@
         "Batting": "15 (33)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-12-02-cobras-lions"
+        "Match_Slug": "2018-12-02-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2018/11/04",
@@ -555,7 +557,8 @@
         "Batting": "9 (17)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-11-04-lions-titans"
+        "Match_Slug": "2018-11-04-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2017/02/26",
@@ -563,7 +566,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-26-lions-knights"
+        "Match_Slug": "2017-02-26-lions-knights",
+        "Role": ""
       },
       {
         "Date": "2016/01/31",
@@ -571,7 +575,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2016-01-31-cobras-lions"
+        "Match_Slug": "2016-01-31-cobras-lions",
+        "Role": ""
       }
     ],
     "List A": [
@@ -581,7 +586,8 @@
         "Batting": "4 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-01-19-dragons-lions"
+        "Match_Slug": "2019-01-19-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2018/12/01",
@@ -589,7 +595,8 @@
         "Batting": "0 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-12-01-cobras-lions"
+        "Match_Slug": "2018-12-01-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2018/11/03",
@@ -597,7 +604,8 @@
         "Batting": "20 (54)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-11-03-lions-titans"
+        "Match_Slug": "2018-11-03-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2017/02/25",
@@ -605,7 +613,8 @@
         "Batting": "0* (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-25-lions-knights"
+        "Match_Slug": "2017-02-25-lions-knights",
+        "Role": ""
       },
       {
         "Date": "2017/01/21",
@@ -613,7 +622,8 @@
         "Batting": "–",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2017-01-21-boland-lions"
+        "Match_Slug": "2017-01-21-boland-lions",
+        "Role": ""
       },
       {
         "Date": "2016/04/01",
@@ -621,7 +631,8 @@
         "Batting": "2 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-04-01-boland-lions"
+        "Match_Slug": "2016-04-01-boland-lions",
+        "Role": ""
       },
       {
         "Date": "2016/03/31",
@@ -629,7 +640,8 @@
         "Batting": "0* (7)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2016-03-31-lions-cobras"
+        "Match_Slug": "2016-03-31-lions-cobras",
+        "Role": ""
       }
     ]
   },
@@ -910,6 +922,57 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2020/01/19",
       "team": "Lions",

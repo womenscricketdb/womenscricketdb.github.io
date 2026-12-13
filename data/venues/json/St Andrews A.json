@@ -4,37 +4,37 @@
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
-      "Average Score": "81"
+      "Average Score": "73"
     },
     {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 1st Innings Score",
-      "Average Score": "126.4"
+      "Average Score": "120.8"
     },
     {
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "85"
+      "Average Score": "76"
     },
     {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "103.5"
+      "Average Score": "100.2"
     },
     {
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
-      "Average Score": "85"
+      "Average Score": "76"
     },
     {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
-      "Average Score": "122.9"
+      "Average Score": "117.3"
     }
   ],
   "careerRecords": [
@@ -229,6 +229,15 @@
     },
     {
       "Format": "List A",
+      "Record": "Best Economy",
+      "Player": "Christen van Wyk",
+      "Value": "1",
+      "Detail": "2/5 off 5 overs",
+      "Opposition": "Iinyathi",
+      "Date": "2026/11/14"
+    },
+    {
+      "Format": "List A",
       "Record": "Best Strike Rate",
       "Player": "Stacey Lackay",
       "Value": "109.3",
@@ -250,10 +259,10 @@
     {
       "Format": "List A",
       "Record": "Biggest Win by Balls Remaining",
-      "Value": "207",
-      "Team": "Titans",
-      "Opposition": "Eastern Storm",
-      "Date": "2018/04/04"
+      "Value": "226",
+      "Team": "Knights",
+      "Opposition": "Iinyathi",
+      "Date": "2026/11/14"
     },
     {
       "Format": "List A",
@@ -283,6 +292,14 @@
       "Format": "List A",
       "Record": "Largest Win by Wickets",
       "Value": "9",
+      "Team": "Knights",
+      "Opposition": "Iinyathi",
+      "Date": "2026/11/14"
+    },
+    {
+      "Format": "List A",
+      "Record": "Largest Win by Wickets",
+      "Value": "9",
       "Team": "Boland",
       "Opposition": "Lions",
       "Date": "2015/04/11"
@@ -295,11 +312,11 @@
     },
     {
       "Metric": "Total Matches",
-      "Value": "10"
+      "Value": "11"
     },
     {
       "Metric": "List A Matches",
-      "Value": "10"
+      "Value": "11"
     },
     {
       "Metric": "First Match",
@@ -307,7 +324,7 @@
     },
     {
       "Metric": "Last Match",
-      "Value": "2023/10/21"
+      "Value": "2026/11/14"
     }
   ],
   "page": {
@@ -325,6 +342,12 @@
         "matches": 2,
         "from": "14/15",
         "to": "17/18"
+      },
+      {
+        "team": "Knights",
+        "matches": 2,
+        "from": "23/24",
+        "to": "26/27"
       },
       {
         "team": "Warriors",
@@ -349,21 +372,15 @@
         "matches": 1,
         "from": "17/18",
         "to": "17/18"
-      },
-      {
-        "team": "Knights",
-        "matches": 1,
-        "from": "23/24",
-        "to": "23/24"
       }
     ],
     "fmt": {
       "List A": {
-        "matches": 10,
+        "matches": 11,
         "first": "2015/04/07",
-        "last": "2023/10/21",
+        "last": "2026/11/14",
         "bf": 2,
-        "ch": 7
+        "ch": 8
       },
       "T20": {
         "matches": 0,
@@ -374,6 +391,20 @@
       }
     },
     "matches": [
+      {
+        "date": "2026/11/14",
+        "season": "26/27",
+        "format": "List A",
+        "venue": "St Andrews A",
+        "winner": "Knights",
+        "margin": "9",
+        "type": "Wickets",
+        "outcome": null,
+        "slug": "2026-11-14-knights-iinyathi",
+        "no_scorecard": false,
+        "home_team": "Knights",
+        "away_team": "Iinyathi"
+      },
       {
         "date": "2023/10/21",
         "season": "23/24",

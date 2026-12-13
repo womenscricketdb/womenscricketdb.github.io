@@ -139,7 +139,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-03-25-dragons-lions"
+        "Match_Slug": "2007-03-25-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2007/03/17",
@@ -147,7 +148,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-03-17-dragons-rhinos"
+        "Match_Slug": "2007-03-17-dragons-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -205,6 +207,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/03/25",
       "team": "Dragons",

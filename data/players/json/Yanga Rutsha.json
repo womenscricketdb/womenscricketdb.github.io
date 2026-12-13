@@ -677,7 +677,8 @@
         "Batting": "1 (3)",
         "Bowling": "2/40",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-04-02-eastern-storm-kei"
+        "Match_Slug": "2025-04-02-eastern-storm-kei",
+        "Role": ""
       },
       {
         "Date": "2025/04/01",
@@ -685,7 +686,8 @@
         "Batting": "1 (3)",
         "Bowling": "1/8",
         "Fielding": "",
-        "Match_Slug": "2025-04-01-kei-dragons"
+        "Match_Slug": "2025-04-01-kei-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/03/31",
@@ -693,7 +695,8 @@
         "Batting": "1 (3)",
         "Bowling": "1/75",
         "Fielding": "",
-        "Match_Slug": "2025-03-31-kei-rhinos"
+        "Match_Slug": "2025-03-31-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/30",
@@ -701,7 +704,8 @@
         "Batting": "3 (4)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2025-03-30-kei-limpopo-lillies"
+        "Match_Slug": "2025-03-30-kei-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/03/29",
@@ -709,7 +713,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2025-03-29-kei-tuskers"
+        "Match_Slug": "2025-03-29-kei-tuskers",
+        "Role": ""
       },
       {
         "Date": "2024/11/30",
@@ -717,7 +722,8 @@
         "Batting": "0 (9)",
         "Bowling": "2/20",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-11-30-kei-heat"
+        "Match_Slug": "2024-11-30-kei-heat",
+        "Role": ""
       },
       {
         "Date": "2022/02/12",
@@ -725,7 +731,8 @@
         "Batting": "0 (5)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2022-02-12-iinyathi-kei"
+        "Match_Slug": "2022-02-12-iinyathi-kei",
+        "Role": ""
       },
       {
         "Date": "2020/02/01",
@@ -733,7 +740,8 @@
         "Batting": "3 (15)",
         "Bowling": "1/51",
         "Fielding": "1 ct",
-        "Match_Slug": "2020-02-01-warriors-kei"
+        "Match_Slug": "2020-02-01-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2020/01/18",
@@ -741,7 +749,8 @@
         "Batting": "0 (5)",
         "Bowling": "2/30",
         "Fielding": "1 ct",
-        "Match_Slug": "2020-01-18-kei-badgers"
+        "Match_Slug": "2020-01-18-kei-badgers",
+        "Role": ""
       }
     ],
     "T20": [
@@ -751,7 +760,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2024-12-01-kei-heat"
+        "Match_Slug": "2024-12-01-kei-heat",
+        "Role": ""
       },
       {
         "Date": "2022/02/13",
@@ -759,7 +769,8 @@
         "Batting": "–",
         "Bowling": "1/35",
         "Fielding": "",
-        "Match_Slug": "2022-02-13-iinyathi-kei"
+        "Match_Slug": "2022-02-13-iinyathi-kei",
+        "Role": ""
       },
       {
         "Date": "2020/01/19",
@@ -767,7 +778,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-19-kei-badgers"
+        "Match_Slug": "2020-01-19-kei-badgers",
+        "Role": ""
       }
     ]
   },
@@ -1180,6 +1192,50 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/04/02",
       "team": "Kei",

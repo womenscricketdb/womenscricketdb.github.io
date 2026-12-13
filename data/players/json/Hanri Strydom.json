@@ -321,7 +321,8 @@
         "Batting": "–",
         "Bowling": "1/25",
         "Fielding": "",
-        "Match_Slug": "2006-02-05-limpopo-lillies-lions"
+        "Match_Slug": "2006-02-05-limpopo-lillies-lions",
+        "Role": "c"
       },
       {
         "Date": "2006/01/29",
@@ -329,7 +330,8 @@
         "Batting": "33 (63)",
         "Bowling": "4/20",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-limpopo-lillies-titans"
+        "Match_Slug": "2006-01-29-limpopo-lillies-titans",
+        "Role": "c"
       },
       {
         "Date": "2005/11/13",
@@ -337,7 +339,8 @@
         "Batting": "38 (53)",
         "Bowling": "3/14",
         "Fielding": "1 ct",
-        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies"
+        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies",
+        "Role": "c"
       },
       {
         "Date": "2005/10/29",
@@ -345,7 +348,8 @@
         "Batting": "72 (121)",
         "Bowling": "1/22",
         "Fielding": "",
-        "Match_Slug": "2005-10-29-lions-limpopo-lillies"
+        "Match_Slug": "2005-10-29-lions-limpopo-lillies",
+        "Role": "c"
       },
       {
         "Date": "2005/10/23",
@@ -353,7 +357,8 @@
         "Batting": "24 (60)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2005-10-23-titans-limpopo-lillies"
+        "Match_Slug": "2005-10-23-titans-limpopo-lillies",
+        "Role": "c"
       }
     ]
   },
@@ -564,6 +569,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 5
+      }
+    ],
     "latest": {
       "date": "2006/02/05",
       "team": "Limpopo Lillies",

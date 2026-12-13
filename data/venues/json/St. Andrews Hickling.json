@@ -266,41 +266,9 @@
       "Format": "List A",
       "Record": "Largest Win by Wickets",
       "Value": "9",
-      "Team": "Knights",
-      "Opposition": "Iinyathi",
-      "Date": "2026/11/14"
-    },
-    {
-      "Format": "List A",
-      "Record": "Largest Win by Wickets",
-      "Value": "9",
       "Team": "Cobras",
       "Opposition": "Knights",
       "Date": "2015/04/08"
-    },
-    {
-      "Format": "T20",
-      "Record": "Highest Total",
-      "Value": "0",
-      "Team": "Knights",
-      "Opposition": "Iinyathi",
-      "Date": "2026/11/15"
-    },
-    {
-      "Format": "T20",
-      "Record": "Highest Total",
-      "Value": "0",
-      "Team": "Iinyathi",
-      "Opposition": "Knights",
-      "Date": "2026/11/15"
-    },
-    {
-      "Format": "T20",
-      "Record": "Largest Win by Runs",
-      "Value": "28",
-      "Team": "Iinyathi",
-      "Opposition": "Knights",
-      "Date": "2026/11/15"
     }
   ],
   "summary": [
@@ -310,15 +278,11 @@
     },
     {
       "Metric": "Total Matches",
-      "Value": "17"
+      "Value": "15"
     },
     {
       "Metric": "List A Matches",
-      "Value": "16"
-    },
-    {
-      "Metric": "T20 Matches",
-      "Value": "1"
+      "Value": "15"
     },
     {
       "Metric": "First Match",
@@ -326,7 +290,7 @@
     },
     {
       "Metric": "Last Match",
-      "Value": "2026/11/15"
+      "Value": "2026/04/03"
     }
   ],
   "page": {
@@ -335,9 +299,9 @@
     "homeMatches": [
       {
         "team": "Knights",
-        "matches": 6,
+        "matches": 4,
         "from": "14/15",
-        "to": "26/27"
+        "to": "18/19"
       },
       {
         "team": "Lions",
@@ -378,49 +342,21 @@
     ],
     "fmt": {
       "List A": {
-        "matches": 16,
+        "matches": 15,
         "first": "2015/04/07",
-        "last": "2026/11/14",
+        "last": "2026/04/03",
         "bf": 7,
         "ch": 7
       },
       "T20": {
-        "matches": 1,
-        "first": "2026/11/15",
-        "last": "2026/11/15",
+        "matches": 0,
+        "first": null,
+        "last": null,
         "bf": 0,
         "ch": 0
       }
     },
     "matches": [
-      {
-        "date": "2026/11/15",
-        "season": "26/27",
-        "format": "T20",
-        "venue": "St. Andrews Hickling",
-        "winner": "Iinyathi",
-        "margin": "28",
-        "type": "Runs",
-        "outcome": null,
-        "slug": "2026-11-15-knights-iinyathi",
-        "no_scorecard": true,
-        "home_team": "Knights",
-        "away_team": "Iinyathi"
-      },
-      {
-        "date": "2026/11/14",
-        "season": "26/27",
-        "format": "List A",
-        "venue": "St. Andrews Hickling",
-        "winner": "Knights",
-        "margin": "9",
-        "type": "Wickets",
-        "outcome": null,
-        "slug": "2026-11-14-knights-iinyathi",
-        "no_scorecard": true,
-        "home_team": "Knights",
-        "away_team": "Iinyathi"
-      },
       {
         "date": "2026/04/03",
         "season": "25/26",

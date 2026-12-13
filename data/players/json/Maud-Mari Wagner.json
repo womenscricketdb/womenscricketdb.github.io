@@ -663,7 +663,8 @@
         "Batting": "0 (13)",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2017-02-04-warriors-boland"
+        "Match_Slug": "2017-02-04-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2016/04/02",
@@ -671,7 +672,8 @@
         "Batting": "15 (37)",
         "Bowling": "1/27",
         "Fielding": "",
-        "Match_Slug": "2016-04-02-boland-dragons"
+        "Match_Slug": "2016-04-02-boland-dragons",
+        "Role": ""
       },
       {
         "Date": "2016/04/01",
@@ -679,7 +681,8 @@
         "Batting": "10 (48)",
         "Bowling": "1/23",
         "Fielding": "",
-        "Match_Slug": "2016-04-01-boland-lions"
+        "Match_Slug": "2016-04-01-boland-lions",
+        "Role": ""
       },
       {
         "Date": "2016/03/31",
@@ -687,7 +690,8 @@
         "Batting": "10 (46)",
         "Bowling": "3/27",
         "Fielding": "2 ct",
-        "Match_Slug": "2016-03-31-boland-dragons"
+        "Match_Slug": "2016-03-31-boland-dragons",
+        "Role": ""
       },
       {
         "Date": "2016/03/30",
@@ -695,7 +699,8 @@
         "Batting": "3* (13)",
         "Bowling": "0/14",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-03-30-boland-warriors"
+        "Match_Slug": "2016-03-30-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2016/03/29",
@@ -703,7 +708,8 @@
         "Batting": "1 (9)",
         "Bowling": "0/45",
         "Fielding": "",
-        "Match_Slug": "2016-03-29-knights-boland"
+        "Match_Slug": "2016-03-29-knights-boland",
+        "Role": ""
       },
       {
         "Date": "2016/02/27",
@@ -711,7 +717,8 @@
         "Batting": "1 (4)",
         "Bowling": "0/15",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-02-27-cobras-boland"
+        "Match_Slug": "2016-02-27-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2016/01/30",
@@ -719,7 +726,8 @@
         "Batting": "3 (6)",
         "Bowling": "0/42",
         "Fielding": "",
-        "Match_Slug": "2016-01-30-boland-knights"
+        "Match_Slug": "2016-01-30-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2016/01/16",
@@ -727,7 +735,8 @@
         "Batting": "1 (21)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2016-01-16-boland-titans"
+        "Match_Slug": "2016-01-16-boland-titans",
+        "Role": ""
       },
       {
         "Date": "2015/11/28",
@@ -735,7 +744,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-28-lions-boland"
+        "Match_Slug": "2015-11-28-lions-boland",
+        "Role": ""
       },
       {
         "Date": "2015/10/31",
@@ -743,7 +753,8 @@
         "Batting": "18 (42)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-10-31-boland-dragons"
+        "Match_Slug": "2015-10-31-boland-dragons",
+        "Role": ""
       }
     ],
     "T20": [
@@ -753,7 +764,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-05-warriors-boland"
+        "Match_Slug": "2017-02-05-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2016/02/28",
@@ -761,7 +773,8 @@
         "Batting": "3 (15)",
         "Bowling": "0/12",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-02-28-cobras-boland"
+        "Match_Slug": "2016-02-28-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2016/01/31",
@@ -769,7 +782,8 @@
         "Batting": "0 (3)",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2016-01-31-boland-knights"
+        "Match_Slug": "2016-01-31-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2016/01/17",
@@ -777,7 +791,8 @@
         "Batting": "4* (4)",
         "Bowling": "1/12",
         "Fielding": "",
-        "Match_Slug": "2016-01-17-boland-titans"
+        "Match_Slug": "2016-01-17-boland-titans",
+        "Role": ""
       },
       {
         "Date": "2015/11/29",
@@ -785,7 +800,8 @@
         "Batting": "14 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-29-lions-boland"
+        "Match_Slug": "2015-11-29-lions-boland",
+        "Role": ""
       },
       {
         "Date": "2015/11/01",
@@ -793,7 +809,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-11-01-boland-dragons"
+        "Match_Slug": "2015-11-01-boland-dragons",
+        "Role": ""
       }
     ]
   },
@@ -1326,6 +1343,36 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 10,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2017/02/05",
       "team": "Boland",

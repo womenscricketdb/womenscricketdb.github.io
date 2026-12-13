@@ -369,7 +369,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-01-heat-tuskers"
+        "Match_Slug": "2014-02-01-heat-tuskers",
+        "Role": ""
       },
       {
         "Date": "2012/03/31",
@@ -377,7 +378,8 @@
         "Batting": "2* (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-03-31-titans-dolphins"
+        "Match_Slug": "2012-03-31-titans-dolphins",
+        "Role": ""
       },
       {
         "Date": "2012/03/24",
@@ -385,7 +387,8 @@
         "Batting": "0 (2)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2012-03-24-dolphins-tuskers"
+        "Match_Slug": "2012-03-24-dolphins-tuskers",
+        "Role": ""
       },
       {
         "Date": "2012/02/18",
@@ -393,7 +396,8 @@
         "Batting": "–",
         "Bowling": "2/18",
         "Fielding": "",
-        "Match_Slug": "2012-02-18-dolphins-dragons"
+        "Match_Slug": "2012-02-18-dolphins-dragons",
+        "Role": ""
       },
       {
         "Date": "2011/11/13",
@@ -401,7 +405,8 @@
         "Batting": "19 (39)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-11-13-knights-dolphins"
+        "Match_Slug": "2011-11-13-knights-dolphins",
+        "Role": ""
       },
       {
         "Date": "2011/11/12",
@@ -409,7 +414,8 @@
         "Batting": "17 (27)",
         "Bowling": "1/29",
         "Fielding": "1 ct",
-        "Match_Slug": "2011-11-12-heat-dolphins"
+        "Match_Slug": "2011-11-12-heat-dolphins",
+        "Role": ""
       }
     ],
     "T20": [
@@ -419,7 +425,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-12-heat-tuskers"
+        "Match_Slug": "2013-10-12-heat-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -616,6 +623,29 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/02/01",
       "team": "Tuskers",

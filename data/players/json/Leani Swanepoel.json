@@ -101,7 +101,7 @@
       },
       {
         "Format": "List A",
-        "Venue": "Potchefstroom Oval",
+        "Venue": "Witrand Cricket Field",
         "Innings": "1",
         "Runs": "1",
         "Average": "1.00",
@@ -109,7 +109,7 @@
       },
       {
         "Format": "T20",
-        "Venue": "Potchefstroom Oval",
+        "Venue": "Witrand Cricket Field",
         "Innings": "1",
         "Runs": "21",
         "Average": "-",
@@ -378,7 +378,7 @@
     "byVenue": [
       {
         "Format": "List A",
-        "Venue": "Potchefstroom Oval",
+        "Venue": "Witrand Cricket Field",
         "Innings": "1",
         "Wickets": "4",
         "Average": "9.00",
@@ -612,7 +612,8 @@
         "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2026-11-29-badgers-lions"
+        "Match_Slug": "2026-11-29-badgers-lions",
+        "Role": ""
       },
       {
         "Date": "2026/11/15",
@@ -620,7 +621,8 @@
         "Batting": "21* (7)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2026-11-15-dragons-tuskers"
+        "Match_Slug": "2026-11-15-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/10/25",
@@ -628,7 +630,8 @@
         "Batting": "–",
         "Bowling": "2/13",
         "Fielding": "",
-        "Match_Slug": "2026-10-25-limpopo-lillies-dragons"
+        "Match_Slug": "2026-10-25-limpopo-lillies-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/10/18",
@@ -636,7 +639,8 @@
         "Batting": "5* (2)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2026-10-18-lions-cobras"
+        "Match_Slug": "2026-10-18-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/11",
@@ -644,7 +648,8 @@
         "Batting": "–",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-eastern-storm-dragons"
+        "Match_Slug": "2026-10-11-eastern-storm-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/03/01",
@@ -652,7 +657,8 @@
         "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2026-03-01-lions-titans"
+        "Match_Slug": "2026-03-01-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2026/02/22",
@@ -660,7 +666,8 @@
         "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2026-02-22-cobras-lions"
+        "Match_Slug": "2026-02-22-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2026/02/15",
@@ -668,7 +675,8 @@
         "Batting": "–",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-lions-badgers"
+        "Match_Slug": "2026-02-15-lions-badgers",
+        "Role": ""
       },
       {
         "Date": "2025/10/05",
@@ -676,7 +684,8 @@
         "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2025-10-05-lions-dolphins"
+        "Match_Slug": "2025-10-05-lions-dolphins",
+        "Role": ""
       }
     ],
     "List A": [
@@ -686,7 +695,8 @@
         "Batting": "1 (6)",
         "Bowling": "4/36",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-11-14-dragons-tuskers"
+        "Match_Slug": "2026-11-14-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/10/24",
@@ -694,7 +704,8 @@
         "Batting": "–",
         "Bowling": "2/23",
         "Fielding": "",
-        "Match_Slug": "2026-10-24-limpopo-lillies-dragons"
+        "Match_Slug": "2026-10-24-limpopo-lillies-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/10/17",
@@ -702,7 +713,8 @@
         "Batting": "–",
         "Bowling": "1/17",
         "Fielding": "",
-        "Match_Slug": "2026-10-17-lions-cobras"
+        "Match_Slug": "2026-10-17-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/10",
@@ -710,7 +722,8 @@
         "Batting": "9* (10)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2026-10-10-eastern-storm-dragons"
+        "Match_Slug": "2026-10-10-eastern-storm-dragons",
+        "Role": ""
       }
     ]
   },
@@ -1063,6 +1076,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/29",
       "team": "Lions",

@@ -178,7 +178,8 @@
         "Batting": "–",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2013-03-09-boland-kei"
+        "Match_Slug": "2013-03-09-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2013/02/10",
@@ -186,7 +187,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-02-10-warriors-boland"
+        "Match_Slug": "2013-02-10-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2013/01/26",
@@ -194,7 +196,8 @@
         "Batting": "2 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-26-kei-boland"
+        "Match_Slug": "2013-01-26-kei-boland",
+        "Role": ""
       }
     ]
   },
@@ -277,6 +280,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/09",
       "team": "Boland",

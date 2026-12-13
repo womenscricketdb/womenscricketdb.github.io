@@ -323,7 +323,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-11-03-eastern-storm-dragons"
+        "Match_Slug": "2007-11-03-eastern-storm-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/11/18",
@@ -331,7 +332,8 @@
         "Batting": "6 (9)",
         "Bowling": "1/5",
         "Fielding": "",
-        "Match_Slug": "2006-11-18-dragons-titans"
+        "Match_Slug": "2006-11-18-dragons-titans",
+        "Role": ""
       },
       {
         "Date": "2006/10/07",
@@ -339,7 +341,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2006-10-07-lions-dragons"
+        "Match_Slug": "2006-10-07-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/03/12",
@@ -347,7 +350,8 @@
         "Batting": "1 (4)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-rhinos-dragons"
+        "Match_Slug": "2006-03-12-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2005/10/29",
@@ -355,7 +359,8 @@
         "Batting": "2 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-10-29-dolphins-dragons"
+        "Match_Slug": "2005-10-29-dolphins-dragons",
+        "Role": ""
       }
     ]
   },
@@ -528,6 +533,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/03",
       "team": "Dragons",

@@ -307,7 +307,8 @@
         "Batting": "1* (18)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2026-04-03-kei-eastern-storm"
+        "Match_Slug": "2026-04-03-kei-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/03/31",
@@ -315,7 +316,8 @@
         "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2026-03-31-heat-eastern-storm"
+        "Match_Slug": "2026-03-31-heat-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/03/30",
@@ -323,7 +325,8 @@
         "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2026-03-30-iinyathi-eastern-storm"
+        "Match_Slug": "2026-03-30-iinyathi-eastern-storm",
+        "Role": ""
       }
     ],
     "T20": [
@@ -333,7 +336,8 @@
         "Batting": "–",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-eastern-storm-dragons"
+        "Match_Slug": "2026-10-11-eastern-storm-dragons",
+        "Role": ""
       }
     ]
   },
@@ -455,6 +459,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/10/11",
       "team": "Eastern Storm",

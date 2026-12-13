@@ -351,7 +351,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-02-11-tuskers-knights"
+        "Match_Slug": "2012-02-11-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2012/01/28",
@@ -359,7 +360,8 @@
         "Batting": "3 (10)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2012-01-28-tuskers-dolphins"
+        "Match_Slug": "2012-01-28-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2012/01/15",
@@ -367,7 +369,8 @@
         "Batting": "5 (12)",
         "Bowling": "4/31",
         "Fielding": "",
-        "Match_Slug": "2012-01-15-tuskers-heat"
+        "Match_Slug": "2012-01-15-tuskers-heat",
+        "Role": ""
       }
     ],
     "T20": [
@@ -377,7 +380,8 @@
         "Batting": "1 (2)",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-tuskers-heat"
+        "Match_Slug": "2012-10-07-tuskers-heat",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -385,7 +389,8 @@
         "Batting": "3 (6)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-10-06-tuskers-knights"
+        "Match_Slug": "2012-10-06-tuskers-knights",
+        "Role": ""
       }
     ]
   },
@@ -558,6 +563,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/10/07",
       "team": "Tuskers",

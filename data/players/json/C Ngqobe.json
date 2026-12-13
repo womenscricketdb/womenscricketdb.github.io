@@ -441,7 +441,8 @@
         "Batting": "1* (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-10-31-warriors-heat"
+        "Match_Slug": "2015-10-31-warriors-heat",
+        "Role": ""
       },
       {
         "Date": "2015/03/28",
@@ -449,7 +450,8 @@
         "Batting": "2 (14)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-03-28-heat-warriors"
+        "Match_Slug": "2015-03-28-heat-warriors",
+        "Role": ""
       },
       {
         "Date": "2015/03/07",
@@ -457,7 +459,8 @@
         "Batting": "3 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-03-07-heat-kei"
+        "Match_Slug": "2015-03-07-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2014/11/22",
@@ -465,7 +468,8 @@
         "Batting": "6 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-22-iinyathi-heat"
+        "Match_Slug": "2014-11-22-iinyathi-heat",
+        "Role": ""
       },
       {
         "Date": "2010/02/13",
@@ -473,7 +477,8 @@
         "Batting": "13* (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-02-13-knights-heat"
+        "Match_Slug": "2010-02-13-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2010/01/24",
@@ -481,7 +486,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-24-dragons-heat"
+        "Match_Slug": "2010-01-24-dragons-heat",
+        "Role": ""
       },
       {
         "Date": "2010/01/10",
@@ -489,7 +495,8 @@
         "Batting": "20 (41)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-10-heat-dolphins"
+        "Match_Slug": "2010-01-10-heat-dolphins",
+        "Role": ""
       },
       {
         "Date": "2010/01/09",
@@ -497,7 +504,8 @@
         "Batting": "0* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-09-heat-tuskers"
+        "Match_Slug": "2010-01-09-heat-tuskers",
+        "Role": ""
       }
     ],
     "T20": [
@@ -507,7 +515,8 @@
         "Batting": "2* (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-01-warriors-heat"
+        "Match_Slug": "2015-11-01-warriors-heat",
+        "Role": ""
       },
       {
         "Date": "2015/03/29",
@@ -515,7 +524,8 @@
         "Batting": "6 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-03-29-heat-warriors"
+        "Match_Slug": "2015-03-29-heat-warriors",
+        "Role": ""
       },
       {
         "Date": "2015/03/08",
@@ -523,7 +533,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-03-08-heat-kei"
+        "Match_Slug": "2015-03-08-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2014/11/23",
@@ -531,7 +542,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-23-iinyathi-heat"
+        "Match_Slug": "2014-11-23-iinyathi-heat",
+        "Role": ""
       }
     ]
   },
@@ -775,6 +787,43 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/11/01",
       "team": "Heat",

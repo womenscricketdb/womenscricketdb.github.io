@@ -417,7 +417,8 @@
         "Batting": "1 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-03-kei-eastern-storm"
+        "Match_Slug": "2026-04-03-kei-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/04/02",
@@ -425,7 +426,8 @@
         "Batting": "3 (17)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-04-02-knights-kei"
+        "Match_Slug": "2026-04-02-knights-kei",
+        "Role": ""
       },
       {
         "Date": "2026/03/31",
@@ -433,7 +435,8 @@
         "Batting": "1 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-31-kei-rhinos"
+        "Match_Slug": "2026-03-31-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2026/03/30",
@@ -441,7 +444,8 @@
         "Batting": "11* (17)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-30-kei-limpopo-lillies"
+        "Match_Slug": "2026-03-30-kei-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2026/02/28",
@@ -449,7 +453,8 @@
         "Batting": "2 (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-28-kei-warriors"
+        "Match_Slug": "2026-02-28-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2026/02/14",
@@ -457,7 +462,8 @@
         "Batting": "3 (18)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-14-iinyathi-kei"
+        "Match_Slug": "2026-02-14-iinyathi-kei",
+        "Role": ""
       },
       {
         "Date": "2025/11/15",
@@ -465,7 +471,8 @@
         "Batting": "2 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-15-kei-boland"
+        "Match_Slug": "2025-11-15-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2025/10/25",
@@ -473,7 +480,8 @@
         "Batting": "12 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-25-heat-kei"
+        "Match_Slug": "2025-10-25-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2025/04/02",
@@ -481,7 +489,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2025-04-02-eastern-storm-kei"
+        "Match_Slug": "2025-04-02-eastern-storm-kei",
+        "Role": ""
       },
       {
         "Date": "2025/04/01",
@@ -489,7 +498,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-04-01-kei-dragons"
+        "Match_Slug": "2025-04-01-kei-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/03/31",
@@ -497,7 +507,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-31-kei-rhinos"
+        "Match_Slug": "2025-03-31-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/30",
@@ -505,7 +516,8 @@
         "Batting": "4 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-30-kei-limpopo-lillies"
+        "Match_Slug": "2025-03-30-kei-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/03/29",
@@ -513,7 +525,8 @@
         "Batting": "6 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-29-kei-tuskers"
+        "Match_Slug": "2025-03-29-kei-tuskers",
+        "Role": ""
       }
     ],
     "T20": [
@@ -523,7 +536,8 @@
         "Batting": "2 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-01-kei-warriors"
+        "Match_Slug": "2026-03-01-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2025/10/26",
@@ -531,7 +545,8 @@
         "Batting": "3 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-26-heat-kei"
+        "Match_Slug": "2025-10-26-heat-kei",
+        "Role": ""
       }
     ]
   },
@@ -835,6 +850,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/04/03",
       "team": "Kei",

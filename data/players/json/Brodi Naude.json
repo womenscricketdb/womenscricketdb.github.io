@@ -380,7 +380,8 @@
         "Batting": "33 (81)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2020-02-29-warriors-iinyathi"
+        "Match_Slug": "2020-02-29-warriors-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2020/01/25",
@@ -388,7 +389,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-25-iinyathi-boland"
+        "Match_Slug": "2020-01-25-iinyathi-boland",
+        "Role": ""
       },
       {
         "Date": "2019/11/23",
@@ -396,7 +398,8 @@
         "Batting": "5 (11)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2019-11-23-iinyathi-badgers"
+        "Match_Slug": "2019-11-23-iinyathi-badgers",
+        "Role": ""
       },
       {
         "Date": "2019/03/29",
@@ -404,7 +407,8 @@
         "Batting": "1 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-03-29-boland-iinyathi"
+        "Match_Slug": "2019-03-29-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2019/03/27",
@@ -412,7 +416,8 @@
         "Batting": "5 (28)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-03-27-iinyathi-cobras"
+        "Match_Slug": "2019-03-27-iinyathi-cobras",
+        "Role": ""
       },
       {
         "Date": "2019/03/26",
@@ -420,7 +425,8 @@
         "Batting": "1 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-03-26-knights-iinyathi"
+        "Match_Slug": "2019-03-26-knights-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2019/03/25",
@@ -428,7 +434,8 @@
         "Batting": "1* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-03-25-boland-iinyathi"
+        "Match_Slug": "2019-03-25-boland-iinyathi",
+        "Role": ""
       }
     ],
     "T20": [
@@ -438,7 +445,8 @@
         "Batting": "5 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-03-01-warriors-iinyathi"
+        "Match_Slug": "2020-03-01-warriors-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2020/01/26",
@@ -446,7 +454,8 @@
         "Batting": "6* (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-26-iinyathi-boland"
+        "Match_Slug": "2020-01-26-iinyathi-boland",
+        "Role": ""
       },
       {
         "Date": "2019/11/24",
@@ -454,7 +463,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-24-iinyathi-badgers"
+        "Match_Slug": "2019-11-24-iinyathi-badgers",
+        "Role": ""
       }
     ]
   },
@@ -644,6 +654,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2020/03/01",
       "team": "Iinyathi",

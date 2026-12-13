@@ -388,7 +388,8 @@
         "Batting": "2 (10)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2012-01-28-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2012-01-28-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -396,7 +397,8 @@
         "Batting": "2 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-10-09-lions-limpopo-lillies"
+        "Match_Slug": "2010-10-09-lions-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2007/02/03",
@@ -404,7 +406,8 @@
         "Batting": "12 (25)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2007-02-03-limpopo-lillies-lions"
+        "Match_Slug": "2007-02-03-limpopo-lillies-lions",
+        "Role": "c"
       },
       {
         "Date": "2007/01/13",
@@ -412,7 +415,8 @@
         "Batting": "1 (16)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-01-13-limpopo-lillies-rhinos"
+        "Match_Slug": "2007-01-13-limpopo-lillies-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2006/11/04",
@@ -420,7 +424,8 @@
         "Batting": "6 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-11-04-limpopo-lillies-tuskers"
+        "Match_Slug": "2006-11-04-limpopo-lillies-tuskers",
+        "Role": "wk"
       },
       {
         "Date": "2006/10/22",
@@ -428,7 +433,8 @@
         "Batting": "19 (69)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-10-22-dolphins-limpopo-lillies"
+        "Match_Slug": "2006-10-22-dolphins-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2006/10/21",
@@ -436,7 +442,8 @@
         "Batting": "45* (119)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies"
+        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2006/10/08",
@@ -444,7 +451,8 @@
         "Batting": "0 (8)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-10-08-titans-limpopo-lillies"
+        "Match_Slug": "2006-10-08-titans-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2006/02/05",
@@ -452,7 +460,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-02-05-limpopo-lillies-lions"
+        "Match_Slug": "2006-02-05-limpopo-lillies-lions",
+        "Role": ""
       },
       {
         "Date": "2006/01/29",
@@ -460,7 +469,8 @@
         "Batting": "2 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-limpopo-lillies-titans"
+        "Match_Slug": "2006-01-29-limpopo-lillies-titans",
+        "Role": ""
       },
       {
         "Date": "2005/11/13",
@@ -468,7 +478,8 @@
         "Batting": "17 (24)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies"
+        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2005/10/29",
@@ -476,7 +487,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-10-29-lions-limpopo-lillies"
+        "Match_Slug": "2005-10-29-lions-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2005/10/23",
@@ -484,7 +496,8 @@
         "Batting": "7 (61)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-10-23-titans-limpopo-lillies"
+        "Match_Slug": "2005-10-23-titans-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -785,6 +798,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 5,
+        "captain": 1
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/01/28",
       "team": "Limpopo Lillies",

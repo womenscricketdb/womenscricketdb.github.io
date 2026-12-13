@@ -318,7 +318,8 @@
         "Batting": "0 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-01-20-warriors-kei"
+        "Match_Slug": "2018-01-20-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2017/11/25",
@@ -326,7 +327,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-11-25-kei-badgers"
+        "Match_Slug": "2017-11-25-kei-badgers",
+        "Role": "wk"
       },
       {
         "Date": "2017/10/28",
@@ -334,7 +336,8 @@
         "Batting": "2 (15)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2017-10-28-kei-boland"
+        "Match_Slug": "2017-10-28-kei-boland",
+        "Role": "wk"
       },
       {
         "Date": "2017/02/25",
@@ -342,7 +345,8 @@
         "Batting": "2 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-25-kei-tuskers"
+        "Match_Slug": "2017-02-25-kei-tuskers",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -352,7 +356,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2017-11-26-kei-badgers"
+        "Match_Slug": "2017-11-26-kei-badgers",
+        "Role": "wk"
       },
       {
         "Date": "2017/02/26",
@@ -360,7 +365,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-26-kei-tuskers"
+        "Match_Slug": "2017-02-26-kei-tuskers",
+        "Role": "wk"
       }
     ]
   },
@@ -502,6 +508,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2018/01/20",
       "team": "Kei",

@@ -366,7 +366,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/8",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-10-02-boland-kei"
+        "Match_Slug": "2022-10-02-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2022/09/25",
@@ -374,7 +375,8 @@
         "Batting": "20* (27)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-09-25-knights-boland"
+        "Match_Slug": "2022-09-25-knights-boland",
+        "Role": ""
       },
       {
         "Date": "2022/01/23",
@@ -382,7 +384,8 @@
         "Batting": "13 (21)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2022-01-23-warriors-boland"
+        "Match_Slug": "2022-01-23-warriors-boland",
+        "Role": ""
       }
     ],
     "List A": [
@@ -392,7 +395,8 @@
         "Batting": "3 (10)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2022-09-24-knights-boland"
+        "Match_Slug": "2022-09-24-knights-boland",
+        "Role": ""
       }
     ]
   },
@@ -553,6 +557,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/10/02",
       "team": "Boland",

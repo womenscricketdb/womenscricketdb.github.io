@@ -175,7 +175,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-02-26-rhinos-lions"
+        "Match_Slug": "2012-02-26-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2012/02/25",
@@ -183,7 +184,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-02-25-eastern-storm-lions"
+        "Match_Slug": "2012-02-25-eastern-storm-lions",
+        "Role": ""
       },
       {
         "Date": "2011/11/06",
@@ -191,7 +193,8 @@
         "Batting": "28* (33)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-11-06-limpopo-lillies-lions"
+        "Match_Slug": "2011-11-06-limpopo-lillies-lions",
+        "Role": "wk"
       }
     ]
   },
@@ -255,6 +258,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/02/26",
       "team": "Lions",

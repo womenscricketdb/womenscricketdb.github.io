@@ -579,7 +579,8 @@
         "Batting": "1 (7)",
         "Bowling": "1/36",
         "Fielding": "",
-        "Match_Slug": "2021-03-07-limpopo-lillies-heat"
+        "Match_Slug": "2021-03-07-limpopo-lillies-heat",
+        "Role": ""
       },
       {
         "Date": "2021/03/06",
@@ -587,7 +588,8 @@
         "Batting": "1 (9)",
         "Bowling": "2/26",
         "Fielding": "",
-        "Match_Slug": "2021-03-06-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2021-03-06-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2021/03/05",
@@ -595,7 +597,8 @@
         "Batting": "3 (5)",
         "Bowling": "1/30",
         "Fielding": "",
-        "Match_Slug": "2021-03-05-limpopo-lillies-rhinos"
+        "Match_Slug": "2021-03-05-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2021/03/04",
@@ -603,7 +606,8 @@
         "Batting": "4 (13)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2021-03-04-tuskers-limpopo-lillies"
+        "Match_Slug": "2021-03-04-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2020/02/22",
@@ -611,7 +615,8 @@
         "Batting": "0 (8)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2020-02-22-limpopo-lillies-heat"
+        "Match_Slug": "2020-02-22-limpopo-lillies-heat",
+        "Role": ""
       },
       {
         "Date": "2020/02/01",
@@ -619,7 +624,8 @@
         "Batting": "4 (12)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2020-02-01-tuskers-limpopo-lillies"
+        "Match_Slug": "2020-02-01-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/23",
@@ -627,7 +633,8 @@
         "Batting": "5* (9)",
         "Bowling": "2/24",
         "Fielding": "",
-        "Match_Slug": "2019-11-23-rhinos-limpopo-lillies"
+        "Match_Slug": "2019-11-23-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/10/26",
@@ -635,7 +642,8 @@
         "Batting": "3 (15)",
         "Bowling": "0/25",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-10-26-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2019-10-26-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2019/01/19",
@@ -643,7 +651,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-01-19-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2019-01-19-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2018/11/10",
@@ -651,7 +660,8 @@
         "Batting": "1 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-11-10-limpopo-lillies-tuskers"
+        "Match_Slug": "2018-11-10-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2018/10/27",
@@ -659,7 +669,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-27-dolphins-limpopo-lillies"
+        "Match_Slug": "2018-10-27-dolphins-limpopo-lillies",
+        "Role": ""
       }
     ],
     "T20": [
@@ -669,7 +680,8 @@
         "Batting": "2* (1)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2020-02-23-limpopo-lillies-heat"
+        "Match_Slug": "2020-02-23-limpopo-lillies-heat",
+        "Role": ""
       },
       {
         "Date": "2020/02/02",
@@ -677,7 +689,8 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2020-02-02-tuskers-limpopo-lillies"
+        "Match_Slug": "2020-02-02-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/24",
@@ -685,7 +698,8 @@
         "Batting": "12 (26)",
         "Bowling": "2/13",
         "Fielding": "",
-        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies"
+        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -1152,6 +1166,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2021/03/07",
       "team": "Limpopo Lillies",

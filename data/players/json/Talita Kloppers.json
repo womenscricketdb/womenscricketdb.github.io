@@ -220,7 +220,8 @@
         "Batting": "56 (72)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2014-11-15-tuskers-limpopo-lillies"
+        "Match_Slug": "2014-11-15-tuskers-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2013/11/23",
@@ -228,7 +229,8 @@
         "Batting": "0 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-23-limpopo-lillies-titans"
+        "Match_Slug": "2013-11-23-limpopo-lillies-titans",
+        "Role": "c"
       },
       {
         "Date": "2013/02/24",
@@ -236,7 +238,8 @@
         "Batting": "0 (5)",
         "Bowling": "0/59",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-02-24-titans-limpopo-lillies"
+        "Match_Slug": "2013-02-24-titans-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -357,6 +360,29 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 1
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/11/15",
       "team": "Limpopo Lillies",

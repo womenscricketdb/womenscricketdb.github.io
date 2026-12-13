@@ -337,7 +337,8 @@
         "Batting": "10 (9)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2008-02-02-lions-titans"
+        "Match_Slug": "2008-02-02-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2008/01/26",
@@ -345,7 +346,8 @@
         "Batting": "0 (5)",
         "Bowling": "0/34",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-01-26-lions-dolphins"
+        "Match_Slug": "2008-01-26-lions-dolphins",
+        "Role": ""
       },
       {
         "Date": "2008/01/19",
@@ -353,7 +355,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2008-01-19-knights-lions"
+        "Match_Slug": "2008-01-19-knights-lions",
+        "Role": ""
       },
       {
         "Date": "2007/11/25",
@@ -361,7 +364,8 @@
         "Batting": "6 (10)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2007-11-25-titans-lions"
+        "Match_Slug": "2007-11-25-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2007/11/10",
@@ -369,7 +373,8 @@
         "Batting": "26* (27)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2007-11-10-lions-dragons"
+        "Match_Slug": "2007-11-10-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2007/11/03",
@@ -377,7 +382,8 @@
         "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2007-11-03-heat-lions"
+        "Match_Slug": "2007-11-03-heat-lions",
+        "Role": ""
       },
       {
         "Date": "2007/10/27",
@@ -385,7 +391,8 @@
         "Batting": "8* (7)",
         "Bowling": "3/32",
         "Fielding": "",
-        "Match_Slug": "2007-10-27-lions-knights"
+        "Match_Slug": "2007-10-27-lions-knights",
+        "Role": ""
       },
       {
         "Date": "2007/10/13",
@@ -393,7 +400,8 @@
         "Batting": "9 (17)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2007-10-13-lions-eastern-storm"
+        "Match_Slug": "2007-10-13-lions-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -710,6 +718,15 @@
       "field": null
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2008/02/02",
       "team": "Lions",

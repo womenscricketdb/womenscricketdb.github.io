@@ -195,7 +195,8 @@
         "Batting": "1 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-10-tuskers-warriors"
+        "Match_Slug": "2007-11-10-tuskers-warriors",
+        "Role": ""
       },
       {
         "Date": "2007/11/03",
@@ -203,7 +204,8 @@
         "Batting": "0 (10)",
         "Bowling": "1/17",
         "Fielding": "",
-        "Match_Slug": "2007-11-03-tuskers-dolphins"
+        "Match_Slug": "2007-11-03-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2007/10/14",
@@ -211,7 +213,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-14-cobras-tuskers"
+        "Match_Slug": "2007-10-14-cobras-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -318,6 +321,15 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/10",
       "team": "Tuskers",

@@ -330,7 +330,8 @@
         "Batting": "4 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-22-boland-warriors"
+        "Match_Slug": "2006-10-22-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/10/07",
@@ -338,7 +339,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-07-boland-cobras"
+        "Match_Slug": "2006-10-07-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2006/04/08",
@@ -346,7 +348,8 @@
         "Batting": "8 (13)",
         "Bowling": "1/26",
         "Fielding": "",
-        "Match_Slug": "2006-04-08-boland-cobras"
+        "Match_Slug": "2006-04-08-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2006/03/25",
@@ -354,7 +357,8 @@
         "Batting": "–",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2006-03-25-boland-titans"
+        "Match_Slug": "2006-03-25-boland-titans",
+        "Role": ""
       },
       {
         "Date": "2006/03/12",
@@ -362,7 +366,8 @@
         "Batting": "–",
         "Bowling": "2/10",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-boland-cobras"
+        "Match_Slug": "2006-03-12-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2006/03/04",
@@ -370,7 +375,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-04-boland-heat"
+        "Match_Slug": "2006-03-04-boland-heat",
+        "Role": ""
       },
       {
         "Date": "2005/10/22",
@@ -378,7 +384,8 @@
         "Batting": "4 (8)",
         "Bowling": "0/34",
         "Fielding": "",
-        "Match_Slug": "2005-10-22-lions-dragons"
+        "Match_Slug": "2005-10-22-lions-dragons",
+        "Role": "c"
       }
     ]
   },
@@ -559,6 +566,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 1
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/10/22",
       "team": "Boland",

@@ -404,7 +404,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/23",
         "Fielding": "",
-        "Match_Slug": "2020-03-07-eastern-storm-tuskers"
+        "Match_Slug": "2020-03-07-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2020/02/01",
@@ -412,7 +413,8 @@
         "Batting": "0 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-02-01-tuskers-limpopo-lillies"
+        "Match_Slug": "2020-02-01-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/16",
@@ -420,7 +422,8 @@
         "Batting": "1* (23)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2019-11-16-heat-tuskers"
+        "Match_Slug": "2019-11-16-heat-tuskers",
+        "Role": ""
       }
     ],
     "T20": [
@@ -430,7 +433,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-01-23-rhinos-tuskers"
+        "Match_Slug": "2022-01-23-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2020/03/08",
@@ -438,7 +442,8 @@
         "Batting": "0 (15)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2020-03-08-eastern-storm-tuskers"
+        "Match_Slug": "2020-03-08-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2020/02/02",
@@ -446,7 +451,8 @@
         "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2020-02-02-tuskers-limpopo-lillies"
+        "Match_Slug": "2020-02-02-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/17",
@@ -454,7 +460,8 @@
         "Batting": "1* (7)",
         "Bowling": "0/11",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-11-17-heat-tuskers"
+        "Match_Slug": "2019-11-17-heat-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -669,6 +676,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/01/23",
       "team": "Tuskers",

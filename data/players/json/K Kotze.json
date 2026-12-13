@@ -200,7 +200,8 @@
         "Batting": "14 (37)",
         "Bowling": "1/30",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-rhinos-dragons"
+        "Match_Slug": "2006-03-12-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2005/10/29",
@@ -208,7 +209,8 @@
         "Batting": "5* (19)",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2005-10-29-dolphins-dragons"
+        "Match_Slug": "2005-10-29-dolphins-dragons",
+        "Role": ""
       }
     ]
   },
@@ -327,6 +329,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/03/12",
       "team": "Dragons",

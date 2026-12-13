@@ -164,7 +164,8 @@
         "Batting": "2 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-11-06-eastern-storm-titans"
+        "Match_Slug": "2010-11-06-eastern-storm-titans",
+        "Role": "wk"
       },
       {
         "Date": "2010/10/10",
@@ -172,7 +173,8 @@
         "Batting": "6 (59)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-10-10-rhinos-eastern-storm"
+        "Match_Slug": "2010-10-10-rhinos-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -254,6 +256,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2010/11/06",
       "team": "Eastern Storm",

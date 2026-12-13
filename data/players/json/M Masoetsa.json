@@ -178,7 +178,8 @@
         "Batting": "1* (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-knights-iinyathi"
+        "Match_Slug": "2006-01-29-knights-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2006/01/07",
@@ -186,7 +187,8 @@
         "Batting": "0* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-07-boland-knights"
+        "Match_Slug": "2006-01-07-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2005/11/26",
@@ -194,7 +196,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-26-badgers-knights"
+        "Match_Slug": "2005-11-26-badgers-knights",
+        "Role": ""
       },
       {
         "Date": "2005/11/20",
@@ -202,7 +205,8 @@
         "Batting": "0 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-20-knights-boland"
+        "Match_Slug": "2005-11-20-knights-boland",
+        "Role": ""
       }
     ]
   },
@@ -302,6 +306,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/01/29",
       "team": "Knights",

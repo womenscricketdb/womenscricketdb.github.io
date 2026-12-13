@@ -462,7 +462,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-02-24-titans-limpopo-lillies"
+        "Match_Slug": "2013-02-24-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/02/17",
@@ -470,7 +471,8 @@
         "Batting": "53 (72)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-02-17-titans-rhinos"
+        "Match_Slug": "2013-02-17-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2013/02/10",
@@ -478,7 +480,8 @@
         "Batting": "4 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-02-10-eastern-storm-titans"
+        "Match_Slug": "2013-02-10-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2012/11/25",
@@ -486,7 +489,8 @@
         "Batting": "1 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-11-25-titans-eastern-storm"
+        "Match_Slug": "2012-11-25-titans-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2012/11/11",
@@ -494,7 +498,8 @@
         "Batting": "0 (14)",
         "Bowling": "1/23",
         "Fielding": "",
-        "Match_Slug": "2012-11-11-titans-lions"
+        "Match_Slug": "2012-11-11-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2006/11/04",
@@ -502,7 +507,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-11-04-limpopo-lillies-tuskers"
+        "Match_Slug": "2006-11-04-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2006/10/22",
@@ -510,7 +516,8 @@
         "Batting": "1 (12)",
         "Bowling": "0/45",
         "Fielding": "",
-        "Match_Slug": "2006-10-22-dolphins-limpopo-lillies"
+        "Match_Slug": "2006-10-22-dolphins-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -518,7 +525,8 @@
         "Batting": "0 (11)",
         "Bowling": "0/31",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies"
+        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2006/10/08",
@@ -526,7 +534,8 @@
         "Batting": "0 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-08-titans-limpopo-lillies"
+        "Match_Slug": "2006-10-08-titans-limpopo-lillies",
+        "Role": ""
       }
     ],
     "T20": [
@@ -536,7 +545,8 @@
         "Batting": "–",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-titans-limpopo-lillies"
+        "Match_Slug": "2012-10-07-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -544,7 +554,8 @@
         "Batting": "–",
         "Bowling": "1/13",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-dragons-titans"
+        "Match_Slug": "2012-10-06-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -831,6 +842,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/02/24",
       "team": "Titans",

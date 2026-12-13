@@ -37,7 +37,7 @@
       },
       {
         "Format": "List A",
-        "Venue": "Potchefstroom Oval",
+        "Venue": "Witrand Cricket Field",
         "Innings": "1",
         "Runs": "11",
         "Average": "11.00",
@@ -220,7 +220,8 @@
         "Batting": "11 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-14-dragons-tuskers"
+        "Match_Slug": "2026-11-14-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/10/17",
@@ -228,7 +229,8 @@
         "Batting": "29 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-17-tuskers-rhinos"
+        "Match_Slug": "2026-10-17-tuskers-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -238,7 +240,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-15-dragons-tuskers"
+        "Match_Slug": "2026-11-15-dragons-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -326,6 +329,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/15",
       "team": "Tuskers",

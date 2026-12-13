@@ -24,6 +24,22 @@
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Kei",
+        "Innings": "1",
+        "Runs": "9",
+        "Average": "9.00",
+        "Strike-Rate": "32.14"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Heat",
+        "Innings": "1",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
       }
     ],
     "byVenue": [
@@ -34,6 +50,14 @@
         "Runs": "4",
         "Average": "4.00",
         "Strike-Rate": "133.33"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Buffalo Park",
+        "Innings": "1",
+        "Runs": "9",
+        "Average": "9.00",
+        "Strike-Rate": "32.14"
       }
     ],
     "career": [
@@ -46,6 +70,16 @@
         "50s": "0",
         "100s": "0",
         "Strike Rate*": "100.00"
+      },
+      {
+        "Format": "T20",
+        "Innings": "2",
+        "Runs": "9",
+        "High Score": "9",
+        "Average": "9.00",
+        "50s": "0",
+        "100s": "0",
+        "Strike Rate*": "32.14"
       }
     ],
     "top5": [
@@ -81,6 +115,28 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "0"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/02/15",
+        "Opposition": "Kei",
+        "Position": "3",
+        "Runs": "9",
+        "Balls": "28",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "32.14"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/03/08",
+        "Opposition": "Heat",
+        "Position": "6",
+        "Runs": "0*",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "0"
       }
     ],
     "bySeason": [
@@ -100,6 +156,23 @@
         "6s": "0",
         "Teams": "Iinyathi",
         "Format": "List A"
+      },
+      {
+        "Season": "25/26",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "1",
+        "Runs": "9",
+        "Highest Score": "9",
+        "Average": "9.00",
+        "Strike-Rate": "32.14",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Teams": "Iinyathi",
+        "Format": "T20"
       }
     ]
   },
@@ -123,6 +196,16 @@
         "Average": "-",
         "Economy": "10.50",
         "Best Figures": "0/21",
+        "3-fors": "0",
+        "5-fors": "0"
+      },
+      {
+        "Format": "T20",
+        "Innings": "0",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "-",
+        "Best Figures": "",
         "3-fors": "0",
         "5-fors": "0"
       }
@@ -169,16 +252,44 @@
         "Career Span": "2026 - 2026"
       },
       {
+        "Format": "T20",
+        "Teams Represented": "Iinyathi",
+        "Total Matches": "2",
+        "First Match": "2026/02/15",
+        "Last Match": "2026/03/08",
+        "Career Span": "2026 - 2026"
+      },
+      {
         "Format": "Overall",
         "Teams Represented": "Iinyathi",
-        "Total Matches": "3",
-        "First Match": "2026/03/30",
+        "Total Matches": "5",
+        "First Match": "2026/02/15",
         "Last Match": "2026/04/03",
         "Career Span": "2026 - 2026"
       }
     ]
   },
   "matches": {
+    "T20": [
+      {
+        "Date": "2026/03/08",
+        "Opponent": "Heat",
+        "Batting": "0* (0)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-03-08-heat-iinyathi",
+        "Role": ""
+      },
+      {
+        "Date": "2026/02/15",
+        "Opponent": "Kei",
+        "Batting": "9 (28)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-02-15-iinyathi-kei",
+        "Role": ""
+      }
+    ],
     "List A": [
       {
         "Date": "2026/04/03",
@@ -186,7 +297,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-03-knights-iinyathi"
+        "Match_Slug": "2026-04-03-knights-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2026/04/01",
@@ -194,7 +306,8 @@
         "Batting": "4 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-01-iinyathi-rhinos"
+        "Match_Slug": "2026-04-01-iinyathi-rhinos",
+        "Role": ""
       },
       {
         "Date": "2026/03/30",
@@ -202,12 +315,31 @@
         "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2026-03-30-iinyathi-eastern-storm"
+        "Match_Slug": "2026-03-30-iinyathi-eastern-storm",
+        "Role": ""
       }
     ]
   },
   "progression": {
     "batting": [
+      {
+        "Innings": "1",
+        "Runs": "9",
+        "Average": "9.00",
+        "Strike-Rate": "32.14",
+        "Opposition": "Kei",
+        "Date": "2026/02/15",
+        "Format": "T20"
+      },
+      {
+        "Innings": "2",
+        "Runs": "9",
+        "Average": "9.00",
+        "Strike-Rate": "32.14",
+        "Opposition": "Heat",
+        "Date": "2026/03/08",
+        "Format": "T20"
+      },
       {
         "Innings": "1",
         "Runs": "4",
@@ -228,18 +360,36 @@
       },
       {
         "Innings": "1",
-        "Runs": "4",
-        "Average": "4.00",
-        "Strike-Rate": "133.33",
+        "Runs": "9",
+        "Average": "9.00",
+        "Strike-Rate": "32.14",
+        "Opposition": "Kei",
+        "Date": "2026/02/15",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "2",
+        "Runs": "9",
+        "Average": "9.00",
+        "Strike-Rate": "32.14",
+        "Opposition": "Heat",
+        "Date": "2026/03/08",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "3",
+        "Runs": "13",
+        "Average": "6.50",
+        "Strike-Rate": "41.94",
         "Opposition": "Rhinos",
         "Date": "2026/04/01",
         "Format": "OVERALL"
       },
       {
-        "Innings": "2",
-        "Runs": "4",
-        "Average": "2.00",
-        "Strike-Rate": "100.00",
+        "Innings": "4",
+        "Runs": "13",
+        "Average": "4.33",
+        "Strike-Rate": "40.62",
         "Opposition": "Knights",
         "Date": "2026/04/03",
         "Format": "OVERALL"
@@ -276,18 +426,37 @@
       }
     ],
     "debut": {
-      "date": "2026/03/30",
+      "date": "2026/02/15",
       "team": "Iinyathi",
-      "opposition": "Eastern Storm",
-      "format": "List A",
-      "slug": "2026-03-30-iinyathi-eastern-storm",
-      "bat": null,
-      "bowl": "0/21",
+      "opposition": "Kei",
+      "format": "T20",
+      "slug": "2026-02-15-iinyathi-kei",
+      "bat": {
+        "runs": "9",
+        "balls": 28
+      },
+      "bowl": null,
       "field": null,
       "note": null
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/04/03",
       "team": "Iinyathi",
@@ -303,21 +472,21 @@
     },
     "tiles": {
       "matches": {
-        "total": 3,
+        "total": 5,
         "List A": 3,
-        "T20": 0
+        "T20": 2
       },
       "runs": {
-        "total": 4,
+        "total": 13,
         "hundreds": 0,
         "fifties": 0
       },
       "highest": {
-        "value": "4",
-        "format": "List A",
-        "date": "2026/04/01",
-        "slug": "2026-04-01-iinyathi-rhinos",
-        "opposition": "Rhinos"
+        "value": "9",
+        "format": "T20",
+        "date": "2026/02/15",
+        "slug": "2026-02-15-iinyathi-kei",
+        "opposition": "Kei"
       },
       "wickets": {
         "total": 0,

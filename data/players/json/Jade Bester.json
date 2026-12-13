@@ -239,7 +239,8 @@
         "Batting": "3 (9)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-11-17-boland-warriors"
+        "Match_Slug": "2019-11-17-boland-warriors",
+        "Role": ""
       }
     ],
     "List A": [
@@ -249,7 +250,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2021-03-08-boland-knights"
+        "Match_Slug": "2021-03-08-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2021/03/06",
@@ -257,7 +259,8 @@
         "Batting": "–",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2021-03-06-boland-kei"
+        "Match_Slug": "2021-03-06-boland-kei",
+        "Role": ""
       }
     ]
   },
@@ -346,6 +349,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2021/03/08",
       "team": "Boland",

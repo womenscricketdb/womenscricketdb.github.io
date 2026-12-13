@@ -307,7 +307,8 @@
         "Batting": "–",
         "Bowling": "1/37",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-11-17-cobras-titans"
+        "Match_Slug": "2018-11-17-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2018/11/03",
@@ -315,7 +316,8 @@
         "Batting": "3 (6)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2018-11-03-lions-titans"
+        "Match_Slug": "2018-11-03-lions-titans",
+        "Role": ""
       }
     ],
     "T20": [
@@ -325,7 +327,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-11-18-cobras-titans"
+        "Match_Slug": "2018-11-18-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2018/11/04",
@@ -333,7 +336,8 @@
         "Batting": "–",
         "Bowling": "1/8",
         "Fielding": "",
-        "Match_Slug": "2018-11-04-lions-titans"
+        "Match_Slug": "2018-11-04-lions-titans",
+        "Role": ""
       }
     ]
   },
@@ -452,6 +456,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2018/11/18",
       "team": "Titans",

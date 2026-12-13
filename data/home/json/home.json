@@ -1,12 +1,56 @@
 {
  "version": 1,
- "generated": "2026-12-07T12:58:17",
+ "generated": "2026-12-13T20:21:59",
  "season": "26/27",
  "season_label": "2026/27",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-13",
  "complete": false,
  "banner": null,
  "results": [
+  {
+   "slug": "2026-12-13-cobras-warriors",
+   "date": "2026-12-13",
+   "format": "T20",
+   "division": "Div 1",
+   "competition": "Pro 20",
+   "venue": "Newlands Stadium",
+   "final": false,
+   "teams": [
+    {
+     "name": "Warriors",
+     "score": "45 (18.2)",
+     "won": false
+    },
+    {
+     "name": "Cobras",
+     "score": "47/1 (5.4)",
+     "won": true
+    }
+   ],
+   "result": "Cobras won by 9 wickets"
+  },
+  {
+   "slug": "2026-12-12-cobras-warriors",
+   "date": "2026-12-12",
+   "format": "List A",
+   "division": "Div 1",
+   "competition": "Pro 50",
+   "venue": "UCT Bowl",
+   "final": false,
+   "teams": [
+    {
+     "name": "Cobras",
+     "score": "287 (49.5)",
+     "won": true
+    },
+    {
+     "name": "Warriors",
+     "score": "99 (29)",
+     "won": false
+    }
+   ],
+   "result": "Cobras won by 188 runs"
+  },
   {
    "slug": "2026-12-06-warriors-badgers",
    "date": "2026-12-06",
@@ -50,39 +94,6 @@
     }
    ],
    "result": "Cobras won by 56 runs"
-  },
-  {
-   "slug": "2026-12-05-warriors-badgers",
-   "date": "2026-12-05",
-   "format": "List A",
-   "division": "Div 1",
-   "competition": "Pro 50",
-   "venue": "Despatch Oval",
-   "final": false,
-   "teams": [],
-   "result": "Abandoned"
-  },
-  {
-   "slug": "2026-12-05-cobras-titans",
-   "date": "2026-12-05",
-   "format": "List A",
-   "division": "Div 1",
-   "competition": "Pro 50",
-   "venue": "UCT Bowl",
-   "final": false,
-   "teams": [
-    {
-     "name": "Cobras",
-     "score": "233 (49.3)",
-     "won": false
-    },
-    {
-     "name": "Titans",
-     "score": "237/6 (48.3)",
-     "won": true
-    }
-   ],
-   "result": "Titans won by 4 wickets"
   }
  ],
  "standings": {
@@ -107,6 +118,15 @@
    },
    {
     "pos": 3,
+    "team": "Cobras",
+    "m": 6,
+    "w": 3,
+    "pts": 14,
+    "nrr": -0.104,
+    "finish": ""
+   },
+   {
+    "pos": 4,
     "team": "Badgers",
     "m": 5,
     "w": 2,
@@ -115,7 +135,7 @@
     "finish": ""
    },
    {
-    "pos": 4,
+    "pos": 5,
     "team": "Dolphins",
     "m": 5,
     "w": 2,
@@ -124,21 +144,12 @@
     "finish": ""
    },
    {
-    "pos": 5,
-    "team": "Cobras",
-    "m": 5,
-    "w": 2,
-    "pts": 9,
-    "nrr": -0.54,
-    "finish": ""
-   },
-   {
     "pos": 6,
     "team": "Warriors",
-    "m": 5,
+    "m": 6,
     "w": 0,
     "pts": 4,
-    "nrr": -3.023,
+    "nrr": -2.954,
     "finish": ""
    }
   ],
@@ -173,10 +184,10 @@
    {
     "pos": 4,
     "team": "Cobras",
-    "m": 5,
-    "w": 2,
-    "pts": 9,
-    "nrr": 0.04,
+    "m": 6,
+    "w": 3,
+    "pts": 14,
+    "nrr": 0.922,
     "finish": ""
    },
    {
@@ -191,10 +202,10 @@
    {
     "pos": 6,
     "team": "Warriors",
-    "m": 5,
+    "m": 6,
     "w": 0,
     "pts": 2,
-    "nrr": -1.876,
+    "nrr": -2.46,
     "finish": ""
    }
   ]
@@ -202,6 +213,13 @@
  "leaders": {
   "OVERALL": {
    "runs": [
+    {
+     "player": "Faye Tunnicliffe",
+     "team": "Cobras",
+     "innings": "12",
+     "runs": "493",
+     "average": "44.82"
+    },
     {
      "player": "Alexandra Candler",
      "team": "Dolphins",
@@ -215,13 +233,6 @@
      "innings": "8",
      "runs": "411",
      "average": "58.71"
-    },
-    {
-     "player": "Faye Tunnicliffe",
-     "team": "Cobras",
-     "innings": "10",
-     "runs": "349",
-     "average": "34.90"
     },
     {
      "player": "Laura Wolvaardt",
@@ -261,18 +272,18 @@
      "best": "5/21"
     },
     {
+     "player": "Kayla Reyneke",
+     "team": "Cobras",
+     "wickets": "15",
+     "average": "15.47",
+     "best": "3/14"
+    },
+    {
      "player": "Caitlin Wyngaard",
      "team": "Titans",
      "wickets": "14",
      "average": "10.64",
      "best": "5/19"
-    },
-    {
-     "player": "Kayla Reyneke",
-     "team": "Cobras",
-     "wickets": "14",
-     "average": "16.07",
-     "best": "3/14"
     }
    ],
    "scores": [
@@ -321,15 +332,15 @@
      "balls": 129
     },
     {
-     "team": "Boland",
-     "opposition": "Kei",
-     "date": "2026-11-07",
-     "slug": "2026-11-07-boland-kei",
+     "team": "Cobras",
+     "opposition": "Warriors",
+     "date": "2026-12-12",
+     "slug": "2026-12-12-cobras-warriors",
      "format": "List A",
      "competition": null,
-     "player": "Mia-Lize van der Vyver",
-     "runs": "112*",
-     "balls": 130
+     "player": "Faye Tunnicliffe",
+     "runs": "117*",
+     "balls": 83
     }
    ]
   },
@@ -338,9 +349,9 @@
     {
      "player": "Faye Tunnicliffe",
      "team": "Cobras",
-     "innings": "5",
-     "runs": "264",
-     "average": "52.80"
+     "innings": "6",
+     "runs": "381",
+     "average": "76.20"
     },
     {
      "player": "Mieke van Voorst",
@@ -454,15 +465,15 @@
      "balls": 129
     },
     {
-     "team": "Boland",
-     "opposition": "Kei",
-     "date": "2026-11-07",
-     "slug": "2026-11-07-boland-kei",
+     "team": "Cobras",
+     "opposition": "Warriors",
+     "date": "2026-12-12",
+     "slug": "2026-12-12-cobras-warriors",
      "format": "List A",
      "competition": null,
-     "player": "Mia-Lize van der Vyver",
-     "runs": "112*",
-     "balls": 130
+     "player": "Faye Tunnicliffe",
+     "runs": "117*",
+     "balls": 83
     }
    ]
   },
@@ -576,6 +587,17 @@
      "balls": 46
     },
     {
+     "team": "Iinyathi",
+     "opposition": "Knights",
+     "date": "2026-11-15",
+     "slug": "2026-11-15-knights-iinyathi",
+     "format": "T20",
+     "competition": null,
+     "player": "Landi Boucher",
+     "runs": "79*",
+     "balls": 64
+    },
+    {
      "team": "Titans",
      "opposition": "Cobras",
      "date": "2026-10-25",
@@ -585,23 +607,12 @@
      "player": "Anneke Bosch",
      "runs": "78*",
      "balls": 45
-    },
-    {
-     "team": "Knights",
-     "opposition": "Heat",
-     "date": "2026-10-25",
-     "slug": "2026-10-25-heat-knights",
-     "format": "T20",
-     "competition": null,
-     "player": "Erica Gates",
-     "runs": "71",
-     "balls": 51
     }
    ]
   }
  },
  "records": {
-  "count": 40,
+  "count": 48,
   "items": [
    {
     "section": "team",
@@ -644,12 +655,12 @@
     "type": "Innings_Boundary",
     "format": "T20",
     "rank": 1,
-    "tied": true,
-    "who": "Leah Jones",
-    "value": "95.24",
+    "tied": false,
+    "who": "Faye Tunnicliffe",
+    "value": "96.3",
     "column": "Boundary %",
-    "opposition": "Titans",
-    "date": "2026-10-25"
+    "opposition": "Warriors",
+    "date": "2026-12-13"
    },
    {
     "section": "fielding",
@@ -679,7 +690,7 @@
  },
  "career_bests": {
   "batting": {
-   "count": 25,
+   "count": 26,
    "items": [
     {
      "team": "Lions",
@@ -717,7 +728,7 @@
    ]
   },
   "bowling": {
-   "count": 16,
+   "count": 17,
    "items": [
     {
      "team": "Dolphins",
@@ -742,15 +753,15 @@
      "previous": "2/8"
     },
     {
-     "team": "Tuskers",
-     "opposition": "Dragons",
+     "team": "Iinyathi",
+     "opposition": "Knights",
      "date": "2026-11-15",
-     "slug": "2026-11-15-dragons-tuskers",
+     "slug": "2026-11-15-knights-iinyathi",
      "format": "T20",
      "competition": null,
-     "player": "Kiandra Bierbaum",
-     "value": "3/27",
-     "previous": "2/19"
+     "player": "Sinako Mahlombe",
+     "value": "3/22",
+     "previous": "1/21"
     }
    ]
   }

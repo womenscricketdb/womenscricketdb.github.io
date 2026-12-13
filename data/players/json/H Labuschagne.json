@@ -281,7 +281,8 @@
         "Batting": "1 (6)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-knights-badgers"
+        "Match_Slug": "2006-03-12-knights-badgers",
+        "Role": "wk"
       },
       {
         "Date": "2006/02/19",
@@ -289,7 +290,8 @@
         "Batting": "26 (51)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-02-19-knights-warriors"
+        "Match_Slug": "2006-02-19-knights-warriors",
+        "Role": "wk"
       },
       {
         "Date": "2006/01/29",
@@ -297,7 +299,8 @@
         "Batting": "1 (8)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2006-01-29-knights-iinyathi"
+        "Match_Slug": "2006-01-29-knights-iinyathi",
+        "Role": "wk"
       },
       {
         "Date": "2006/01/08",
@@ -305,7 +308,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-08-cobras-knights"
+        "Match_Slug": "2006-01-08-cobras-knights",
+        "Role": "wk"
       },
       {
         "Date": "2006/01/07",
@@ -313,7 +317,8 @@
         "Batting": "23 (36)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-07-boland-knights"
+        "Match_Slug": "2006-01-07-boland-knights",
+        "Role": "wk"
       },
       {
         "Date": "2005/11/26",
@@ -321,7 +326,8 @@
         "Batting": "19 (30)",
         "Bowling": "2/8",
         "Fielding": "",
-        "Match_Slug": "2005-11-26-badgers-knights"
+        "Match_Slug": "2005-11-26-badgers-knights",
+        "Role": "wk"
       },
       {
         "Date": "2005/11/20",
@@ -329,7 +335,8 @@
         "Batting": "37 (46)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-20-knights-boland"
+        "Match_Slug": "2005-11-20-knights-boland",
+        "Role": "wk"
       }
     ]
   },
@@ -538,6 +545,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 7,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/03/12",
       "team": "Knights",

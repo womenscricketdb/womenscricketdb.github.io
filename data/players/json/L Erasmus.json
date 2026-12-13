@@ -493,7 +493,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-10-31-knights-dragons"
+        "Match_Slug": "2009-10-31-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2009/02/07",
@@ -501,7 +502,8 @@
         "Batting": "6 (25)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2009-02-07-iinyathi-knights"
+        "Match_Slug": "2009-02-07-iinyathi-knights",
+        "Role": ""
       },
       {
         "Date": "2009/01/10",
@@ -509,7 +511,8 @@
         "Batting": "2 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-10-knights-titans"
+        "Match_Slug": "2009-01-10-knights-titans",
+        "Role": ""
       },
       {
         "Date": "2008/10/18",
@@ -517,7 +520,8 @@
         "Batting": "2 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-10-18-boland-knights"
+        "Match_Slug": "2008-10-18-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2007/01/28",
@@ -525,7 +529,8 @@
         "Batting": "2 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-28-titans-dragons"
+        "Match_Slug": "2007-01-28-titans-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2006/11/18",
@@ -533,7 +538,8 @@
         "Batting": "7 (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-11-18-dragons-titans"
+        "Match_Slug": "2006-11-18-dragons-titans",
+        "Role": ""
       },
       {
         "Date": "2006/11/04",
@@ -541,7 +547,8 @@
         "Batting": "0 (5)",
         "Bowling": "1/33",
         "Fielding": "",
-        "Match_Slug": "2006-11-04-dragons-dolphins"
+        "Match_Slug": "2006-11-04-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2006/10/28",
@@ -549,7 +556,8 @@
         "Batting": "12 (17)",
         "Bowling": "1/18",
         "Fielding": "",
-        "Match_Slug": "2006-10-28-rhinos-dragons"
+        "Match_Slug": "2006-10-28-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/10/07",
@@ -557,7 +565,8 @@
         "Batting": "26 (31)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2006-10-07-lions-dragons"
+        "Match_Slug": "2006-10-07-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/02/18",
@@ -565,7 +574,8 @@
         "Batting": "2 (9)",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2006-02-18-dragons-dolphins"
+        "Match_Slug": "2006-02-18-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2006/01/29",
@@ -573,7 +583,8 @@
         "Batting": "6 (21)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-dragons-lions"
+        "Match_Slug": "2006-01-29-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2006/01/15",
@@ -581,7 +592,8 @@
         "Batting": "4 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-15-titans-dragons"
+        "Match_Slug": "2006-01-15-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2005/12/11",
@@ -589,7 +601,8 @@
         "Batting": "28 (47)",
         "Bowling": "1/26",
         "Fielding": "",
-        "Match_Slug": "2005-12-11-dragons-rhinos"
+        "Match_Slug": "2005-12-11-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/10/22",
@@ -597,7 +610,8 @@
         "Batting": "10 (29)",
         "Bowling": "1/17",
         "Fielding": "",
-        "Match_Slug": "2005-10-22-lions-dragons"
+        "Match_Slug": "2005-10-22-lions-dragons",
+        "Role": ""
       }
     ]
   },
@@ -1028,6 +1042,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2009/10/31",
       "team": "Knights",

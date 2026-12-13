@@ -361,7 +361,8 @@
         "Batting": "1 (8)",
         "Bowling": "0/54",
         "Fielding": "",
-        "Match_Slug": "2011-03-26-kei-badgers"
+        "Match_Slug": "2011-03-26-kei-badgers",
+        "Role": ""
       },
       {
         "Date": "2011/03/13",
@@ -369,7 +370,8 @@
         "Batting": "0 (5)",
         "Bowling": "2/66",
         "Fielding": "",
-        "Match_Slug": "2011-03-13-kei-cobras"
+        "Match_Slug": "2011-03-13-kei-cobras",
+        "Role": ""
       },
       {
         "Date": "2011/03/12",
@@ -377,7 +379,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/38",
         "Fielding": "",
-        "Match_Slug": "2011-03-12-kei-boland"
+        "Match_Slug": "2011-03-12-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2011/02/27",
@@ -385,7 +388,8 @@
         "Batting": "4 (13)",
         "Bowling": "0/70",
         "Fielding": "",
-        "Match_Slug": "2011-02-27-warriors-kei"
+        "Match_Slug": "2011-02-27-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2011/02/26",
@@ -393,7 +397,8 @@
         "Batting": "0 (4)",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2011-02-26-iinyathi-kei"
+        "Match_Slug": "2011-02-26-iinyathi-kei",
+        "Role": ""
       },
       {
         "Date": "2011/01/30",
@@ -401,7 +406,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-01-30-cobras-kei"
+        "Match_Slug": "2011-01-30-cobras-kei",
+        "Role": "c"
       },
       {
         "Date": "2011/01/29",
@@ -409,7 +415,8 @@
         "Batting": "0 (6)",
         "Bowling": "1/70",
         "Fielding": "",
-        "Match_Slug": "2011-01-29-boland-kei"
+        "Match_Slug": "2011-01-29-boland-kei",
+        "Role": "c"
       },
       {
         "Date": "2011/01/16",
@@ -417,7 +424,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/100",
         "Fielding": "",
-        "Match_Slug": "2011-01-16-kei-warriors"
+        "Match_Slug": "2011-01-16-kei-warriors",
+        "Role": "c"
       },
       {
         "Date": "2011/01/15",
@@ -425,7 +433,8 @@
         "Batting": "1 (3)",
         "Bowling": "2/68",
         "Fielding": "",
-        "Match_Slug": "2011-01-15-iinyathi-kei"
+        "Match_Slug": "2011-01-15-iinyathi-kei",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -433,7 +442,8 @@
         "Batting": "3 (20)",
         "Bowling": "3/77",
         "Fielding": "",
-        "Match_Slug": "2010-10-09-badgers-kei"
+        "Match_Slug": "2010-10-09-badgers-kei",
+        "Role": ""
       }
     ]
   },
@@ -824,6 +834,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 10,
+        "keeper": 0,
+        "captain": 3
+      }
+    ],
     "latest": {
       "date": "2011/03/26",
       "team": "Kei",

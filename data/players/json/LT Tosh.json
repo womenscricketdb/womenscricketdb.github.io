@@ -156,7 +156,8 @@
         "Batting": "26* (34)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2012-01-29-kei-cobras"
+        "Match_Slug": "2012-01-29-kei-cobras",
+        "Role": ""
       },
       {
         "Date": "2012/01/14",
@@ -164,7 +165,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2012-01-14-cobras-badgers"
+        "Match_Slug": "2012-01-14-cobras-badgers",
+        "Role": ""
       }
     ]
   },
@@ -222,6 +224,15 @@
       "field": "2 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/01/29",
       "team": "Cobras",

@@ -334,7 +334,8 @@
         "Batting": "18 (23)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-11-29-badgers-lions"
+        "Match_Slug": "2026-11-29-badgers-lions",
+        "Role": "wk"
       },
       {
         "Date": "2026/11/22",
@@ -342,7 +343,8 @@
         "Batting": "2 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-22-lions-badgers"
+        "Match_Slug": "2026-11-22-lions-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/10/18",
@@ -350,7 +352,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2026-10-18-lions-cobras"
+        "Match_Slug": "2026-10-18-lions-cobras",
+        "Role": "wk"
       },
       {
         "Date": "2026/10/11",
@@ -358,7 +361,8 @@
         "Batting": "18 (24)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-titans-lions"
+        "Match_Slug": "2026-10-11-titans-lions",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/13",
@@ -366,7 +370,8 @@
         "Batting": "10 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-13-lions-cobras"
+        "Match_Slug": "2026-03-13-lions-cobras",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/08",
@@ -374,7 +379,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-03-08-lions-dragons"
+        "Match_Slug": "2026-03-08-lions-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/01",
@@ -382,7 +388,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-01-lions-titans"
+        "Match_Slug": "2026-03-01-lions-titans",
+        "Role": "wk"
       },
       {
         "Date": "2026/02/15",
@@ -390,7 +397,8 @@
         "Batting": "2 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-lions-badgers"
+        "Match_Slug": "2026-02-15-lions-badgers",
+        "Role": ""
       },
       {
         "Date": "2025/12/14",
@@ -398,7 +406,8 @@
         "Batting": "12 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-12-14-dolphins-lions"
+        "Match_Slug": "2025-12-14-dolphins-lions",
+        "Role": "wk"
       },
       {
         "Date": "2025/12/07",
@@ -406,7 +415,8 @@
         "Batting": "70 (59)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-12-07-dragons-lions"
+        "Match_Slug": "2025-12-07-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2025/11/23",
@@ -414,7 +424,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-23-lions-cobras"
+        "Match_Slug": "2025-11-23-lions-cobras",
+        "Role": "wk"
       },
       {
         "Date": "2025/11/09",
@@ -422,7 +433,8 @@
         "Batting": "50 (44)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2025-11-09-titans-lions"
+        "Match_Slug": "2025-11-09-titans-lions",
+        "Role": "wk"
       },
       {
         "Date": "2025/11/02",
@@ -430,7 +442,8 @@
         "Batting": "14 (24)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2025-11-02-badgers-lions"
+        "Match_Slug": "2025-11-02-badgers-lions",
+        "Role": "wk"
       },
       {
         "Date": "2025/10/05",
@@ -438,7 +451,8 @@
         "Batting": "9 (7)",
         "Bowling": "–",
         "Fielding": "3 ct",
-        "Match_Slug": "2025-10-05-lions-dolphins"
+        "Match_Slug": "2025-10-05-lions-dolphins",
+        "Role": "wk"
       }
     ],
     "List A": [
@@ -448,7 +462,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-15-lions-cobras"
+        "Match_Slug": "2026-03-15-lions-cobras",
+        "Role": ""
       }
     ]
   },
@@ -710,6 +725,29 @@
       "field": "3 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 10,
+        "keeper": 8,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 3,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/29",
       "team": "Lions",

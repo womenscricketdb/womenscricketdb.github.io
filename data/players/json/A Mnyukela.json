@@ -387,7 +387,8 @@
         "Batting": "1 (2)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2022-02-05-kei-warriors"
+        "Match_Slug": "2022-02-05-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2020/01/18",
@@ -395,7 +396,8 @@
         "Batting": "8 (6)",
         "Bowling": "0/32",
         "Fielding": "1 ct",
-        "Match_Slug": "2020-01-18-kei-badgers"
+        "Match_Slug": "2020-01-18-kei-badgers",
+        "Role": ""
       },
       {
         "Date": "2019/10/26",
@@ -403,7 +405,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-10-26-kei-iinyathi"
+        "Match_Slug": "2019-10-26-kei-iinyathi",
+        "Role": ""
       }
     ],
     "T20": [
@@ -413,7 +416,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-02-06-warriors-kei"
+        "Match_Slug": "2022-02-06-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2020/01/19",
@@ -421,7 +425,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-19-kei-badgers"
+        "Match_Slug": "2020-01-19-kei-badgers",
+        "Role": ""
       },
       {
         "Date": "2019/10/27",
@@ -429,7 +434,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2019-10-27-kei-iinyathi"
+        "Match_Slug": "2019-10-27-kei-iinyathi",
+        "Role": ""
       }
     ]
   },
@@ -590,6 +596,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/02/06",
       "team": "Kei",

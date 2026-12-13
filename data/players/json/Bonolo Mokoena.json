@@ -248,7 +248,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-03-20-knights-rhinos"
+        "Match_Slug": "2022-03-20-knights-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2022/01/23",
@@ -256,7 +257,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-01-23-knights-limpopo-lillies"
+        "Match_Slug": "2022-01-23-knights-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2022/01/16",
@@ -264,7 +266,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2022-01-16-heat-knights"
+        "Match_Slug": "2022-01-16-heat-knights",
+        "Role": "wk"
       }
     ],
     "List A": [
@@ -274,7 +277,8 @@
         "Batting": "3 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-03-19-knights-rhinos"
+        "Match_Slug": "2022-03-19-knights-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2022/01/22",
@@ -282,7 +286,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-01-22-knights-limpopo-lillies"
+        "Match_Slug": "2022-01-22-knights-limpopo-lillies",
+        "Role": "wk"
       }
     ]
   },
@@ -331,6 +336,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 3,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 2,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/03/20",
       "team": "Knights",

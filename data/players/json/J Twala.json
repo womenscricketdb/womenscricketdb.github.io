@@ -395,7 +395,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-03-15-tuskers-rhinos"
+        "Match_Slug": "2015-03-15-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2015/02/22",
@@ -403,7 +404,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-02-22-dragons-rhinos"
+        "Match_Slug": "2015-02-22-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2014/11/30",
@@ -411,7 +413,8 @@
         "Batting": "0* (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies"
+        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/10/14",
@@ -419,7 +422,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-rhinos-dragons"
+        "Match_Slug": "2012-10-14-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -427,7 +431,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-lions-rhinos"
+        "Match_Slug": "2012-10-07-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -435,7 +440,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-eastern-storm-rhinos"
+        "Match_Slug": "2012-10-06-eastern-storm-rhinos",
+        "Role": ""
       }
     ],
     "List A": [
@@ -445,7 +451,8 @@
         "Batting": "0 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-03-14-tuskers-rhinos"
+        "Match_Slug": "2015-03-14-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2015/02/21",
@@ -453,7 +460,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-02-21-dragons-rhinos"
+        "Match_Slug": "2015-02-21-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2013/02/24",
@@ -461,7 +469,8 @@
         "Batting": "1 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-02-24-rhinos-lions"
+        "Match_Slug": "2013-02-24-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2013/01/13",
@@ -469,7 +478,8 @@
         "Batting": "3 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-13-rhinos-titans"
+        "Match_Slug": "2013-01-13-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2012/11/11",
@@ -477,7 +487,8 @@
         "Batting": "2* (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-11-11-eastern-storm-rhinos"
+        "Match_Slug": "2012-11-11-eastern-storm-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -661,6 +672,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/03/15",
       "team": "Rhinos",

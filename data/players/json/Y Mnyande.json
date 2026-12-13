@@ -314,7 +314,8 @@
         "Batting": "3 (28)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-23-warriors-boland"
+        "Match_Slug": "2013-11-23-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2013/11/10",
@@ -322,7 +323,8 @@
         "Batting": "2* (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-10-warriors-kei"
+        "Match_Slug": "2013-11-10-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2012/02/11",
@@ -330,7 +332,8 @@
         "Batting": "6 (15)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-02-11-warriors-cobras"
+        "Match_Slug": "2012-02-11-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2011/10/08",
@@ -338,7 +341,8 @@
         "Batting": "7 (26)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-10-08-iinyathi-warriors"
+        "Match_Slug": "2011-10-08-iinyathi-warriors",
+        "Role": ""
       }
     ],
     "T20": [
@@ -348,7 +352,8 @@
         "Batting": "11 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-warriors-kei"
+        "Match_Slug": "2012-10-06-warriors-kei",
+        "Role": "wk"
       }
     ]
   },
@@ -484,6 +489,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/11/23",
       "team": "Warriors",

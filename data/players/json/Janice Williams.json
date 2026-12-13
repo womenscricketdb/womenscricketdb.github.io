@@ -167,7 +167,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-01-07-boland-knights"
+        "Match_Slug": "2006-01-07-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2005/11/20",
@@ -175,7 +176,8 @@
         "Batting": "9 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-20-knights-boland"
+        "Match_Slug": "2005-11-20-knights-boland",
+        "Role": ""
       },
       {
         "Date": "2005/11/19",
@@ -183,7 +185,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-19-heat-boland"
+        "Match_Slug": "2005-11-19-heat-boland",
+        "Role": ""
       }
     ]
   },
@@ -265,6 +268,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/01/07",
       "team": "Boland",

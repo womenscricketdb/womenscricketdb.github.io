@@ -402,7 +402,8 @@
         "Batting": "3 (0)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2012-10-20-rhinos-titans"
+        "Match_Slug": "2012-10-20-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -410,7 +411,8 @@
         "Batting": "12 (17)",
         "Bowling": "0/28",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-lions-rhinos"
+        "Match_Slug": "2012-10-07-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -418,7 +420,8 @@
         "Batting": "6* (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-eastern-storm-rhinos"
+        "Match_Slug": "2012-10-06-eastern-storm-rhinos",
+        "Role": ""
       }
     ],
     "List A": [
@@ -428,7 +431,8 @@
         "Batting": "10 (22)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2013-01-26-lions-rhinos"
+        "Match_Slug": "2013-01-26-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2012/11/24",
@@ -436,7 +440,8 @@
         "Batting": "3 (12)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2012-11-24-limpopo-lillies-rhinos"
+        "Match_Slug": "2012-11-24-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2012/11/11",
@@ -444,7 +449,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-11-11-eastern-storm-rhinos"
+        "Match_Slug": "2012-11-11-eastern-storm-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -671,6 +677,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/01/26",
       "team": "Rhinos",

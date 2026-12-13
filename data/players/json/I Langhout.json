@@ -253,7 +253,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 ct, 1 st",
-        "Match_Slug": "2007-04-07-boland-cobras"
+        "Match_Slug": "2007-04-07-boland-cobras",
+        "Role": "wk"
       },
       {
         "Date": "2007/03/31",
@@ -261,7 +262,8 @@
         "Batting": "20 (30)",
         "Bowling": "–",
         "Fielding": "1 ct, 1 st",
-        "Match_Slug": "2007-03-31-boland-dolphins"
+        "Match_Slug": "2007-03-31-boland-dolphins",
+        "Role": "wk"
       },
       {
         "Date": "2007/03/18",
@@ -269,7 +271,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-03-18-cobras-boland"
+        "Match_Slug": "2007-03-18-cobras-boland",
+        "Role": "wk"
       },
       {
         "Date": "2007/03/11",
@@ -277,7 +280,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-03-11-boland-knights"
+        "Match_Slug": "2007-03-11-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2007/02/25",
@@ -285,7 +289,8 @@
         "Batting": "2* (15)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-02-25-warriors-boland"
+        "Match_Slug": "2007-02-25-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2007/02/24",
@@ -293,7 +298,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-02-24-iinyathi-boland"
+        "Match_Slug": "2007-02-24-iinyathi-boland",
+        "Role": "wk"
       },
       {
         "Date": "2007/01/28",
@@ -301,7 +307,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-28-boland-badgers"
+        "Match_Slug": "2007-01-28-boland-badgers",
+        "Role": ""
       },
       {
         "Date": "2007/01/14",
@@ -309,7 +316,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-14-boland-heat"
+        "Match_Slug": "2007-01-14-boland-heat",
+        "Role": ""
       },
       {
         "Date": "2006/11/18",
@@ -317,7 +325,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "3 ct",
-        "Match_Slug": "2006-11-18-badgers-boland"
+        "Match_Slug": "2006-11-18-badgers-boland",
+        "Role": ""
       },
       {
         "Date": "2006/11/05",
@@ -325,7 +334,8 @@
         "Batting": "3 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-11-05-knights-boland"
+        "Match_Slug": "2006-11-05-knights-boland",
+        "Role": ""
       },
       {
         "Date": "2006/11/04",
@@ -333,7 +343,8 @@
         "Batting": "1 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-11-04-heat-boland"
+        "Match_Slug": "2006-11-04-heat-boland",
+        "Role": ""
       },
       {
         "Date": "2006/03/12",
@@ -341,7 +352,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-boland-cobras"
+        "Match_Slug": "2006-03-12-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2006/01/07",
@@ -349,7 +361,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-07-boland-knights"
+        "Match_Slug": "2006-01-07-boland-knights",
+        "Role": "wk"
       }
     ]
   },
@@ -497,6 +510,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 11,
+        "keeper": 4,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/04/07",
       "team": "Boland",

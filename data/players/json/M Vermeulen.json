@@ -203,7 +203,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-10-09-lions-limpopo-lillies"
+        "Match_Slug": "2010-10-09-lions-limpopo-lillies",
+        "Role": ""
       }
     ],
     "T20": [
@@ -213,7 +214,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-titans-limpopo-lillies"
+        "Match_Slug": "2012-10-07-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -221,7 +223,8 @@
         "Batting": "0* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-lions-limpopo-lillies"
+        "Match_Slug": "2012-10-06-lions-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -321,6 +324,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/10/07",
       "team": "Limpopo Lillies",

@@ -189,7 +189,8 @@
         "Batting": "1 (7)",
         "Bowling": "0/28",
         "Fielding": "",
-        "Match_Slug": "2011-03-12-heat-dragons"
+        "Match_Slug": "2011-03-12-heat-dragons",
+        "Role": ""
       },
       {
         "Date": "2011/02/26",
@@ -197,7 +198,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-26-dragons-knights"
+        "Match_Slug": "2011-02-26-dragons-knights",
+        "Role": ""
       },
       {
         "Date": "2011/01/29",
@@ -205,7 +207,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-01-29-dragons-heat"
+        "Match_Slug": "2011-01-29-dragons-heat",
+        "Role": ""
       },
       {
         "Date": "2011/01/15",
@@ -213,7 +216,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-01-15-knights-dragons"
+        "Match_Slug": "2011-01-15-knights-dragons",
+        "Role": ""
       }
     ]
   },
@@ -350,6 +354,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/03/12",
       "team": "Dragons",

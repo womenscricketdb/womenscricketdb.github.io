@@ -297,7 +297,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-13-heat-tuskers"
+        "Match_Slug": "2011-02-13-heat-tuskers",
+        "Role": ""
       },
       {
         "Date": "2011/02/12",
@@ -305,7 +306,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-12-knights-tuskers"
+        "Match_Slug": "2011-02-12-knights-tuskers",
+        "Role": ""
       },
       {
         "Date": "2011/01/16",
@@ -313,7 +315,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2011-01-16-dragons-tuskers"
+        "Match_Slug": "2011-01-16-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2010/11/07",
@@ -321,7 +324,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-11-07-tuskers-dragons"
+        "Match_Slug": "2010-11-07-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2010/11/06",
@@ -329,7 +333,8 @@
         "Batting": "2 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-11-06-tuskers-knights"
+        "Match_Slug": "2010-11-06-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2010/02/14",
@@ -337,7 +342,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-02-14-tuskers-dragons"
+        "Match_Slug": "2010-02-14-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2010/01/23",
@@ -345,7 +351,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-23-tuskers-dolphins"
+        "Match_Slug": "2010-01-23-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2010/01/10",
@@ -353,7 +360,8 @@
         "Batting": "3 (36)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-10-knights-tuskers"
+        "Match_Slug": "2010-01-10-knights-tuskers",
+        "Role": ""
       },
       {
         "Date": "2010/01/09",
@@ -361,7 +369,8 @@
         "Batting": "3* (40)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2010-01-09-heat-tuskers"
+        "Match_Slug": "2010-01-09-heat-tuskers",
+        "Role": ""
       },
       {
         "Date": "2009/11/22",
@@ -369,7 +378,8 @@
         "Batting": "3* (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-11-22-dragons-tuskers"
+        "Match_Slug": "2009-11-22-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2009/10/31",
@@ -377,7 +387,8 @@
         "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-10-31-dolphins-tuskers"
+        "Match_Slug": "2009-10-31-dolphins-tuskers",
+        "Role": ""
       },
       {
         "Date": "2009/10/04",
@@ -385,7 +396,8 @@
         "Batting": "4 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-10-04-tuskers-knights"
+        "Match_Slug": "2009-10-04-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2009/10/03",
@@ -393,7 +405,8 @@
         "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2009-10-03-tuskers-heat"
+        "Match_Slug": "2009-10-03-tuskers-heat",
+        "Role": ""
       }
     ]
   },
@@ -632,6 +645,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/02/13",
       "team": "Tuskers",

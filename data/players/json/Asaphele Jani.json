@@ -107,6 +107,14 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Cobras",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Titans",
         "Innings": "1",
         "Runs": "0",
@@ -865,7 +873,7 @@
       },
       {
         "Season": "26/27",
-        "Matches": "2",
+        "Matches": "3",
         "Innings": "2",
         "Not Out": "0",
         "Runs": "6",
@@ -972,6 +980,14 @@
         "Wickets": "2",
         "Average": "34.50",
         "Economy": "4.99"
+      },
+      {
+        "Format": "List A",
+        "Opposition": "Cobras",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "40.00",
+        "Economy": "4.62"
       },
       {
         "Format": "List A",
@@ -1169,6 +1185,14 @@
       },
       {
         "Format": "List A",
+        "Venue": "UCT Bowl",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "40.00",
+        "Economy": "4.62"
+      },
+      {
+        "Format": "List A",
         "Venue": "Khaya Majola Oval",
         "Innings": "6",
         "Wickets": "1",
@@ -1251,9 +1275,9 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "37",
-        "Wickets": "36",
-        "Average": "23.39",
+        "Innings": "38",
+        "Wickets": "37",
+        "Average": "23.84",
         "Economy": "4.42",
         "Best Figures": "4/28",
         "3-fors": "5",
@@ -1713,16 +1737,16 @@
       {
         "Season": "26/27",
         "Teams": "Warriors",
-        "Matches": "2",
-        "Innings": "2",
-        "Overs": "10.2",
-        "Maidens": "0",
-        "Runs": "68",
-        "Wickets": "1",
-        "BBI": "1/61",
-        "Average": "68.00",
-        "Economy": "6.58",
-        "Strike-Rate": "62.00",
+        "Matches": "3",
+        "Innings": "3",
+        "Overs": "19.0",
+        "Maidens": "1",
+        "Runs": "108",
+        "Wickets": "2",
+        "BBI": "1/40",
+        "Average": "54.00",
+        "Economy": "5.68",
+        "Strike-Rate": "57.00",
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "List A"
@@ -1750,7 +1774,7 @@
     "career": [
       {
         "Format": "List A",
-        "Catches": "17",
+        "Catches": "18",
         "Stumpings": "0",
         "Matches as Wicketkeeper": "0",
         "Matches as Captain": "4"
@@ -1767,9 +1791,9 @@
       {
         "Format": "List A",
         "Teams Represented": "Kei, Warriors",
-        "Total Matches": "38",
+        "Total Matches": "39",
         "First Match": "2015/03/07",
-        "Last Match": "2026/11/07",
+        "Last Match": "2026/12/12",
         "Career Span": "2015 - 2026"
       },
       {
@@ -1783,9 +1807,9 @@
       {
         "Format": "Overall",
         "Teams Represented": "Kei, Warriors",
-        "Total Matches": "64",
+        "Total Matches": "65",
         "First Match": "2015/03/07",
-        "Last Match": "2026/12/06",
+        "Last Match": "2026/12/12",
         "Career Span": "2015 - 2026"
       }
     ]
@@ -1793,12 +1817,22 @@
   "matches": {
     "List A": [
       {
+        "Date": "2026/12/12",
+        "Opponent": "Cobras",
+        "Batting": "–",
+        "Bowling": "1/40",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-12-12-cobras-warriors",
+        "Role": ""
+      },
+      {
         "Date": "2026/11/07",
         "Opponent": "Titans",
         "Batting": "0 (4)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2026-11-07-warriors-titans"
+        "Match_Slug": "2026-11-07-warriors-titans",
+        "Role": ""
       },
       {
         "Date": "2026/10/17",
@@ -1806,7 +1840,8 @@
         "Batting": "6 (8)",
         "Bowling": "1/61",
         "Fielding": "",
-        "Match_Slug": "2026-10-17-dolphins-warriors"
+        "Match_Slug": "2026-10-17-dolphins-warriors",
+        "Role": ""
       },
       {
         "Date": "2026/04/03",
@@ -1814,7 +1849,8 @@
         "Batting": "2* (4)",
         "Bowling": "2/26",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-04-03-warriors-limpopo-lillies"
+        "Match_Slug": "2026-04-03-warriors-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2026/04/02",
@@ -1822,7 +1858,8 @@
         "Batting": "11* (40)",
         "Bowling": "2/28",
         "Fielding": "",
-        "Match_Slug": "2026-04-02-warriors-eastern-storm"
+        "Match_Slug": "2026-04-02-warriors-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/04/01",
@@ -1830,7 +1867,8 @@
         "Batting": "–",
         "Bowling": "2/34",
         "Fielding": "2 ct",
-        "Match_Slug": "2026-04-01-knights-warriors"
+        "Match_Slug": "2026-04-01-knights-warriors",
+        "Role": ""
       },
       {
         "Date": "2026/03/31",
@@ -1838,7 +1876,8 @@
         "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2026-03-31-warriors-tuskers"
+        "Match_Slug": "2026-03-31-warriors-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/03/30",
@@ -1846,7 +1885,8 @@
         "Batting": "–",
         "Bowling": "3/14",
         "Fielding": "",
-        "Match_Slug": "2026-03-30-warriors-rhinos"
+        "Match_Slug": "2026-03-30-warriors-rhinos",
+        "Role": ""
       },
       {
         "Date": "2026/02/28",
@@ -1854,7 +1894,8 @@
         "Batting": "7 (12)",
         "Bowling": "0/12",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-28-kei-warriors"
+        "Match_Slug": "2026-02-28-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -1862,7 +1903,8 @@
         "Batting": "3 (10)",
         "Bowling": "4/28",
         "Fielding": "",
-        "Match_Slug": "2026-02-07-warriors-boland"
+        "Match_Slug": "2026-02-07-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2025/11/08",
@@ -1870,7 +1912,8 @@
         "Batting": "0 (6)",
         "Bowling": "3/9",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-11-08-warriors-heat"
+        "Match_Slug": "2025-11-08-warriors-heat",
+        "Role": ""
       },
       {
         "Date": "2025/10/18",
@@ -1878,7 +1921,8 @@
         "Batting": "10 (24)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-iinyathi-warriors"
+        "Match_Slug": "2025-10-18-iinyathi-warriors",
+        "Role": ""
       },
       {
         "Date": "2025/04/02",
@@ -1886,7 +1930,8 @@
         "Batting": "–",
         "Bowling": "1/33",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-warriors-tuskers"
+        "Match_Slug": "2025-04-02-warriors-tuskers",
+        "Role": ""
       },
       {
         "Date": "2024/10/26",
@@ -1894,7 +1939,8 @@
         "Batting": "39* (65)",
         "Bowling": "3/33",
         "Fielding": "",
-        "Match_Slug": "2024-10-26-heat-warriors"
+        "Match_Slug": "2024-10-26-heat-warriors",
+        "Role": ""
       },
       {
         "Date": "2024/04/06",
@@ -1902,7 +1948,8 @@
         "Batting": "0 (22)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2024-04-06-eastern-storm-kei"
+        "Match_Slug": "2024-04-06-eastern-storm-kei",
+        "Role": ""
       },
       {
         "Date": "2024/04/05",
@@ -1910,7 +1957,8 @@
         "Batting": "5 (30)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2024-04-05-kei-dragons"
+        "Match_Slug": "2024-04-05-kei-dragons",
+        "Role": ""
       },
       {
         "Date": "2024/04/04",
@@ -1918,7 +1966,8 @@
         "Batting": "26* (55)",
         "Bowling": "0/16",
         "Fielding": "2 ct",
-        "Match_Slug": "2024-04-04-kei-rhinos"
+        "Match_Slug": "2024-04-04-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/04/03",
@@ -1926,7 +1975,8 @@
         "Batting": "11* (42)",
         "Bowling": "1/12",
         "Fielding": "",
-        "Match_Slug": "2024-04-03-kei-limpopo-lillies"
+        "Match_Slug": "2024-04-03-kei-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/04/02",
@@ -1934,7 +1984,8 @@
         "Batting": "4 (19)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2024-04-02-kei-tuskers"
+        "Match_Slug": "2024-04-02-kei-tuskers",
+        "Role": ""
       },
       {
         "Date": "2023/11/25",
@@ -1942,7 +1993,8 @@
         "Batting": "3 (6)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2023-11-25-heat-kei"
+        "Match_Slug": "2023-11-25-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2023/11/18",
@@ -1950,7 +2002,8 @@
         "Batting": "28* (95)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2023-11-18-kei-boland"
+        "Match_Slug": "2023-11-18-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2023/03/18",
@@ -1958,7 +2011,8 @@
         "Batting": "6 (16)",
         "Bowling": "1/26",
         "Fielding": "1 ct",
-        "Match_Slug": "2023-03-18-warriors-kei"
+        "Match_Slug": "2023-03-18-warriors-kei",
+        "Role": "c"
       },
       {
         "Date": "2022/10/29",
@@ -1966,7 +2020,8 @@
         "Batting": "3 (7)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2022-10-29-kei-knights"
+        "Match_Slug": "2022-10-29-kei-knights",
+        "Role": "c"
       },
       {
         "Date": "2022/10/01",
@@ -1974,7 +2029,8 @@
         "Batting": "1 (10)",
         "Bowling": "1/43",
         "Fielding": "3 ct",
-        "Match_Slug": "2022-10-01-boland-kei"
+        "Match_Slug": "2022-10-01-boland-kei",
+        "Role": "c"
       },
       {
         "Date": "2022/02/12",
@@ -1982,7 +2038,8 @@
         "Batting": "14 (31)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2022-02-12-iinyathi-kei"
+        "Match_Slug": "2022-02-12-iinyathi-kei",
+        "Role": "c"
       },
       {
         "Date": "2021/03/08",
@@ -1990,7 +2047,8 @@
         "Batting": "0 (7)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2021-03-08-badgers-warriors"
+        "Match_Slug": "2021-03-08-badgers-warriors",
+        "Role": ""
       },
       {
         "Date": "2021/03/07",
@@ -1998,7 +2056,8 @@
         "Batting": "–",
         "Bowling": "1/10",
         "Fielding": "",
-        "Match_Slug": "2021-03-07-warriors-kei"
+        "Match_Slug": "2021-03-07-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2021/03/04",
@@ -2006,7 +2065,8 @@
         "Batting": "–",
         "Bowling": "1/21",
         "Fielding": "",
-        "Match_Slug": "2021-03-04-boland-warriors"
+        "Match_Slug": "2021-03-04-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2020/02/29",
@@ -2014,7 +2074,8 @@
         "Batting": "1 (19)",
         "Bowling": "2/33",
         "Fielding": "2 ct",
-        "Match_Slug": "2020-02-29-warriors-iinyathi"
+        "Match_Slug": "2020-02-29-warriors-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2020/02/01",
@@ -2022,7 +2083,8 @@
         "Batting": "10 (8)",
         "Bowling": "0/4",
         "Fielding": "",
-        "Match_Slug": "2020-02-01-warriors-kei"
+        "Match_Slug": "2020-02-01-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2019/11/30",
@@ -2030,7 +2092,8 @@
         "Batting": "1 (4)",
         "Bowling": "2/50",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-11-30-boland-kei"
+        "Match_Slug": "2019-11-30-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2019/11/16",
@@ -2038,7 +2101,8 @@
         "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2019-11-16-boland-warriors"
+        "Match_Slug": "2019-11-16-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2019/10/19",
@@ -2046,7 +2110,8 @@
         "Batting": "2* (10)",
         "Bowling": "0/10",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-10-19-badgers-warriors"
+        "Match_Slug": "2019-10-19-badgers-warriors",
+        "Role": ""
       },
       {
         "Date": "2019/02/23",
@@ -2054,7 +2119,8 @@
         "Batting": "2 (4)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2019-02-23-knights-warriors"
+        "Match_Slug": "2019-02-23-knights-warriors",
+        "Role": ""
       },
       {
         "Date": "2019/01/19",
@@ -2062,7 +2128,8 @@
         "Batting": "0 (4)",
         "Bowling": "1/41",
         "Fielding": "",
-        "Match_Slug": "2019-01-19-kei-heat"
+        "Match_Slug": "2019-01-19-kei-heat",
+        "Role": ""
       },
       {
         "Date": "2017/10/28",
@@ -2070,7 +2137,8 @@
         "Batting": "13 (29)",
         "Bowling": "0/40",
         "Fielding": "",
-        "Match_Slug": "2017-10-28-kei-boland"
+        "Match_Slug": "2017-10-28-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2015/11/28",
@@ -2078,7 +2146,8 @@
         "Batting": "17 (31)",
         "Bowling": "0/34",
         "Fielding": "",
-        "Match_Slug": "2015-11-28-kei-heat"
+        "Match_Slug": "2015-11-28-kei-heat",
+        "Role": ""
       },
       {
         "Date": "2015/10/31",
@@ -2086,7 +2155,8 @@
         "Batting": "2* (14)",
         "Bowling": "3/34",
         "Fielding": "",
-        "Match_Slug": "2015-10-31-badgers-kei"
+        "Match_Slug": "2015-10-31-badgers-kei",
+        "Role": ""
       },
       {
         "Date": "2015/03/07",
@@ -2094,7 +2164,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/20",
         "Fielding": "",
-        "Match_Slug": "2015-03-07-heat-kei"
+        "Match_Slug": "2015-03-07-heat-kei",
+        "Role": ""
       }
     ],
     "T20": [
@@ -2104,7 +2175,8 @@
         "Batting": "7 (10)",
         "Bowling": "1/11",
         "Fielding": "",
-        "Match_Slug": "2026-12-06-warriors-badgers"
+        "Match_Slug": "2026-12-06-warriors-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/11/08",
@@ -2112,7 +2184,8 @@
         "Batting": "1* (3)",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2026-11-08-warriors-titans"
+        "Match_Slug": "2026-11-08-warriors-titans",
+        "Role": ""
       },
       {
         "Date": "2026/03/01",
@@ -2120,7 +2193,8 @@
         "Batting": "1* (2)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2026-03-01-kei-warriors"
+        "Match_Slug": "2026-03-01-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2024/11/17",
@@ -2128,7 +2202,8 @@
         "Batting": "0 (3)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2024-11-17-warriors-iinyathi"
+        "Match_Slug": "2024-11-17-warriors-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2024/10/27",
@@ -2136,7 +2211,8 @@
         "Batting": "1 (5)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2024-10-27-heat-warriors"
+        "Match_Slug": "2024-10-27-heat-warriors",
+        "Role": ""
       },
       {
         "Date": "2024/03/17",
@@ -2144,7 +2220,8 @@
         "Batting": "16 (25)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2024-03-17-iinyathi-kei"
+        "Match_Slug": "2024-03-17-iinyathi-kei",
+        "Role": ""
       },
       {
         "Date": "2023/11/26",
@@ -2152,7 +2229,8 @@
         "Batting": "1 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-26-heat-kei"
+        "Match_Slug": "2023-11-26-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2023/11/19",
@@ -2160,7 +2238,8 @@
         "Batting": "19 (33)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2023-11-19-kei-boland"
+        "Match_Slug": "2023-11-19-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2023/03/19",
@@ -2168,7 +2247,8 @@
         "Batting": "7 (27)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2023-03-19-warriors-kei"
+        "Match_Slug": "2023-03-19-warriors-kei",
+        "Role": "c"
       },
       {
         "Date": "2022/10/30",
@@ -2176,7 +2256,8 @@
         "Batting": "0 (8)",
         "Bowling": "1/21",
         "Fielding": "",
-        "Match_Slug": "2022-10-30-kei-knights"
+        "Match_Slug": "2022-10-30-kei-knights",
+        "Role": "c"
       },
       {
         "Date": "2022/10/23",
@@ -2184,7 +2265,8 @@
         "Batting": "2 (8)",
         "Bowling": "1/6",
         "Fielding": "2 ct",
-        "Match_Slug": "2022-10-23-kei-iinyathi"
+        "Match_Slug": "2022-10-23-kei-iinyathi",
+        "Role": "c"
       },
       {
         "Date": "2022/10/02",
@@ -2192,7 +2274,8 @@
         "Batting": "7 (10)",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2022-10-02-boland-kei"
+        "Match_Slug": "2022-10-02-boland-kei",
+        "Role": "c"
       },
       {
         "Date": "2022/02/20",
@@ -2200,7 +2283,8 @@
         "Batting": "0 (10)",
         "Bowling": "2/21",
         "Fielding": "",
-        "Match_Slug": "2022-02-20-badgers-kei"
+        "Match_Slug": "2022-02-20-badgers-kei",
+        "Role": "c"
       },
       {
         "Date": "2022/02/13",
@@ -2208,7 +2292,8 @@
         "Batting": "13* (12)",
         "Bowling": "1/8",
         "Fielding": "",
-        "Match_Slug": "2022-02-13-iinyathi-kei"
+        "Match_Slug": "2022-02-13-iinyathi-kei",
+        "Role": "c"
       },
       {
         "Date": "2020/03/01",
@@ -2216,7 +2301,8 @@
         "Batting": "0 (0)",
         "Bowling": "3/18",
         "Fielding": "",
-        "Match_Slug": "2020-03-01-warriors-iinyathi"
+        "Match_Slug": "2020-03-01-warriors-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2020/02/02",
@@ -2224,7 +2310,8 @@
         "Batting": "–",
         "Bowling": "0/4",
         "Fielding": "",
-        "Match_Slug": "2020-02-02-warriors-kei"
+        "Match_Slug": "2020-02-02-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2019/12/01",
@@ -2232,7 +2319,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-12-01-boland-kei"
+        "Match_Slug": "2019-12-01-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2019/11/17",
@@ -2240,7 +2328,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2019-11-17-boland-warriors"
+        "Match_Slug": "2019-11-17-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2019/10/20",
@@ -2248,7 +2337,8 @@
         "Batting": "–",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2019-10-20-badgers-warriors"
+        "Match_Slug": "2019-10-20-badgers-warriors",
+        "Role": ""
       },
       {
         "Date": "2019/02/24",
@@ -2256,7 +2346,8 @@
         "Batting": "10* (6)",
         "Bowling": "2/20",
         "Fielding": "",
-        "Match_Slug": "2019-02-24-knights-warriors"
+        "Match_Slug": "2019-02-24-knights-warriors",
+        "Role": ""
       },
       {
         "Date": "2019/01/20",
@@ -2264,7 +2355,8 @@
         "Batting": "11 (19)",
         "Bowling": "1/29",
         "Fielding": "",
-        "Match_Slug": "2019-01-20-kei-heat"
+        "Match_Slug": "2019-01-20-kei-heat",
+        "Role": ""
       },
       {
         "Date": "2017/10/29",
@@ -2272,7 +2364,8 @@
         "Batting": "5 (11)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2017-10-29-kei-boland"
+        "Match_Slug": "2017-10-29-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2016/01/10",
@@ -2280,7 +2373,8 @@
         "Batting": "3 (10)",
         "Bowling": "2/20",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-01-10-kei-warriors"
+        "Match_Slug": "2016-01-10-kei-warriors",
+        "Role": ""
       },
       {
         "Date": "2015/11/29",
@@ -2288,7 +2382,8 @@
         "Batting": "5 (9)",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2015-11-29-kei-heat"
+        "Match_Slug": "2015-11-29-kei-heat",
+        "Role": ""
       },
       {
         "Date": "2015/11/01",
@@ -2296,7 +2391,8 @@
         "Batting": "1* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-01-badgers-kei"
+        "Match_Slug": "2015-11-01-badgers-kei",
+        "Role": ""
       },
       {
         "Date": "2015/03/08",
@@ -2304,7 +2400,8 @@
         "Batting": "–",
         "Bowling": "2/21",
         "Fielding": "",
-        "Match_Slug": "2015-03-08-heat-kei"
+        "Match_Slug": "2015-03-08-heat-kei",
+        "Role": ""
       }
     ]
   },
@@ -3618,6 +3715,15 @@
         "Format": "List A"
       },
       {
+        "Innings": "38",
+        "Wickets": "37",
+        "Average": "23.84",
+        "Economy": "4.42",
+        "Opposition": "Cobras",
+        "Date": "2026/12/12",
+        "Format": "List A"
+      },
+      {
         "Innings": "1",
         "Wickets": "2",
         "Average": "10.50",
@@ -4363,6 +4469,15 @@
         "Opposition": "Badgers",
         "Date": "2026/12/06",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "61",
+        "Wickets": "58",
+        "Average": "21.40",
+        "Economy": "4.76",
+        "Opposition": "Cobras",
+        "Date": "2026/12/12",
+        "Format": "OVERALL"
       }
     ]
   },
@@ -4412,23 +4527,183 @@
       "field": null
     },
     "same": false,
-    "latest": {
-      "date": "2026/12/06",
-      "team": "Warriors",
-      "opposition": "Badgers",
-      "format": "T20",
-      "slug": "2026-12-06-warriors-badgers",
-      "bat": {
-        "runs": "7",
-        "balls": 10
+    "seasons": [
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
       },
-      "bowl": "1/11",
-      "field": null
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 1
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 2
+      },
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 3
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 4
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
+    "latest": {
+      "date": "2026/12/12",
+      "team": "Warriors",
+      "opposition": "Cobras",
+      "format": "List A",
+      "slug": "2026-12-12-cobras-warriors",
+      "bat": null,
+      "bowl": "1/40",
+      "field": "1 ct"
     },
     "tiles": {
       "matches": {
-        "total": 64,
-        "List A": 38,
+        "total": 65,
+        "List A": 39,
         "T20": 26
       },
       "runs": {
@@ -4444,8 +4719,8 @@
         "opposition": "Heat"
       },
       "wickets": {
-        "total": 57,
-        "List A": 36,
+        "total": 58,
+        "List A": 37,
         "T20": 21
       },
       "best_bowling": {
@@ -4456,8 +4731,8 @@
         "opposition": "Boland"
       },
       "dismissals": {
-        "total": 20,
-        "caught": 20,
+        "total": 21,
+        "caught": 21,
         "stumped": 0
       }
     }

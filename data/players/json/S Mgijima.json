@@ -291,7 +291,8 @@
         "Batting": "7 (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-30-boland-kei"
+        "Match_Slug": "2019-11-30-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2019/10/26",
@@ -299,7 +300,8 @@
         "Batting": "0 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-10-26-kei-iinyathi"
+        "Match_Slug": "2019-10-26-kei-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2009/11/22",
@@ -307,7 +309,8 @@
         "Batting": "7 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-11-22-badgers-warriors"
+        "Match_Slug": "2009-11-22-badgers-warriors",
+        "Role": ""
       }
     ],
     "T20": [
@@ -317,7 +320,8 @@
         "Batting": "1 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-12-01-boland-kei"
+        "Match_Slug": "2019-12-01-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2019/10/27",
@@ -325,7 +329,8 @@
         "Batting": "7 (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-10-27-kei-iinyathi"
+        "Match_Slug": "2019-10-27-kei-iinyathi",
+        "Role": ""
       }
     ]
   },
@@ -467,6 +472,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2019/12/01",
       "team": "Kei",

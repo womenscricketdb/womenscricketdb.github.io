@@ -493,7 +493,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-07-rhinos-eastern-storm"
+        "Match_Slug": "2026-11-07-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/10/10",
@@ -501,7 +502,8 @@
         "Batting": "2 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-10-eastern-storm-dragons"
+        "Match_Slug": "2026-10-10-eastern-storm-dragons",
+        "Role": ""
       },
       {
         "Date": "2023/02/04",
@@ -509,7 +511,8 @@
         "Batting": "1 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-02-04-titans-dragons"
+        "Match_Slug": "2023-02-04-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2021/10/28",
@@ -517,7 +520,8 @@
         "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2021-10-28-dragons-titans"
+        "Match_Slug": "2021-10-28-dragons-titans",
+        "Role": ""
       },
       {
         "Date": "2021/10/27",
@@ -525,7 +529,8 @@
         "Batting": "0 (7)",
         "Bowling": "4/21",
         "Fielding": "1 ct",
-        "Match_Slug": "2021-10-27-lions-dragons"
+        "Match_Slug": "2021-10-27-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2021/02/26",
@@ -533,7 +538,8 @@
         "Batting": "7 (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2021-02-26-iinyathi-dragons"
+        "Match_Slug": "2021-02-26-iinyathi-dragons",
+        "Role": ""
       },
       {
         "Date": "2021/02/23",
@@ -541,7 +547,8 @@
         "Batting": "7* (29)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2021-02-23-dolphins-dragons"
+        "Match_Slug": "2021-02-23-dolphins-dragons",
+        "Role": ""
       }
     ],
     "T20": [
@@ -551,7 +558,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "3 ct",
-        "Match_Slug": "2026-11-08-rhinos-eastern-storm"
+        "Match_Slug": "2026-11-08-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/10/11",
@@ -559,7 +567,8 @@
         "Batting": "7 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-eastern-storm-dragons"
+        "Match_Slug": "2026-10-11-eastern-storm-dragons",
+        "Role": ""
       },
       {
         "Date": "2022/10/02",
@@ -567,7 +576,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-10-02-dragons-cobras"
+        "Match_Slug": "2022-10-02-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/03/27",
@@ -575,7 +585,8 @@
         "Batting": "4* (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-03-27-dragons-lions"
+        "Match_Slug": "2022-03-27-dragons-lions",
+        "Role": ""
       }
     ]
   },
@@ -816,6 +827,57 @@
       "field": "1 ct"
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/08",
       "team": "Eastern Storm",

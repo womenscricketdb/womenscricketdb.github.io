@@ -461,7 +461,8 @@
         "Batting": "4 (11)",
         "Bowling": "0/8",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-04-01-warriors-titans"
+        "Match_Slug": "2016-04-01-warriors-titans",
+        "Role": ""
       },
       {
         "Date": "2016/03/30",
@@ -469,7 +470,8 @@
         "Batting": "4* (32)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-03-30-boland-warriors"
+        "Match_Slug": "2016-03-30-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2016/03/29",
@@ -477,7 +479,8 @@
         "Batting": "1 (10)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2016-03-29-warriors-dragons"
+        "Match_Slug": "2016-03-29-warriors-dragons",
+        "Role": ""
       },
       {
         "Date": "2016/02/27",
@@ -485,7 +488,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/21",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-02-27-iinyathi-warriors"
+        "Match_Slug": "2016-02-27-iinyathi-warriors",
+        "Role": ""
       },
       {
         "Date": "2016/01/09",
@@ -493,7 +497,8 @@
         "Batting": "–",
         "Bowling": "1/3",
         "Fielding": "",
-        "Match_Slug": "2016-01-09-kei-warriors"
+        "Match_Slug": "2016-01-09-kei-warriors",
+        "Role": ""
       }
     ],
     "T20": [
@@ -503,7 +508,8 @@
         "Batting": "1 (4)",
         "Bowling": "0/1",
         "Fielding": "",
-        "Match_Slug": "2016-02-28-iinyathi-warriors"
+        "Match_Slug": "2016-02-28-iinyathi-warriors",
+        "Role": ""
       },
       {
         "Date": "2016/01/10",
@@ -511,7 +517,8 @@
         "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2016-01-10-kei-warriors"
+        "Match_Slug": "2016-01-10-kei-warriors",
+        "Role": ""
       }
     ]
   },
@@ -741,6 +748,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2016/04/01",
       "team": "Warriors",

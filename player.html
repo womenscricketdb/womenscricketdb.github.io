@@ -418,6 +418,15 @@
         if (bowlingRows.length) {
             WCA_TABLE.renderChartableTable(container, "Bowling", bowlingRows, tableOpts, chartOpts);
         }
+        // matches as wicketkeeper / captain per season (profile.seasons, gen_player_profile.py), only for
+        // players who ever kept or captained
+        const roleRows = ((data.profile && data.profile.seasons) || []).map(s => ({
+            Season: s.season, Format: s.format, Matches: String(s.matches),
+            "As Wicketkeeper": String(s.keeper), "Not Keeping": String(s.matches - s.keeper), "As Captain": String(s.captain),
+        }));
+        if (roleRows.some(r => r["As Wicketkeeper"] !== "0" || r["As Captain"] !== "0")) {
+            WCA_TABLE.renderChartableTable(container, "Keeping & Captaincy", roleRows, tableOpts, chartOpts);
+        }
     }
 
     /**

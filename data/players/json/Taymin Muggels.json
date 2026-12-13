@@ -364,7 +364,8 @@
         "Batting": "6 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-07-boland-kei"
+        "Match_Slug": "2026-11-07-boland-kei",
+        "Role": "wk"
       },
       {
         "Date": "2024/04/05",
@@ -372,7 +373,8 @@
         "Batting": "3 (26)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-05-boland-limpopo-lillies"
+        "Match_Slug": "2024-04-05-boland-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/04/04",
@@ -380,7 +382,8 @@
         "Batting": "5 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-04-boland-tuskers"
+        "Match_Slug": "2024-04-04-boland-tuskers",
+        "Role": ""
       },
       {
         "Date": "2024/03/02",
@@ -388,7 +391,8 @@
         "Batting": "13 (32)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-03-02-warriors-boland"
+        "Match_Slug": "2024-03-02-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2023/11/18",
@@ -396,7 +400,8 @@
         "Batting": "12 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-18-kei-boland"
+        "Match_Slug": "2023-11-18-kei-boland",
+        "Role": ""
       }
     ],
     "T20": [
@@ -406,7 +411,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-03-24-boland-heat"
+        "Match_Slug": "2024-03-24-boland-heat",
+        "Role": ""
       },
       {
         "Date": "2024/03/03",
@@ -414,7 +420,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-03-03-warriors-boland"
+        "Match_Slug": "2024-03-03-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2023/11/19",
@@ -422,7 +429,8 @@
         "Batting": "5 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-19-kei-boland"
+        "Match_Slug": "2023-11-19-kei-boland",
+        "Role": ""
       }
     ]
   },
@@ -564,6 +572,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/07",
       "team": "Boland",

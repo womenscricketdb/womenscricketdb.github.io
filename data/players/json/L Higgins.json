@@ -254,7 +254,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-14-dragons-badgers"
+        "Match_Slug": "2009-01-14-dragons-badgers",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/13",
@@ -262,7 +263,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-01-13-heat-dragons"
+        "Match_Slug": "2009-01-13-heat-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/12",
@@ -270,7 +272,8 @@
         "Batting": "0 (22)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-01-12-tuskers-dragons"
+        "Match_Slug": "2009-01-12-tuskers-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/11",
@@ -278,7 +281,8 @@
         "Batting": "1 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-11-rhinos-dragons"
+        "Match_Slug": "2009-01-11-rhinos-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/10",
@@ -286,7 +290,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-10-eastern-storm-dragons"
+        "Match_Slug": "2009-01-10-eastern-storm-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2008/03/29",
@@ -294,7 +299,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-03-29-warriors-dragons"
+        "Match_Slug": "2008-03-29-warriors-dragons",
+        "Role": ""
       },
       {
         "Date": "2008/03/28",
@@ -302,7 +308,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-03-28-dragons-cobras"
+        "Match_Slug": "2008-03-28-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2008/03/27",
@@ -310,7 +317,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-03-27-tuskers-dragons"
+        "Match_Slug": "2008-03-27-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2008/03/26",
@@ -318,7 +326,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2008-03-26-dragons-badgers"
+        "Match_Slug": "2008-03-26-dragons-badgers",
+        "Role": ""
       },
       {
         "Date": "2007/11/24",
@@ -326,7 +335,8 @@
         "Batting": "35* (41)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-24-dragons-rhinos"
+        "Match_Slug": "2007-11-24-dragons-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -450,6 +460,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 5,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2009/01/14",
       "team": "Dragons",

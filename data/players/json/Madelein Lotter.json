@@ -213,7 +213,8 @@
         "Batting": "6 (14)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-01-14-boland-badgers"
+        "Match_Slug": "2006-01-14-boland-badgers",
+        "Role": ""
       },
       {
         "Date": "2006/01/07",
@@ -221,7 +222,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-07-boland-knights"
+        "Match_Slug": "2006-01-07-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2005/11/12",
@@ -229,7 +231,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2005-11-12-badgers-boland"
+        "Match_Slug": "2005-11-12-badgers-boland",
+        "Role": ""
       },
       {
         "Date": "2005/11/06",
@@ -237,7 +240,8 @@
         "Batting": "20* (33)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2005-11-06-cobras-boland"
+        "Match_Slug": "2005-11-06-cobras-boland",
+        "Role": ""
       }
     ]
   },
@@ -356,6 +360,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/01/14",
       "team": "Boland",

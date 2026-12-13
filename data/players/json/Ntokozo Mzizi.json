@@ -660,7 +660,8 @@
         "Batting": "–",
         "Bowling": "0/3",
         "Fielding": "",
-        "Match_Slug": "2020-02-09-rhinos-eastern-storm"
+        "Match_Slug": "2020-02-09-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2019/11/24",
@@ -668,7 +669,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies"
+        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/03",
@@ -676,7 +678,8 @@
         "Batting": "3* (2)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2019-11-03-tuskers-rhinos"
+        "Match_Slug": "2019-11-03-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2019/02/03",
@@ -684,7 +687,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-02-03-limpopo-lillies-rhinos"
+        "Match_Slug": "2019-02-03-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2018/11/25",
@@ -692,7 +696,8 @@
         "Batting": "–",
         "Bowling": "2/10",
         "Fielding": "",
-        "Match_Slug": "2018-11-25-rhinos-tuskers"
+        "Match_Slug": "2018-11-25-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2018/11/04",
@@ -700,7 +705,8 @@
         "Batting": "1 (2)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2018-11-04-eastern-storm-rhinos"
+        "Match_Slug": "2018-11-04-eastern-storm-rhinos",
+        "Role": ""
       }
     ],
     "List A": [
@@ -710,7 +716,8 @@
         "Batting": "0 (7)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2021-03-08-rhinos-heat"
+        "Match_Slug": "2021-03-08-rhinos-heat",
+        "Role": ""
       },
       {
         "Date": "2021/03/06",
@@ -718,7 +725,8 @@
         "Batting": "0 (3)",
         "Bowling": "2/42",
         "Fielding": "",
-        "Match_Slug": "2021-03-06-tuskers-rhinos"
+        "Match_Slug": "2021-03-06-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2020/02/08",
@@ -726,7 +734,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/3",
         "Fielding": "",
-        "Match_Slug": "2020-02-08-rhinos-eastern-storm"
+        "Match_Slug": "2020-02-08-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2019/11/23",
@@ -734,7 +743,8 @@
         "Batting": "0 (6)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2019-11-23-rhinos-limpopo-lillies"
+        "Match_Slug": "2019-11-23-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/02",
@@ -742,7 +752,8 @@
         "Batting": "5 (11)",
         "Bowling": "2/22",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-11-02-tuskers-rhinos"
+        "Match_Slug": "2019-11-02-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2019/02/23",
@@ -750,7 +761,8 @@
         "Batting": "5 (17)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-02-23-rhinos-dolphins"
+        "Match_Slug": "2019-02-23-rhinos-dolphins",
+        "Role": ""
       },
       {
         "Date": "2019/02/02",
@@ -758,7 +770,8 @@
         "Batting": "1 (13)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2019-02-02-limpopo-lillies-rhinos"
+        "Match_Slug": "2019-02-02-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -1171,6 +1184,43 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2021/03/08",
       "team": "Rhinos",

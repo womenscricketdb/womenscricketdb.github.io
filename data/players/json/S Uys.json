@@ -194,7 +194,8 @@
         "Batting": "5 (23)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2007-11-10-heat-eastern-storm"
+        "Match_Slug": "2007-11-10-heat-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2007/10/20",
@@ -202,7 +203,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-20-eastern-storm-titans"
+        "Match_Slug": "2007-10-20-eastern-storm-titans",
+        "Role": "wk"
       },
       {
         "Date": "2007/10/13",
@@ -210,7 +212,8 @@
         "Batting": "0* (5)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-10-13-lions-eastern-storm"
+        "Match_Slug": "2007-10-13-lions-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -317,6 +320,15 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/10",
       "team": "Eastern Storm",

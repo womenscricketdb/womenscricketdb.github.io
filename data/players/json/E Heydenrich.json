@@ -501,7 +501,8 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2010-02-14-rhinos-eastern-storm"
+        "Match_Slug": "2010-02-14-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2010/01/10",
@@ -509,7 +510,8 @@
         "Batting": "7 (24)",
         "Bowling": "1/28",
         "Fielding": "1 ct",
-        "Match_Slug": "2010-01-10-rhinos-titans"
+        "Match_Slug": "2010-01-10-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2009/11/01",
@@ -517,7 +519,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2009-11-01-rhinos-lions"
+        "Match_Slug": "2009-11-01-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2009/10/04",
@@ -525,7 +528,8 @@
         "Batting": "10 (11)",
         "Bowling": "0/46",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-10-04-titans-rhinos"
+        "Match_Slug": "2009-10-04-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2009/01/14",
@@ -533,7 +537,8 @@
         "Batting": "17 (16)",
         "Bowling": "1/16",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-01-14-eastern-storm-rhinos"
+        "Match_Slug": "2009-01-14-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2009/01/13",
@@ -541,7 +546,8 @@
         "Batting": "6 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-13-rhinos-badgers"
+        "Match_Slug": "2009-01-13-rhinos-badgers",
+        "Role": ""
       },
       {
         "Date": "2009/01/12",
@@ -549,7 +555,8 @@
         "Batting": "1 (13)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-01-12-heat-rhinos"
+        "Match_Slug": "2009-01-12-heat-rhinos",
+        "Role": ""
       },
       {
         "Date": "2009/01/11",
@@ -557,7 +564,8 @@
         "Batting": "13 (11)",
         "Bowling": "1/32",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-01-11-rhinos-dragons"
+        "Match_Slug": "2009-01-11-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2009/01/10",
@@ -565,7 +573,8 @@
         "Batting": "14* (40)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2009-01-10-tuskers-rhinos"
+        "Match_Slug": "2009-01-10-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2008/03/29",
@@ -573,7 +582,8 @@
         "Batting": "7 (23)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2008-03-29-rhinos-badgers"
+        "Match_Slug": "2008-03-29-rhinos-badgers",
+        "Role": ""
       },
       {
         "Date": "2008/03/27",
@@ -581,7 +591,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-03-27-rhinos-cobras"
+        "Match_Slug": "2008-03-27-rhinos-cobras",
+        "Role": ""
       },
       {
         "Date": "2008/03/26",
@@ -589,7 +600,8 @@
         "Batting": "4 (27)",
         "Bowling": "1/37",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-03-26-warriors-rhinos"
+        "Match_Slug": "2008-03-26-warriors-rhinos",
+        "Role": "wk"
       }
     ]
   },
@@ -996,6 +1008,29 @@
       "field": "1 ct"
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2010/02/14",
       "team": "Rhinos",

@@ -139,7 +139,8 @@
         "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2016-02-28-dragons-lions"
+        "Match_Slug": "2016-02-28-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2014/12/07",
@@ -147,7 +148,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-12-07-titans-lions"
+        "Match_Slug": "2014-12-07-titans-lions",
+        "Role": ""
       }
     ]
   },
@@ -205,6 +207,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2016/02/28",
       "team": "Lions",

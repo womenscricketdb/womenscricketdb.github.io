@@ -253,7 +253,8 @@
         "Batting": "5 (14)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2005-12-11-dragons-rhinos"
+        "Match_Slug": "2005-12-11-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/11/12",
@@ -261,7 +262,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2005-11-12-rhinos-dolphins"
+        "Match_Slug": "2005-11-12-rhinos-dolphins",
+        "Role": ""
       },
       {
         "Date": "2005/10/09",
@@ -269,7 +271,8 @@
         "Batting": "9 (19)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2005-10-09-titans-rhinos"
+        "Match_Slug": "2005-10-09-titans-rhinos",
+        "Role": "c"
       },
       {
         "Date": "2005/10/02",
@@ -277,7 +280,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-10-02-rhinos-lions"
+        "Match_Slug": "2005-10-02-rhinos-lions",
+        "Role": ""
       }
     ]
   },
@@ -452,6 +456,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 1
+      }
+    ],
     "latest": {
       "date": "2005/12/11",
       "team": "Rhinos",

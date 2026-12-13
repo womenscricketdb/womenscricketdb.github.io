@@ -372,7 +372,8 @@
         "Batting": "6 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-01-29-lions-rhinos"
+        "Match_Slug": "2011-01-29-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2010/10/10",
@@ -380,7 +381,8 @@
         "Batting": "20 (37)",
         "Bowling": "3/23",
         "Fielding": "",
-        "Match_Slug": "2010-10-10-titans-lions"
+        "Match_Slug": "2010-10-10-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -388,7 +390,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2010-10-09-lions-limpopo-lillies"
+        "Match_Slug": "2010-10-09-lions-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2010/03/06",
@@ -396,7 +399,8 @@
         "Batting": "4 (15)",
         "Bowling": "1/44",
         "Fielding": "1 ct",
-        "Match_Slug": "2010-03-06-lions-dolphins"
+        "Match_Slug": "2010-03-06-lions-dolphins",
+        "Role": ""
       },
       {
         "Date": "2009/11/01",
@@ -404,7 +408,8 @@
         "Batting": "7 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-11-01-rhinos-lions"
+        "Match_Slug": "2009-11-01-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2009/10/03",
@@ -412,7 +417,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-10-03-lions-eastern-storm"
+        "Match_Slug": "2009-10-03-lions-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2008/11/29",
@@ -420,7 +426,8 @@
         "Batting": "8 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-11-29-lions-knights"
+        "Match_Slug": "2008-11-29-lions-knights",
+        "Role": "wk"
       },
       {
         "Date": "2008/11/01",
@@ -428,7 +435,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-11-01-warriors-lions"
+        "Match_Slug": "2008-11-01-warriors-lions",
+        "Role": "wk"
       },
       {
         "Date": "2008/10/18",
@@ -436,7 +444,8 @@
         "Batting": "16 (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-10-18-lions-cobras"
+        "Match_Slug": "2008-10-18-lions-cobras",
+        "Role": "wk"
       }
     ]
   },
@@ -627,6 +636,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 3,
+        "captain": 0
+      },
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/01/29",
       "team": "Lions",

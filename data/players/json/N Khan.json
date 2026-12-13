@@ -183,7 +183,8 @@
         "Batting": "4 (17)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2006-11-05-lions-dolphins"
+        "Match_Slug": "2006-11-05-lions-dolphins",
+        "Role": ""
       },
       {
         "Date": "2006/11/04",
@@ -191,7 +192,8 @@
         "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2006-11-04-dragons-dolphins"
+        "Match_Slug": "2006-11-04-dragons-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -286,6 +288,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/11/05",
       "team": "Dolphins",

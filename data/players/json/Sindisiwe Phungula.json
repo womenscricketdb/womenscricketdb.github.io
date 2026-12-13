@@ -399,7 +399,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-11-13-tuskers-dolphins"
+        "Match_Slug": "2016-11-13-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2016/10/30",
@@ -407,7 +408,8 @@
         "Batting": "0* (1)",
         "Bowling": "0/4",
         "Fielding": "",
-        "Match_Slug": "2016-10-30-tuskers-badgers"
+        "Match_Slug": "2016-10-30-tuskers-badgers",
+        "Role": ""
       },
       {
         "Date": "2016/10/16",
@@ -415,7 +417,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-10-16-iinyathi-tuskers"
+        "Match_Slug": "2016-10-16-iinyathi-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/02/28",
@@ -423,7 +426,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-02-28-rhinos-tuskers"
+        "Match_Slug": "2016-02-28-rhinos-tuskers",
+        "Role": ""
       }
     ],
     "List A": [
@@ -433,7 +437,8 @@
         "Batting": "0* (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-25-kei-tuskers"
+        "Match_Slug": "2017-02-25-kei-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/11/12",
@@ -441,7 +446,8 @@
         "Batting": "0 (5)",
         "Bowling": "0/27",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-11-12-tuskers-dolphins"
+        "Match_Slug": "2016-11-12-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2016/10/29",
@@ -449,7 +455,8 @@
         "Batting": "–",
         "Bowling": "1/12",
         "Fielding": "",
-        "Match_Slug": "2016-10-29-tuskers-badgers"
+        "Match_Slug": "2016-10-29-tuskers-badgers",
+        "Role": ""
       },
       {
         "Date": "2016/10/15",
@@ -457,7 +464,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2016-10-15-iinyathi-tuskers"
+        "Match_Slug": "2016-10-15-iinyathi-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -633,6 +641,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2017/02/25",
       "team": "Tuskers",

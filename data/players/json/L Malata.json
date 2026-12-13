@@ -195,7 +195,8 @@
         "Batting": "2 (39)",
         "Bowling": "3/28",
         "Fielding": "",
-        "Match_Slug": "2011-03-12-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2011-03-12-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2011/02/26",
@@ -203,7 +204,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-26-eastern-storm-lions"
+        "Match_Slug": "2011-02-26-eastern-storm-lions",
+        "Role": ""
       },
       {
         "Date": "2011/02/13",
@@ -211,7 +213,8 @@
         "Batting": "0 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-13-titans-eastern-storm"
+        "Match_Slug": "2011-02-13-titans-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -330,6 +333,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/03/12",
       "team": "Eastern Storm",

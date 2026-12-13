@@ -602,7 +602,8 @@
         "Batting": "0 (6)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2017-02-25-kei-tuskers"
+        "Match_Slug": "2017-02-25-kei-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/11/12",
@@ -610,7 +611,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2016-11-12-tuskers-dolphins"
+        "Match_Slug": "2016-11-12-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2016/02/27",
@@ -618,7 +620,8 @@
         "Batting": "0* (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-02-27-rhinos-tuskers"
+        "Match_Slug": "2016-02-27-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2015/11/28",
@@ -626,7 +629,8 @@
         "Batting": "0* (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-28-limpopo-lillies-tuskers"
+        "Match_Slug": "2015-11-28-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2014/03/02",
@@ -634,7 +638,8 @@
         "Batting": "–",
         "Bowling": "1/21",
         "Fielding": "",
-        "Match_Slug": "2014-03-02-tuskers-dolphins"
+        "Match_Slug": "2014-03-02-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2014/02/23",
@@ -642,7 +647,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-23-tuskers-dragons"
+        "Match_Slug": "2014-02-23-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2013/11/10",
@@ -650,7 +656,8 @@
         "Batting": "4* (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-10-tuskers-heat"
+        "Match_Slug": "2013-11-10-tuskers-heat",
+        "Role": ""
       },
       {
         "Date": "2013/11/02",
@@ -658,7 +665,8 @@
         "Batting": "1 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-02-dolphins-tuskers"
+        "Match_Slug": "2013-11-02-dolphins-tuskers",
+        "Role": ""
       }
     ],
     "T20": [
@@ -668,7 +676,8 @@
         "Batting": "3* (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-26-kei-tuskers"
+        "Match_Slug": "2017-02-26-kei-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/10/30",
@@ -676,7 +685,8 @@
         "Batting": "1 (4)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2016-10-30-tuskers-badgers"
+        "Match_Slug": "2016-10-30-tuskers-badgers",
+        "Role": ""
       },
       {
         "Date": "2016/10/16",
@@ -684,7 +694,8 @@
         "Batting": "0* (2)",
         "Bowling": "1/8",
         "Fielding": "",
-        "Match_Slug": "2016-10-16-iinyathi-tuskers"
+        "Match_Slug": "2016-10-16-iinyathi-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/02/28",
@@ -692,7 +703,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-02-28-rhinos-tuskers"
+        "Match_Slug": "2016-02-28-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2015/11/29",
@@ -700,7 +712,8 @@
         "Batting": "–",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2015-11-29-limpopo-lillies-tuskers"
+        "Match_Slug": "2015-11-29-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2015/11/15",
@@ -708,7 +721,8 @@
         "Batting": "–",
         "Bowling": "1/13",
         "Fielding": "",
-        "Match_Slug": "2015-11-15-tuskers-eastern-storm"
+        "Match_Slug": "2015-11-15-tuskers-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -1061,6 +1075,43 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2017/02/26",
       "team": "Tuskers",

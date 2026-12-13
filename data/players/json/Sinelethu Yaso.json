@@ -88,6 +88,14 @@
         "Runs": "0",
         "Average": "-",
         "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Warriors",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
       }
     ],
     "byVenue": [
@@ -430,6 +438,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Warriors",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "4.00",
+        "Economy": "1.33"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Lions",
         "Innings": "2",
         "Wickets": "0",
@@ -473,10 +489,10 @@
       {
         "Format": "T20",
         "Venue": "Newlands Stadium",
-        "Innings": "7",
-        "Wickets": "6",
-        "Average": "27.33",
-        "Economy": "8.20"
+        "Innings": "8",
+        "Wickets": "7",
+        "Average": "24.00",
+        "Economy": "7.30"
       },
       {
         "Format": "T20",
@@ -508,10 +524,10 @@
       },
       {
         "Format": "T20",
-        "Innings": "13",
-        "Wickets": "9",
-        "Average": "29.11",
-        "Economy": "7.63",
+        "Innings": "14",
+        "Wickets": "10",
+        "Average": "26.60",
+        "Economy": "7.13",
         "Best Figures": "3/22",
         "3-fors": "1",
         "5-fors": "0"
@@ -576,6 +592,14 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/12/13",
+        "Opposition": "Warriors",
+        "Figures": "1-4",
+        "Overs": "3",
+        "Economy": "1.33"
+      },
+      {
+        "Format": "T20",
         "Date": "2025/10/12",
         "Opposition": "Badgers",
         "Figures": "1-16",
@@ -589,14 +613,6 @@
         "Figures": "1-20",
         "Overs": "2",
         "Economy": "10"
-      },
-      {
-        "Format": "T20",
-        "Date": "2023/10/15",
-        "Opposition": "Knights",
-        "Figures": "1-23",
-        "Overs": "2",
-        "Economy": "11.5"
       }
     ],
     "bySeason": [
@@ -790,16 +806,16 @@
       {
         "Season": "26/27",
         "Teams": "Cobras",
-        "Matches": "2",
-        "Innings": "2",
-        "Overs": "4.2",
-        "Maidens": "0",
-        "Runs": "42",
-        "Wickets": "1",
-        "BBI": "1/20",
-        "Average": "42.00",
-        "Economy": "9.69",
-        "Strike-Rate": "26.00",
+        "Matches": "3",
+        "Innings": "3",
+        "Overs": "7.2",
+        "Maidens": "1",
+        "Runs": "46",
+        "Wickets": "2",
+        "BBI": "1/4",
+        "Average": "23.00",
+        "Economy": "6.27",
+        "Strike-Rate": "22.00",
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
@@ -828,17 +844,17 @@
       {
         "Format": "T20",
         "Teams Represented": "Cobras",
-        "Total Matches": "15",
+        "Total Matches": "16",
         "First Match": "2022/02/06",
-        "Last Match": "2026/10/25",
+        "Last Match": "2026/12/13",
         "Career Span": "2022 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Cobras",
-        "Total Matches": "29",
+        "Total Matches": "30",
         "First Match": "2021/03/17",
-        "Last Match": "2026/12/05",
+        "Last Match": "2026/12/13",
         "Career Span": "2021 - 2026"
       }
     ]
@@ -851,7 +867,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/30",
         "Fielding": "",
-        "Match_Slug": "2026-12-05-cobras-titans"
+        "Match_Slug": "2026-12-05-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2026/10/24",
@@ -859,7 +876,8 @@
         "Batting": "–",
         "Bowling": "1/17",
         "Fielding": "",
-        "Match_Slug": "2026-10-24-titans-cobras"
+        "Match_Slug": "2026-10-24-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/17",
@@ -867,7 +885,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2026-10-17-lions-cobras"
+        "Match_Slug": "2026-10-17-lions-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/03",
@@ -875,7 +894,8 @@
         "Batting": "–",
         "Bowling": "2/44",
         "Fielding": "",
-        "Match_Slug": "2026-10-03-cobras-badgers"
+        "Match_Slug": "2026-10-03-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/02/14",
@@ -883,7 +903,8 @@
         "Batting": "–",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2026-02-14-titans-cobras"
+        "Match_Slug": "2026-02-14-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/11/15",
@@ -891,7 +912,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2025-11-15-cobras-dolphins"
+        "Match_Slug": "2025-11-15-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2025/10/11",
@@ -899,7 +921,8 @@
         "Batting": "1 (5)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2025-10-11-badgers-cobras"
+        "Match_Slug": "2025-10-11-badgers-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/03/22",
@@ -907,7 +930,8 @@
         "Batting": "–",
         "Bowling": "1/12",
         "Fielding": "",
-        "Match_Slug": "2025-03-22-cobras-dolphins"
+        "Match_Slug": "2025-03-22-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2024/03/23",
@@ -915,7 +939,8 @@
         "Batting": "3 (15)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2024-03-23-cobras-lions"
+        "Match_Slug": "2024-03-23-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2024/02/17",
@@ -923,7 +948,8 @@
         "Batting": "1* (6)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2024-02-17-knights-cobras"
+        "Match_Slug": "2024-02-17-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2023/12/02",
@@ -931,7 +957,8 @@
         "Batting": "6 (8)",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2023-12-02-titans-cobras"
+        "Match_Slug": "2023-12-02-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/03/19",
@@ -939,7 +966,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2022-03-19-titans-cobras"
+        "Match_Slug": "2022-03-19-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2021/03/23",
@@ -947,7 +975,8 @@
         "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2021-03-23-cobras-titans"
+        "Match_Slug": "2021-03-23-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2021/03/17",
@@ -955,17 +984,28 @@
         "Batting": "4* (7)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2021-03-17-cobras-lions"
+        "Match_Slug": "2021-03-17-cobras-lions",
+        "Role": ""
       }
     ],
     "T20": [
+      {
+        "Date": "2026/12/13",
+        "Opponent": "Warriors",
+        "Batting": "–",
+        "Bowling": "1/4",
+        "Fielding": "",
+        "Match_Slug": "2026-12-13-cobras-warriors",
+        "Role": ""
+      },
       {
         "Date": "2026/10/25",
         "Opponent": "Titans",
         "Batting": "–",
         "Bowling": "0/22",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-25-titans-cobras"
+        "Match_Slug": "2026-10-25-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2026/10/04",
@@ -973,7 +1013,8 @@
         "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-04-cobras-badgers"
+        "Match_Slug": "2026-10-04-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/03/01",
@@ -981,7 +1022,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-01-cobras-dragons"
+        "Match_Slug": "2026-03-01-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/10/12",
@@ -989,7 +1031,8 @@
         "Batting": "–",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2025-10-12-badgers-cobras"
+        "Match_Slug": "2025-10-12-badgers-cobras",
+        "Role": ""
       },
       {
         "Date": "2025/03/23",
@@ -997,7 +1040,8 @@
         "Batting": "–",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2025-03-23-cobras-dolphins"
+        "Match_Slug": "2025-03-23-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2025/03/09",
@@ -1005,7 +1049,8 @@
         "Batting": "–",
         "Bowling": "3/22",
         "Fielding": "",
-        "Match_Slug": "2025-03-09-cobras-badgers"
+        "Match_Slug": "2025-03-09-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2025/02/23",
@@ -1013,7 +1058,8 @@
         "Batting": "–",
         "Bowling": "0/26",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-02-23-cobras-lions"
+        "Match_Slug": "2025-02-23-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2024/02/18",
@@ -1021,7 +1067,8 @@
         "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2024-02-18-knights-cobras"
+        "Match_Slug": "2024-02-18-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2023/12/03",
@@ -1029,7 +1076,8 @@
         "Batting": "–",
         "Bowling": "0/8",
         "Fielding": "2 ct",
-        "Match_Slug": "2023-12-03-titans-cobras"
+        "Match_Slug": "2023-12-03-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2023/11/19",
@@ -1037,7 +1085,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-19-cobras-badgers"
+        "Match_Slug": "2023-11-19-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2023/10/15",
@@ -1045,7 +1094,8 @@
         "Batting": "–",
         "Bowling": "1/23",
         "Fielding": "",
-        "Match_Slug": "2023-10-15-cobras-knights"
+        "Match_Slug": "2023-10-15-cobras-knights",
+        "Role": ""
       },
       {
         "Date": "2023/10/01",
@@ -1053,7 +1103,8 @@
         "Batting": "–",
         "Bowling": "1/32",
         "Fielding": "",
-        "Match_Slug": "2023-10-01-cobras-dolphins"
+        "Match_Slug": "2023-10-01-cobras-dolphins",
+        "Role": ""
       },
       {
         "Date": "2022/09/25",
@@ -1061,7 +1112,8 @@
         "Batting": "–",
         "Bowling": "2/27",
         "Fielding": "",
-        "Match_Slug": "2022-09-25-titans-cobras"
+        "Match_Slug": "2022-09-25-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/03/20",
@@ -1069,7 +1121,8 @@
         "Batting": "–",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2022-03-20-titans-cobras"
+        "Match_Slug": "2022-03-20-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2022/02/06",
@@ -1077,7 +1130,8 @@
         "Batting": "–",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2022-02-06-cobras-lions"
+        "Match_Slug": "2022-02-06-cobras-lions",
+        "Role": ""
       }
     ]
   },
@@ -1491,6 +1545,15 @@
         "Format": "T20"
       },
       {
+        "Innings": "14",
+        "Wickets": "10",
+        "Average": "26.60",
+        "Economy": "7.12",
+        "Opposition": "Warriors",
+        "Date": "2026/12/13",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
@@ -1732,6 +1795,15 @@
         "Opposition": "Titans",
         "Date": "2026/12/05",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "28",
+        "Wickets": "16",
+        "Average": "34.88",
+        "Economy": "6.32",
+        "Opposition": "Warriors",
+        "Date": "2026/12/13",
+        "Format": "OVERALL"
       }
     ]
   },
@@ -1801,24 +1873,107 @@
       "field": null
     },
     "same": false,
-    "latest": {
-      "date": "2026/12/05",
-      "team": "Cobras",
-      "opposition": "Titans",
-      "format": "List A",
-      "slug": "2026-12-05-cobras-titans",
-      "bat": {
-        "runs": "0",
-        "balls": 1
+    "seasons": [
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
       },
-      "bowl": "1/30",
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
+    "latest": {
+      "date": "2026/12/13",
+      "team": "Cobras",
+      "opposition": "Warriors",
+      "format": "T20",
+      "slug": "2026-12-13-cobras-warriors",
+      "bat": null,
+      "bowl": "1/4",
       "field": null
     },
     "tiles": {
       "matches": {
-        "total": 28,
+        "total": 29,
         "List A": 14,
-        "T20": 14
+        "T20": 15
       },
       "runs": {
         "total": 15,
@@ -1833,9 +1988,9 @@
         "opposition": "Titans"
       },
       "wickets": {
-        "total": 15,
+        "total": 16,
         "List A": 6,
-        "T20": 9
+        "T20": 10
       },
       "best_bowling": {
         "value": "3/22",

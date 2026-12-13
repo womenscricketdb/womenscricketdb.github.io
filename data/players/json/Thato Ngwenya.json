@@ -643,7 +643,8 @@
         "Batting": "8 (11)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2023-11-18-kei-boland"
+        "Match_Slug": "2023-11-18-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2018/01/13",
@@ -651,7 +652,8 @@
         "Batting": "1 (7)",
         "Bowling": "1/30",
         "Fielding": "",
-        "Match_Slug": "2018-01-13-dolphins-rhinos"
+        "Match_Slug": "2018-01-13-dolphins-rhinos",
+        "Role": ""
       },
       {
         "Date": "2017/10/14",
@@ -659,7 +661,8 @@
         "Batting": "–",
         "Bowling": "4/13",
         "Fielding": "",
-        "Match_Slug": "2017-10-14-tuskers-rhinos"
+        "Match_Slug": "2017-10-14-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2016/02/27",
@@ -667,7 +670,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "1 ct, 1 st",
-        "Match_Slug": "2016-02-27-rhinos-tuskers"
+        "Match_Slug": "2016-02-27-rhinos-tuskers",
+        "Role": "wk"
       },
       {
         "Date": "2016/01/23",
@@ -675,7 +679,8 @@
         "Batting": "2* (12)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2016-01-23-eastern-storm-rhinos"
+        "Match_Slug": "2016-01-23-eastern-storm-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2015/11/07",
@@ -683,7 +688,8 @@
         "Batting": "1 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-07-rhinos-dolphins"
+        "Match_Slug": "2015-11-07-rhinos-dolphins",
+        "Role": ""
       },
       {
         "Date": "2015/10/10",
@@ -691,7 +697,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-10-10-limpopo-lillies-rhinos"
+        "Match_Slug": "2015-10-10-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2014/02/22",
@@ -699,7 +706,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2014-02-22-rhinos-eastern-storm"
+        "Match_Slug": "2014-02-22-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2014/02/08",
@@ -707,7 +715,8 @@
         "Batting": "2* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-08-rhinos-lions"
+        "Match_Slug": "2014-02-08-rhinos-lions",
+        "Role": ""
       }
     ],
     "T20": [
@@ -717,7 +726,8 @@
         "Batting": "2* (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-02-25-eastern-storm-rhinos"
+        "Match_Slug": "2024-02-25-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2018/01/14",
@@ -725,7 +735,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2018-01-14-dolphins-rhinos"
+        "Match_Slug": "2018-01-14-dolphins-rhinos",
+        "Role": ""
       },
       {
         "Date": "2017/10/15",
@@ -733,7 +744,8 @@
         "Batting": "1 (3)",
         "Bowling": "1/13",
         "Fielding": "",
-        "Match_Slug": "2017-10-15-tuskers-rhinos"
+        "Match_Slug": "2017-10-15-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2016/02/28",
@@ -741,7 +753,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-02-28-rhinos-tuskers"
+        "Match_Slug": "2016-02-28-rhinos-tuskers",
+        "Role": "wk"
       },
       {
         "Date": "2015/10/11",
@@ -749,7 +762,8 @@
         "Batting": "9 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-10-11-limpopo-lillies-rhinos"
+        "Match_Slug": "2015-10-11-limpopo-lillies-rhinos",
+        "Role": "wk"
       }
     ]
   },
@@ -1108,6 +1122,57 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2024/02/25",
       "team": "Rhinos",

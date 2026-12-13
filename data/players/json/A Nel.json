@@ -377,7 +377,8 @@
         "Batting": "0 (0)",
         "Bowling": "0/46",
         "Fielding": "",
-        "Match_Slug": "2008-03-08-knights-dolphins"
+        "Match_Slug": "2008-03-08-knights-dolphins",
+        "Role": ""
       },
       {
         "Date": "2008/03/02",
@@ -385,7 +386,8 @@
         "Batting": "–",
         "Bowling": "3/12",
         "Fielding": "",
-        "Match_Slug": "2008-03-02-titans-knights"
+        "Match_Slug": "2008-03-02-titans-knights",
+        "Role": ""
       },
       {
         "Date": "2008/02/02",
@@ -393,7 +395,8 @@
         "Batting": "0* (3)",
         "Bowling": "1/35",
         "Fielding": "",
-        "Match_Slug": "2008-02-02-iinyathi-knights"
+        "Match_Slug": "2008-02-02-iinyathi-knights",
+        "Role": ""
       },
       {
         "Date": "2007/11/25",
@@ -401,7 +404,8 @@
         "Batting": "–",
         "Bowling": "2/5",
         "Fielding": "",
-        "Match_Slug": "2007-11-25-knights-heat"
+        "Match_Slug": "2007-11-25-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2007/11/17",
@@ -409,7 +413,8 @@
         "Batting": "3* (9)",
         "Bowling": "0/28",
         "Fielding": "",
-        "Match_Slug": "2007-11-17-eastern-storm-knights"
+        "Match_Slug": "2007-11-17-eastern-storm-knights",
+        "Role": ""
       },
       {
         "Date": "2007/11/04",
@@ -417,7 +422,8 @@
         "Batting": "12* (27)",
         "Bowling": "1/43",
         "Fielding": "",
-        "Match_Slug": "2007-11-04-knights-titans"
+        "Match_Slug": "2007-11-04-knights-titans",
+        "Role": ""
       },
       {
         "Date": "2007/10/27",
@@ -425,7 +431,8 @@
         "Batting": "0* (0)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2007-10-27-lions-knights"
+        "Match_Slug": "2007-10-27-lions-knights",
+        "Role": ""
       },
       {
         "Date": "2007/10/21",
@@ -433,7 +440,8 @@
         "Batting": "–",
         "Bowling": "1/2",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-10-21-knights-dragons"
+        "Match_Slug": "2007-10-21-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2007/10/13",
@@ -441,7 +449,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-13-rhinos-knights"
+        "Match_Slug": "2007-10-13-rhinos-knights",
+        "Role": ""
       }
     ]
   },
@@ -719,6 +728,15 @@
       "field": null
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2008/03/08",
       "team": "Knights",

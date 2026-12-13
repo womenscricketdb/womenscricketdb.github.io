@@ -319,7 +319,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2024-03-24-dragons-limpopo-lillies"
+        "Match_Slug": "2024-03-24-dragons-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2023/12/03",
@@ -327,7 +328,8 @@
         "Batting": "2 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-12-03-limpopo-lillies-tuskers"
+        "Match_Slug": "2023-12-03-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2023/10/29",
@@ -335,7 +337,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-10-29-limpopo-lillies-rhinos"
+        "Match_Slug": "2023-10-29-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ],
     "List A": [
@@ -345,7 +348,8 @@
         "Batting": "3 (6)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-04-05-boland-limpopo-lillies"
+        "Match_Slug": "2024-04-05-boland-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2024/04/04",
@@ -353,7 +357,8 @@
         "Batting": "14 (49)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-04-limpopo-lillies-heat"
+        "Match_Slug": "2024-04-04-limpopo-lillies-heat",
+        "Role": "wk"
       },
       {
         "Date": "2024/04/03",
@@ -361,7 +366,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-03-kei-limpopo-lillies"
+        "Match_Slug": "2024-04-03-kei-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2024/04/02",
@@ -369,7 +375,8 @@
         "Batting": "0 (16)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-04-02-warriors-limpopo-lillies"
+        "Match_Slug": "2024-04-02-warriors-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -529,6 +536,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 3,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2024/04/05",
       "team": "Limpopo Lillies",

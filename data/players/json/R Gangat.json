@@ -237,7 +237,8 @@
         "Batting": "3 (17)",
         "Bowling": "0/33",
         "Fielding": "",
-        "Match_Slug": "2010-02-14-tuskers-dragons"
+        "Match_Slug": "2010-02-14-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2010/02/13",
@@ -245,7 +246,8 @@
         "Batting": "1 (7)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2010-02-13-dolphins-dragons"
+        "Match_Slug": "2010-02-13-dolphins-dragons",
+        "Role": ""
       },
       {
         "Date": "2009/11/22",
@@ -253,7 +255,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2009-11-22-dragons-tuskers"
+        "Match_Slug": "2009-11-22-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2009/11/21",
@@ -261,7 +264,8 @@
         "Batting": "6 (7)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2009-11-21-dragons-dolphins"
+        "Match_Slug": "2009-11-21-dragons-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -452,6 +456,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2010/02/14",
       "team": "Dragons",

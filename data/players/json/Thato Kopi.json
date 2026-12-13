@@ -194,7 +194,8 @@
         "Batting": "–",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2012-03-24-rhinos-eastern-storm"
+        "Match_Slug": "2012-03-24-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2012/02/12",
@@ -202,7 +203,8 @@
         "Batting": "0* (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-02-12-titans-eastern-storm"
+        "Match_Slug": "2012-02-12-titans-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2012/01/14",
@@ -210,7 +212,8 @@
         "Batting": "3 (12)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-01-14-lions-eastern-storm"
+        "Match_Slug": "2012-01-14-lions-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -311,6 +314,15 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/03/24",
       "team": "Eastern Storm",

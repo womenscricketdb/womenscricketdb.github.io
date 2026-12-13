@@ -306,7 +306,8 @@
         "Batting": "1* (4)",
         "Bowling": "1/64",
         "Fielding": "",
-        "Match_Slug": "2019-02-02-dragons-boland"
+        "Match_Slug": "2019-02-02-dragons-boland",
+        "Role": ""
       }
     ],
     "T20": [
@@ -316,7 +317,8 @@
         "Batting": "1* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-03-20-boland-badgers"
+        "Match_Slug": "2022-03-20-boland-badgers",
+        "Role": ""
       },
       {
         "Date": "2019/02/03",
@@ -324,7 +326,8 @@
         "Batting": "3 (17)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2019-02-03-dragons-boland"
+        "Match_Slug": "2019-02-03-dragons-boland",
+        "Role": ""
       }
     ]
   },
@@ -461,6 +464,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/03/20",
       "team": "Boland",

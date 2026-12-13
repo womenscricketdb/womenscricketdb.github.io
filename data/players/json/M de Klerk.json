@@ -282,7 +282,8 @@
         "Batting": "1 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-02-27-cobras-boland"
+        "Match_Slug": "2016-02-27-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2016/01/16",
@@ -290,7 +291,8 @@
         "Batting": "8 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-01-16-boland-titans"
+        "Match_Slug": "2016-01-16-boland-titans",
+        "Role": ""
       },
       {
         "Date": "2015/11/28",
@@ -298,7 +300,8 @@
         "Batting": "1 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-28-lions-boland"
+        "Match_Slug": "2015-11-28-lions-boland",
+        "Role": ""
       }
     ],
     "T20": [
@@ -308,7 +311,8 @@
         "Batting": "1 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-01-17-boland-titans"
+        "Match_Slug": "2016-01-17-boland-titans",
+        "Role": ""
       },
       {
         "Date": "2015/11/29",
@@ -316,7 +320,8 @@
         "Batting": "17* (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-29-lions-boland"
+        "Match_Slug": "2015-11-29-lions-boland",
+        "Role": ""
       }
     ]
   },
@@ -452,6 +457,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2016/02/27",
       "team": "Boland",

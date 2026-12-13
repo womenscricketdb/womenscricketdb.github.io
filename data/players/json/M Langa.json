@@ -386,7 +386,8 @@
         "Batting": "0 (3)",
         "Bowling": "1/23",
         "Fielding": "",
-        "Match_Slug": "2020-01-18-kei-badgers"
+        "Match_Slug": "2020-01-18-kei-badgers",
+        "Role": ""
       },
       {
         "Date": "2019/10/26",
@@ -394,7 +395,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-10-26-kei-iinyathi"
+        "Match_Slug": "2019-10-26-kei-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2006/02/12",
@@ -402,7 +404,8 @@
         "Batting": "3 (12)",
         "Bowling": "0/19",
         "Fielding": "2 ct",
-        "Match_Slug": "2006-02-12-dolphins-titans"
+        "Match_Slug": "2006-02-12-dolphins-titans",
+        "Role": ""
       },
       {
         "Date": "2006/01/29",
@@ -410,7 +413,8 @@
         "Batting": "13 (43)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-01-29-limpopo-lillies-titans"
+        "Match_Slug": "2006-01-29-limpopo-lillies-titans",
+        "Role": ""
       },
       {
         "Date": "2006/01/22",
@@ -418,7 +422,8 @@
         "Batting": "9 (31)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-22-rhinos-titans"
+        "Match_Slug": "2006-01-22-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2005/11/13",
@@ -426,7 +431,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2005-11-13-titans-dolphins"
+        "Match_Slug": "2005-11-13-titans-dolphins",
+        "Role": ""
       },
       {
         "Date": "2005/10/23",
@@ -434,7 +440,8 @@
         "Batting": "4 (20)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2005-10-23-titans-limpopo-lillies"
+        "Match_Slug": "2005-10-23-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2005/10/09",
@@ -442,7 +449,8 @@
         "Batting": "23 (43)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2005-10-09-titans-rhinos"
+        "Match_Slug": "2005-10-09-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/10/02",
@@ -450,7 +458,8 @@
         "Batting": "1 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-10-02-dragons-titans"
+        "Match_Slug": "2005-10-02-dragons-titans",
+        "Role": ""
       }
     ],
     "T20": [
@@ -460,7 +469,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-19-kei-badgers"
+        "Match_Slug": "2020-01-19-kei-badgers",
+        "Role": ""
       }
     ]
   },
@@ -729,6 +739,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2020/01/19",
       "team": "Kei",

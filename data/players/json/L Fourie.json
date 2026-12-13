@@ -338,7 +338,8 @@
         "Batting": "5 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-10-tuskers-warriors"
+        "Match_Slug": "2007-11-10-tuskers-warriors",
+        "Role": ""
       },
       {
         "Date": "2007/03/10",
@@ -346,7 +347,8 @@
         "Batting": "23 (47)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2007-03-10-tuskers-lions"
+        "Match_Slug": "2007-03-10-tuskers-lions",
+        "Role": ""
       },
       {
         "Date": "2007/02/25",
@@ -354,7 +356,8 @@
         "Batting": "7 (13)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2007-02-25-lions-tuskers"
+        "Match_Slug": "2007-02-25-lions-tuskers",
+        "Role": ""
       },
       {
         "Date": "2007/02/24",
@@ -362,7 +365,8 @@
         "Batting": "22 (42)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2007-02-24-dragons-tuskers"
+        "Match_Slug": "2007-02-24-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2007/01/13",
@@ -370,7 +374,8 @@
         "Batting": "7* (4)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2007-01-13-tuskers-dragons"
+        "Match_Slug": "2007-01-13-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/11/05",
@@ -378,7 +383,8 @@
         "Batting": "12 (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-11-05-titans-tuskers"
+        "Match_Slug": "2006-11-05-titans-tuskers",
+        "Role": ""
       },
       {
         "Date": "2006/11/04",
@@ -386,7 +392,8 @@
         "Batting": "–",
         "Bowling": "0/23",
         "Fielding": "",
-        "Match_Slug": "2006-11-04-limpopo-lillies-tuskers"
+        "Match_Slug": "2006-11-04-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -394,7 +401,8 @@
         "Batting": "–",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies"
+        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2005/10/02",
@@ -402,7 +410,8 @@
         "Batting": "0 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-10-02-dragons-titans"
+        "Match_Slug": "2005-10-02-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -689,6 +698,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/10",
       "team": "Tuskers",

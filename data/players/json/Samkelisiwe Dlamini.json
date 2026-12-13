@@ -254,7 +254,8 @@
         "Batting": "0 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-08-eastern-storm-rhinos"
+        "Match_Slug": "2025-11-08-eastern-storm-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2025/10/18",
@@ -262,7 +263,8 @@
         "Batting": "6 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-rhinos-knights"
+        "Match_Slug": "2025-10-18-rhinos-knights",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -272,7 +274,8 @@
         "Batting": "10 (27)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-09-eastern-storm-rhinos"
+        "Match_Slug": "2025-11-09-eastern-storm-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2025/10/19",
@@ -280,7 +283,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-19-rhinos-knights"
+        "Match_Slug": "2025-10-19-rhinos-knights",
+        "Role": "wk"
       }
     ]
   },
@@ -386,6 +390,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 2,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/11/09",
       "team": "Rhinos",

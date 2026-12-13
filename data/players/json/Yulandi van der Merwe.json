@@ -254,7 +254,8 @@
         "Batting": "–",
         "Bowling": "1/10",
         "Fielding": "",
-        "Match_Slug": "2006-01-15-titans-dragons"
+        "Match_Slug": "2006-01-15-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2005/10/23",
@@ -262,7 +263,8 @@
         "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2005-10-23-titans-limpopo-lillies"
+        "Match_Slug": "2005-10-23-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2005/10/09",
@@ -270,7 +272,8 @@
         "Batting": "2* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-10-09-titans-rhinos"
+        "Match_Slug": "2005-10-09-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/10/02",
@@ -278,7 +281,8 @@
         "Batting": "3 (2)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2005-10-02-dragons-titans"
+        "Match_Slug": "2005-10-02-dragons-titans",
+        "Role": "c"
       }
     ]
   },
@@ -417,6 +421,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 1
+      }
+    ],
     "latest": {
       "date": "2006/01/15",
       "team": "Titans",

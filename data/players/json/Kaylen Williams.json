@@ -147,7 +147,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-11-29-dolphins-cobras"
+        "Match_Slug": "2008-11-29-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2008/11/02",
@@ -155,7 +156,8 @@
         "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2008-11-02-titans-cobras"
+        "Match_Slug": "2008-11-02-titans-cobras",
+        "Role": ""
       }
     ]
   },
@@ -221,6 +223,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2008/11/29",
       "team": "Cobras",

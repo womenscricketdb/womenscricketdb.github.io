@@ -262,7 +262,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-03-25-warriors-iinyathi"
+        "Match_Slug": "2007-03-25-warriors-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2007/02/25",
@@ -270,7 +271,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-02-25-warriors-boland"
+        "Match_Slug": "2007-02-25-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2007/02/03",
@@ -278,7 +280,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-02-03-warriors-knights"
+        "Match_Slug": "2007-02-03-warriors-knights",
+        "Role": ""
       },
       {
         "Date": "2006/11/05",
@@ -286,7 +289,8 @@
         "Batting": "2 (7)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-11-05-warriors-cobras"
+        "Match_Slug": "2006-11-05-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -294,7 +298,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-cobras-warriors"
+        "Match_Slug": "2006-10-21-cobras-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/10/07",
@@ -302,7 +307,8 @@
         "Batting": "21* (19)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-10-07-iinyathi-warriors"
+        "Match_Slug": "2006-10-07-iinyathi-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/03/05",
@@ -310,7 +316,8 @@
         "Batting": "17 (47)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-05-badgers-warriors"
+        "Match_Slug": "2006-03-05-badgers-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/01/29",
@@ -318,7 +325,8 @@
         "Batting": "1 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-cobras-warriors"
+        "Match_Slug": "2006-01-29-cobras-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/01/21",
@@ -326,7 +334,8 @@
         "Batting": "1 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-21-warriors-knights"
+        "Match_Slug": "2006-01-21-warriors-knights",
+        "Role": ""
       }
     ]
   },
@@ -534,6 +543,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/03/25",
       "team": "Warriors",

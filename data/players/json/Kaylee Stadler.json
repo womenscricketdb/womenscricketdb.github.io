@@ -453,7 +453,8 @@
         "Batting": "–",
         "Bowling": "6/4",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-dolphins-tuskers"
+        "Match_Slug": "2012-10-14-dolphins-tuskers",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -461,7 +462,8 @@
         "Batting": "1 (3)",
         "Bowling": "1/5",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-dolphins-knights"
+        "Match_Slug": "2012-10-07-dolphins-knights",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -469,7 +471,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-dolphins-heat"
+        "Match_Slug": "2012-10-06-dolphins-heat",
+        "Role": ""
       }
     ],
     "List A": [
@@ -479,7 +482,8 @@
         "Batting": "–",
         "Bowling": "0/23",
         "Fielding": "",
-        "Match_Slug": "2013-02-10-dolphins-knights"
+        "Match_Slug": "2013-02-10-dolphins-knights",
+        "Role": ""
       },
       {
         "Date": "2013/02/09",
@@ -487,7 +491,8 @@
         "Batting": "–",
         "Bowling": "2/5",
         "Fielding": "",
-        "Match_Slug": "2013-02-09-dolphins-heat"
+        "Match_Slug": "2013-02-09-dolphins-heat",
+        "Role": ""
       },
       {
         "Date": "2013/01/26",
@@ -495,7 +500,8 @@
         "Batting": "21* (32)",
         "Bowling": "2/16",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-01-26-tuskers-dolphins"
+        "Match_Slug": "2013-01-26-tuskers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2013/01/12",
@@ -503,7 +509,8 @@
         "Batting": "–",
         "Bowling": "2/14",
         "Fielding": "",
-        "Match_Slug": "2013-01-12-dolphins-dragons"
+        "Match_Slug": "2013-01-12-dolphins-dragons",
+        "Role": ""
       }
     ]
   },
@@ -688,6 +695,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/02/10",
       "team": "Dolphins",

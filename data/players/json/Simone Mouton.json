@@ -34,6 +34,14 @@
         "Strike-Rate": "22.22"
       },
       {
+        "Format": "List A",
+        "Opposition": "Iinyathi",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
         "Format": "T20",
         "Opposition": "Limpopo Lillies",
         "Innings": "1",
@@ -48,6 +56,14 @@
         "Runs": "14",
         "Average": "14.00",
         "Strike-Rate": "56.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Iinyathi",
+        "Innings": "1",
+        "Runs": "12",
+        "Average": "12.00",
+        "Strike-Rate": "100.00"
       },
       {
         "Format": "T20",
@@ -117,6 +133,14 @@
       },
       {
         "Format": "T20",
+        "Venue": "St. Andrews Vossie",
+        "Innings": "1",
+        "Runs": "12",
+        "Average": "12.00",
+        "Strike-Rate": "100.00"
+      },
+      {
+        "Format": "T20",
         "Venue": "Kimberley Oval",
         "Innings": "1",
         "Runs": "11",
@@ -137,13 +161,13 @@
       },
       {
         "Format": "T20",
-        "Innings": "4",
-        "Runs": "91",
+        "Innings": "5",
+        "Runs": "103",
         "High Score": "59",
-        "Average": "30.33",
+        "Average": "25.75",
         "50s": "1",
         "100s": "0",
-        "Strike Rate*": "71.65"
+        "Strike Rate*": "74.10"
       }
     ],
     "top5": [
@@ -192,6 +216,17 @@
         "Strike-Rate": "22.22"
       },
       {
+        "Format": "List A",
+        "Date": "2026/11/14",
+        "Opposition": "Iinyathi",
+        "Position": "7",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
         "Format": "T20",
         "Date": "2025/11/02",
         "Opposition": "Limpopo Lillies",
@@ -215,6 +250,17 @@
       },
       {
         "Format": "T20",
+        "Date": "2026/11/15",
+        "Opposition": "Iinyathi",
+        "Position": "3",
+        "Runs": "12",
+        "Balls": "12",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "100"
+      },
+      {
+        "Format": "T20",
         "Date": "2026/10/25",
         "Opposition": "Heat",
         "Position": "3",
@@ -234,17 +280,6 @@
         "Fours": "1",
         "Sixes": "0",
         "Strike-Rate": "46.67"
-      },
-      {
-        "Format": "T20",
-        "Date": "2025/10/19",
-        "Opposition": "Rhinos",
-        "Position": "11",
-        "Runs": "0",
-        "Balls": "0",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -284,7 +319,7 @@
       },
       {
         "Season": "26/27",
-        "Matches": "1",
+        "Matches": "2",
         "Innings": "1",
         "Not Out": "0",
         "Runs": "2",
@@ -301,13 +336,13 @@
       },
       {
         "Season": "26/27",
-        "Matches": "1",
-        "Innings": "1",
+        "Matches": "2",
+        "Innings": "2",
         "Not Out": "0",
-        "Runs": "11",
-        "Highest Score": "11",
-        "Average": "11.00",
-        "Strike-Rate": "47.83",
+        "Runs": "23",
+        "Highest Score": "12",
+        "Average": "11.50",
+        "Strike-Rate": "65.71",
         "100s": "0",
         "50s": "0",
         "0s": "0",
@@ -418,6 +453,13 @@
   "misc": {
     "career": [
       {
+        "Format": "List A",
+        "Catches": "1",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "0",
+        "Matches as Captain": "0"
+      },
+      {
         "Format": "T20",
         "Catches": "1",
         "Stumpings": "0",
@@ -429,25 +471,25 @@
       {
         "Format": "List A",
         "Teams Represented": "Knights",
-        "Total Matches": "5",
+        "Total Matches": "6",
         "First Match": "2025/10/18",
-        "Last Match": "2026/10/24",
+        "Last Match": "2026/11/14",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "T20",
         "Teams Represented": "Knights",
-        "Total Matches": "5",
+        "Total Matches": "6",
         "First Match": "2025/10/19",
-        "Last Match": "2026/10/25",
+        "Last Match": "2026/11/15",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Knights",
-        "Total Matches": "10",
+        "Total Matches": "12",
         "First Match": "2025/10/18",
-        "Last Match": "2026/10/25",
+        "Last Match": "2026/11/15",
         "Career Span": "2025 - 2026"
       }
     ]
@@ -455,12 +497,22 @@
   "matches": {
     "List A": [
       {
+        "Date": "2026/11/14",
+        "Opponent": "Iinyathi",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-11-14-knights-iinyathi",
+        "Role": ""
+      },
+      {
         "Date": "2026/10/24",
         "Opponent": "Heat",
         "Batting": "2 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-24-heat-knights"
+        "Match_Slug": "2026-10-24-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2026/02/14",
@@ -468,7 +520,8 @@
         "Batting": "22 (50)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-14-knights-eastern-storm"
+        "Match_Slug": "2026-02-14-knights-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -476,7 +529,8 @@
         "Batting": "15 (24)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-07-tuskers-knights"
+        "Match_Slug": "2026-02-07-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2025/11/01",
@@ -484,7 +538,8 @@
         "Batting": "54 (73)",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2025-11-01-knights-limpopo-lillies"
+        "Match_Slug": "2025-11-01-knights-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/10/18",
@@ -492,17 +547,28 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-rhinos-knights"
+        "Match_Slug": "2025-10-18-rhinos-knights",
+        "Role": ""
       }
     ],
     "T20": [
+      {
+        "Date": "2026/11/15",
+        "Opponent": "Iinyathi",
+        "Batting": "12 (12)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2026-11-15-knights-iinyathi",
+        "Role": ""
+      },
       {
         "Date": "2026/10/25",
         "Opponent": "Heat",
         "Batting": "11 (23)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-25-heat-knights"
+        "Match_Slug": "2026-10-25-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2026/02/15",
@@ -510,7 +576,8 @@
         "Batting": "7 (15)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-knights-eastern-storm"
+        "Match_Slug": "2026-02-15-knights-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/02/08",
@@ -518,7 +585,8 @@
         "Batting": "14 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-08-tuskers-knights"
+        "Match_Slug": "2026-02-08-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2025/11/02",
@@ -526,7 +594,8 @@
         "Batting": "59* (64)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2025-11-02-knights-limpopo-lillies"
+        "Match_Slug": "2025-11-02-knights-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/10/19",
@@ -534,7 +603,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-10-19-rhinos-knights"
+        "Match_Slug": "2025-10-19-rhinos-knights",
+        "Role": ""
       }
     ]
   },
@@ -613,6 +683,15 @@
         "Format": "T20"
       },
       {
+        "Innings": "5",
+        "Runs": "103",
+        "Average": "25.75",
+        "Strike-Rate": "74.10",
+        "Opposition": "Iinyathi",
+        "Date": "2026/11/15",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Runs": "54",
         "Average": "54.00",
@@ -683,6 +762,15 @@
         "Opposition": "Heat",
         "Date": "2026/10/25",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "9",
+        "Runs": "196",
+        "Average": "24.50",
+        "Strike-Rate": "66.44",
+        "Opposition": "Iinyathi",
+        "Date": "2026/11/15",
+        "Format": "OVERALL"
       }
     ],
     "bowling": [
@@ -746,27 +834,57 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
-      "date": "2026/10/25",
+      "date": "2026/11/15",
       "team": "Knights",
-      "opposition": "Heat",
+      "opposition": "Iinyathi",
       "format": "T20",
-      "slug": "2026-10-25-heat-knights",
+      "slug": "2026-11-15-knights-iinyathi",
       "bat": {
-        "runs": "11",
-        "balls": 23
+        "runs": "12",
+        "balls": 12
       },
       "bowl": null,
       "field": null
     },
     "tiles": {
       "matches": {
-        "total": 9,
-        "List A": 4,
-        "T20": 5
+        "total": 11,
+        "List A": 5,
+        "T20": 6
       },
       "runs": {
-        "total": 184,
+        "total": 196,
         "hundreds": 0,
         "fifties": 2
       },
@@ -790,8 +908,8 @@
         "opposition": "Limpopo Lillies"
       },
       "dismissals": {
-        "total": 1,
-        "caught": 1,
+        "total": 2,
+        "caught": 2,
         "stumped": 0
       }
     }

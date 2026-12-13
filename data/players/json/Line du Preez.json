@@ -214,7 +214,8 @@
         "Batting": "2* (2)",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2018-11-03-iinyathi-dragons"
+        "Match_Slug": "2018-11-03-iinyathi-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/10/27",
@@ -222,7 +223,8 @@
         "Batting": "0* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-27-dragons-cobras"
+        "Match_Slug": "2018-10-27-dragons-cobras",
+        "Role": ""
       }
     ],
     "T20": [
@@ -232,7 +234,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-28-dragons-cobras"
+        "Match_Slug": "2018-10-28-dragons-cobras",
+        "Role": ""
       }
     ]
   },
@@ -347,6 +350,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2018/11/03",
       "team": "Dragons",

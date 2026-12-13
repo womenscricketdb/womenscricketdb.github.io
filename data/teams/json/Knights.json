@@ -10,13 +10,13 @@
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "120.6"
+      "Average Score": "120"
     },
     {
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
-      "Average Score": "169.4"
+      "Average Score": "168.1"
     },
     {
       "Format": "List A",
@@ -28,13 +28,13 @@
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "156.3"
+      "Average Score": "151"
     },
     {
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
-      "Average Score": "187.4"
+      "Average Score": "180.7"
     },
     {
       "Format": "T20",
@@ -46,7 +46,7 @@
       "Format": "T20",
       "Timeframe": "Overall",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "92.1"
+      "Average Score": "92.6"
     },
     {
       "Format": "T20",
@@ -64,7 +64,7 @@
       "Format": "T20",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "98.5"
+      "Average Score": "99.1"
     },
     {
       "Format": "T20",
@@ -1313,6 +1313,8 @@
       "Erica Gates",
       "Josephine Maswangane",
       "Katlego Mphetsheni",
+      "Lebohang Rakoeane",
+      "Leoze Lottering",
       "Mia Vermaak",
       "Rethabile Nthoba",
       "Simone Mouton",
@@ -1352,21 +1354,15 @@
       },
       {
         "venue": "St. Andrews Vossie",
-        "matches": 7,
+        "matches": 8,
         "from": "16/17",
-        "to": "25/26"
+        "to": "26/27"
       },
       {
         "venue": "UFS 4 Oval",
         "matches": 7,
         "from": "16/17",
         "to": "25/26"
-      },
-      {
-        "venue": "St. Andrews Hickling",
-        "matches": 6,
-        "from": "14/15",
-        "to": "26/27"
       },
       {
         "venue": "UFS Oval",
@@ -1379,6 +1375,12 @@
         "matches": 4,
         "from": "08/09",
         "to": "15/16"
+      },
+      {
+        "venue": "St. Andrews Hickling",
+        "matches": 4,
+        "from": "14/15",
+        "to": "18/19"
       },
       {
         "venue": "Grey College B Ground",
@@ -1409,6 +1411,12 @@
         "matches": 2,
         "from": "14/15",
         "to": "14/15"
+      },
+      {
+        "venue": "St Andrews A",
+        "matches": 2,
+        "from": "23/24",
+        "to": "26/27"
       },
       {
         "venue": "Fichardtpark",
@@ -1453,12 +1461,6 @@
         "to": "21/22"
       },
       {
-        "venue": "St Andrews A",
-        "matches": 1,
-        "from": "23/24",
-        "to": "23/24"
-      },
-      {
         "venue": "St. Andrews Chapel",
         "matches": 1,
         "from": "25/26",
@@ -1481,13 +1483,13 @@
           {
             "season": "26/27",
             "stage": "Division 2",
-            "pos": "3rd",
+            "pos": "1st",
             "P": 2,
             "W": 2,
             "L": 0,
             "NR": 0,
-            "Pts": 9.0,
-            "NRR": 0.86,
+            "Pts": 10.0,
+            "NRR": 1.689,
             "finish": "In progress",
             "title": false,
             "lines": []
@@ -2059,7 +2061,7 @@
             "L": 1,
             "NR": 0,
             "Pts": 5.0,
-            "NRR": 2.5,
+            "NRR": 0.575,
             "finish": "In progress",
             "title": false,
             "lines": []
@@ -2278,13 +2280,13 @@
         "date": "2026/11/15",
         "season": "26/27",
         "format": "T20",
-        "venue": "St. Andrews Hickling",
+        "venue": "St. Andrews Vossie",
         "winner": "Iinyathi",
-        "margin": "28",
+        "margin": "27",
         "type": "Runs",
         "outcome": null,
         "slug": "2026-11-15-knights-iinyathi",
-        "no_scorecard": true,
+        "no_scorecard": false,
         "opp": "Iinyathi",
         "home": true
       },
@@ -2292,13 +2294,13 @@
         "date": "2026/11/14",
         "season": "26/27",
         "format": "List A",
-        "venue": "St. Andrews Hickling",
+        "venue": "St Andrews A",
         "winner": "Knights",
         "margin": "9",
         "type": "Wickets",
         "outcome": null,
         "slug": "2026-11-14-knights-iinyathi",
-        "no_scorecard": true,
+        "no_scorecard": false,
         "opp": "Iinyathi",
         "home": true
       },

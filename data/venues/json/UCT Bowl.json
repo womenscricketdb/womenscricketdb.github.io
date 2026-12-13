@@ -4,13 +4,13 @@
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 1st Innings Score",
-      "Average Score": "140.1"
+      "Average Score": "153.5"
     },
     {
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
-      "Average Score": "233"
+      "Average Score": "260"
     },
     {
       "Format": "T20",
@@ -28,13 +28,13 @@
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "122.4"
+      "Average Score": "120.3"
     },
     {
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 2nd Innings Score",
-      "Average Score": "237"
+      "Average Score": "168"
     },
     {
       "Format": "T20",
@@ -52,13 +52,13 @@
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
-      "Average Score": "141.7"
+      "Average Score": "154.9"
     },
     {
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
-      "Average Score": "237"
+      "Average Score": "262"
     },
     {
       "Format": "T20",
@@ -165,8 +165,16 @@
     {
       "Format": "List A",
       "Record": "Most Runs",
-      "Career Span": "2006 - 2009",
+      "Career Span": "2026 - 2026",
       "Rank": "2",
+      "Value": "179",
+      "Player": "Faye Tunnicliffe"
+    },
+    {
+      "Format": "List A",
+      "Record": "Most Runs",
+      "Career Span": "2006 - 2009",
+      "Rank": "3",
       "Value": "176",
       "Player": "Shandré Fritz"
     },
@@ -174,7 +182,7 @@
       "Format": "List A",
       "Record": "Most Runs",
       "Career Span": "2006 - 2009",
-      "Rank": "3",
+      "Rank": "4",
       "Value": "152",
       "Player": "Alison Hodgkinson"
     },
@@ -182,17 +190,9 @@
       "Format": "List A",
       "Record": "Most Runs",
       "Career Span": "2006 - 2009",
-      "Rank": "4",
+      "Rank": "5",
       "Value": "121",
       "Player": "Alexis le Breton"
-    },
-    {
-      "Format": "List A",
-      "Record": "Most Runs",
-      "Career Span": "2006 - 2009",
-      "Rank": "5",
-      "Value": "117",
-      "Player": "Ashlyn Kilowan"
     },
     {
       "Format": "List A",
@@ -417,20 +417,20 @@
     {
       "Format": "List A",
       "Record": "Best Strike Rate",
-      "Player": "Kayla Reyneke",
-      "Value": "132.14",
-      "Detail": "37 off 28 balls",
-      "Opposition": "Titans",
-      "Date": "2026/12/05"
+      "Player": "Faye Tunnicliffe",
+      "Value": "140.96",
+      "Detail": "117 off 83 balls",
+      "Opposition": "Warriors",
+      "Date": "2026/12/12"
     },
     {
       "Format": "List A",
       "Record": "Highest Score",
-      "Player": "Susan Benade",
-      "Value": "101",
+      "Player": "Faye Tunnicliffe",
+      "Value": "117",
       "Detail": "",
-      "Opposition": "Cobras",
-      "Date": "2006/01/08"
+      "Opposition": "Warriors",
+      "Date": "2026/12/12"
     },
     {
       "Format": "T20",
@@ -481,18 +481,18 @@
     {
       "Format": "List A",
       "Record": "Highest Total",
-      "Value": "237",
-      "Team": "Titans",
-      "Opposition": "Cobras",
-      "Date": "2026/12/05"
+      "Value": "287",
+      "Team": "Cobras",
+      "Opposition": "Warriors",
+      "Date": "2026/12/12"
     },
     {
       "Format": "List A",
       "Record": "Largest Win by Runs",
-      "Value": "165",
+      "Value": "188",
       "Team": "Cobras",
-      "Opposition": "Iinyathi",
-      "Date": "2009/01/17"
+      "Opposition": "Warriors",
+      "Date": "2026/12/12"
     },
     {
       "Format": "List A",
@@ -534,11 +534,11 @@
     },
     {
       "Metric": "Total Matches",
-      "Value": "11"
+      "Value": "12"
     },
     {
       "Metric": "List A Matches",
-      "Value": "10"
+      "Value": "11"
     },
     {
       "Metric": "T20 Matches",
@@ -550,7 +550,7 @@
     },
     {
       "Metric": "Last Match",
-      "Value": "2026/12/06"
+      "Value": "2026/12/12"
     }
   ],
   "page": {
@@ -559,17 +559,17 @@
     "homeMatches": [
       {
         "team": "Cobras",
-        "matches": 11,
+        "matches": 12,
         "from": "05/06",
         "to": "26/27"
       }
     ],
     "fmt": {
       "List A": {
-        "matches": 10,
+        "matches": 11,
         "first": "2006/01/08",
-        "last": "2026/12/05",
-        "bf": 3,
+        "last": "2026/12/12",
+        "bf": 4,
         "ch": 7
       },
       "T20": {
@@ -581,6 +581,20 @@
       }
     },
     "matches": [
+      {
+        "date": "2026/12/12",
+        "season": "26/27",
+        "format": "List A",
+        "venue": "UCT Bowl",
+        "winner": "Cobras",
+        "margin": "188",
+        "type": "Runs",
+        "outcome": null,
+        "slug": "2026-12-12-cobras-warriors",
+        "no_scorecard": false,
+        "home_team": "Cobras",
+        "away_team": "Warriors"
+      },
       {
         "date": "2026/12/06",
         "season": "26/27",

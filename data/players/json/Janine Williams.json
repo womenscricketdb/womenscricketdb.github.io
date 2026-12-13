@@ -241,7 +241,8 @@
         "Batting": "–",
         "Bowling": "1/0",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-01-07-boland-knights"
+        "Match_Slug": "2006-01-07-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2005/12/11",
@@ -249,7 +250,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-12-11-warriors-boland"
+        "Match_Slug": "2005-12-11-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2005/12/10",
@@ -257,7 +259,8 @@
         "Batting": "4 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-12-10-iinyathi-boland"
+        "Match_Slug": "2005-12-10-iinyathi-boland",
+        "Role": ""
       },
       {
         "Date": "2005/11/20",
@@ -265,7 +268,8 @@
         "Batting": "0* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-20-knights-boland"
+        "Match_Slug": "2005-11-20-knights-boland",
+        "Role": ""
       },
       {
         "Date": "2005/11/19",
@@ -273,7 +277,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-19-heat-boland"
+        "Match_Slug": "2005-11-19-heat-boland",
+        "Role": ""
       },
       {
         "Date": "2005/11/12",
@@ -281,7 +286,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-12-badgers-boland"
+        "Match_Slug": "2005-11-12-badgers-boland",
+        "Role": ""
       }
     ]
   },
@@ -394,6 +400,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/01/07",
       "team": "Boland",

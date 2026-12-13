@@ -210,7 +210,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-26-dragons-knights"
+        "Match_Slug": "2011-02-26-dragons-knights",
+        "Role": ""
       },
       {
         "Date": "2011/02/13",
@@ -218,7 +219,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2011-02-13-knights-dolphins"
+        "Match_Slug": "2011-02-13-knights-dolphins",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -226,7 +228,8 @@
         "Batting": "7 (10)",
         "Bowling": "0/30",
         "Fielding": "1 ct",
-        "Match_Slug": "2010-10-09-knights-heat"
+        "Match_Slug": "2010-10-09-knights-heat",
+        "Role": ""
       }
     ]
   },
@@ -345,6 +348,15 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/02/26",
       "team": "Knights",

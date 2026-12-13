@@ -192,7 +192,8 @@
         "Batting": "5 (10)",
         "Bowling": "3/17",
         "Fielding": "",
-        "Match_Slug": "2014-02-22-rhinos-eastern-storm"
+        "Match_Slug": "2014-02-22-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2014/02/08",
@@ -200,7 +201,8 @@
         "Batting": "6 (17)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2014-02-08-rhinos-lions"
+        "Match_Slug": "2014-02-08-rhinos-lions",
+        "Role": ""
       }
     ]
   },
@@ -319,6 +321,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/02/22",
       "team": "Rhinos",

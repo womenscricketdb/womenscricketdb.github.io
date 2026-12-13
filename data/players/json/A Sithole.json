@@ -139,7 +139,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-03-23-dragons-knights"
+        "Match_Slug": "2013-03-23-dragons-knights",
+        "Role": ""
       },
       {
         "Date": "2013/03/16",
@@ -147,7 +148,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-03-16-dragons-dolphins"
+        "Match_Slug": "2013-03-16-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2013/01/13",
@@ -155,7 +157,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-13-tuskers-dragons"
+        "Match_Slug": "2013-01-13-tuskers-dragons",
+        "Role": ""
       }
     ]
   },
@@ -190,6 +193,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/23",
       "team": "Dragons",

@@ -481,7 +481,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2024-04-06-boland-rhinos"
+        "Match_Slug": "2024-04-06-boland-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/04/05",
@@ -489,7 +490,8 @@
         "Batting": "0 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-05-rhinos-heat"
+        "Match_Slug": "2024-04-05-rhinos-heat",
+        "Role": ""
       },
       {
         "Date": "2024/04/04",
@@ -497,7 +499,8 @@
         "Batting": "1 (18)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2024-04-04-kei-rhinos"
+        "Match_Slug": "2024-04-04-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/03/09",
@@ -505,7 +508,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/53",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-03-09-rhinos-dragons"
+        "Match_Slug": "2024-03-09-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2024/02/24",
@@ -513,7 +517,8 @@
         "Batting": "2 (4)",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2024-02-24-eastern-storm-rhinos"
+        "Match_Slug": "2024-02-24-eastern-storm-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -523,7 +528,8 @@
         "Batting": "0* (1)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2024-10-27-rhinos-limpopo-lillies"
+        "Match_Slug": "2024-10-27-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/03/10",
@@ -531,7 +537,8 @@
         "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2024-03-10-rhinos-dragons"
+        "Match_Slug": "2024-03-10-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2024/02/25",
@@ -539,7 +546,8 @@
         "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2024-02-25-eastern-storm-rhinos"
+        "Match_Slug": "2024-02-25-eastern-storm-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -808,6 +816,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2024/10/27",
       "team": "Rhinos",

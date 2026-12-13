@@ -275,7 +275,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-01-15-warriors-kei"
+        "Match_Slug": "2012-01-15-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2011/03/12",
@@ -283,7 +284,8 @@
         "Batting": "1 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-03-12-kei-boland"
+        "Match_Slug": "2011-03-12-kei-boland",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -291,7 +293,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-10-09-badgers-kei"
+        "Match_Slug": "2010-10-09-badgers-kei",
+        "Role": ""
       }
     ],
     "T20": [
@@ -301,7 +304,8 @@
         "Batting": "1 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-19-warriors-kei"
+        "Match_Slug": "2013-10-19-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2013/10/13",
@@ -309,7 +313,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-13-iinyathi-kei"
+        "Match_Slug": "2013-10-13-iinyathi-kei",
+        "Role": ""
       }
     ]
   },
@@ -445,6 +450,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/10/19",
       "team": "Kei",

@@ -252,7 +252,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-13-badgers-boland"
+        "Match_Slug": "2013-10-13-badgers-boland",
+        "Role": ""
       }
     ],
     "List A": [
@@ -262,7 +263,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-22-badgers-iinyathi"
+        "Match_Slug": "2014-02-22-badgers-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2014/02/08",
@@ -270,7 +272,8 @@
         "Batting": "5* (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-08-badgers-kei"
+        "Match_Slug": "2014-02-08-badgers-kei",
+        "Role": ""
       },
       {
         "Date": "2014/02/02",
@@ -278,7 +281,8 @@
         "Batting": "0 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-02-cobras-badgers"
+        "Match_Slug": "2014-02-02-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2014/02/01",
@@ -286,7 +290,8 @@
         "Batting": "1 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-01-boland-badgers"
+        "Match_Slug": "2014-02-01-boland-badgers",
+        "Role": ""
       },
       {
         "Date": "2013/11/24",
@@ -294,7 +299,8 @@
         "Batting": "1* (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-24-badgers-boland"
+        "Match_Slug": "2013-11-24-badgers-boland",
+        "Role": ""
       }
     ]
   },
@@ -424,6 +430,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/02/22",
       "team": "Badgers",

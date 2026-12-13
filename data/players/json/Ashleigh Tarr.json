@@ -585,7 +585,8 @@
         "Batting": "0* (3)",
         "Bowling": "1/26",
         "Fielding": "",
-        "Match_Slug": "2014-02-15-eastern-storm-lions"
+        "Match_Slug": "2014-02-15-eastern-storm-lions",
+        "Role": ""
       },
       {
         "Date": "2014/02/08",
@@ -593,7 +594,8 @@
         "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2014-02-08-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2014-02-08-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2014/01/18",
@@ -601,7 +603,8 @@
         "Batting": "7 (11)",
         "Bowling": "1/29",
         "Fielding": "",
-        "Match_Slug": "2014-01-18-lions-eastern-storm"
+        "Match_Slug": "2014-01-18-lions-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2012/11/25",
@@ -609,7 +612,8 @@
         "Batting": "1* (1)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-11-25-boland-warriors"
+        "Match_Slug": "2012-11-25-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2012/11/11",
@@ -617,7 +621,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-11-11-eastern-storm-rhinos"
+        "Match_Slug": "2012-11-11-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2012/11/10",
@@ -625,7 +630,8 @@
         "Batting": "9 (26)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-11-10-iinyathi-warriors"
+        "Match_Slug": "2012-11-10-iinyathi-warriors",
+        "Role": ""
       },
       {
         "Date": "2012/03/11",
@@ -633,7 +639,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-03-11-warriors-badgers"
+        "Match_Slug": "2012-03-11-warriors-badgers",
+        "Role": ""
       },
       {
         "Date": "2011/03/12",
@@ -641,7 +648,8 @@
         "Batting": "2* (6)",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2011-03-12-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2011-03-12-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2011/02/26",
@@ -649,7 +657,8 @@
         "Batting": "12 (0)",
         "Bowling": "3/48",
         "Fielding": "",
-        "Match_Slug": "2011-02-26-eastern-storm-lions"
+        "Match_Slug": "2011-02-26-eastern-storm-lions",
+        "Role": ""
       },
       {
         "Date": "2011/02/13",
@@ -657,7 +666,8 @@
         "Batting": "0 (3)",
         "Bowling": "2/38",
         "Fielding": "",
-        "Match_Slug": "2011-02-13-titans-eastern-storm"
+        "Match_Slug": "2011-02-13-titans-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2011/01/29",
@@ -665,7 +675,8 @@
         "Batting": "7 (28)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2011-01-29-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2011-01-29-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2011/01/15",
@@ -673,7 +684,8 @@
         "Batting": "3* (7)",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2011-01-15-lions-eastern-storm"
+        "Match_Slug": "2011-01-15-lions-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2010/11/06",
@@ -681,7 +693,8 @@
         "Batting": "0* (2)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2010-11-06-eastern-storm-titans"
+        "Match_Slug": "2010-11-06-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2010/10/10",
@@ -689,7 +702,8 @@
         "Batting": "–",
         "Bowling": "1/20",
         "Fielding": "",
-        "Match_Slug": "2010-10-10-rhinos-eastern-storm"
+        "Match_Slug": "2010-10-10-rhinos-eastern-storm",
+        "Role": ""
       }
     ],
     "T20": [
@@ -699,7 +713,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/26",
         "Fielding": "",
-        "Match_Slug": "2012-10-20-lions-eastern-storm"
+        "Match_Slug": "2012-10-20-lions-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2012/10/14",
@@ -707,7 +722,8 @@
         "Batting": "1 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-iinyathi-warriors"
+        "Match_Slug": "2012-10-14-iinyathi-warriors",
+        "Role": ""
       }
     ]
   },
@@ -1186,6 +1202,43 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/02/15",
       "team": "Eastern Storm",

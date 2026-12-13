@@ -337,7 +337,8 @@
         "Batting": "3 (30)",
         "Bowling": "0/102",
         "Fielding": "",
-        "Match_Slug": "2011-03-12-heat-dragons"
+        "Match_Slug": "2011-03-12-heat-dragons",
+        "Role": ""
       },
       {
         "Date": "2011/02/26",
@@ -345,7 +346,8 @@
         "Batting": "9 (46)",
         "Bowling": "1/5",
         "Fielding": "",
-        "Match_Slug": "2011-02-26-dragons-knights"
+        "Match_Slug": "2011-02-26-dragons-knights",
+        "Role": ""
       },
       {
         "Date": "2011/02/12",
@@ -353,7 +355,8 @@
         "Batting": "3 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-12-dragons-dolphins"
+        "Match_Slug": "2011-02-12-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2011/01/29",
@@ -361,7 +364,8 @@
         "Batting": "9 (31)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2011-01-29-dragons-heat"
+        "Match_Slug": "2011-01-29-dragons-heat",
+        "Role": ""
       },
       {
         "Date": "2010/11/07",
@@ -369,7 +373,8 @@
         "Batting": "1* (8)",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2010-11-07-tuskers-dragons"
+        "Match_Slug": "2010-11-07-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2010/11/06",
@@ -377,7 +382,8 @@
         "Batting": "–",
         "Bowling": "1/39",
         "Fielding": "1 ct",
-        "Match_Slug": "2010-11-06-dolphins-dragons"
+        "Match_Slug": "2010-11-06-dolphins-dragons",
+        "Role": ""
       }
     ]
   },
@@ -598,6 +604,15 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/03/12",
       "team": "Dragons",

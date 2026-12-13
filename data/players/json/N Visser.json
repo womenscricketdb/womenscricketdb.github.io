@@ -405,7 +405,8 @@
         "Batting": "3 (11)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2012-02-11-warriors-cobras"
+        "Match_Slug": "2012-02-11-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2012/01/15",
@@ -413,7 +414,8 @@
         "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2012-01-15-warriors-kei"
+        "Match_Slug": "2012-01-15-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2011/11/05",
@@ -421,7 +423,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-11-05-cobras-warriors"
+        "Match_Slug": "2011-11-05-cobras-warriors",
+        "Role": ""
       },
       {
         "Date": "2011/10/08",
@@ -429,7 +432,8 @@
         "Batting": "7 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-10-08-iinyathi-warriors"
+        "Match_Slug": "2011-10-08-iinyathi-warriors",
+        "Role": ""
       },
       {
         "Date": "2011/01/30",
@@ -437,7 +441,8 @@
         "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2011-01-30-warriors-badgers"
+        "Match_Slug": "2011-01-30-warriors-badgers",
+        "Role": ""
       },
       {
         "Date": "2011/01/16",
@@ -445,7 +450,8 @@
         "Batting": "–",
         "Bowling": "0/1",
         "Fielding": "",
-        "Match_Slug": "2011-01-16-kei-warriors"
+        "Match_Slug": "2011-01-16-kei-warriors",
+        "Role": ""
       }
     ],
     "T20": [
@@ -455,7 +461,8 @@
         "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-iinyathi-warriors"
+        "Match_Slug": "2012-10-14-iinyathi-warriors",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -463,7 +470,8 @@
         "Batting": "–",
         "Bowling": "1/9",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-warriors-kei"
+        "Match_Slug": "2012-10-06-warriors-kei",
+        "Role": ""
       }
     ]
   },
@@ -666,6 +674,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/10/14",
       "team": "Warriors",

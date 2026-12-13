@@ -585,7 +585,8 @@
         "Batting": "1 (5)",
         "Bowling": "3/33",
         "Fielding": "",
-        "Match_Slug": "2018-11-03-iinyathi-dragons"
+        "Match_Slug": "2018-11-03-iinyathi-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/10/27",
@@ -593,7 +594,8 @@
         "Batting": "13 (13)",
         "Bowling": "1/32",
         "Fielding": "2 ct",
-        "Match_Slug": "2018-10-27-dragons-cobras"
+        "Match_Slug": "2018-10-27-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/06",
@@ -601,7 +603,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-04-06-dragons-cobras"
+        "Match_Slug": "2018-04-06-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/05",
@@ -609,7 +612,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-04-05-knights-dragons"
+        "Match_Slug": "2018-04-05-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/02/24",
@@ -617,7 +621,8 @@
         "Batting": "1 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-24-cobras-dragons"
+        "Match_Slug": "2018-02-24-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/02/17",
@@ -625,7 +630,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-17-lions-dragons"
+        "Match_Slug": "2018-02-17-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2017/11/04",
@@ -633,7 +639,8 @@
         "Batting": "–",
         "Bowling": "3/42",
         "Fielding": "",
-        "Match_Slug": "2017-11-04-dragons-titans"
+        "Match_Slug": "2017-11-04-dragons-titans",
+        "Role": ""
       },
       {
         "Date": "2017/10/14",
@@ -641,7 +648,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-10-14-dragons-iinyathi"
+        "Match_Slug": "2017-10-14-dragons-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2015/01/17",
@@ -649,7 +657,8 @@
         "Batting": "0* (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-01-17-dragons-tuskers"
+        "Match_Slug": "2015-01-17-dragons-tuskers",
+        "Role": ""
       }
     ],
     "T20": [
@@ -659,7 +668,8 @@
         "Batting": "–",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2018-11-04-iinyathi-dragons"
+        "Match_Slug": "2018-11-04-iinyathi-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/10/28",
@@ -667,7 +677,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-28-dragons-cobras"
+        "Match_Slug": "2018-10-28-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/02/25",
@@ -675,7 +686,8 @@
         "Batting": "14 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-25-cobras-dragons"
+        "Match_Slug": "2018-02-25-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/02/18",
@@ -683,7 +695,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-02-18-lions-dragons"
+        "Match_Slug": "2018-02-18-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2017/11/05",
@@ -691,7 +704,8 @@
         "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2017-11-05-dragons-titans"
+        "Match_Slug": "2017-11-05-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -929,6 +943,43 @@
       "field": null
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2018/11/04",
       "team": "Dragons",

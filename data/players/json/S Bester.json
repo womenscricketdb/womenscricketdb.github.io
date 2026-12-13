@@ -371,7 +371,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-12-boland-iinyathi"
+        "Match_Slug": "2011-02-12-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -379,7 +380,8 @@
         "Batting": "6 (18)",
         "Bowling": "1/10",
         "Fielding": "",
-        "Match_Slug": "2010-10-09-cobras-boland"
+        "Match_Slug": "2010-10-09-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2010/01/23",
@@ -387,7 +389,8 @@
         "Batting": "2 (3)",
         "Bowling": "1/23",
         "Fielding": "1 ct",
-        "Match_Slug": "2010-01-23-badgers-boland"
+        "Match_Slug": "2010-01-23-badgers-boland",
+        "Role": ""
       },
       {
         "Date": "2010/01/09",
@@ -395,7 +398,8 @@
         "Batting": "29 (45)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2010-01-09-boland-iinyathi"
+        "Match_Slug": "2010-01-09-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2009/11/21",
@@ -403,7 +407,8 @@
         "Batting": "12 (15)",
         "Bowling": "0/39",
         "Fielding": "",
-        "Match_Slug": "2009-11-21-boland-cobras"
+        "Match_Slug": "2009-11-21-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2009/10/31",
@@ -411,7 +416,8 @@
         "Batting": "–",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2009-10-31-boland-badgers"
+        "Match_Slug": "2009-10-31-boland-badgers",
+        "Role": ""
       },
       {
         "Date": "2009/10/04",
@@ -419,7 +425,8 @@
         "Batting": "1 (6)",
         "Bowling": "5/38",
         "Fielding": "",
-        "Match_Slug": "2009-10-04-warriors-boland"
+        "Match_Slug": "2009-10-04-warriors-boland",
+        "Role": ""
       }
     ]
   },
@@ -664,6 +671,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/02/12",
       "team": "Boland",

@@ -164,7 +164,8 @@
         "Batting": "9 (54)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-11-01-eastern-storm-titans"
+        "Match_Slug": "2009-11-01-eastern-storm-titans",
+        "Role": "c, wk"
       },
       {
         "Date": "2009/10/03",
@@ -172,7 +173,8 @@
         "Batting": "13 (48)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-10-03-lions-eastern-storm"
+        "Match_Slug": "2009-10-03-lions-eastern-storm",
+        "Role": "c, wk"
       }
     ]
   },
@@ -256,6 +258,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 2,
+        "captain": 2
+      }
+    ],
     "latest": {
       "date": "2009/11/01",
       "team": "Eastern Storm",

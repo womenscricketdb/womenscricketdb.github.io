@@ -280,7 +280,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-19-knights-heat"
+        "Match_Slug": "2006-03-19-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2006/03/11",
@@ -288,7 +289,8 @@
         "Batting": "10 (31)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-11-heat-badgers"
+        "Match_Slug": "2006-03-11-heat-badgers",
+        "Role": ""
       },
       {
         "Date": "2006/03/05",
@@ -296,7 +298,8 @@
         "Batting": "1 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-05-cobras-heat"
+        "Match_Slug": "2006-03-05-cobras-heat",
+        "Role": "wk"
       },
       {
         "Date": "2006/03/04",
@@ -304,7 +307,8 @@
         "Batting": "29 (56)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-04-boland-heat"
+        "Match_Slug": "2006-03-04-boland-heat",
+        "Role": "wk"
       },
       {
         "Date": "2006/02/18",
@@ -312,7 +316,8 @@
         "Batting": "24 (53)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-02-18-heat-warriors"
+        "Match_Slug": "2006-02-18-heat-warriors",
+        "Role": ""
       },
       {
         "Date": "2006/01/28",
@@ -320,7 +325,8 @@
         "Batting": "14 (26)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-28-heat-iinyathi"
+        "Match_Slug": "2006-01-28-heat-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2005/11/27",
@@ -328,7 +334,8 @@
         "Batting": "24 (100)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-27-badgers-heat"
+        "Match_Slug": "2005-11-27-badgers-heat",
+        "Role": ""
       },
       {
         "Date": "2005/11/19",
@@ -336,7 +343,8 @@
         "Batting": "3 (34)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-19-heat-boland"
+        "Match_Slug": "2005-11-19-heat-boland",
+        "Role": ""
       },
       {
         "Date": "2005/10/30",
@@ -344,7 +352,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2005-10-30-heat-cobras"
+        "Match_Slug": "2005-10-30-heat-cobras",
+        "Role": ""
       }
     ]
   },
@@ -571,6 +580,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 2,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/03/19",
       "team": "Heat",

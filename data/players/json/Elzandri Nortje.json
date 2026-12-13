@@ -53,7 +53,7 @@
       },
       {
         "Format": "List A",
-        "Venue": "Potchefstroom Oval",
+        "Venue": "Witrand Cricket Field",
         "Innings": "1",
         "Runs": "12",
         "Average": "12.00",
@@ -290,7 +290,8 @@
         "Batting": "12 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-11-14-dragons-tuskers"
+        "Match_Slug": "2026-11-14-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/10/24",
@@ -298,7 +299,8 @@
         "Batting": "9 (19)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-24-limpopo-lillies-dragons"
+        "Match_Slug": "2026-10-24-limpopo-lillies-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/10/10",
@@ -306,7 +308,8 @@
         "Batting": "74 (78)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-10-eastern-storm-dragons"
+        "Match_Slug": "2026-10-10-eastern-storm-dragons",
+        "Role": ""
       }
     ],
     "T20": [
@@ -316,7 +319,8 @@
         "Batting": "47 (33)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-25-limpopo-lillies-dragons"
+        "Match_Slug": "2026-10-25-limpopo-lillies-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/10/11",
@@ -324,7 +328,8 @@
         "Batting": "40* (38)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-eastern-storm-dragons"
+        "Match_Slug": "2026-10-11-eastern-storm-dragons",
+        "Role": ""
       }
     ]
   },
@@ -448,6 +453,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/14",
       "team": "Dragons",

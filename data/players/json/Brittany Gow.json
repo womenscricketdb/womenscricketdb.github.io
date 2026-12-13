@@ -205,7 +205,8 @@
         "Batting": "7 (9)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-02-09-tuskers-knights"
+        "Match_Slug": "2013-02-09-tuskers-knights",
+        "Role": "wk"
       },
       {
         "Date": "2013/01/26",
@@ -213,7 +214,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2013-01-26-tuskers-dolphins"
+        "Match_Slug": "2013-01-26-tuskers-dolphins",
+        "Role": "wk"
       },
       {
         "Date": "2013/01/13",
@@ -221,7 +223,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-13-tuskers-dragons"
+        "Match_Slug": "2013-01-13-tuskers-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2012/11/25",
@@ -229,7 +232,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2012-11-25-knights-tuskers"
+        "Match_Slug": "2012-11-25-knights-tuskers",
+        "Role": "wk"
       },
       {
         "Date": "2012/11/24",
@@ -237,7 +241,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-11-24-heat-tuskers"
+        "Match_Slug": "2012-11-24-heat-tuskers",
+        "Role": "wk"
       }
     ]
   },
@@ -349,6 +354,15 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 5,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/02/09",
       "team": "Tuskers",

@@ -539,7 +539,8 @@
         "Batting": "5 (13)",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-boland-rhinos"
+        "Match_Slug": "2025-04-02-boland-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/31",
@@ -547,7 +548,8 @@
         "Batting": "1 (3)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-31-kei-rhinos"
+        "Match_Slug": "2025-03-31-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/01",
@@ -555,7 +557,8 @@
         "Batting": "2 (3)",
         "Bowling": "1/21",
         "Fielding": "",
-        "Match_Slug": "2025-03-01-rhinos-eastern-storm"
+        "Match_Slug": "2025-03-01-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2025/02/15",
@@ -563,7 +566,8 @@
         "Batting": "2 (3)",
         "Bowling": "0/30",
         "Fielding": "",
-        "Match_Slug": "2025-02-15-dragons-rhinos"
+        "Match_Slug": "2025-02-15-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/11/16",
@@ -571,7 +575,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-16-tuskers-rhinos"
+        "Match_Slug": "2024-11-16-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/10/26",
@@ -579,7 +584,8 @@
         "Batting": "10* (9)",
         "Bowling": "1/19",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-10-26-rhinos-limpopo-lillies"
+        "Match_Slug": "2024-10-26-rhinos-limpopo-lillies",
+        "Role": ""
       }
     ],
     "T20": [
@@ -589,7 +595,8 @@
         "Batting": "0 (5)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2025-03-02-rhinos-eastern-storm"
+        "Match_Slug": "2025-03-02-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2025/02/16",
@@ -597,7 +604,8 @@
         "Batting": "–",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2025-02-16-dragons-rhinos"
+        "Match_Slug": "2025-02-16-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/11/17",
@@ -605,7 +613,8 @@
         "Batting": "8 (7)",
         "Bowling": "2/13",
         "Fielding": "",
-        "Match_Slug": "2024-11-17-tuskers-rhinos"
+        "Match_Slug": "2024-11-17-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/10/27",
@@ -613,7 +622,8 @@
         "Batting": "3 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-10-27-rhinos-limpopo-lillies"
+        "Match_Slug": "2024-10-27-rhinos-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -936,6 +946,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/04/02",
       "team": "Rhinos",

@@ -238,7 +238,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-09-knights-dolphins"
+        "Match_Slug": "2010-01-09-knights-dolphins",
+        "Role": ""
       },
       {
         "Date": "2009/10/31",
@@ -246,7 +247,8 @@
         "Batting": "1* (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-10-31-knights-dragons"
+        "Match_Slug": "2009-10-31-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2007/10/13",
@@ -254,7 +256,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-13-rhinos-knights"
+        "Match_Slug": "2007-10-13-rhinos-knights",
+        "Role": ""
       },
       {
         "Date": "2006/01/21",
@@ -262,7 +265,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-21-warriors-knights"
+        "Match_Slug": "2006-01-21-warriors-knights",
+        "Role": ""
       },
       {
         "Date": "2006/01/08",
@@ -270,7 +274,8 @@
         "Batting": "4 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-08-cobras-knights"
+        "Match_Slug": "2006-01-08-cobras-knights",
+        "Role": ""
       },
       {
         "Date": "2005/11/06",
@@ -278,7 +283,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-06-heat-knights"
+        "Match_Slug": "2005-11-06-heat-knights",
+        "Role": ""
       }
     ]
   },
@@ -372,6 +378,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2010/01/09",
       "team": "Knights",

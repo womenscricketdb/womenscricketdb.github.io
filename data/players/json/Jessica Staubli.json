@@ -264,7 +264,8 @@
         "Batting": "1 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-10-26-rhinos-limpopo-lillies"
+        "Match_Slug": "2024-10-26-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/03/09",
@@ -272,7 +273,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-03-09-rhinos-dragons"
+        "Match_Slug": "2024-03-09-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2024/02/24",
@@ -280,7 +282,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-02-24-eastern-storm-rhinos"
+        "Match_Slug": "2024-02-24-eastern-storm-rhinos",
+        "Role": "c"
       }
     ],
     "T20": [
@@ -290,7 +293,8 @@
         "Batting": "10* (27)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-02-25-eastern-storm-rhinos"
+        "Match_Slug": "2024-02-25-eastern-storm-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -398,6 +402,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 1
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2024/10/26",
       "team": "Rhinos",

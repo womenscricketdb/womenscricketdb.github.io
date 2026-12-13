@@ -296,7 +296,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-01-15-boland-badgers"
+        "Match_Slug": "2012-01-15-boland-badgers",
+        "Role": ""
       },
       {
         "Date": "2011/11/06",
@@ -304,7 +305,8 @@
         "Batting": "10 (23)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2011-11-06-boland-warriors"
+        "Match_Slug": "2011-11-06-boland-warriors",
+        "Role": "wk"
       },
       {
         "Date": "2011/11/05",
@@ -312,7 +314,8 @@
         "Batting": "22 (66)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2011-11-05-boland-iinyathi"
+        "Match_Slug": "2011-11-05-boland-iinyathi",
+        "Role": "wk"
       },
       {
         "Date": "2011/10/08",
@@ -320,7 +323,8 @@
         "Batting": "9 (44)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-10-08-boland-cobras"
+        "Match_Slug": "2011-10-08-boland-cobras",
+        "Role": "wk"
       },
       {
         "Date": "2011/03/26",
@@ -328,7 +332,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-03-26-boland-cobras"
+        "Match_Slug": "2011-03-26-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2011/02/13",
@@ -336,7 +341,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-13-boland-warriors"
+        "Match_Slug": "2011-02-13-boland-warriors",
+        "Role": ""
       },
       {
         "Date": "2011/01/29",
@@ -344,7 +350,8 @@
         "Batting": "28 (24)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-01-29-boland-kei"
+        "Match_Slug": "2011-01-29-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -352,7 +359,8 @@
         "Batting": "2 (11)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2010-10-09-cobras-boland"
+        "Match_Slug": "2010-10-09-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2010/01/09",
@@ -360,7 +368,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-09-boland-iinyathi"
+        "Match_Slug": "2010-01-09-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2009/02/15",
@@ -368,7 +377,8 @@
         "Batting": "9 (13)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-02-15-titans-boland"
+        "Match_Slug": "2009-02-15-titans-boland",
+        "Role": ""
       },
       {
         "Date": "2009/01/10",
@@ -376,7 +386,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-10-cobras-boland"
+        "Match_Slug": "2009-01-10-cobras-boland",
+        "Role": ""
       }
     ]
   },
@@ -584,6 +595,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 3,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/01/15",
       "team": "Boland",

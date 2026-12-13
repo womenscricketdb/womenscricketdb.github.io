@@ -496,7 +496,8 @@
         "Batting": "0* (0)",
         "Bowling": "0/33",
         "Fielding": "",
-        "Match_Slug": "2022-03-26-dragons-lions"
+        "Match_Slug": "2022-03-26-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2018/12/01",
@@ -504,7 +505,8 @@
         "Batting": "0 (2)",
         "Bowling": "1/17",
         "Fielding": "",
-        "Match_Slug": "2018-12-01-cobras-lions"
+        "Match_Slug": "2018-12-01-cobras-lions",
+        "Role": ""
       },
       {
         "Date": "2018/11/03",
@@ -512,7 +514,8 @@
         "Batting": "–",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2018-11-03-lions-titans"
+        "Match_Slug": "2018-11-03-lions-titans",
+        "Role": ""
       }
     ],
     "T20": [
@@ -522,7 +525,8 @@
         "Batting": "–",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2022-03-27-dragons-lions"
+        "Match_Slug": "2022-03-27-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2022/03/13",
@@ -530,7 +534,8 @@
         "Batting": "3 (6)",
         "Bowling": "2/15",
         "Fielding": "",
-        "Match_Slug": "2022-03-13-lions-dolphins"
+        "Match_Slug": "2022-03-13-lions-dolphins",
+        "Role": ""
       },
       {
         "Date": "2019/01/20",
@@ -538,7 +543,8 @@
         "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "",
-        "Match_Slug": "2019-01-20-dragons-lions"
+        "Match_Slug": "2019-01-20-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2018/12/02",
@@ -546,7 +552,8 @@
         "Batting": "–",
         "Bowling": "0/1",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-12-02-cobras-lions"
+        "Match_Slug": "2018-12-02-cobras-lions",
+        "Role": ""
       }
     ]
   },
@@ -767,6 +774,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/03/27",
       "team": "Lions",

@@ -211,7 +211,8 @@
         "Batting": "2 (7)",
         "Bowling": "0/26",
         "Fielding": "",
-        "Match_Slug": "2013-03-16-dragons-dolphins"
+        "Match_Slug": "2013-03-16-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2013/01/12",
@@ -219,7 +220,8 @@
         "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2013-01-12-dolphins-dragons"
+        "Match_Slug": "2013-01-12-dolphins-dragons",
+        "Role": ""
       },
       {
         "Date": "2010/10/09",
@@ -227,7 +229,8 @@
         "Batting": "29* (95)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-10-09-dolphins-tuskers"
+        "Match_Slug": "2010-10-09-dolphins-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -346,6 +349,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/16",
       "team": "Dolphins",

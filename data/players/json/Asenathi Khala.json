@@ -475,7 +475,8 @@
         "Batting": "11 (33)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2017-02-04-badgers-kei"
+        "Match_Slug": "2017-02-04-badgers-kei",
+        "Role": ""
       },
       {
         "Date": "2016/10/29",
@@ -483,7 +484,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-10-29-kei-iinyathi"
+        "Match_Slug": "2016-10-29-kei-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2016/10/15",
@@ -491,7 +493,8 @@
         "Batting": "14 (40)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-10-15-dolphins-kei"
+        "Match_Slug": "2016-10-15-dolphins-kei",
+        "Role": "wk"
       },
       {
         "Date": "2015/03/07",
@@ -499,7 +502,8 @@
         "Batting": "3 (25)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2015-03-07-heat-kei"
+        "Match_Slug": "2015-03-07-heat-kei",
+        "Role": "wk"
       },
       {
         "Date": "2015/02/21",
@@ -507,7 +511,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-02-21-kei-iinyathi"
+        "Match_Slug": "2015-02-21-kei-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2014/11/29",
@@ -515,7 +520,8 @@
         "Batting": "1 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-29-kei-badgers"
+        "Match_Slug": "2014-11-29-kei-badgers",
+        "Role": ""
       },
       {
         "Date": "2014/11/15",
@@ -523,7 +529,8 @@
         "Batting": "1* (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-15-warriors-kei"
+        "Match_Slug": "2014-11-15-warriors-kei",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -533,7 +540,8 @@
         "Batting": "4 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-01-21-warriors-kei"
+        "Match_Slug": "2018-01-21-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2017/02/05",
@@ -541,7 +549,8 @@
         "Batting": "3 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-05-badgers-kei"
+        "Match_Slug": "2017-02-05-badgers-kei",
+        "Role": ""
       },
       {
         "Date": "2016/10/30",
@@ -549,7 +558,8 @@
         "Batting": "6 (23)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-10-30-kei-iinyathi"
+        "Match_Slug": "2016-10-30-kei-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2016/10/16",
@@ -557,7 +567,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-10-16-dolphins-kei"
+        "Match_Slug": "2016-10-16-dolphins-kei",
+        "Role": ""
       },
       {
         "Date": "2015/03/08",
@@ -565,7 +576,8 @@
         "Batting": "2 (21)",
         "Bowling": "–",
         "Fielding": "3 ct",
-        "Match_Slug": "2015-03-08-heat-kei"
+        "Match_Slug": "2015-03-08-heat-kei",
+        "Role": "wk"
       },
       {
         "Date": "2015/02/22",
@@ -573,7 +585,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-02-22-kei-iinyathi"
+        "Match_Slug": "2015-02-22-kei-iinyathi",
+        "Role": "wk"
       },
       {
         "Date": "2014/11/30",
@@ -581,7 +594,8 @@
         "Batting": "3 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-30-kei-badgers"
+        "Match_Slug": "2014-11-30-kei-badgers",
+        "Role": ""
       }
     ]
   },
@@ -867,6 +881,43 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2018/01/21",
       "team": "Kei",

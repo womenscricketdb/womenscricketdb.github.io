@@ -183,7 +183,8 @@
         "Batting": "1 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-17-warriors-badgers"
+        "Match_Slug": "2007-11-17-warriors-badgers",
+        "Role": ""
       },
       {
         "Date": "2007/11/03",
@@ -191,7 +192,8 @@
         "Batting": "14 (60)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-11-03-badgers-boland"
+        "Match_Slug": "2007-11-03-badgers-boland",
+        "Role": ""
       },
       {
         "Date": "2007/10/20",
@@ -199,7 +201,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-20-badgers-cobras"
+        "Match_Slug": "2007-10-20-badgers-cobras",
+        "Role": ""
       }
     ]
   },
@@ -287,6 +290,15 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/17",
       "team": "Badgers",

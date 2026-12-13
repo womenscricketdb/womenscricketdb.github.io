@@ -373,7 +373,8 @@
         "Batting": "17 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-03-23-rhinos-eastern-storm"
+        "Match_Slug": "2013-03-23-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2013/02/24",
@@ -381,7 +382,8 @@
         "Batting": "4 (0)",
         "Bowling": "0/30",
         "Fielding": "",
-        "Match_Slug": "2013-02-24-rhinos-lions"
+        "Match_Slug": "2013-02-24-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2013/02/17",
@@ -389,7 +391,8 @@
         "Batting": "5 (16)",
         "Bowling": "0/39",
         "Fielding": "",
-        "Match_Slug": "2013-02-17-titans-rhinos"
+        "Match_Slug": "2013-02-17-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2013/01/26",
@@ -397,7 +400,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-26-lions-rhinos"
+        "Match_Slug": "2013-01-26-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2013/01/13",
@@ -405,7 +409,8 @@
         "Batting": "1 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-13-rhinos-titans"
+        "Match_Slug": "2013-01-13-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2012/11/24",
@@ -413,7 +418,8 @@
         "Batting": "0 (3)",
         "Bowling": "2/34",
         "Fielding": "",
-        "Match_Slug": "2012-11-24-limpopo-lillies-rhinos"
+        "Match_Slug": "2012-11-24-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2012/02/26",
@@ -421,7 +427,8 @@
         "Batting": "3 (0)",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2012-02-26-rhinos-lions"
+        "Match_Slug": "2012-02-26-rhinos-lions",
+        "Role": "c"
       },
       {
         "Date": "2012/02/25",
@@ -429,7 +436,8 @@
         "Batting": "0 (0)",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2012-02-25-rhinos-titans"
+        "Match_Slug": "2012-02-25-rhinos-titans",
+        "Role": "c"
       },
       {
         "Date": "2012/02/11",
@@ -437,7 +445,8 @@
         "Batting": "28 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-02-11-rhinos-limpopo-lillies"
+        "Match_Slug": "2012-02-11-rhinos-limpopo-lillies",
+        "Role": "c"
       },
       {
         "Date": "2010/02/14",
@@ -445,7 +454,8 @@
         "Batting": "11* (0)",
         "Bowling": "0/4",
         "Fielding": "",
-        "Match_Slug": "2010-02-14-rhinos-eastern-storm"
+        "Match_Slug": "2010-02-14-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2010/01/10",
@@ -453,7 +463,8 @@
         "Batting": "3 (29)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-10-rhinos-titans"
+        "Match_Slug": "2010-01-10-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2009/11/01",
@@ -461,7 +472,8 @@
         "Batting": "0 (7)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2009-11-01-rhinos-lions"
+        "Match_Slug": "2009-11-01-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2009/10/04",
@@ -469,7 +481,8 @@
         "Batting": "3 (5)",
         "Bowling": "0/37",
         "Fielding": "",
-        "Match_Slug": "2009-10-04-titans-rhinos"
+        "Match_Slug": "2009-10-04-titans-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -896,6 +909,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 3
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/23",
       "team": "Rhinos",

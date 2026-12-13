@@ -4,7 +4,7 @@
       "Format": "List A",
       "Timeframe": "Overall",
       "Record": "Average 1st Innings Score",
-      "Average Score": "152.8"
+      "Average Score": "151.7"
     },
     {
       "Format": "List A",
@@ -22,7 +22,7 @@
       "Format": "List A",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
-      "Average Score": "130.8"
+      "Average Score": "127.8"
     },
     {
       "Format": "List A",
@@ -40,7 +40,7 @@
       "Format": "T20",
       "Timeframe": "Overall",
       "Record": "Average 1st Innings Score",
-      "Average Score": "103.4"
+      "Average Score": "104.5"
     },
     {
       "Format": "T20",
@@ -52,13 +52,13 @@
       "Format": "T20",
       "Timeframe": "Overall",
       "Record": "Average Winning Score",
-      "Average Score": "96.9"
+      "Average Score": "98.3"
     },
     {
       "Format": "T20",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average 1st Innings Score",
-      "Average Score": "96.7"
+      "Average Score": "100"
     },
     {
       "Format": "T20",
@@ -70,7 +70,7 @@
       "Format": "T20",
       "Timeframe": "Recent (Last 5 Seasons)",
       "Record": "Average Winning Score",
-      "Average Score": "95.3"
+      "Average Score": "100.4"
     }
   ],
   "bestFinish": [
@@ -203,7 +203,7 @@
     {
       "Format": "T20",
       "Type": "Most Wickets",
-      "Value": "20",
+      "Value": "23",
       "Player": "Siyolise Fawuli",
       "Rank": "2",
       "Career Span": "2018 - 2026"
@@ -211,7 +211,7 @@
     {
       "Format": "T20",
       "Type": "Most Matches",
-      "Value": "28",
+      "Value": "29",
       "Player": "Siyolise Fawuli",
       "Rank": "2",
       "Career Span": "2018 - 2026"
@@ -267,7 +267,7 @@
     {
       "Format": "T20",
       "Type": "Most Matches",
-      "Value": "26",
+      "Value": "27",
       "Player": "Siyamanga Mhletywa",
       "Rank": "3",
       "Career Span": "2018 - 2026"
@@ -345,14 +345,6 @@
       "Career Span": "2012 - 2020"
     },
     {
-      "Format": "T20",
-      "Type": "Most Runs",
-      "Value": "245",
-      "Player": "Asakhe Nyovane",
-      "Rank": "5",
-      "Career Span": "2018 - 2022"
-    },
-    {
       "Format": "List A",
       "Type": "Most Runs",
       "Value": "1176",
@@ -403,10 +395,18 @@
     {
       "Format": "List A",
       "Type": "Most Catches",
-      "Value": "23",
+      "Value": "24",
       "Player": "Siyamanga Mhletywa",
       "Rank": "5",
       "Career Span": "2017 - 2026"
+    },
+    {
+      "Format": "T20",
+      "Type": "Most Runs",
+      "Value": "263",
+      "Player": "Siyamanga Mhletywa",
+      "Rank": "5",
+      "Career Span": "2018 - 2026"
     }
   ],
   "playerRecords": [
@@ -1271,12 +1271,12 @@
       "Sivokuhlo Copiso",
       "Siyamanga Mhletywa",
       "Siyolise Fawuli",
-      "Ziyakhanya Mtshaulana",
       "Ziyakhanya Mtshawulana"
     ],
     "26/27": [
       "Annabel Roos",
       "Enkosi Mditshwa",
+      "J Minnie",
       "Laiken James",
       "Landi Boucher",
       "Likuye Hela",
@@ -1462,7 +1462,7 @@
             "L": 1,
             "NR": 0,
             "Pts": 4.0,
-            "NRR": 0.56,
+            "NRR": -0.955,
             "finish": "In progress",
             "title": false,
             "lines": []
@@ -1909,7 +1909,7 @@
             "L": 1,
             "NR": 0,
             "Pts": 4.0,
-            "NRR": -0.222,
+            "NRR": 0.56,
             "finish": "In progress",
             "title": false,
             "lines": []
@@ -2128,13 +2128,13 @@
         "date": "2026/11/15",
         "season": "26/27",
         "format": "T20",
-        "venue": "St. Andrews Hickling",
+        "venue": "St. Andrews Vossie",
         "winner": "Iinyathi",
-        "margin": "28",
+        "margin": "27",
         "type": "Runs",
         "outcome": null,
         "slug": "2026-11-15-knights-iinyathi",
-        "no_scorecard": true,
+        "no_scorecard": false,
         "opp": "Knights",
         "home": false
       },
@@ -2142,13 +2142,13 @@
         "date": "2026/11/14",
         "season": "26/27",
         "format": "List A",
-        "venue": "St. Andrews Hickling",
+        "venue": "St Andrews A",
         "winner": "Knights",
         "margin": "9",
         "type": "Wickets",
         "outcome": null,
         "slug": "2026-11-14-knights-iinyathi",
-        "no_scorecard": true,
+        "no_scorecard": false,
         "opp": "Knights",
         "home": false
       },

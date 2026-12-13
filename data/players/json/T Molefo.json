@@ -195,7 +195,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-10-dragons-dolphins"
+        "Match_Slug": "2019-11-10-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2019/10/13",
@@ -203,7 +204,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-10-13-dragons-lions"
+        "Match_Slug": "2019-10-13-dragons-lions",
+        "Role": ""
       }
     ],
     "List A": [
@@ -213,7 +215,8 @@
         "Batting": "3* (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-11-09-dragons-dolphins"
+        "Match_Slug": "2019-11-09-dragons-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -279,6 +282,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2019/11/10",
       "team": "Dragons",

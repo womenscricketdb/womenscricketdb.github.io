@@ -710,7 +710,8 @@
         "Batting": "4 (20)",
         "Bowling": "1/8",
         "Fielding": "",
-        "Match_Slug": "2015-02-22-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2015-02-22-limpopo-lillies-eastern-storm",
+        "Role": "c"
       },
       {
         "Date": "2014/11/30",
@@ -718,7 +719,8 @@
         "Batting": "3 (9)",
         "Bowling": "2/18",
         "Fielding": "",
-        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies"
+        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies",
+        "Role": "c"
       },
       {
         "Date": "2012/10/14",
@@ -726,7 +728,8 @@
         "Batting": "18* (23)",
         "Bowling": "1/20",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2012-10-14-eastern-storm-limpopo-lillies",
+        "Role": ""
       }
     ],
     "List A": [
@@ -736,7 +739,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2017-02-11-titans-limpopo-lillies"
+        "Match_Slug": "2017-02-11-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2015/02/21",
@@ -744,7 +748,8 @@
         "Batting": "2 (8)",
         "Bowling": "0/7",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-02-21-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2015-02-21-limpopo-lillies-eastern-storm",
+        "Role": "c"
       },
       {
         "Date": "2014/11/29",
@@ -752,7 +757,8 @@
         "Batting": "17 (22)",
         "Bowling": "2/18",
         "Fielding": "",
-        "Match_Slug": "2014-11-29-rhinos-limpopo-lillies"
+        "Match_Slug": "2014-11-29-rhinos-limpopo-lillies",
+        "Role": "c"
       },
       {
         "Date": "2014/11/15",
@@ -760,7 +766,8 @@
         "Batting": "3 (14)",
         "Bowling": "1/18",
         "Fielding": "",
-        "Match_Slug": "2014-11-15-tuskers-limpopo-lillies"
+        "Match_Slug": "2014-11-15-tuskers-limpopo-lillies",
+        "Role": "c"
       },
       {
         "Date": "2014/02/09",
@@ -768,7 +775,8 @@
         "Batting": "64 (119)",
         "Bowling": "0/56",
         "Fielding": "1 ct",
-        "Match_Slug": "2014-02-09-limpopo-lillies-lions"
+        "Match_Slug": "2014-02-09-limpopo-lillies-lions",
+        "Role": ""
       },
       {
         "Date": "2014/01/12",
@@ -776,7 +784,8 @@
         "Batting": "9* (28)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-01-12-titans-limpopo-lillies"
+        "Match_Slug": "2014-01-12-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2014/01/11",
@@ -784,7 +793,8 @@
         "Batting": "10 (15)",
         "Bowling": "0/42",
         "Fielding": "",
-        "Match_Slug": "2014-01-11-lions-limpopo-lillies"
+        "Match_Slug": "2014-01-11-lions-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/11/17",
@@ -792,7 +802,8 @@
         "Batting": "0 (2)",
         "Bowling": "4/10",
         "Fielding": "",
-        "Match_Slug": "2013-11-17-rhinos-limpopo-lillies"
+        "Match_Slug": "2013-11-17-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/11/16",
@@ -800,7 +811,8 @@
         "Batting": "55 (107)",
         "Bowling": "2/58",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-11-16-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2013-11-16-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/03/09",
@@ -808,7 +820,8 @@
         "Batting": "0 (3)",
         "Bowling": "0/26",
         "Fielding": "",
-        "Match_Slug": "2013-03-09-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2013-03-09-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/02/24",
@@ -816,7 +829,8 @@
         "Batting": "4 (9)",
         "Bowling": "1/47",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-02-24-titans-limpopo-lillies"
+        "Match_Slug": "2013-02-24-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/11/24",
@@ -824,7 +838,8 @@
         "Batting": "8 (9)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2012-11-24-limpopo-lillies-rhinos"
+        "Match_Slug": "2012-11-24-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -1377,6 +1392,50 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 3
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 2
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2017/02/11",
       "team": "Limpopo Lillies",

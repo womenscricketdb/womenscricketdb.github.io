@@ -175,7 +175,8 @@
         "Batting": "9 (5)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-03-10-cobras-kei"
+        "Match_Slug": "2013-03-10-cobras-kei",
+        "Role": ""
       },
       {
         "Date": "2013/02/23",
@@ -183,7 +184,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-02-23-badgers-cobras"
+        "Match_Slug": "2013-02-23-badgers-cobras",
+        "Role": ""
       },
       {
         "Date": "2013/01/27",
@@ -191,7 +193,8 @@
         "Batting": "1 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-27-kei-cobras"
+        "Match_Slug": "2013-01-27-kei-cobras",
+        "Role": ""
       }
     ]
   },
@@ -281,6 +284,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/10",
       "team": "Cobras",

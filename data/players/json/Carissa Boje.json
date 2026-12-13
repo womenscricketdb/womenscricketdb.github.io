@@ -356,7 +356,8 @@
         "Batting": "1 (21)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2026-10-24-heat-knights"
+        "Match_Slug": "2026-10-24-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2026/10/10",
@@ -364,7 +365,8 @@
         "Batting": "5 (14)",
         "Bowling": "2/17",
         "Fielding": "",
-        "Match_Slug": "2026-10-10-kei-heat"
+        "Match_Slug": "2026-10-10-kei-heat",
+        "Role": ""
       }
     ],
     "T20": [
@@ -374,7 +376,8 @@
         "Batting": "5 (5)",
         "Bowling": "1/17",
         "Fielding": "",
-        "Match_Slug": "2026-10-25-heat-knights"
+        "Match_Slug": "2026-10-25-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2026/10/11",
@@ -382,7 +385,8 @@
         "Batting": "36 (52)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-kei-heat"
+        "Match_Slug": "2026-10-11-kei-heat",
+        "Role": ""
       }
     ]
   },
@@ -561,6 +565,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/10/25",
       "team": "Heat",

@@ -353,7 +353,8 @@
         "Batting": "3 (11)",
         "Bowling": "1/4",
         "Fielding": "",
-        "Match_Slug": "2007-03-17-lions-rhinos"
+        "Match_Slug": "2007-03-17-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/01/28",
@@ -361,7 +362,8 @@
         "Batting": "8 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-28-dolphins-rhinos"
+        "Match_Slug": "2007-01-28-dolphins-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2007/01/27",
@@ -369,7 +371,8 @@
         "Batting": "9 (17)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-27-tuskers-rhinos"
+        "Match_Slug": "2007-01-27-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/01/14",
@@ -377,7 +380,8 @@
         "Batting": "2 (4)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2007-01-14-titans-rhinos"
+        "Match_Slug": "2007-01-14-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/01/13",
@@ -385,7 +389,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-13-limpopo-lillies-rhinos"
+        "Match_Slug": "2007-01-13-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2006/11/25",
@@ -393,7 +398,8 @@
         "Batting": "12 (16)",
         "Bowling": "2/26",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-11-25-rhinos-tuskers"
+        "Match_Slug": "2006-11-25-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2006/10/28",
@@ -401,7 +407,8 @@
         "Batting": "4 (17)",
         "Bowling": "2/29",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-10-28-rhinos-dragons"
+        "Match_Slug": "2006-10-28-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -409,7 +416,8 @@
         "Batting": "25 (34)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-rhinos-lions"
+        "Match_Slug": "2006-10-21-rhinos-lions",
+        "Role": ""
       }
     ]
   },
@@ -654,6 +662,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/03/17",
       "team": "Rhinos",

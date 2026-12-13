@@ -255,7 +255,8 @@
         "Batting": "5 (5)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2023-11-25-heat-kei"
+        "Match_Slug": "2023-11-25-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2023/11/18",
@@ -263,7 +264,8 @@
         "Batting": "9 (21)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2023-11-18-kei-boland"
+        "Match_Slug": "2023-11-18-kei-boland",
+        "Role": ""
       }
     ],
     "T20": [
@@ -273,7 +275,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-26-heat-kei"
+        "Match_Slug": "2023-11-26-heat-kei",
+        "Role": ""
       },
       {
         "Date": "2023/11/19",
@@ -281,7 +284,8 @@
         "Batting": "13 (39)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-11-19-kei-boland"
+        "Match_Slug": "2023-11-19-kei-boland",
+        "Role": ""
       }
     ]
   },
@@ -387,6 +391,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2023/11/26",
       "team": "Kei",

@@ -432,7 +432,8 @@
         "Batting": "5 (40)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-02-02-dragons-boland"
+        "Match_Slug": "2019-02-02-dragons-boland",
+        "Role": ""
       },
       {
         "Date": "2018/10/27",
@@ -440,7 +441,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-27-titans-boland"
+        "Match_Slug": "2018-10-27-titans-boland",
+        "Role": ""
       },
       {
         "Date": "2018/04/06",
@@ -448,7 +450,8 @@
         "Batting": "3 (22)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-04-06-knights-boland"
+        "Match_Slug": "2018-04-06-knights-boland",
+        "Role": ""
       },
       {
         "Date": "2018/04/05",
@@ -456,7 +459,8 @@
         "Batting": "4 (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-04-05-boland-cobras"
+        "Match_Slug": "2018-04-05-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/04/04",
@@ -464,7 +468,8 @@
         "Batting": "8* (44)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-04-04-boland-dragons"
+        "Match_Slug": "2018-04-04-boland-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/02/03",
@@ -472,7 +477,8 @@
         "Batting": "17 (49)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-03-warriors-boland"
+        "Match_Slug": "2018-02-03-warriors-boland",
+        "Role": ""
       },
       {
         "Date": "2018/01/20",
@@ -480,7 +486,8 @@
         "Batting": "18 (57)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-01-20-boland-badgers"
+        "Match_Slug": "2018-01-20-boland-badgers",
+        "Role": ""
       },
       {
         "Date": "2017/11/11",
@@ -488,7 +495,8 @@
         "Batting": "24 (56)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-11-11-boland-heat"
+        "Match_Slug": "2017-11-11-boland-heat",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -498,7 +506,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-02-03-dragons-boland"
+        "Match_Slug": "2019-02-03-dragons-boland",
+        "Role": ""
       },
       {
         "Date": "2019/01/13",
@@ -506,7 +515,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2019-01-13-boland-cobras"
+        "Match_Slug": "2019-01-13-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/11/18",
@@ -514,7 +524,8 @@
         "Batting": "6 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-11-18-boland-iinyathi"
+        "Match_Slug": "2018-11-18-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2018/02/04",
@@ -522,7 +533,8 @@
         "Batting": "2 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-04-warriors-boland"
+        "Match_Slug": "2018-02-04-warriors-boland",
+        "Role": ""
       }
     ]
   },
@@ -784,6 +796,36 @@
       "field": null
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2019/02/03",
       "team": "Boland",

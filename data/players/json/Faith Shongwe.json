@@ -360,7 +360,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-03-23-rhinos-eastern-storm"
+        "Match_Slug": "2013-03-23-rhinos-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2013/03/09",
@@ -368,7 +369,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-03-09-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2013-03-09-eastern-storm-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2013/02/23",
@@ -376,7 +378,8 @@
         "Batting": "3* (16)",
         "Bowling": "–",
         "Fielding": "1 ct, 1 st",
-        "Match_Slug": "2013-02-23-eastern-storm-lions"
+        "Match_Slug": "2013-02-23-eastern-storm-lions",
+        "Role": "wk"
       },
       {
         "Date": "2013/02/10",
@@ -384,7 +387,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-02-10-eastern-storm-titans"
+        "Match_Slug": "2013-02-10-eastern-storm-titans",
+        "Role": "wk"
       },
       {
         "Date": "2013/01/26",
@@ -392,7 +396,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-26-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2013-01-26-limpopo-lillies-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2013/01/12",
@@ -400,7 +405,8 @@
         "Batting": "6 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-12-lions-eastern-storm"
+        "Match_Slug": "2013-01-12-lions-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2012/11/25",
@@ -408,7 +414,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-11-25-titans-eastern-storm"
+        "Match_Slug": "2012-11-25-titans-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2012/03/10",
@@ -416,7 +423,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct, 1 st",
-        "Match_Slug": "2012-03-10-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2012-03-10-limpopo-lillies-eastern-storm",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -426,7 +434,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-10-20-lions-eastern-storm"
+        "Match_Slug": "2012-10-20-lions-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2012/10/14",
@@ -434,7 +443,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-10-14-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2012-10-14-eastern-storm-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2012/10/13",
@@ -442,7 +452,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-13-eastern-storm-titans"
+        "Match_Slug": "2012-10-13-eastern-storm-titans",
+        "Role": "wk"
       },
       {
         "Date": "2012/10/07",
@@ -450,7 +461,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-dragons-eastern-storm"
+        "Match_Slug": "2012-10-07-dragons-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2012/10/06",
@@ -458,7 +470,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-eastern-storm-rhinos"
+        "Match_Slug": "2012-10-06-eastern-storm-rhinos",
+        "Role": "wk"
       }
     ]
   },
@@ -552,6 +565,29 @@
       "field": "1 ct, 1 st"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 5,
+        "keeper": 5,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 7,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/23",
       "team": "Eastern Storm",

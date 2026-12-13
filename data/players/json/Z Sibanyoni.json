@@ -381,7 +381,8 @@
         "Batting": "0 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-02-27-rhinos-tuskers"
+        "Match_Slug": "2016-02-27-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/01/23",
@@ -389,7 +390,8 @@
         "Batting": "2 (13)",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2016-01-23-eastern-storm-rhinos"
+        "Match_Slug": "2016-01-23-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2015/11/07",
@@ -397,7 +399,8 @@
         "Batting": "0* (13)",
         "Bowling": "0/28",
         "Fielding": "",
-        "Match_Slug": "2015-11-07-rhinos-dolphins"
+        "Match_Slug": "2015-11-07-rhinos-dolphins",
+        "Role": ""
       },
       {
         "Date": "2010/10/10",
@@ -405,7 +408,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-10-10-rhinos-eastern-storm"
+        "Match_Slug": "2010-10-10-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2010/02/14",
@@ -413,7 +417,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-02-14-rhinos-eastern-storm"
+        "Match_Slug": "2010-02-14-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2009/10/04",
@@ -421,7 +426,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-10-04-titans-rhinos"
+        "Match_Slug": "2009-10-04-titans-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -431,7 +437,8 @@
         "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2016-02-28-rhinos-tuskers"
+        "Match_Slug": "2016-02-28-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2015/10/11",
@@ -439,7 +446,8 @@
         "Batting": "–",
         "Bowling": "3/26",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-10-11-limpopo-lillies-rhinos"
+        "Match_Slug": "2015-10-11-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -630,6 +638,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2016/02/28",
       "team": "Rhinos",

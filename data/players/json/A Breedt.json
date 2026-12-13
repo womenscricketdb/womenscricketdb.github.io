@@ -604,7 +604,8 @@
         "Batting": "2 (3)",
         "Bowling": "2/25",
         "Fielding": "",
-        "Match_Slug": "2017-01-14-titans-rhinos"
+        "Match_Slug": "2017-01-14-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2016/02/27",
@@ -612,7 +613,8 @@
         "Batting": "2 (8)",
         "Bowling": "1/11",
         "Fielding": "",
-        "Match_Slug": "2016-02-27-rhinos-tuskers"
+        "Match_Slug": "2016-02-27-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/01/23",
@@ -620,7 +622,8 @@
         "Batting": "6 (25)",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2016-01-23-eastern-storm-rhinos"
+        "Match_Slug": "2016-01-23-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2015/11/07",
@@ -628,7 +631,8 @@
         "Batting": "12 (16)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2015-11-07-rhinos-dolphins"
+        "Match_Slug": "2015-11-07-rhinos-dolphins",
+        "Role": ""
       },
       {
         "Date": "2015/10/10",
@@ -636,7 +640,8 @@
         "Batting": "0 (2)",
         "Bowling": "1/48",
         "Fielding": "",
-        "Match_Slug": "2015-10-10-limpopo-lillies-rhinos"
+        "Match_Slug": "2015-10-10-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -646,7 +651,8 @@
         "Batting": "2 (5)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2017-01-15-titans-rhinos"
+        "Match_Slug": "2017-01-15-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2016/02/28",
@@ -654,7 +660,8 @@
         "Batting": "15* (29)",
         "Bowling": "2/21",
         "Fielding": "",
-        "Match_Slug": "2016-02-28-rhinos-tuskers"
+        "Match_Slug": "2016-02-28-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2015/11/08",
@@ -662,7 +669,8 @@
         "Batting": "0* (0)",
         "Bowling": "1/8",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-11-08-rhinos-dolphins"
+        "Match_Slug": "2015-11-08-rhinos-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -985,6 +993,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2017/01/15",
       "team": "Rhinos",

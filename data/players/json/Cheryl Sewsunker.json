@@ -195,7 +195,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-17-cobras-boland"
+        "Match_Slug": "2007-11-17-cobras-boland",
+        "Role": ""
       },
       {
         "Date": "2007/11/10",
@@ -203,7 +204,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-10-dolphins-cobras"
+        "Match_Slug": "2007-11-10-dolphins-cobras",
+        "Role": ""
       },
       {
         "Date": "2007/11/03",
@@ -211,7 +213,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-11-03-warriors-cobras"
+        "Match_Slug": "2007-11-03-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2006/03/12",
@@ -219,7 +222,8 @@
         "Batting": "11 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-boland-cobras"
+        "Match_Slug": "2006-03-12-boland-cobras",
+        "Role": ""
       }
     ]
   },
@@ -309,6 +313,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/11/17",
       "team": "Cobras",

@@ -270,7 +270,8 @@
         "Batting": "19 (57)",
         "Bowling": "1/18",
         "Fielding": "",
-        "Match_Slug": "2018-12-01-cobras-lions"
+        "Match_Slug": "2018-12-01-cobras-lions",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -280,7 +281,8 @@
         "Batting": "2 (8)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2018-12-02-cobras-lions"
+        "Match_Slug": "2018-12-02-cobras-lions",
+        "Role": ""
       }
     ]
   },
@@ -399,6 +401,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2018/12/02",
       "team": "Cobras",

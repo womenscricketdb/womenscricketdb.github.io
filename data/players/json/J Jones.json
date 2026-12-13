@@ -394,7 +394,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2020-03-15-heat-rhinos"
+        "Match_Slug": "2020-03-15-heat-rhinos",
+        "Role": ""
       },
       {
         "Date": "2020/02/09",
@@ -402,7 +403,8 @@
         "Batting": "–",
         "Bowling": "0/3",
         "Fielding": "",
-        "Match_Slug": "2020-02-09-rhinos-eastern-storm"
+        "Match_Slug": "2020-02-09-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2019/11/24",
@@ -410,7 +412,8 @@
         "Batting": "13 (14)",
         "Bowling": "1/4",
         "Fielding": "",
-        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies"
+        "Match_Slug": "2019-11-24-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2019/11/03",
@@ -418,7 +421,8 @@
         "Batting": "–",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2019-11-03-tuskers-rhinos"
+        "Match_Slug": "2019-11-03-tuskers-rhinos",
+        "Role": ""
       }
     ],
     "List A": [
@@ -428,7 +432,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2021-03-07-eastern-storm-rhinos"
+        "Match_Slug": "2021-03-07-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2021/03/05",
@@ -436,7 +441,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2021-03-05-limpopo-lillies-rhinos"
+        "Match_Slug": "2021-03-05-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -648,6 +654,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2021/03/07",
       "team": "Rhinos",

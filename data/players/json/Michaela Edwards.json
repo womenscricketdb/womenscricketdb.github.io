@@ -228,7 +228,7 @@
         "Format": "T20",
         "Date": "2026/11/15",
         "Opposition": "Dragons",
-        "Position": "8",
+        "Position": "9",
         "Runs": "0",
         "Balls": "0",
         "Fours": "0",
@@ -577,7 +577,8 @@
         "Batting": "9 (7)",
         "Bowling": "0/2",
         "Fielding": "",
-        "Match_Slug": "2026-04-03-heat-tuskers"
+        "Match_Slug": "2026-04-03-heat-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/04/01",
@@ -585,7 +586,8 @@
         "Batting": "0 (2)",
         "Bowling": "2/13",
         "Fielding": "",
-        "Match_Slug": "2026-04-01-kei-tuskers"
+        "Match_Slug": "2026-04-01-kei-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/03/31",
@@ -593,7 +595,8 @@
         "Batting": "19 (20)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2026-03-31-warriors-tuskers"
+        "Match_Slug": "2026-03-31-warriors-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/03/30",
@@ -601,7 +604,8 @@
         "Batting": "0* (6)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2026-03-30-boland-tuskers"
+        "Match_Slug": "2026-03-30-boland-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/02/21",
@@ -609,7 +613,8 @@
         "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2026-02-21-rhinos-tuskers"
+        "Match_Slug": "2026-02-21-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -617,7 +622,8 @@
         "Batting": "4 (5)",
         "Bowling": "1/11",
         "Fielding": "",
-        "Match_Slug": "2026-02-07-tuskers-knights"
+        "Match_Slug": "2026-02-07-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2025/11/15",
@@ -625,7 +631,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/33",
         "Fielding": "",
-        "Match_Slug": "2025-11-15-limpopo-lillies-tuskers"
+        "Match_Slug": "2025-11-15-limpopo-lillies-tuskers",
+        "Role": ""
       },
       {
         "Date": "2025/10/25",
@@ -633,7 +640,8 @@
         "Batting": "5 (13)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2025-10-25-tuskers-eastern-storm"
+        "Match_Slug": "2025-10-25-tuskers-eastern-storm",
+        "Role": ""
       }
     ],
     "T20": [
@@ -643,7 +651,8 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2026-11-15-dragons-tuskers"
+        "Match_Slug": "2026-11-15-dragons-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/10/18",
@@ -651,7 +660,8 @@
         "Batting": "2* (3)",
         "Bowling": "0/6",
         "Fielding": "",
-        "Match_Slug": "2026-10-18-tuskers-rhinos"
+        "Match_Slug": "2026-10-18-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/10/26",
@@ -659,7 +669,8 @@
         "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2025-10-26-tuskers-eastern-storm"
+        "Match_Slug": "2025-10-26-tuskers-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -1036,6 +1047,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 8,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/11/15",
       "team": "Tuskers",

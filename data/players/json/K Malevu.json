@@ -402,7 +402,8 @@
         "Batting": "1 (12)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2014-03-08-dolphins-lions"
+        "Match_Slug": "2014-03-08-dolphins-lions",
+        "Role": ""
       },
       {
         "Date": "2013/11/17",
@@ -410,7 +411,8 @@
         "Batting": "–",
         "Bowling": "3/30",
         "Fielding": "",
-        "Match_Slug": "2013-11-17-titans-lions"
+        "Match_Slug": "2013-11-17-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2013/01/26",
@@ -418,7 +420,8 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2013-01-26-lions-rhinos"
+        "Match_Slug": "2013-01-26-lions-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -428,7 +431,8 @@
         "Batting": "–",
         "Bowling": "1/9",
         "Fielding": "",
-        "Match_Slug": "2013-10-19-limpopo-lillies-lions"
+        "Match_Slug": "2013-10-19-limpopo-lillies-lions",
+        "Role": ""
       },
       {
         "Date": "2013/10/12",
@@ -436,7 +440,8 @@
         "Batting": "–",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2013-10-12-lions-titans"
+        "Match_Slug": "2013-10-12-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2013/09/28",
@@ -444,7 +449,8 @@
         "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2013-09-28-rhinos-lions"
+        "Match_Slug": "2013-09-28-rhinos-lions",
+        "Role": ""
       }
     ]
   },
@@ -611,6 +617,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/03/08",
       "team": "Lions",

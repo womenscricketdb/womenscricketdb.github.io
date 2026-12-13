@@ -472,7 +472,8 @@
         "Batting": "–",
         "Bowling": "0/2",
         "Fielding": "",
-        "Match_Slug": "2022-10-30-kei-knights"
+        "Match_Slug": "2022-10-30-kei-knights",
+        "Role": ""
       },
       {
         "Date": "2022/03/20",
@@ -480,7 +481,8 @@
         "Batting": "–",
         "Bowling": "3/5",
         "Fielding": "",
-        "Match_Slug": "2022-03-20-knights-rhinos"
+        "Match_Slug": "2022-03-20-knights-rhinos",
+        "Role": ""
       },
       {
         "Date": "2022/02/27",
@@ -488,7 +490,8 @@
         "Batting": "–",
         "Bowling": "1/13",
         "Fielding": "",
-        "Match_Slug": "2022-02-27-tuskers-knights"
+        "Match_Slug": "2022-02-27-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2022/01/23",
@@ -496,7 +499,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-01-23-knights-limpopo-lillies"
+        "Match_Slug": "2022-01-23-knights-limpopo-lillies",
+        "Role": ""
       }
     ],
     "List A": [
@@ -506,7 +510,8 @@
         "Batting": "–",
         "Bowling": "2/8",
         "Fielding": "",
-        "Match_Slug": "2022-10-29-kei-knights"
+        "Match_Slug": "2022-10-29-kei-knights",
+        "Role": ""
       },
       {
         "Date": "2022/04/09",
@@ -514,7 +519,8 @@
         "Batting": "3* (7)",
         "Bowling": "0/5",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-04-09-knights-badgers"
+        "Match_Slug": "2022-04-09-knights-badgers",
+        "Role": ""
       },
       {
         "Date": "2022/03/19",
@@ -522,7 +528,8 @@
         "Batting": "5* (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-03-19-knights-rhinos"
+        "Match_Slug": "2022-03-19-knights-rhinos",
+        "Role": ""
       },
       {
         "Date": "2022/02/26",
@@ -530,7 +537,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-02-26-tuskers-knights"
+        "Match_Slug": "2022-02-26-tuskers-knights",
+        "Role": ""
       }
     ]
   },
@@ -688,6 +696,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/10/30",
       "team": "Knights",

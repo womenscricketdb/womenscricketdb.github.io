@@ -199,7 +199,8 @@
         "Batting": "14 (44)",
         "Bowling": "0/9",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-01-28-dolphins-rhinos"
+        "Match_Slug": "2007-01-28-dolphins-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/01/27",
@@ -207,7 +208,8 @@
         "Batting": "4 (13)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2007-01-27-tuskers-rhinos"
+        "Match_Slug": "2007-01-27-tuskers-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -326,6 +328,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/01/28",
       "team": "Rhinos",

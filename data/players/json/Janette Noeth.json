@@ -469,7 +469,8 @@
         "Batting": "20 (13)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2007-10-13-rhinos-knights"
+        "Match_Slug": "2007-10-13-rhinos-knights",
+        "Role": ""
       },
       {
         "Date": "2006/10/28",
@@ -477,7 +478,8 @@
         "Batting": "2 (7)",
         "Bowling": "1/13",
         "Fielding": "",
-        "Match_Slug": "2006-10-28-rhinos-dragons"
+        "Match_Slug": "2006-10-28-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -485,7 +487,8 @@
         "Batting": "14 (12)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-rhinos-lions"
+        "Match_Slug": "2006-10-21-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2006/03/12",
@@ -493,7 +496,8 @@
         "Batting": "24* (6)",
         "Bowling": "3/26",
         "Fielding": "2 ct",
-        "Match_Slug": "2006-03-12-rhinos-dragons"
+        "Match_Slug": "2006-03-12-rhinos-dragons",
+        "Role": "c"
       },
       {
         "Date": "2006/01/22",
@@ -501,7 +505,8 @@
         "Batting": "41 (39)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2006-01-22-rhinos-titans"
+        "Match_Slug": "2006-01-22-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2006/01/14",
@@ -509,7 +514,8 @@
         "Batting": "8 (7)",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2006-01-14-lions-rhinos"
+        "Match_Slug": "2006-01-14-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/12/11",
@@ -517,7 +523,8 @@
         "Batting": "2 (6)",
         "Bowling": "1/45",
         "Fielding": "1 ct",
-        "Match_Slug": "2005-12-11-dragons-rhinos"
+        "Match_Slug": "2005-12-11-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/11/27",
@@ -525,7 +532,8 @@
         "Batting": "83 (91)",
         "Bowling": "0/53",
         "Fielding": "",
-        "Match_Slug": "2005-11-27-dolphins-rhinos"
+        "Match_Slug": "2005-11-27-dolphins-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/11/13",
@@ -533,7 +541,8 @@
         "Batting": "0 (3)",
         "Bowling": "1/37",
         "Fielding": "",
-        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies"
+        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2005/11/12",
@@ -541,7 +550,8 @@
         "Batting": "22 (20)",
         "Bowling": "2/10",
         "Fielding": "1 ct",
-        "Match_Slug": "2005-11-12-rhinos-dolphins"
+        "Match_Slug": "2005-11-12-rhinos-dolphins",
+        "Role": ""
       },
       {
         "Date": "2005/10/09",
@@ -549,7 +559,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/29",
         "Fielding": "",
-        "Match_Slug": "2005-10-09-titans-rhinos"
+        "Match_Slug": "2005-10-09-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2005/10/02",
@@ -557,7 +568,8 @@
         "Batting": "7 (18)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2005-10-02-rhinos-lions"
+        "Match_Slug": "2005-10-02-rhinos-lions",
+        "Role": ""
       }
     ]
   },
@@ -1038,6 +1050,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 0,
+        "captain": 1
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/10/13",
       "team": "Rhinos",

@@ -508,7 +508,8 @@
         "Batting": "–",
         "Bowling": "2/9",
         "Fielding": "",
-        "Match_Slug": "2011-03-26-eastern-storm-rhinos"
+        "Match_Slug": "2011-03-26-eastern-storm-rhinos",
+        "Role": "c"
       },
       {
         "Date": "2011/03/12",
@@ -516,7 +517,8 @@
         "Batting": "1 (7)",
         "Bowling": "1/33",
         "Fielding": "1 ct",
-        "Match_Slug": "2011-03-12-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2011-03-12-limpopo-lillies-eastern-storm",
+        "Role": "c"
       },
       {
         "Date": "2011/02/13",
@@ -524,7 +526,8 @@
         "Batting": "0 (5)",
         "Bowling": "0/26",
         "Fielding": "1 ct",
-        "Match_Slug": "2011-02-13-titans-eastern-storm"
+        "Match_Slug": "2011-02-13-titans-eastern-storm",
+        "Role": "c"
       },
       {
         "Date": "2011/01/29",
@@ -532,7 +535,8 @@
         "Batting": "30 (46)",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2011-01-29-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2011-01-29-eastern-storm-limpopo-lillies",
+        "Role": "c"
       },
       {
         "Date": "2011/01/15",
@@ -540,7 +544,8 @@
         "Batting": "3 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-01-15-lions-eastern-storm"
+        "Match_Slug": "2011-01-15-lions-eastern-storm",
+        "Role": "c"
       },
       {
         "Date": "2010/11/06",
@@ -548,7 +553,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-11-06-eastern-storm-titans"
+        "Match_Slug": "2010-11-06-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2010/10/10",
@@ -556,7 +562,8 @@
         "Batting": "1 (10)",
         "Bowling": "2/39",
         "Fielding": "",
-        "Match_Slug": "2010-10-10-rhinos-eastern-storm"
+        "Match_Slug": "2010-10-10-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2009/11/01",
@@ -564,7 +571,8 @@
         "Batting": "8 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-11-01-eastern-storm-titans"
+        "Match_Slug": "2009-11-01-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2009/10/03",
@@ -572,7 +580,8 @@
         "Batting": "2 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-10-03-lions-eastern-storm"
+        "Match_Slug": "2009-10-03-lions-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2008/03/29",
@@ -580,7 +589,8 @@
         "Batting": "4* (25)",
         "Bowling": "0/26",
         "Fielding": "",
-        "Match_Slug": "2008-03-29-eastern-storm-tuskers"
+        "Match_Slug": "2008-03-29-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2008/03/28",
@@ -588,7 +598,8 @@
         "Batting": "12 (31)",
         "Bowling": "2/25",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-03-28-eastern-storm-badgers"
+        "Match_Slug": "2008-03-28-eastern-storm-badgers",
+        "Role": ""
       },
       {
         "Date": "2008/03/27",
@@ -596,7 +607,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-03-27-warriors-eastern-storm"
+        "Match_Slug": "2008-03-27-warriors-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2008/03/26",
@@ -604,7 +616,8 @@
         "Batting": "8 (27)",
         "Bowling": "0/48",
         "Fielding": "",
-        "Match_Slug": "2008-03-26-eastern-storm-cobras"
+        "Match_Slug": "2008-03-26-eastern-storm-cobras",
+        "Role": ""
       },
       {
         "Date": "2007/11/10",
@@ -612,7 +625,8 @@
         "Batting": "1 (9)",
         "Bowling": "2/26",
         "Fielding": "",
-        "Match_Slug": "2007-11-10-heat-eastern-storm"
+        "Match_Slug": "2007-11-10-heat-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2007/10/20",
@@ -620,7 +634,8 @@
         "Batting": "10 (41)",
         "Bowling": "0/45",
         "Fielding": "",
-        "Match_Slug": "2007-10-20-eastern-storm-titans"
+        "Match_Slug": "2007-10-20-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2007/10/13",
@@ -628,7 +643,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2007-10-13-lions-eastern-storm"
+        "Match_Slug": "2007-10-13-lions-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -1145,6 +1161,29 @@
       "field": null
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 5
+      }
+    ],
     "latest": {
       "date": "2011/03/26",
       "team": "Eastern Storm",

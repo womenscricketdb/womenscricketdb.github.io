@@ -139,7 +139,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-20-rhinos-titans"
+        "Match_Slug": "2012-10-20-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2012/10/13",
@@ -147,7 +148,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-13-eastern-storm-titans"
+        "Match_Slug": "2012-10-13-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -155,7 +157,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-dragons-titans"
+        "Match_Slug": "2012-10-06-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -190,6 +193,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/10/20",
       "team": "Titans",

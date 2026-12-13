@@ -522,7 +522,8 @@
         "Batting": "5 (7)",
         "Bowling": "0/29",
         "Fielding": "",
-        "Match_Slug": "2013-03-23-lions-titans"
+        "Match_Slug": "2013-03-23-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2013/02/24",
@@ -530,7 +531,8 @@
         "Batting": "–",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2013-02-24-titans-limpopo-lillies"
+        "Match_Slug": "2013-02-24-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/01/13",
@@ -538,7 +540,8 @@
         "Batting": "–",
         "Bowling": "2/7",
         "Fielding": "",
-        "Match_Slug": "2013-01-13-rhinos-titans"
+        "Match_Slug": "2013-01-13-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2012/11/25",
@@ -546,7 +549,8 @@
         "Batting": "–",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2012-11-25-titans-eastern-storm"
+        "Match_Slug": "2012-11-25-titans-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2011/11/05",
@@ -554,7 +558,8 @@
         "Batting": "32* (25)",
         "Bowling": "0/27",
         "Fielding": "",
-        "Match_Slug": "2011-11-05-eastern-storm-titans"
+        "Match_Slug": "2011-11-05-eastern-storm-titans",
+        "Role": ""
       }
     ],
     "T20": [
@@ -564,7 +569,8 @@
         "Batting": "–",
         "Bowling": "4/12",
         "Fielding": "",
-        "Match_Slug": "2012-10-20-rhinos-titans"
+        "Match_Slug": "2012-10-20-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2012/10/14",
@@ -572,7 +578,8 @@
         "Batting": "5 (25)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-titans-lions"
+        "Match_Slug": "2012-10-14-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -580,7 +587,8 @@
         "Batting": "–",
         "Bowling": "3/18",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-dragons-titans"
+        "Match_Slug": "2012-10-06-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -833,6 +841,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/23",
       "team": "Titans",

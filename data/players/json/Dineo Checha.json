@@ -314,7 +314,8 @@
         "Batting": "0 (3)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2012-02-26-knights-heat"
+        "Match_Slug": "2012-02-26-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2012/02/12",
@@ -322,7 +323,8 @@
         "Batting": "0 (4)",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2012-02-12-dolphins-knights"
+        "Match_Slug": "2012-02-12-dolphins-knights",
+        "Role": ""
       },
       {
         "Date": "2012/02/11",
@@ -330,7 +332,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-02-11-tuskers-knights"
+        "Match_Slug": "2012-02-11-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2011/11/13",
@@ -338,7 +341,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-11-13-knights-dolphins"
+        "Match_Slug": "2011-11-13-knights-dolphins",
+        "Role": ""
       },
       {
         "Date": "2011/11/12",
@@ -346,7 +350,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-11-12-knights-tuskers"
+        "Match_Slug": "2011-11-12-knights-tuskers",
+        "Role": ""
       },
       {
         "Date": "2011/02/13",
@@ -354,7 +359,8 @@
         "Batting": "1 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-02-13-knights-dolphins"
+        "Match_Slug": "2011-02-13-knights-dolphins",
+        "Role": ""
       }
     ],
     "T20": [
@@ -364,7 +370,8 @@
         "Batting": "0* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-15-knights-dragons"
+        "Match_Slug": "2015-11-15-knights-dragons",
+        "Role": ""
       }
     ]
   },
@@ -573,6 +580,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/11/15",
       "team": "Knights",

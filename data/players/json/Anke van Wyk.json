@@ -451,7 +451,8 @@
         "Batting": "0 (6)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2016-10-09-rhinos-eastern-storm"
+        "Match_Slug": "2016-10-09-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2013/10/06",
@@ -459,7 +460,8 @@
         "Batting": "4 (7)",
         "Bowling": "1/12",
         "Fielding": "",
-        "Match_Slug": "2013-10-06-rhinos-eastern-storm"
+        "Match_Slug": "2013-10-06-rhinos-eastern-storm",
+        "Role": ""
       }
     ],
     "List A": [
@@ -469,7 +471,8 @@
         "Batting": "1 (4)",
         "Bowling": "1/48",
         "Fielding": "",
-        "Match_Slug": "2016-10-08-rhinos-eastern-storm"
+        "Match_Slug": "2016-10-08-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2014/01/12",
@@ -477,7 +480,8 @@
         "Batting": "6 (16)",
         "Bowling": "1/49",
         "Fielding": "",
-        "Match_Slug": "2014-01-12-lions-rhinos"
+        "Match_Slug": "2014-01-12-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2014/01/11",
@@ -485,7 +489,8 @@
         "Batting": "22 (83)",
         "Bowling": "2/21",
         "Fielding": "",
-        "Match_Slug": "2014-01-11-eastern-storm-rhinos"
+        "Match_Slug": "2014-01-11-eastern-storm-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -712,6 +717,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2016/10/09",
       "team": "Rhinos",

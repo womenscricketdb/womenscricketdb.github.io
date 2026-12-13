@@ -3,6 +3,14 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Knights",
+        "Innings": "1",
+        "Runs": "3",
+        "Average": "3.00",
+        "Strike-Rate": "12.00"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Kei",
         "Innings": "1",
         "Runs": "1",
@@ -40,9 +48,25 @@
         "Runs": "0",
         "Average": "-",
         "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Knights",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
       }
     ],
     "byVenue": [
+      {
+        "Format": "List A",
+        "Venue": "St Andrews A",
+        "Innings": "1",
+        "Runs": "3",
+        "Average": "3.00",
+        "Strike-Rate": "12.00"
+      },
       {
         "Format": "List A",
         "Venue": "Buffalo Park",
@@ -63,13 +87,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "2",
-        "Runs": "1",
-        "High Score": "1",
-        "Average": "1.00",
+        "Innings": "3",
+        "Runs": "4",
+        "High Score": "3",
+        "Average": "2.00",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "33.33"
+        "Strike Rate*": "14.29"
       },
       {
         "Format": "T20",
@@ -83,6 +107,17 @@
       }
     ],
     "top5": [
+      {
+        "Format": "List A",
+        "Date": "2026/11/14",
+        "Opposition": "Knights",
+        "Position": "5",
+        "Runs": "3",
+        "Balls": "25",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "12"
+      },
       {
         "Format": "List A",
         "Date": "2026/02/14",
@@ -148,6 +183,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/11/15",
+        "Opposition": "Knights",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -189,10 +235,27 @@
         "Season": "26/27",
         "Matches": "1",
         "Innings": "1",
+        "Not Out": "0",
+        "Runs": "3",
+        "Highest Score": "3",
+        "Average": "3.00",
+        "Strike-Rate": "12.00",
+        "100s": "0",
+        "50s": "0",
+        "0s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Teams": "Iinyathi",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Matches": "2",
+        "Innings": "1",
         "Not Out": "1",
         "Runs": "2",
         "Highest Score": "2*",
-        "Average": "-",
+        "Average": "",
         "Strike-Rate": "100.00",
         "100s": "0",
         "50s": "0",
@@ -213,6 +276,14 @@
         "Wickets": "1",
         "Average": "11.00",
         "Economy": "3.67"
+      },
+      {
+        "Format": "List A",
+        "Opposition": "Knights",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "13.00",
+        "Economy": "4.33"
       },
       {
         "Format": "List A",
@@ -245,6 +316,14 @@
         "Wickets": "0",
         "Average": "-",
         "Economy": "3.25"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Knights",
+        "Innings": "1",
+        "Wickets": "0",
+        "Average": "-",
+        "Economy": "7.50"
       }
     ],
     "byVenue": [
@@ -255,6 +334,14 @@
         "Wickets": "1",
         "Average": "11.00",
         "Economy": "3.67"
+      },
+      {
+        "Format": "List A",
+        "Venue": "St Andrews A",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "13.00",
+        "Economy": "4.33"
       },
       {
         "Format": "T20",
@@ -268,20 +355,20 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "2",
-        "Wickets": "1",
-        "Average": "21.00",
-        "Economy": "3.50",
+        "Innings": "3",
+        "Wickets": "2",
+        "Average": "17.00",
+        "Economy": "3.78",
         "Best Figures": "1/11",
         "3-fors": "0",
         "5-fors": "0"
       },
       {
         "Format": "T20",
-        "Innings": "4",
+        "Innings": "5",
         "Wickets": "4",
-        "Average": "8.50",
-        "Economy": "2.83",
+        "Average": "12.25",
+        "Economy": "3.50",
         "Best Figures": "3/7",
         "3-fors": "1",
         "5-fors": "0"
@@ -295,6 +382,14 @@
         "Figures": "1-11",
         "Overs": "3",
         "Economy": "3.67"
+      },
+      {
+        "Format": "List A",
+        "Date": "2026/11/14",
+        "Opposition": "Knights",
+        "Figures": "1-13",
+        "Overs": "3",
+        "Economy": "4.33"
       },
       {
         "Format": "List A",
@@ -335,6 +430,14 @@
         "Figures": "0-13",
         "Overs": "4",
         "Economy": "3.25"
+      },
+      {
+        "Format": "T20",
+        "Date": "2026/11/15",
+        "Opposition": "Knights",
+        "Figures": "0-15",
+        "Overs": "2",
+        "Economy": "7.5"
       }
     ],
     "bySeason": [
@@ -377,14 +480,31 @@
         "Teams": "Iinyathi",
         "Matches": "1",
         "Innings": "1",
-        "Overs": "4.0",
+        "Overs": "3.0",
+        "Maidens": "0",
+        "Runs": "13",
+        "Wickets": "1",
+        "BBI": "1/13",
+        "Average": "13.00",
+        "Economy": "4.33",
+        "Strike-Rate": "18.00",
+        "4 Wickets": "0",
+        "5 Wickets": "0",
+        "Format": "List A"
+      },
+      {
+        "Season": "26/27",
+        "Teams": "Iinyathi",
+        "Matches": "2",
+        "Innings": "2",
+        "Overs": "6.0",
         "Maidens": "1",
-        "Runs": "7",
+        "Runs": "22",
         "Wickets": "3",
         "BBI": "3/7",
-        "Average": "2.33",
-        "Economy": "1.75",
-        "Strike-Rate": "8.00",
+        "Average": "7.33",
+        "Economy": "3.67",
+        "Strike-Rate": "12.00",
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
@@ -392,30 +512,38 @@
     ]
   },
   "misc": {
-    "career": [],
+    "career": [
+      {
+        "Format": "T20",
+        "Catches": "1",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "0",
+        "Matches as Captain": "0"
+      }
+    ],
     "span": [
       {
         "Format": "List A",
         "Teams Represented": "Iinyathi",
-        "Total Matches": "2",
+        "Total Matches": "3",
         "First Match": "2026/02/14",
-        "Last Match": "2026/03/07",
+        "Last Match": "2026/11/14",
         "Career Span": "2026 - 2026"
       },
       {
         "Format": "T20",
         "Teams Represented": "Iinyathi",
-        "Total Matches": "4",
+        "Total Matches": "5",
         "First Match": "2025/10/31",
-        "Last Match": "2026/10/18",
+        "Last Match": "2026/11/15",
         "Career Span": "2025 - 2026"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Iinyathi",
-        "Total Matches": "6",
+        "Total Matches": "8",
         "First Match": "2025/10/31",
-        "Last Match": "2026/10/18",
+        "Last Match": "2026/11/15",
         "Career Span": "2025 - 2026"
       }
     ]
@@ -423,12 +551,22 @@
   "matches": {
     "T20": [
       {
+        "Date": "2026/11/15",
+        "Opponent": "Knights",
+        "Batting": "–",
+        "Bowling": "0/15",
+        "Fielding": "1 ct",
+        "Match_Slug": "2026-11-15-knights-iinyathi",
+        "Role": ""
+      },
+      {
         "Date": "2026/10/18",
         "Opponent": "Boland",
         "Batting": "2* (2)",
         "Bowling": "3/7",
         "Fielding": "",
-        "Match_Slug": "2026-10-18-iinyathi-boland"
+        "Match_Slug": "2026-10-18-iinyathi-boland",
+        "Role": ""
       },
       {
         "Date": "2026/03/08",
@@ -436,7 +574,8 @@
         "Batting": "–",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2026-03-08-heat-iinyathi"
+        "Match_Slug": "2026-03-08-heat-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2026/02/15",
@@ -444,7 +583,8 @@
         "Batting": "3 (6)",
         "Bowling": "1/5",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-iinyathi-kei"
+        "Match_Slug": "2026-02-15-iinyathi-kei",
+        "Role": ""
       },
       {
         "Date": "2025/10/31",
@@ -452,17 +592,28 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2025-10-31-boland-iinyathi"
+        "Match_Slug": "2025-10-31-boland-iinyathi",
+        "Role": ""
       }
     ],
     "List A": [
+      {
+        "Date": "2026/11/14",
+        "Opponent": "Knights",
+        "Batting": "3 (25)",
+        "Bowling": "1/13",
+        "Fielding": "",
+        "Match_Slug": "2026-11-14-knights-iinyathi",
+        "Role": ""
+      },
       {
         "Date": "2026/03/07",
         "Opponent": "Heat",
         "Batting": "0 (1)",
         "Bowling": "1/11",
         "Fielding": "",
-        "Match_Slug": "2026-03-07-heat-iinyathi"
+        "Match_Slug": "2026-03-07-heat-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2026/02/14",
@@ -470,7 +621,8 @@
         "Batting": "1* (2)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2026-02-14-iinyathi-kei"
+        "Match_Slug": "2026-02-14-iinyathi-kei",
+        "Role": ""
       }
     ]
   },
@@ -492,6 +644,15 @@
         "Strike-Rate": "33.33",
         "Opposition": "Heat",
         "Date": "2026/03/07",
+        "Format": "List A"
+      },
+      {
+        "Innings": "3",
+        "Runs": "4",
+        "Average": "2.00",
+        "Strike-Rate": "14.29",
+        "Opposition": "Knights",
+        "Date": "2026/11/14",
         "Format": "List A"
       },
       {
@@ -547,6 +708,15 @@
         "Opposition": "Boland",
         "Date": "2026/10/18",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "5",
+        "Runs": "9",
+        "Average": "3.00",
+        "Strike-Rate": "25.00",
+        "Opposition": "Knights",
+        "Date": "2026/11/14",
+        "Format": "OVERALL"
       }
     ],
     "bowling": [
@@ -587,6 +757,15 @@
         "Format": "T20"
       },
       {
+        "Innings": "5",
+        "Wickets": "4",
+        "Average": "12.25",
+        "Economy": "3.50",
+        "Opposition": "Knights",
+        "Date": "2026/11/15",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
@@ -602,6 +781,15 @@
         "Economy": "3.50",
         "Opposition": "Heat",
         "Date": "2026/03/07",
+        "Format": "List A"
+      },
+      {
+        "Innings": "3",
+        "Wickets": "2",
+        "Average": "17.00",
+        "Economy": "3.78",
+        "Opposition": "Knights",
+        "Date": "2026/11/14",
         "Format": "List A"
       },
       {
@@ -657,6 +845,24 @@
         "Opposition": "Boland",
         "Date": "2026/10/18",
         "Format": "OVERALL"
+      },
+      {
+        "Innings": "7",
+        "Wickets": "6",
+        "Average": "11.33",
+        "Economy": "3.24",
+        "Opposition": "Knights",
+        "Date": "2026/11/14",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "8",
+        "Wickets": "6",
+        "Average": "13.83",
+        "Economy": "3.61",
+        "Opposition": "Knights",
+        "Date": "2026/11/15",
+        "Format": "OVERALL"
       }
     ]
   },
@@ -682,27 +888,54 @@
     },
     "div1": null,
     "same": false,
-    "latest": {
-      "date": "2026/10/18",
-      "team": "Iinyathi",
-      "opposition": "Boland",
-      "format": "T20",
-      "slug": "2026-10-18-iinyathi-boland",
-      "bat": {
-        "runs": "2*",
-        "balls": 2
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
       },
-      "bowl": "3/7",
-      "field": null
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
+    "latest": {
+      "date": "2026/11/15",
+      "team": "Iinyathi",
+      "opposition": "Knights",
+      "format": "T20",
+      "slug": "2026-11-15-knights-iinyathi",
+      "bat": null,
+      "bowl": "0/15",
+      "field": "1 ct"
     },
     "tiles": {
       "matches": {
-        "total": 6,
-        "List A": 2,
-        "T20": 4
+        "total": 8,
+        "List A": 3,
+        "T20": 5
       },
       "runs": {
-        "total": 6,
+        "total": 9,
         "hundreds": 0,
         "fifties": 0
       },
@@ -714,8 +947,8 @@
         "opposition": "Kei"
       },
       "wickets": {
-        "total": 5,
-        "List A": 1,
+        "total": 6,
+        "List A": 2,
         "T20": 4
       },
       "best_bowling": {
@@ -726,8 +959,8 @@
         "opposition": "Boland"
       },
       "dismissals": {
-        "total": 0,
-        "caught": 0,
+        "total": 1,
+        "caught": 1,
         "stumped": 0
       }
     }

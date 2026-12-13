@@ -601,7 +601,8 @@
         "Batting": "–",
         "Bowling": "2/24",
         "Fielding": "",
-        "Match_Slug": "2022-02-26-titans-lions"
+        "Match_Slug": "2022-02-26-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2022/01/22",
@@ -609,7 +610,8 @@
         "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2022-01-22-eastern-storm-titans"
+        "Match_Slug": "2022-01-22-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2021/03/23",
@@ -617,7 +619,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2021-03-23-cobras-titans"
+        "Match_Slug": "2021-03-23-cobras-titans",
+        "Role": ""
       },
       {
         "Date": "2020/03/14",
@@ -625,7 +628,8 @@
         "Batting": "8 (7)",
         "Bowling": "0/40",
         "Fielding": "",
-        "Match_Slug": "2020-03-14-dragons-titans"
+        "Match_Slug": "2020-03-14-dragons-titans",
+        "Role": ""
       },
       {
         "Date": "2020/03/07",
@@ -633,7 +637,8 @@
         "Batting": "1 (6)",
         "Bowling": "1/19",
         "Fielding": "",
-        "Match_Slug": "2020-03-07-knights-titans"
+        "Match_Slug": "2020-03-07-knights-titans",
+        "Role": ""
       },
       {
         "Date": "2020/02/22",
@@ -641,7 +646,8 @@
         "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "1 ct",
-        "Match_Slug": "2020-02-22-titans-lions"
+        "Match_Slug": "2020-02-22-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2019/10/26",
@@ -649,7 +655,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2019-10-26-titans-dragons"
+        "Match_Slug": "2019-10-26-titans-dragons",
+        "Role": ""
       }
     ],
     "T20": [
@@ -659,7 +666,8 @@
         "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2022-02-27-titans-lions"
+        "Match_Slug": "2022-02-27-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2022/02/13",
@@ -667,7 +675,8 @@
         "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2022-02-13-titans-dragons"
+        "Match_Slug": "2022-02-13-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2022/01/23",
@@ -675,7 +684,8 @@
         "Batting": "–",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2022-01-23-eastern-storm-titans"
+        "Match_Slug": "2022-01-23-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2020/03/08",
@@ -683,7 +693,8 @@
         "Batting": "–",
         "Bowling": "1/24",
         "Fielding": "",
-        "Match_Slug": "2020-03-08-knights-titans"
+        "Match_Slug": "2020-03-08-knights-titans",
+        "Role": ""
       },
       {
         "Date": "2020/01/26",
@@ -691,7 +702,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-26-titans-knights"
+        "Match_Slug": "2020-01-26-titans-knights",
+        "Role": ""
       }
     ]
   },
@@ -1008,6 +1020,43 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/02/27",
       "team": "Titans",

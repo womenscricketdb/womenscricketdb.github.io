@@ -258,7 +258,8 @@
         "Batting": "1 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-boland-rhinos"
+        "Match_Slug": "2025-04-02-boland-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/30",
@@ -266,7 +267,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-30-boland-eastern-storm"
+        "Match_Slug": "2025-03-30-boland-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2018/10/27",
@@ -274,7 +276,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-27-titans-boland"
+        "Match_Slug": "2018-10-27-titans-boland",
+        "Role": ""
       }
     ],
     "T20": [
@@ -284,7 +287,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-11-18-boland-iinyathi"
+        "Match_Slug": "2018-11-18-boland-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2018/10/28",
@@ -292,7 +296,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-10-28-titans-boland"
+        "Match_Slug": "2018-10-28-titans-boland",
+        "Role": ""
       }
     ]
   },
@@ -392,6 +397,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/04/02",
       "team": "Boland",

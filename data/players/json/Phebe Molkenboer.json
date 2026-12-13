@@ -463,7 +463,8 @@
         "Batting": "24* (52)",
         "Bowling": "1/0",
         "Fielding": "",
-        "Match_Slug": "2026-02-28-cobras-dragons"
+        "Match_Slug": "2026-02-28-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2026/02/21",
@@ -471,7 +472,8 @@
         "Batting": "27 (59)",
         "Bowling": "0/9",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-21-dragons-badgers"
+        "Match_Slug": "2026-02-21-dragons-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/02/14",
@@ -479,7 +481,8 @@
         "Batting": "20 (36)",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2026-02-14-dragons-dolphins"
+        "Match_Slug": "2026-02-14-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -487,7 +490,8 @@
         "Batting": "37 (72)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-07-titans-dragons"
+        "Match_Slug": "2026-02-07-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/10/18",
@@ -495,7 +499,8 @@
         "Batting": "54 (95)",
         "Bowling": "0/26",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-dragons-titans"
+        "Match_Slug": "2025-10-18-dragons-titans",
+        "Role": ""
       }
     ],
     "T20": [
@@ -505,7 +510,8 @@
         "Batting": "12 (13)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-dragons-dolphins"
+        "Match_Slug": "2026-02-15-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2026/02/08",
@@ -513,7 +519,8 @@
         "Batting": "0 (10)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-08-titans-dragons"
+        "Match_Slug": "2026-02-08-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2025/10/19",
@@ -521,7 +528,8 @@
         "Batting": "10 (10)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2025-10-19-dragons-titans"
+        "Match_Slug": "2025-10-19-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -820,6 +828,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/02/28",
       "team": "Dragons",

@@ -139,7 +139,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-13-dragons-lions"
+        "Match_Slug": "2013-10-13-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2013/10/12",
@@ -147,7 +148,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-12-lions-titans"
+        "Match_Slug": "2013-10-12-lions-titans",
+        "Role": ""
       }
     ]
   },
@@ -211,6 +213,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/10/13",
       "team": "Lions",

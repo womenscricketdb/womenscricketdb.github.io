@@ -650,7 +650,8 @@
         "Batting": "–",
         "Bowling": "1/29",
         "Fielding": "",
-        "Match_Slug": "2013-10-19-heat-knights"
+        "Match_Slug": "2013-10-19-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2013/10/13",
@@ -658,7 +659,8 @@
         "Batting": "–",
         "Bowling": "1/24",
         "Fielding": "",
-        "Match_Slug": "2013-10-13-knights-tuskers"
+        "Match_Slug": "2013-10-13-knights-tuskers",
+        "Role": ""
       },
       {
         "Date": "2013/10/12",
@@ -666,7 +668,8 @@
         "Batting": "4* (5)",
         "Bowling": "0/15",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-10-12-knights-dolphins"
+        "Match_Slug": "2013-10-12-knights-dolphins",
+        "Role": ""
       },
       {
         "Date": "2012/10/14",
@@ -674,7 +677,8 @@
         "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-knights-heat"
+        "Match_Slug": "2012-10-14-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -682,7 +686,8 @@
         "Batting": "0* (3)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-dolphins-knights"
+        "Match_Slug": "2012-10-07-dolphins-knights",
+        "Role": ""
       }
     ],
     "List A": [
@@ -692,7 +697,8 @@
         "Batting": "0 (16)",
         "Bowling": "1/21",
         "Fielding": "",
-        "Match_Slug": "2013-11-23-heat-knights"
+        "Match_Slug": "2013-11-23-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2013/11/10",
@@ -700,7 +706,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-10-dolphins-knights"
+        "Match_Slug": "2013-11-10-dolphins-knights",
+        "Role": ""
       },
       {
         "Date": "2013/11/09",
@@ -708,7 +715,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2013-11-09-tuskers-knights"
+        "Match_Slug": "2013-11-09-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2013/02/17",
@@ -716,7 +724,8 @@
         "Batting": "2* (19)",
         "Bowling": "6/16",
         "Fielding": "",
-        "Match_Slug": "2013-02-17-knights-heat"
+        "Match_Slug": "2013-02-17-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2013/02/10",
@@ -724,7 +733,8 @@
         "Batting": "0 (13)",
         "Bowling": "0/30",
         "Fielding": "",
-        "Match_Slug": "2013-02-10-dolphins-knights"
+        "Match_Slug": "2013-02-10-dolphins-knights",
+        "Role": ""
       },
       {
         "Date": "2013/02/09",
@@ -732,7 +742,8 @@
         "Batting": "3* (27)",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2013-02-09-tuskers-knights"
+        "Match_Slug": "2013-02-09-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2013/01/12",
@@ -740,7 +751,8 @@
         "Batting": "0* (6)",
         "Bowling": "1/39",
         "Fielding": "",
-        "Match_Slug": "2013-01-12-heat-knights"
+        "Match_Slug": "2013-01-12-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2012/11/25",
@@ -748,7 +760,8 @@
         "Batting": "6 (10)",
         "Bowling": "3/29",
         "Fielding": "",
-        "Match_Slug": "2012-11-25-knights-tuskers"
+        "Match_Slug": "2012-11-25-knights-tuskers",
+        "Role": ""
       },
       {
         "Date": "2012/11/24",
@@ -756,7 +769,8 @@
         "Batting": "–",
         "Bowling": "0/14",
         "Fielding": "",
-        "Match_Slug": "2012-11-24-knights-dolphins"
+        "Match_Slug": "2012-11-24-knights-dolphins",
+        "Role": ""
       },
       {
         "Date": "2012/11/11",
@@ -764,7 +778,8 @@
         "Batting": "5 (20)",
         "Bowling": "4/30",
         "Fielding": "",
-        "Match_Slug": "2012-11-11-knights-dragons"
+        "Match_Slug": "2012-11-11-knights-dragons",
+        "Role": ""
       }
     ]
   },
@@ -1261,6 +1276,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/11/23",
       "team": "Knights",

@@ -355,7 +355,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-14-eastern-storm-rhinos"
+        "Match_Slug": "2009-01-14-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2009/01/13",
@@ -363,7 +364,8 @@
         "Batting": "4 (5)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2009-01-13-eastern-storm-tuskers"
+        "Match_Slug": "2009-01-13-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2009/01/12",
@@ -371,7 +373,8 @@
         "Batting": "6 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-12-eastern-storm-badgers"
+        "Match_Slug": "2009-01-12-eastern-storm-badgers",
+        "Role": ""
       },
       {
         "Date": "2009/01/11",
@@ -379,7 +382,8 @@
         "Batting": "0 (12)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-01-11-heat-eastern-storm"
+        "Match_Slug": "2009-01-11-heat-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2009/01/10",
@@ -387,7 +391,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-10-eastern-storm-dragons"
+        "Match_Slug": "2009-01-10-eastern-storm-dragons",
+        "Role": ""
       },
       {
         "Date": "2008/03/29",
@@ -395,7 +400,8 @@
         "Batting": "1 (9)",
         "Bowling": "2/57",
         "Fielding": "",
-        "Match_Slug": "2008-03-29-eastern-storm-tuskers"
+        "Match_Slug": "2008-03-29-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2008/03/28",
@@ -403,7 +409,8 @@
         "Batting": "–",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2008-03-28-eastern-storm-badgers"
+        "Match_Slug": "2008-03-28-eastern-storm-badgers",
+        "Role": ""
       },
       {
         "Date": "2008/03/27",
@@ -411,7 +418,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-03-27-warriors-eastern-storm"
+        "Match_Slug": "2008-03-27-warriors-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2008/03/26",
@@ -419,7 +427,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2008-03-26-eastern-storm-cobras"
+        "Match_Slug": "2008-03-26-eastern-storm-cobras",
+        "Role": ""
       },
       {
         "Date": "2007/10/13",
@@ -427,7 +436,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-10-13-lions-eastern-storm"
+        "Match_Slug": "2007-10-13-lions-eastern-storm",
+        "Role": "wk"
       }
     ]
   },
@@ -696,6 +706,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2009/01/14",
       "team": "Eastern Storm",

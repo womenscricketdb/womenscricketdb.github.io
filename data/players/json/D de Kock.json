@@ -245,7 +245,8 @@
         "Batting": "5 (9)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2008-03-01-boland-lions"
+        "Match_Slug": "2008-03-01-boland-lions",
+        "Role": "wk"
       },
       {
         "Date": "2008/02/02",
@@ -253,7 +254,8 @@
         "Batting": "15 (16)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-02-02-lions-titans"
+        "Match_Slug": "2008-02-02-lions-titans",
+        "Role": "wk"
       },
       {
         "Date": "2008/01/19",
@@ -261,7 +263,8 @@
         "Batting": "10 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-01-19-knights-lions"
+        "Match_Slug": "2008-01-19-knights-lions",
+        "Role": "wk"
       },
       {
         "Date": "2007/11/25",
@@ -269,7 +272,8 @@
         "Batting": "2 (19)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-11-25-titans-lions"
+        "Match_Slug": "2007-11-25-titans-lions",
+        "Role": "wk"
       },
       {
         "Date": "2007/11/10",
@@ -277,7 +281,8 @@
         "Batting": "4 (6)",
         "Bowling": "–",
         "Fielding": "1 ct, 2 st",
-        "Match_Slug": "2007-11-10-lions-dragons"
+        "Match_Slug": "2007-11-10-lions-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2007/11/03",
@@ -285,7 +290,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-11-03-heat-lions"
+        "Match_Slug": "2007-11-03-heat-lions",
+        "Role": "wk"
       },
       {
         "Date": "2007/10/13",
@@ -293,7 +299,8 @@
         "Batting": "9 (10)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-10-13-lions-eastern-storm"
+        "Match_Slug": "2007-10-13-lions-eastern-storm",
+        "Role": "wk"
       }
     ]
   },
@@ -447,6 +454,15 @@
       "field": "1 ct"
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 7,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2008/03/01",
       "team": "Lions",

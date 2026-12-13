@@ -394,7 +394,8 @@
         "Batting": "3 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-11-11-titans-lions"
+        "Match_Slug": "2012-11-11-titans-lions",
+        "Role": "wk"
       },
       {
         "Date": "2011/10/09",
@@ -402,7 +403,8 @@
         "Batting": "12 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-10-09-titans-lions"
+        "Match_Slug": "2011-10-09-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2010/01/24",
@@ -410,7 +412,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-24-titans-eastern-storm"
+        "Match_Slug": "2010-01-24-titans-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2009/11/22",
@@ -418,7 +421,8 @@
         "Batting": "18* (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-11-22-titans-lions"
+        "Match_Slug": "2009-11-22-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2009/11/01",
@@ -426,7 +430,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-11-01-eastern-storm-titans"
+        "Match_Slug": "2009-11-01-eastern-storm-titans",
+        "Role": ""
       }
     ],
     "T20": [
@@ -436,7 +441,8 @@
         "Batting": "3 (9)",
         "Bowling": "0/5",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-titans-lions"
+        "Match_Slug": "2012-10-14-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2012/10/13",
@@ -444,7 +450,8 @@
         "Batting": "18* (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-13-eastern-storm-titans"
+        "Match_Slug": "2012-10-13-eastern-storm-titans",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -452,7 +459,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-titans-limpopo-lillies"
+        "Match_Slug": "2012-10-07-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -460,7 +468,8 @@
         "Batting": "61* (41)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2012-10-06-dragons-titans"
+        "Match_Slug": "2012-10-06-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -635,6 +644,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/11/11",
       "team": "Titans",

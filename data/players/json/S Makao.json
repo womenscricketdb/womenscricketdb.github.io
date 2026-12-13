@@ -237,7 +237,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-01-28-heat-iinyathi"
+        "Match_Slug": "2006-01-28-heat-iinyathi",
+        "Role": "wk"
       },
       {
         "Date": "2006/01/15",
@@ -245,7 +246,8 @@
         "Batting": "8 (27)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-15-warriors-heat"
+        "Match_Slug": "2006-01-15-warriors-heat",
+        "Role": "wk"
       },
       {
         "Date": "2006/01/14",
@@ -253,7 +255,8 @@
         "Batting": "1 (30)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-14-iinyathi-heat"
+        "Match_Slug": "2006-01-14-iinyathi-heat",
+        "Role": "wk"
       },
       {
         "Date": "2005/11/27",
@@ -261,7 +264,8 @@
         "Batting": "2 (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-27-badgers-heat"
+        "Match_Slug": "2005-11-27-badgers-heat",
+        "Role": "wk"
       },
       {
         "Date": "2005/11/19",
@@ -269,7 +273,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2005-11-19-heat-boland"
+        "Match_Slug": "2005-11-19-heat-boland",
+        "Role": "wk"
       },
       {
         "Date": "2005/11/06",
@@ -277,7 +282,8 @@
         "Batting": "3 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-06-heat-knights"
+        "Match_Slug": "2005-11-06-heat-knights",
+        "Role": "wk"
       }
     ]
   },
@@ -431,6 +437,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 6,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/01/28",
       "team": "Heat",

@@ -417,7 +417,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-04-03-warriors-limpopo-lillies"
+        "Match_Slug": "2026-04-03-warriors-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/04/02",
@@ -425,7 +426,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-iinyathi-limpopo-lillies"
+        "Match_Slug": "2025-04-02-iinyathi-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/03/30",
@@ -433,7 +435,8 @@
         "Batting": "3 (16)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-30-kei-limpopo-lillies"
+        "Match_Slug": "2025-03-30-kei-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/11/09",
@@ -441,7 +444,8 @@
         "Batting": "4 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-11-09-tuskers-limpopo-lillies"
+        "Match_Slug": "2024-11-09-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/04/06",
@@ -449,7 +453,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2024-04-06-iinyathi-limpopo-lillies"
+        "Match_Slug": "2024-04-06-iinyathi-limpopo-lillies",
+        "Role": ""
       }
     ],
     "T20": [
@@ -459,7 +464,8 @@
         "Batting": "3 (6)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2026-10-25-limpopo-lillies-dragons"
+        "Match_Slug": "2026-10-25-limpopo-lillies-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2026/03/08",
@@ -467,7 +473,8 @@
         "Batting": "11 (29)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-08-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2026-03-08-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2026/03/01",
@@ -475,7 +482,8 @@
         "Batting": "4 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-01-limpopo-lillies-rhinos"
+        "Match_Slug": "2026-03-01-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/09",
@@ -483,7 +491,8 @@
         "Batting": "9 (35)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-03-09-limpopo-lillies-dragons"
+        "Match_Slug": "2025-03-09-limpopo-lillies-dragons",
+        "Role": ""
       }
     ]
   },
@@ -679,6 +688,50 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/10/25",
       "team": "Limpopo Lillies",

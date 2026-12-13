@@ -368,7 +368,8 @@
         "Batting": "6 (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-24-heat-knights"
+        "Match_Slug": "2026-10-24-heat-knights",
+        "Role": "wk"
       },
       {
         "Date": "2026/10/10",
@@ -376,7 +377,8 @@
         "Batting": "9 (23)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2026-10-10-kei-heat"
+        "Match_Slug": "2026-10-10-kei-heat",
+        "Role": "wk"
       },
       {
         "Date": "2026/04/03",
@@ -384,7 +386,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-03-heat-tuskers"
+        "Match_Slug": "2026-04-03-heat-tuskers",
+        "Role": ""
       },
       {
         "Date": "2026/04/02",
@@ -392,7 +395,8 @@
         "Batting": "42 (68)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-02-heat-rhinos"
+        "Match_Slug": "2026-04-02-heat-rhinos",
+        "Role": ""
       },
       {
         "Date": "2026/04/01",
@@ -400,7 +404,8 @@
         "Batting": "11 (21)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-04-01-heat-limpopo-lillies"
+        "Match_Slug": "2026-04-01-heat-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2026/03/31",
@@ -408,7 +413,8 @@
         "Batting": "15 (51)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-31-heat-eastern-storm"
+        "Match_Slug": "2026-03-31-heat-eastern-storm",
+        "Role": ""
       }
     ],
     "T20": [
@@ -418,7 +424,8 @@
         "Batting": "37 (58)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-25-heat-knights"
+        "Match_Slug": "2026-10-25-heat-knights",
+        "Role": "wk"
       },
       {
         "Date": "2026/10/11",
@@ -426,7 +433,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-11-kei-heat"
+        "Match_Slug": "2026-10-11-kei-heat",
+        "Role": "wk"
       }
     ]
   },
@@ -604,6 +612,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 2,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 2,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/10/25",
       "team": "Heat",

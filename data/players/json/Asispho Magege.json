@@ -494,7 +494,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/30",
         "Fielding": "",
-        "Match_Slug": "2020-02-01-warriors-kei"
+        "Match_Slug": "2020-02-01-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2020/01/18",
@@ -502,7 +503,8 @@
         "Batting": "0 (2)",
         "Bowling": "1/42",
         "Fielding": "1 ct",
-        "Match_Slug": "2020-01-18-kei-badgers"
+        "Match_Slug": "2020-01-18-kei-badgers",
+        "Role": ""
       },
       {
         "Date": "2019/11/30",
@@ -510,7 +512,8 @@
         "Batting": "2 (7)",
         "Bowling": "0/33",
         "Fielding": "",
-        "Match_Slug": "2019-11-30-boland-kei"
+        "Match_Slug": "2019-11-30-boland-kei",
+        "Role": ""
       },
       {
         "Date": "2019/10/26",
@@ -518,7 +521,8 @@
         "Batting": "4* (1)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2019-10-26-kei-iinyathi"
+        "Match_Slug": "2019-10-26-kei-iinyathi",
+        "Role": ""
       }
     ],
     "T20": [
@@ -528,7 +532,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2023-03-19-warriors-kei"
+        "Match_Slug": "2023-03-19-warriors-kei",
+        "Role": ""
       },
       {
         "Date": "2020/01/19",
@@ -536,7 +541,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-01-19-kei-badgers"
+        "Match_Slug": "2020-01-19-kei-badgers",
+        "Role": ""
       },
       {
         "Date": "2019/10/27",
@@ -544,7 +550,8 @@
         "Batting": "7 (7)",
         "Bowling": "1/25",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-10-27-kei-iinyathi"
+        "Match_Slug": "2019-10-27-kei-iinyathi",
+        "Role": ""
       }
     ]
   },
@@ -795,6 +802,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2023/03/19",
       "team": "Kei",

@@ -447,7 +447,8 @@
         "Batting": "0* (2)",
         "Bowling": "0/2",
         "Fielding": "",
-        "Match_Slug": "2017-01-21-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2017-01-21-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2016/10/15",
@@ -455,7 +456,8 @@
         "Batting": "1* (8)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-10-15-limpopo-lillies-heat"
+        "Match_Slug": "2016-10-15-limpopo-lillies-heat",
+        "Role": ""
       },
       {
         "Date": "2015/10/10",
@@ -463,7 +465,8 @@
         "Batting": "5* (2)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2015-10-10-limpopo-lillies-rhinos"
+        "Match_Slug": "2015-10-10-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -473,7 +476,8 @@
         "Batting": "–",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2017-02-12-titans-limpopo-lillies"
+        "Match_Slug": "2017-02-12-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2017/01/22",
@@ -481,7 +485,8 @@
         "Batting": "1* (5)",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2017-01-22-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2017-01-22-limpopo-lillies-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2016/10/16",
@@ -489,7 +494,8 @@
         "Batting": "5* (3)",
         "Bowling": "1/20",
         "Fielding": "1 ct",
-        "Match_Slug": "2016-10-16-limpopo-lillies-heat"
+        "Match_Slug": "2016-10-16-limpopo-lillies-heat",
+        "Role": ""
       },
       {
         "Date": "2015/10/11",
@@ -497,7 +503,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-10-11-limpopo-lillies-rhinos"
+        "Match_Slug": "2015-10-11-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -712,6 +719,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2017/02/12",
       "team": "Limpopo Lillies",

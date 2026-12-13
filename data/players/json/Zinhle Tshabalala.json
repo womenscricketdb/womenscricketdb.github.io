@@ -684,7 +684,8 @@
         "Batting": "1* (2)",
         "Bowling": "2/38",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-boland-rhinos"
+        "Match_Slug": "2025-04-02-boland-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/31",
@@ -692,7 +693,8 @@
         "Batting": "16 (12)",
         "Bowling": "1/23",
         "Fielding": "2 ct",
-        "Match_Slug": "2025-03-31-kei-rhinos"
+        "Match_Slug": "2025-03-31-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/01",
@@ -700,7 +702,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/68",
         "Fielding": "",
-        "Match_Slug": "2025-03-01-rhinos-eastern-storm"
+        "Match_Slug": "2025-03-01-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2025/02/15",
@@ -708,7 +711,8 @@
         "Batting": "17 (16)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2025-02-15-dragons-rhinos"
+        "Match_Slug": "2025-02-15-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/10/26",
@@ -716,7 +720,8 @@
         "Batting": "2 (5)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2024-10-26-rhinos-limpopo-lillies"
+        "Match_Slug": "2024-10-26-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/04/06",
@@ -724,7 +729,8 @@
         "Batting": "4 (2)",
         "Bowling": "1/27",
         "Fielding": "",
-        "Match_Slug": "2024-04-06-boland-rhinos"
+        "Match_Slug": "2024-04-06-boland-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/04/05",
@@ -732,7 +738,8 @@
         "Batting": "0 (1)",
         "Bowling": "3/11",
         "Fielding": "",
-        "Match_Slug": "2024-04-05-rhinos-heat"
+        "Match_Slug": "2024-04-05-rhinos-heat",
+        "Role": ""
       },
       {
         "Date": "2024/04/04",
@@ -740,7 +747,8 @@
         "Batting": "0 (2)",
         "Bowling": "2/13",
         "Fielding": "2 ct",
-        "Match_Slug": "2024-04-04-kei-rhinos"
+        "Match_Slug": "2024-04-04-kei-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/04/03",
@@ -748,7 +756,8 @@
         "Batting": "1 (3)",
         "Bowling": "1/12",
         "Fielding": "",
-        "Match_Slug": "2024-04-03-warriors-rhinos"
+        "Match_Slug": "2024-04-03-warriors-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/04/02",
@@ -756,7 +765,8 @@
         "Batting": "6 (6)",
         "Bowling": "1/4",
         "Fielding": "",
-        "Match_Slug": "2024-04-02-iinyathi-rhinos"
+        "Match_Slug": "2024-04-02-iinyathi-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/03/09",
@@ -764,7 +774,8 @@
         "Batting": "10 (12)",
         "Bowling": "5/22",
         "Fielding": "",
-        "Match_Slug": "2024-03-09-rhinos-dragons"
+        "Match_Slug": "2024-03-09-rhinos-dragons",
+        "Role": ""
       }
     ],
     "T20": [
@@ -774,7 +785,8 @@
         "Batting": "12 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-02-16-dragons-rhinos"
+        "Match_Slug": "2025-02-16-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/11/17",
@@ -782,7 +794,8 @@
         "Batting": "–",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2024-11-17-tuskers-rhinos"
+        "Match_Slug": "2024-11-17-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/03/10",
@@ -790,7 +803,8 @@
         "Batting": "4 (5)",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2024-03-10-rhinos-dragons"
+        "Match_Slug": "2024-03-10-rhinos-dragons",
+        "Role": ""
       }
     ]
   },
@@ -1293,6 +1307,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/04/02",
       "team": "Rhinos",

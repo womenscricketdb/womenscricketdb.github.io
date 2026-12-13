@@ -312,7 +312,8 @@
         "Batting": "4 (4)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2009-01-14-eastern-storm-rhinos"
+        "Match_Slug": "2009-01-14-eastern-storm-rhinos",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/13",
@@ -320,7 +321,8 @@
         "Batting": "1 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-13-eastern-storm-tuskers"
+        "Match_Slug": "2009-01-13-eastern-storm-tuskers",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/12",
@@ -328,7 +330,8 @@
         "Batting": "0 (2)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2009-01-12-eastern-storm-badgers"
+        "Match_Slug": "2009-01-12-eastern-storm-badgers",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/11",
@@ -336,7 +339,8 @@
         "Batting": "2 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-11-heat-eastern-storm"
+        "Match_Slug": "2009-01-11-heat-eastern-storm",
+        "Role": "wk"
       },
       {
         "Date": "2009/01/10",
@@ -344,7 +348,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2009-01-10-eastern-storm-dragons"
+        "Match_Slug": "2009-01-10-eastern-storm-dragons",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -354,7 +359,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2015-02-22-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2015-02-22-limpopo-lillies-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -515,6 +521,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "08/09",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 5,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/02/22",
       "team": "Eastern Storm",

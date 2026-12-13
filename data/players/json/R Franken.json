@@ -459,7 +459,8 @@
         "Batting": "1 (14)",
         "Bowling": "1/34",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-03-29-warriors-dragons"
+        "Match_Slug": "2008-03-29-warriors-dragons",
+        "Role": ""
       },
       {
         "Date": "2008/03/28",
@@ -467,7 +468,8 @@
         "Batting": "0 (12)",
         "Bowling": "1/43",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-03-28-dragons-cobras"
+        "Match_Slug": "2008-03-28-dragons-cobras",
+        "Role": ""
       },
       {
         "Date": "2008/03/27",
@@ -475,7 +477,8 @@
         "Batting": "0 (3)",
         "Bowling": "3/7",
         "Fielding": "",
-        "Match_Slug": "2008-03-27-tuskers-dragons"
+        "Match_Slug": "2008-03-27-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2008/03/26",
@@ -483,7 +486,8 @@
         "Batting": "6 (37)",
         "Bowling": "2/33",
         "Fielding": "",
-        "Match_Slug": "2008-03-26-dragons-badgers"
+        "Match_Slug": "2008-03-26-dragons-badgers",
+        "Role": ""
       },
       {
         "Date": "2007/11/24",
@@ -491,7 +495,8 @@
         "Batting": "32 (39)",
         "Bowling": "1/5",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-11-24-dragons-rhinos"
+        "Match_Slug": "2007-11-24-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/11/17",
@@ -499,7 +504,8 @@
         "Batting": "2 (23)",
         "Bowling": "5/34",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-11-17-dragons-titans"
+        "Match_Slug": "2007-11-17-dragons-titans",
+        "Role": "wk"
       },
       {
         "Date": "2006/02/18",
@@ -507,7 +513,8 @@
         "Batting": "0 (2)",
         "Bowling": "2/30",
         "Fielding": "2 ct",
-        "Match_Slug": "2006-02-18-dragons-dolphins"
+        "Match_Slug": "2006-02-18-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2006/01/29",
@@ -515,7 +522,8 @@
         "Batting": "1 (4)",
         "Bowling": "0/23",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-dragons-lions"
+        "Match_Slug": "2006-01-29-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2006/01/15",
@@ -523,7 +531,8 @@
         "Batting": "7 (73)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2006-01-15-titans-dragons"
+        "Match_Slug": "2006-01-15-titans-dragons",
+        "Role": ""
       },
       {
         "Date": "2005/10/22",
@@ -531,7 +540,8 @@
         "Batting": "0 (14)",
         "Bowling": "3/9",
         "Fielding": "",
-        "Match_Slug": "2005-10-22-lions-dragons"
+        "Match_Slug": "2005-10-22-lions-dragons",
+        "Role": ""
       }
     ]
   },
@@ -938,6 +948,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 6,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2008/03/29",
       "team": "Dragons",

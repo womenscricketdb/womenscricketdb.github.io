@@ -167,7 +167,8 @@
         "Batting": "4 (12)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2007-02-25-lions-tuskers"
+        "Match_Slug": "2007-02-25-lions-tuskers",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -175,7 +176,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies"
+        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -252,6 +254,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/02/25",
       "team": "Tuskers",

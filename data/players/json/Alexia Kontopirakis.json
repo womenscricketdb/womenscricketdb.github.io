@@ -339,7 +339,8 @@
         "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "",
-        "Match_Slug": "2024-03-24-cobras-lions"
+        "Match_Slug": "2024-03-24-cobras-lions",
+        "Role": ""
       }
     ],
     "List A": [
@@ -349,7 +350,8 @@
         "Batting": "1 (11)",
         "Bowling": "1/24",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-04-02-boland-rhinos"
+        "Match_Slug": "2025-04-02-boland-rhinos",
+        "Role": ""
       },
       {
         "Date": "2025/03/29",
@@ -357,7 +359,8 @@
         "Batting": "3 (11)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2025-03-29-boland-dragons"
+        "Match_Slug": "2025-03-29-boland-dragons",
+        "Role": ""
       },
       {
         "Date": "2024/11/23",
@@ -365,7 +368,8 @@
         "Batting": "5 (6)",
         "Bowling": "1/10",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-11-23-boland-kei"
+        "Match_Slug": "2024-11-23-boland-kei",
+        "Role": ""
       }
     ]
   },
@@ -546,6 +550,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/04/02",
       "team": "Boland",

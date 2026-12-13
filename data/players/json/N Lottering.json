@@ -329,7 +329,8 @@
         "Batting": "1 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-12-heat-tuskers"
+        "Match_Slug": "2013-10-12-heat-tuskers",
+        "Role": ""
       },
       {
         "Date": "2012/10/14",
@@ -337,7 +338,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-knights-heat"
+        "Match_Slug": "2012-10-14-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -345,7 +347,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-tuskers-heat"
+        "Match_Slug": "2012-10-07-tuskers-heat",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -353,7 +356,8 @@
         "Batting": "4* (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-dolphins-heat"
+        "Match_Slug": "2012-10-06-dolphins-heat",
+        "Role": ""
       }
     ],
     "List A": [
@@ -363,7 +367,8 @@
         "Batting": "3 (7)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-03-09-heat-dragons"
+        "Match_Slug": "2013-03-09-heat-dragons",
+        "Role": ""
       },
       {
         "Date": "2013/02/09",
@@ -371,7 +376,8 @@
         "Batting": "9 (49)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-02-09-dolphins-heat"
+        "Match_Slug": "2013-02-09-dolphins-heat",
+        "Role": ""
       },
       {
         "Date": "2013/01/26",
@@ -379,7 +385,8 @@
         "Batting": "3 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-01-26-dragons-heat"
+        "Match_Slug": "2013-01-26-dragons-heat",
+        "Role": ""
       }
     ]
   },
@@ -515,6 +522,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/10/12",
       "team": "Heat",

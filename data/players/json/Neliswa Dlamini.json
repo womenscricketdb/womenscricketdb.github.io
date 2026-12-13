@@ -531,7 +531,8 @@
         "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2023-10-15-rhinos-tuskers"
+        "Match_Slug": "2023-10-15-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2022/03/27",
@@ -539,7 +540,8 @@
         "Batting": "0 (7)",
         "Bowling": "0/26",
         "Fielding": "",
-        "Match_Slug": "2022-03-27-rhinos-heat"
+        "Match_Slug": "2022-03-27-rhinos-heat",
+        "Role": ""
       },
       {
         "Date": "2022/03/20",
@@ -547,7 +549,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2022-03-20-knights-rhinos"
+        "Match_Slug": "2022-03-20-knights-rhinos",
+        "Role": ""
       },
       {
         "Date": "2022/02/06",
@@ -555,7 +558,8 @@
         "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "",
-        "Match_Slug": "2022-02-06-limpopo-lillies-rhinos"
+        "Match_Slug": "2022-02-06-limpopo-lillies-rhinos",
+        "Role": ""
       },
       {
         "Date": "2022/01/23",
@@ -563,7 +567,8 @@
         "Batting": "1* (1)",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2022-01-23-rhinos-tuskers"
+        "Match_Slug": "2022-01-23-rhinos-tuskers",
+        "Role": ""
       }
     ],
     "List A": [
@@ -573,7 +578,8 @@
         "Batting": "2* (4)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2023-10-14-rhinos-tuskers"
+        "Match_Slug": "2023-10-14-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2022/03/19",
@@ -581,7 +587,8 @@
         "Batting": "1 (4)",
         "Bowling": "1/45",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-03-19-knights-rhinos"
+        "Match_Slug": "2022-03-19-knights-rhinos",
+        "Role": ""
       },
       {
         "Date": "2022/02/05",
@@ -589,7 +596,8 @@
         "Batting": "0 (9)",
         "Bowling": "1/40",
         "Fielding": "",
-        "Match_Slug": "2022-02-05-limpopo-lillies-rhinos"
+        "Match_Slug": "2022-02-05-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -876,6 +884,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "23/24",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2023/10/15",
       "team": "Rhinos",

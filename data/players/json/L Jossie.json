@@ -139,7 +139,8 @@
         "Batting": "0* (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-05-cobras-heat"
+        "Match_Slug": "2006-03-05-cobras-heat",
+        "Role": ""
       },
       {
         "Date": "2006/03/04",
@@ -147,7 +148,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-04-boland-heat"
+        "Match_Slug": "2006-03-04-boland-heat",
+        "Role": ""
       }
     ]
   },
@@ -205,6 +207,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/03/05",
       "team": "Heat",

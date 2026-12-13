@@ -277,7 +277,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2008-03-30-warriors-cobras"
+        "Match_Slug": "2008-03-30-warriors-cobras",
+        "Role": ""
       },
       {
         "Date": "2008/03/29",
@@ -285,7 +286,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-03-29-warriors-dragons"
+        "Match_Slug": "2008-03-29-warriors-dragons",
+        "Role": ""
       },
       {
         "Date": "2008/03/28",
@@ -293,7 +295,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2008-03-28-warriors-heat"
+        "Match_Slug": "2008-03-28-warriors-heat",
+        "Role": ""
       },
       {
         "Date": "2008/03/27",
@@ -301,7 +304,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2008-03-27-warriors-eastern-storm"
+        "Match_Slug": "2008-03-27-warriors-eastern-storm",
+        "Role": ""
       }
     ],
     "T20": [
@@ -311,7 +315,8 @@
         "Batting": "1 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-13-lions-dragons"
+        "Match_Slug": "2012-10-13-lions-dragons",
+        "Role": ""
       }
     ]
   },
@@ -415,6 +420,22 @@
       "field": null
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2012/10/13",
       "team": "Lions",

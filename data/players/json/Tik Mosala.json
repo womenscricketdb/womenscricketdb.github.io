@@ -492,7 +492,8 @@
         "Batting": "16* (43)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-03-09-heat-dragons"
+        "Match_Slug": "2013-03-09-heat-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/11/11",
@@ -500,7 +501,8 @@
         "Batting": "3 (10)",
         "Bowling": "1/2",
         "Fielding": "",
-        "Match_Slug": "2012-11-11-knights-dragons"
+        "Match_Slug": "2012-11-11-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/03/11",
@@ -508,7 +510,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-03-11-dragons-dolphins"
+        "Match_Slug": "2012-03-11-dragons-dolphins",
+        "Role": ""
       },
       {
         "Date": "2012/03/10",
@@ -516,7 +519,8 @@
         "Batting": "–",
         "Bowling": "1/10",
         "Fielding": "",
-        "Match_Slug": "2012-03-10-dragons-heat"
+        "Match_Slug": "2012-03-10-dragons-heat",
+        "Role": ""
       },
       {
         "Date": "2012/02/19",
@@ -524,7 +528,8 @@
         "Batting": "–",
         "Bowling": "0/20",
         "Fielding": "",
-        "Match_Slug": "2012-02-19-tuskers-dragons"
+        "Match_Slug": "2012-02-19-tuskers-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/02/18",
@@ -532,7 +537,8 @@
         "Batting": "–",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2012-02-18-dolphins-dragons"
+        "Match_Slug": "2012-02-18-dolphins-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/01/29",
@@ -540,7 +546,8 @@
         "Batting": "5 (13)",
         "Bowling": "5/14",
         "Fielding": "",
-        "Match_Slug": "2012-01-29-knights-dragons"
+        "Match_Slug": "2012-01-29-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/01/28",
@@ -548,7 +555,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/41",
         "Fielding": "",
-        "Match_Slug": "2012-01-28-heat-dragons"
+        "Match_Slug": "2012-01-28-heat-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/01/14",
@@ -556,7 +564,8 @@
         "Batting": "0 (1)",
         "Bowling": "4/10",
         "Fielding": "",
-        "Match_Slug": "2012-01-14-dragons-knights"
+        "Match_Slug": "2012-01-14-dragons-knights",
+        "Role": ""
       }
     ],
     "T20": [
@@ -566,7 +575,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-14-rhinos-dragons"
+        "Match_Slug": "2012-10-14-rhinos-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/10/13",
@@ -574,7 +584,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-13-lions-dragons"
+        "Match_Slug": "2012-10-13-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -582,7 +593,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-dragons-eastern-storm"
+        "Match_Slug": "2012-10-07-dragons-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2012/10/06",
@@ -590,7 +602,8 @@
         "Batting": "–",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2012-10-06-dragons-titans"
+        "Match_Slug": "2012-10-06-dragons-titans",
+        "Role": ""
       }
     ]
   },
@@ -889,6 +902,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/09",
       "team": "Dragons",

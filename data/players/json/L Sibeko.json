@@ -186,7 +186,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-19-dragons-rhinos"
+        "Match_Slug": "2013-10-19-dragons-rhinos",
+        "Role": ""
       },
       {
         "Date": "2013/09/28",
@@ -194,7 +195,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-09-28-rhinos-lions"
+        "Match_Slug": "2013-09-28-rhinos-lions",
+        "Role": ""
       }
     ],
     "List A": [
@@ -204,7 +206,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-16-rhinos-titans"
+        "Match_Slug": "2013-11-16-rhinos-titans",
+        "Role": ""
       }
     ]
   },
@@ -262,6 +265,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/11/16",
       "team": "Rhinos",

@@ -290,7 +290,8 @@
         "Batting": "17 (32)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2019-01-19-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2019-01-19-eastern-storm-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2018/02/24",
@@ -298,7 +299,8 @@
         "Batting": "0 (3)",
         "Bowling": "0/7",
         "Fielding": "",
-        "Match_Slug": "2018-02-24-tuskers-limpopo-lillies"
+        "Match_Slug": "2018-02-24-tuskers-limpopo-lillies",
+        "Role": ""
       }
     ],
     "T20": [
@@ -308,7 +310,8 @@
         "Batting": "2 (5)",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2019-01-20-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2019-01-20-eastern-storm-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2018/02/25",
@@ -316,7 +319,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-25-tuskers-limpopo-lillies"
+        "Match_Slug": "2018-02-25-tuskers-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -423,6 +427,36 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2019/01/20",
       "team": "Limpopo Lillies",

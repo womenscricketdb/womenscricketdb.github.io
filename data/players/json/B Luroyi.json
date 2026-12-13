@@ -350,7 +350,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2019-02-02-dragons-boland"
+        "Match_Slug": "2019-02-02-dragons-boland",
+        "Role": ""
       },
       {
         "Date": "2019/01/12",
@@ -358,7 +359,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2019-01-12-boland-cobras"
+        "Match_Slug": "2019-01-12-boland-cobras",
+        "Role": ""
       },
       {
         "Date": "2018/11/17",
@@ -366,7 +368,8 @@
         "Batting": "3* (6)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2018-11-17-boland-iinyathi"
+        "Match_Slug": "2018-11-17-boland-iinyathi",
+        "Role": ""
       }
     ],
     "T20": [
@@ -376,7 +379,8 @@
         "Batting": "0* (0)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2019-02-03-dragons-boland"
+        "Match_Slug": "2019-02-03-dragons-boland",
+        "Role": ""
       },
       {
         "Date": "2019/01/13",
@@ -384,7 +388,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2019-01-13-boland-cobras"
+        "Match_Slug": "2019-01-13-boland-cobras",
+        "Role": ""
       }
     ]
   },
@@ -611,6 +616,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "18/19",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "18/19",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2019/02/03",
       "team": "Boland",

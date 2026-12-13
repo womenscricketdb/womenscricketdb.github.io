@@ -470,7 +470,8 @@
         "Batting": "0 (8)",
         "Bowling": "0/35",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-14-knights-eastern-storm"
+        "Match_Slug": "2026-02-14-knights-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -478,7 +479,8 @@
         "Batting": "9* (25)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2026-02-07-tuskers-knights"
+        "Match_Slug": "2026-02-07-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2025/10/18",
@@ -486,7 +488,8 @@
         "Batting": "5 (20)",
         "Bowling": "1/25",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-rhinos-knights"
+        "Match_Slug": "2025-10-18-rhinos-knights",
+        "Role": ""
       }
     ],
     "T20": [
@@ -496,7 +499,8 @@
         "Batting": "–",
         "Bowling": "0/9",
         "Fielding": "",
-        "Match_Slug": "2026-10-25-heat-knights"
+        "Match_Slug": "2026-10-25-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2026/02/15",
@@ -504,7 +508,8 @@
         "Batting": "10 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-knights-eastern-storm"
+        "Match_Slug": "2026-02-15-knights-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2026/02/08",
@@ -512,7 +517,8 @@
         "Batting": "1 (4)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2026-02-08-tuskers-knights"
+        "Match_Slug": "2026-02-08-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2025/10/19",
@@ -520,7 +526,8 @@
         "Batting": "–",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2025-10-19-rhinos-knights"
+        "Match_Slug": "2025-10-19-rhinos-knights",
+        "Role": ""
       }
     ]
   },
@@ -753,6 +760,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/10/25",
       "team": "Knights",

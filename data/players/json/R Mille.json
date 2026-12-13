@@ -395,7 +395,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-10-21-knights-dragons"
+        "Match_Slug": "2007-10-21-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2007/03/25",
@@ -403,7 +404,8 @@
         "Batting": "0 (8)",
         "Bowling": "3/4",
         "Fielding": "",
-        "Match_Slug": "2007-03-25-heat-knights"
+        "Match_Slug": "2007-03-25-heat-knights",
+        "Role": ""
       },
       {
         "Date": "2007/03/18",
@@ -411,7 +413,8 @@
         "Batting": "4 (14)",
         "Bowling": "0/28",
         "Fielding": "",
-        "Match_Slug": "2007-03-18-knights-badgers"
+        "Match_Slug": "2007-03-18-knights-badgers",
+        "Role": ""
       },
       {
         "Date": "2007/03/11",
@@ -419,7 +422,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-03-11-boland-knights"
+        "Match_Slug": "2007-03-11-boland-knights",
+        "Role": ""
       },
       {
         "Date": "2007/03/10",
@@ -427,7 +431,8 @@
         "Batting": "11* (21)",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2007-03-10-cobras-knights"
+        "Match_Slug": "2007-03-10-cobras-knights",
+        "Role": ""
       },
       {
         "Date": "2007/02/25",
@@ -435,7 +440,8 @@
         "Batting": "–",
         "Bowling": "1/31",
         "Fielding": "",
-        "Match_Slug": "2007-02-25-knights-cobras"
+        "Match_Slug": "2007-02-25-knights-cobras",
+        "Role": ""
       },
       {
         "Date": "2007/02/11",
@@ -443,7 +449,8 @@
         "Batting": "1* (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-02-11-knights-warriors"
+        "Match_Slug": "2007-02-11-knights-warriors",
+        "Role": ""
       },
       {
         "Date": "2007/02/04",
@@ -451,7 +458,8 @@
         "Batting": "0 (0)",
         "Bowling": "0/36",
         "Fielding": "",
-        "Match_Slug": "2007-02-04-iinyathi-knights"
+        "Match_Slug": "2007-02-04-iinyathi-knights",
+        "Role": ""
       },
       {
         "Date": "2007/02/03",
@@ -459,7 +467,8 @@
         "Batting": "–",
         "Bowling": "2/12",
         "Fielding": "",
-        "Match_Slug": "2007-02-03-warriors-knights"
+        "Match_Slug": "2007-02-03-warriors-knights",
+        "Role": ""
       },
       {
         "Date": "2006/11/19",
@@ -467,7 +476,8 @@
         "Batting": "1 (3)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-11-19-knights-iinyathi"
+        "Match_Slug": "2006-11-19-knights-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2006/11/05",
@@ -475,7 +485,8 @@
         "Batting": "4* (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-11-05-knights-boland"
+        "Match_Slug": "2006-11-05-knights-boland",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -483,7 +494,8 @@
         "Batting": "1 (14)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-badgers-knights"
+        "Match_Slug": "2006-10-21-badgers-knights",
+        "Role": ""
       },
       {
         "Date": "2006/10/08",
@@ -491,7 +503,8 @@
         "Batting": "0* (26)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-08-knights-heat"
+        "Match_Slug": "2006-10-08-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2006/03/19",
@@ -499,7 +512,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-19-knights-heat"
+        "Match_Slug": "2006-03-19-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2006/03/12",
@@ -507,7 +521,8 @@
         "Batting": "4* (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-knights-badgers"
+        "Match_Slug": "2006-03-12-knights-badgers",
+        "Role": ""
       },
       {
         "Date": "2006/01/29",
@@ -515,7 +530,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-knights-iinyathi"
+        "Match_Slug": "2006-01-29-knights-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2005/11/20",
@@ -523,7 +539,8 @@
         "Batting": "1 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2005-11-20-knights-boland"
+        "Match_Slug": "2005-11-20-knights-boland",
+        "Role": ""
       }
     ]
   },
@@ -930,6 +947,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 12,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "07/08",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/10/21",
       "team": "Knights",

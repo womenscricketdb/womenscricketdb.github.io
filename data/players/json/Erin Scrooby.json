@@ -191,7 +191,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-10-03-cobras-badgers"
+        "Match_Slug": "2026-10-03-cobras-badgers",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -201,7 +202,8 @@
         "Batting": "1* (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-10-04-cobras-badgers"
+        "Match_Slug": "2026-10-04-cobras-badgers",
+        "Role": "wk"
       }
     ]
   },
@@ -259,6 +261,22 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "26/27",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "26/27",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/10/04",
       "team": "Cobras",

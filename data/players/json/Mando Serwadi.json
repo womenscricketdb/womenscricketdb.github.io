@@ -245,7 +245,8 @@
         "Batting": "3 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-03-31-titans-cobras"
+        "Match_Slug": "2007-03-31-titans-cobras",
+        "Role": "wk"
       },
       {
         "Date": "2007/02/25",
@@ -253,7 +254,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 st",
-        "Match_Slug": "2007-02-25-titans-dolphins"
+        "Match_Slug": "2007-02-25-titans-dolphins",
+        "Role": "wk"
       },
       {
         "Date": "2007/02/10",
@@ -261,7 +263,8 @@
         "Batting": "2* (7)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2007-02-10-dolphins-titans"
+        "Match_Slug": "2007-02-10-dolphins-titans",
+        "Role": "wk"
       },
       {
         "Date": "2007/02/04",
@@ -269,7 +272,8 @@
         "Batting": "15 (33)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2007-02-04-titans-lions"
+        "Match_Slug": "2007-02-04-titans-lions",
+        "Role": "wk"
       },
       {
         "Date": "2007/01/28",
@@ -277,7 +281,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-28-titans-dragons"
+        "Match_Slug": "2007-01-28-titans-dragons",
+        "Role": "c"
       },
       {
         "Date": "2007/01/14",
@@ -285,7 +290,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-01-14-titans-rhinos"
+        "Match_Slug": "2007-01-14-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2006/11/18",
@@ -293,7 +299,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2006-11-18-dragons-titans"
+        "Match_Slug": "2006-11-18-dragons-titans",
+        "Role": "wk"
       },
       {
         "Date": "2006/11/05",
@@ -301,7 +308,8 @@
         "Batting": "0 (11)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2006-11-05-titans-tuskers"
+        "Match_Slug": "2006-11-05-titans-tuskers",
+        "Role": ""
       },
       {
         "Date": "2006/10/08",
@@ -309,7 +317,8 @@
         "Batting": "14 (22)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-08-titans-limpopo-lillies"
+        "Match_Slug": "2006-10-08-titans-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -447,6 +456,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 5,
+        "captain": 1
+      }
+    ],
     "latest": {
       "date": "2007/03/31",
       "team": "Titans",

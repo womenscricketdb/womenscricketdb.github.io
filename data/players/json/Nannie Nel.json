@@ -261,7 +261,8 @@
         "Batting": "11 (21)",
         "Bowling": "0/22",
         "Fielding": "2 st",
-        "Match_Slug": "2015-11-07-rhinos-dolphins"
+        "Match_Slug": "2015-11-07-rhinos-dolphins",
+        "Role": "wk"
       }
     ],
     "T20": [
@@ -271,7 +272,8 @@
         "Batting": "45 (41)",
         "Bowling": "0/23",
         "Fielding": "",
-        "Match_Slug": "2015-11-08-rhinos-dolphins"
+        "Match_Slug": "2015-11-08-rhinos-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -378,6 +380,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/11/08",
       "team": "Rhinos",

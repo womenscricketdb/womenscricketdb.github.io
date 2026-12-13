@@ -210,7 +210,8 @@
         "Batting": "7 (27)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-03-09-heat-dragons"
+        "Match_Slug": "2013-03-09-heat-dragons",
+        "Role": "wk"
       },
       {
         "Date": "2013/02/17",
@@ -218,7 +219,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/2",
         "Fielding": "",
-        "Match_Slug": "2013-02-17-knights-heat"
+        "Match_Slug": "2013-02-17-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2013/02/09",
@@ -226,7 +228,8 @@
         "Batting": "0 (4)",
         "Bowling": "0/63",
         "Fielding": "",
-        "Match_Slug": "2013-02-09-dolphins-heat"
+        "Match_Slug": "2013-02-09-dolphins-heat",
+        "Role": ""
       }
     ]
   },
@@ -363,6 +366,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/03/09",
       "team": "Heat",

@@ -432,7 +432,8 @@
         "Batting": "4 (2)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-03-30-knights-heat"
+        "Match_Slug": "2026-03-30-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -440,7 +441,8 @@
         "Batting": "1 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-07-tuskers-knights"
+        "Match_Slug": "2026-02-07-tuskers-knights",
+        "Role": ""
       },
       {
         "Date": "2025/11/01",
@@ -448,7 +450,8 @@
         "Batting": "9 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-01-knights-limpopo-lillies"
+        "Match_Slug": "2025-11-01-knights-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/10/18",
@@ -456,7 +459,8 @@
         "Batting": "62 (96)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-rhinos-knights"
+        "Match_Slug": "2025-10-18-rhinos-knights",
+        "Role": ""
       },
       {
         "Date": "2024/10/05",
@@ -464,7 +468,8 @@
         "Batting": "11* (14)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-10-05-knights-lions"
+        "Match_Slug": "2024-10-05-knights-lions",
+        "Role": ""
       },
       {
         "Date": "2023/04/22",
@@ -472,7 +477,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-04-22-knights-heat"
+        "Match_Slug": "2023-04-22-knights-heat",
+        "Role": ""
       },
       {
         "Date": "2023/03/25",
@@ -480,7 +486,8 @@
         "Batting": "14 (33)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-03-25-iinyathi-knights"
+        "Match_Slug": "2023-03-25-iinyathi-knights",
+        "Role": ""
       },
       {
         "Date": "2023/02/04",
@@ -488,7 +495,8 @@
         "Batting": "1 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-02-04-knights-warriors"
+        "Match_Slug": "2023-02-04-knights-warriors",
+        "Role": ""
       }
     ],
     "T20": [
@@ -498,7 +506,8 @@
         "Batting": "19 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-02-knights-limpopo-lillies"
+        "Match_Slug": "2025-11-02-knights-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/10/19",
@@ -506,7 +515,8 @@
         "Batting": "14* (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-19-rhinos-knights"
+        "Match_Slug": "2025-10-19-rhinos-knights",
+        "Role": ""
       },
       {
         "Date": "2023/03/26",
@@ -514,7 +524,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-03-26-iinyathi-knights"
+        "Match_Slug": "2023-03-26-iinyathi-knights",
+        "Role": ""
       },
       {
         "Date": "2023/02/05",
@@ -522,7 +533,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2023-02-05-knights-warriors"
+        "Match_Slug": "2023-02-05-knights-warriors",
+        "Role": ""
       }
     ]
   },
@@ -730,6 +742,43 @@
       "field": "1 ct"
     },
     "same": false,
+    "seasons": [
+      {
+        "season": "22/23",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "22/23",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/03/30",
       "team": "Knights",

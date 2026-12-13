@@ -393,7 +393,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-03-29-knights-titans"
+        "Match_Slug": "2015-03-29-knights-titans",
+        "Role": ""
       },
       {
         "Date": "2013/10/27",
@@ -401,7 +402,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-27-titans-boland"
+        "Match_Slug": "2013-10-27-titans-boland",
+        "Role": ""
       },
       {
         "Date": "2013/10/26",
@@ -409,7 +411,8 @@
         "Batting": "17 (28)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-26-titans-dolphins"
+        "Match_Slug": "2013-10-26-titans-dolphins",
+        "Role": ""
       },
       {
         "Date": "2013/10/13",
@@ -417,7 +420,8 @@
         "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2013-10-13-titans-eastern-storm"
+        "Match_Slug": "2013-10-13-titans-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2013/10/06",
@@ -425,7 +429,8 @@
         "Batting": "–",
         "Bowling": "1/11",
         "Fielding": "",
-        "Match_Slug": "2013-10-06-limpopo-lillies-titans"
+        "Match_Slug": "2013-10-06-limpopo-lillies-titans",
+        "Role": ""
       }
     ],
     "List A": [
@@ -435,7 +440,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2014-01-26-titans-rhinos"
+        "Match_Slug": "2014-01-26-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2014/01/12",
@@ -443,7 +449,8 @@
         "Batting": "9* (18)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-01-12-titans-limpopo-lillies"
+        "Match_Slug": "2014-01-12-titans-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/11/23",
@@ -451,7 +458,8 @@
         "Batting": "13 (23)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2013-11-23-limpopo-lillies-titans"
+        "Match_Slug": "2013-11-23-limpopo-lillies-titans",
+        "Role": ""
       },
       {
         "Date": "2013/11/16",
@@ -459,7 +467,8 @@
         "Batting": "5 (10)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-16-rhinos-titans"
+        "Match_Slug": "2013-11-16-rhinos-titans",
+        "Role": ""
       }
     ]
   },
@@ -626,6 +635,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/03/29",
       "team": "Titans",

@@ -247,7 +247,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-11-01-knights-limpopo-lillies"
+        "Match_Slug": "2025-11-01-knights-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/10/18",
@@ -255,7 +256,8 @@
         "Batting": "7 (25)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-18-rhinos-knights"
+        "Match_Slug": "2025-10-18-rhinos-knights",
+        "Role": ""
       }
     ],
     "T20": [
@@ -265,7 +267,8 @@
         "Batting": "13 (12)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-11-02-knights-limpopo-lillies"
+        "Match_Slug": "2025-11-02-knights-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2025/10/19",
@@ -273,7 +276,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2025-10-19-rhinos-knights"
+        "Match_Slug": "2025-10-19-rhinos-knights",
+        "Role": ""
       }
     ]
   },
@@ -361,6 +365,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/11/02",
       "team": "Knights",

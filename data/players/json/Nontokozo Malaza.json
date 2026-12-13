@@ -283,7 +283,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-02-27-rhinos-tuskers"
+        "Match_Slug": "2016-02-27-rhinos-tuskers",
+        "Role": ""
       },
       {
         "Date": "2016/01/23",
@@ -291,7 +292,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2016-01-23-eastern-storm-rhinos"
+        "Match_Slug": "2016-01-23-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2015/11/07",
@@ -299,7 +301,8 @@
         "Batting": "7 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-07-rhinos-dolphins"
+        "Match_Slug": "2015-11-07-rhinos-dolphins",
+        "Role": ""
       }
     ],
     "T20": [
@@ -309,7 +312,8 @@
         "Batting": "1* (1)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2017-01-15-titans-rhinos"
+        "Match_Slug": "2017-01-15-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2015/11/08",
@@ -317,7 +321,8 @@
         "Batting": "0* (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-08-rhinos-dolphins"
+        "Match_Slug": "2015-11-08-rhinos-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -441,6 +446,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2017/01/15",
       "team": "Rhinos",

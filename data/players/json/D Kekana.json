@@ -558,7 +558,8 @@
         "Batting": "0 (7)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2016-02-27-titans-knights"
+        "Match_Slug": "2016-02-27-titans-knights",
+        "Role": ""
       },
       {
         "Date": "2015/11/21",
@@ -566,7 +567,8 @@
         "Batting": "0* (2)",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2015-11-21-lions-titans"
+        "Match_Slug": "2015-11-21-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2015/11/07",
@@ -574,7 +576,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-11-07-titans-cobras"
+        "Match_Slug": "2015-11-07-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/04/11",
@@ -582,7 +585,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-04-11-titans-cobras"
+        "Match_Slug": "2015-04-11-titans-cobras",
+        "Role": ""
       },
       {
         "Date": "2015/04/08",
@@ -590,7 +594,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-04-08-warriors-titans"
+        "Match_Slug": "2015-04-08-warriors-titans",
+        "Role": ""
       },
       {
         "Date": "2015/04/07",
@@ -598,7 +603,8 @@
         "Batting": "–",
         "Bowling": "1/1",
         "Fielding": "",
-        "Match_Slug": "2015-04-07-knights-titans"
+        "Match_Slug": "2015-04-07-knights-titans",
+        "Role": ""
       },
       {
         "Date": "2015/03/07",
@@ -606,7 +612,8 @@
         "Batting": "0 (6)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-03-07-titans-boland"
+        "Match_Slug": "2015-03-07-titans-boland",
+        "Role": ""
       },
       {
         "Date": "2015/02/07",
@@ -614,7 +621,8 @@
         "Batting": "–",
         "Bowling": "0/17",
         "Fielding": "",
-        "Match_Slug": "2015-02-07-titans-dolphins"
+        "Match_Slug": "2015-02-07-titans-dolphins",
+        "Role": ""
       },
       {
         "Date": "2014/12/06",
@@ -622,7 +630,8 @@
         "Batting": "0* (4)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2014-12-06-titans-lions"
+        "Match_Slug": "2014-12-06-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2014/11/15",
@@ -630,7 +639,8 @@
         "Batting": "1 (8)",
         "Bowling": "0/31",
         "Fielding": "",
-        "Match_Slug": "2014-11-15-cobras-titans"
+        "Match_Slug": "2014-11-15-cobras-titans",
+        "Role": ""
       }
     ],
     "T20": [
@@ -640,7 +650,8 @@
         "Batting": "–",
         "Bowling": "0/12",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-11-22-lions-titans"
+        "Match_Slug": "2015-11-22-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2015/03/08",
@@ -648,7 +659,8 @@
         "Batting": "–",
         "Bowling": "1/14",
         "Fielding": "",
-        "Match_Slug": "2015-03-08-titans-boland"
+        "Match_Slug": "2015-03-08-titans-boland",
+        "Role": ""
       },
       {
         "Date": "2014/12/07",
@@ -656,7 +668,8 @@
         "Batting": "–",
         "Bowling": "0/10",
         "Fielding": "",
-        "Match_Slug": "2014-12-07-titans-lions"
+        "Match_Slug": "2014-12-07-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2014/11/16",
@@ -664,7 +677,8 @@
         "Batting": "2* (6)",
         "Bowling": "0/13",
         "Fielding": "",
-        "Match_Slug": "2014-11-16-cobras-titans"
+        "Match_Slug": "2014-11-16-cobras-titans",
+        "Role": ""
       }
     ]
   },
@@ -1017,6 +1031,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 7,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "15/16",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2016/02/27",
       "team": "Titans",

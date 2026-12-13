@@ -371,7 +371,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/28",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-rhinos-lions"
+        "Match_Slug": "2006-10-21-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2006/10/07",
@@ -379,7 +380,8 @@
         "Batting": "6 (19)",
         "Bowling": "0/26",
         "Fielding": "",
-        "Match_Slug": "2006-10-07-lions-dragons"
+        "Match_Slug": "2006-10-07-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2006/03/12",
@@ -387,7 +389,8 @@
         "Batting": "9 (23)",
         "Bowling": "2/15",
         "Fielding": "",
-        "Match_Slug": "2006-03-12-titans-lions"
+        "Match_Slug": "2006-03-12-titans-lions",
+        "Role": ""
       },
       {
         "Date": "2006/02/19",
@@ -395,7 +398,8 @@
         "Batting": "–",
         "Bowling": "1/6",
         "Fielding": "",
-        "Match_Slug": "2006-02-19-lions-titans"
+        "Match_Slug": "2006-02-19-lions-titans",
+        "Role": ""
       },
       {
         "Date": "2006/01/29",
@@ -403,7 +407,8 @@
         "Batting": "3* (17)",
         "Bowling": "2/12",
         "Fielding": "",
-        "Match_Slug": "2006-01-29-dragons-lions"
+        "Match_Slug": "2006-01-29-dragons-lions",
+        "Role": ""
       },
       {
         "Date": "2006/01/08",
@@ -411,7 +416,8 @@
         "Batting": "1 (20)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2006-01-08-dolphins-lions"
+        "Match_Slug": "2006-01-08-dolphins-lions",
+        "Role": ""
       },
       {
         "Date": "2005/10/09",
@@ -419,7 +425,8 @@
         "Batting": "2* (4)",
         "Bowling": "1/45",
         "Fielding": "",
-        "Match_Slug": "2005-10-09-lions-dolphins"
+        "Match_Slug": "2005-10-09-lions-dolphins",
+        "Role": ""
       }
     ]
   },
@@ -700,6 +707,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/10/21",
       "team": "Lions",

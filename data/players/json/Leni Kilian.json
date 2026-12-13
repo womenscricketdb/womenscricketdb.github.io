@@ -167,7 +167,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-02-05-limpopo-lillies-lions"
+        "Match_Slug": "2006-02-05-limpopo-lillies-lions",
+        "Role": ""
       },
       {
         "Date": "2005/11/13",
@@ -175,7 +176,8 @@
         "Batting": "3 (11)",
         "Bowling": "0/8",
         "Fielding": "",
-        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies"
+        "Match_Slug": "2005-11-13-rhinos-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -258,6 +260,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "05/06",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/02/05",
       "team": "Limpopo Lillies",

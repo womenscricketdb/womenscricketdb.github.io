@@ -415,7 +415,8 @@
         "Batting": "35 (34)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2022-03-12-limpopo-lillies-tuskers"
+        "Match_Slug": "2022-03-12-limpopo-lillies-tuskers",
+        "Role": "c, wk"
       },
       {
         "Date": "2022/02/19",
@@ -423,7 +424,8 @@
         "Batting": "75 (84)",
         "Bowling": "–",
         "Fielding": "2 st",
-        "Match_Slug": "2022-02-19-heat-limpopo-lillies"
+        "Match_Slug": "2022-02-19-heat-limpopo-lillies",
+        "Role": "c, wk"
       },
       {
         "Date": "2022/02/05",
@@ -431,7 +433,8 @@
         "Batting": "5 (10)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-02-05-limpopo-lillies-rhinos"
+        "Match_Slug": "2022-02-05-limpopo-lillies-rhinos",
+        "Role": "c, wk"
       },
       {
         "Date": "2022/01/22",
@@ -439,7 +442,8 @@
         "Batting": "37 (59)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-01-22-knights-limpopo-lillies"
+        "Match_Slug": "2022-01-22-knights-limpopo-lillies",
+        "Role": "wk"
       },
       {
         "Date": "2021/03/07",
@@ -447,7 +451,8 @@
         "Batting": "0 (3)",
         "Bowling": "–",
         "Fielding": "2 st",
-        "Match_Slug": "2021-03-07-limpopo-lillies-heat"
+        "Match_Slug": "2021-03-07-limpopo-lillies-heat",
+        "Role": "wk"
       },
       {
         "Date": "2021/03/06",
@@ -455,7 +460,8 @@
         "Batting": "–",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2021-03-06-eastern-storm-limpopo-lillies"
+        "Match_Slug": "2021-03-06-eastern-storm-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2021/03/05",
@@ -463,7 +469,8 @@
         "Batting": "–",
         "Bowling": "1/29",
         "Fielding": "",
-        "Match_Slug": "2021-03-05-limpopo-lillies-rhinos"
+        "Match_Slug": "2021-03-05-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -473,7 +480,8 @@
         "Batting": "10 (10)",
         "Bowling": "–",
         "Fielding": "2 ct",
-        "Match_Slug": "2022-03-13-limpopo-lillies-tuskers"
+        "Match_Slug": "2022-03-13-limpopo-lillies-tuskers",
+        "Role": "c, wk"
       },
       {
         "Date": "2022/02/20",
@@ -481,7 +489,8 @@
         "Batting": "57* (53)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2022-02-20-heat-limpopo-lillies"
+        "Match_Slug": "2022-02-20-heat-limpopo-lillies",
+        "Role": "c, wk"
       },
       {
         "Date": "2022/02/06",
@@ -489,7 +498,8 @@
         "Batting": "42* (41)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-02-06-limpopo-lillies-rhinos"
+        "Match_Slug": "2022-02-06-limpopo-lillies-rhinos",
+        "Role": "c, wk"
       }
     ]
   },
@@ -703,6 +713,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 4,
+        "captain": 3
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 3,
+        "captain": 3
+      }
+    ],
     "latest": {
       "date": "2022/03/13",
       "team": "Limpopo Lillies",

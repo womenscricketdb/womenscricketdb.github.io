@@ -317,7 +317,8 @@
         "Batting": "0 (1)",
         "Bowling": "2/91",
         "Fielding": "",
-        "Match_Slug": "2022-03-19-knights-rhinos"
+        "Match_Slug": "2022-03-19-knights-rhinos",
+        "Role": ""
       },
       {
         "Date": "2021/03/07",
@@ -325,7 +326,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2021-03-07-eastern-storm-rhinos"
+        "Match_Slug": "2021-03-07-eastern-storm-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -335,7 +337,8 @@
         "Batting": "5* (18)",
         "Bowling": "1/16",
         "Fielding": "",
-        "Match_Slug": "2022-03-27-rhinos-heat"
+        "Match_Slug": "2022-03-27-rhinos-heat",
+        "Role": ""
       },
       {
         "Date": "2022/03/20",
@@ -343,7 +346,8 @@
         "Batting": "0* (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2022-03-20-knights-rhinos"
+        "Match_Slug": "2022-03-20-knights-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -486,6 +490,29 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "20/21",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2022/03/27",
       "team": "Rhinos",

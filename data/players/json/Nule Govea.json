@@ -363,7 +363,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-24-cobras-dragons"
+        "Match_Slug": "2018-02-24-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/02/17",
@@ -371,7 +372,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2018-02-17-lions-dragons"
+        "Match_Slug": "2018-02-17-lions-dragons",
+        "Role": ""
       },
       {
         "Date": "2017/02/11",
@@ -379,7 +381,8 @@
         "Batting": "13 (41)",
         "Bowling": "0/9",
         "Fielding": "1 ct",
-        "Match_Slug": "2017-02-11-dragons-knights"
+        "Match_Slug": "2017-02-11-dragons-knights",
+        "Role": ""
       }
     ],
     "T20": [
@@ -389,7 +392,8 @@
         "Batting": "6 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2018-02-25-cobras-dragons"
+        "Match_Slug": "2018-02-25-cobras-dragons",
+        "Role": ""
       },
       {
         "Date": "2018/01/28",
@@ -397,7 +401,8 @@
         "Batting": "5 (9)",
         "Bowling": "1/7",
         "Fielding": "",
-        "Match_Slug": "2018-01-28-knights-dragons"
+        "Match_Slug": "2018-01-28-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2017/02/12",
@@ -405,7 +410,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2017-02-12-dragons-knights"
+        "Match_Slug": "2017-02-12-dragons-knights",
+        "Role": ""
       }
     ]
   },
@@ -568,6 +574,36 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "16/17",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "17/18",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2018/02/25",
       "team": "Dragons",

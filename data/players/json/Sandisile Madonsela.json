@@ -253,7 +253,8 @@
         "Batting": "8 (41)",
         "Bowling": "1/30",
         "Fielding": "",
-        "Match_Slug": "2010-10-10-rhinos-eastern-storm"
+        "Match_Slug": "2010-10-10-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2010/01/10",
@@ -261,7 +262,8 @@
         "Batting": "0 (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-01-10-rhinos-titans"
+        "Match_Slug": "2010-01-10-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2009/11/01",
@@ -269,7 +271,8 @@
         "Batting": "0* (2)",
         "Bowling": "1/12",
         "Fielding": "",
-        "Match_Slug": "2009-11-01-rhinos-lions"
+        "Match_Slug": "2009-11-01-rhinos-lions",
+        "Role": ""
       }
     ]
   },
@@ -406,6 +409,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "09/10",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2010/10/10",
       "team": "Rhinos",

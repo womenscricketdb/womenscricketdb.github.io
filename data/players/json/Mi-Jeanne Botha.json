@@ -548,7 +548,8 @@
         "Batting": "5 (18)",
         "Bowling": "2/31",
         "Fielding": "",
-        "Match_Slug": "2026-03-08-badgers-titans"
+        "Match_Slug": "2026-03-08-badgers-titans",
+        "Role": ""
       },
       {
         "Date": "2026/02/22",
@@ -556,7 +557,8 @@
         "Batting": "3 (3)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2026-02-22-dragons-badgers"
+        "Match_Slug": "2026-02-22-dragons-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/02/15",
@@ -564,7 +566,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-15-lions-badgers"
+        "Match_Slug": "2026-02-15-lions-badgers",
+        "Role": "wk"
       },
       {
         "Date": "2026/02/08",
@@ -572,7 +575,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-08-cobras-badgers"
+        "Match_Slug": "2026-02-08-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2025/03/09",
@@ -580,7 +584,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/9",
         "Fielding": "",
-        "Match_Slug": "2025-03-09-cobras-badgers"
+        "Match_Slug": "2025-03-09-cobras-badgers",
+        "Role": ""
       },
       {
         "Date": "2024/11/17",
@@ -588,7 +593,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2024-11-17-dolphins-badgers"
+        "Match_Slug": "2024-11-17-dolphins-badgers",
+        "Role": ""
       }
     ],
     "List A": [
@@ -598,7 +604,8 @@
         "Batting": "3 (5)",
         "Bowling": "0/18",
         "Fielding": "",
-        "Match_Slug": "2026-02-28-badgers-dolphins"
+        "Match_Slug": "2026-02-28-badgers-dolphins",
+        "Role": ""
       },
       {
         "Date": "2026/02/21",
@@ -606,7 +613,8 @@
         "Batting": "2* (2)",
         "Bowling": "0/32",
         "Fielding": "",
-        "Match_Slug": "2026-02-21-dragons-badgers"
+        "Match_Slug": "2026-02-21-dragons-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/02/14",
@@ -614,7 +622,8 @@
         "Batting": "25 (56)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2026-02-14-lions-badgers"
+        "Match_Slug": "2026-02-14-lions-badgers",
+        "Role": ""
       },
       {
         "Date": "2026/02/07",
@@ -622,7 +631,8 @@
         "Batting": "18 (85)",
         "Bowling": "0/10",
         "Fielding": "1 ct",
-        "Match_Slug": "2026-02-07-cobras-badgers"
+        "Match_Slug": "2026-02-07-cobras-badgers",
+        "Role": ""
       }
     ]
   },
@@ -897,6 +907,29 @@
       "field": "1 ct"
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "25/26",
+        "format": "T20",
+        "matches": 4,
+        "keeper": 1,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2026/03/08",
       "team": "Badgers",

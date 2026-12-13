@@ -518,7 +518,8 @@
         "Batting": "0 (0)",
         "Bowling": "0/21",
         "Fielding": "",
-        "Match_Slug": "2013-02-24-rhinos-lions"
+        "Match_Slug": "2013-02-24-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2013/02/17",
@@ -526,7 +527,8 @@
         "Batting": "0 (3)",
         "Bowling": "1/43",
         "Fielding": "",
-        "Match_Slug": "2013-02-17-titans-rhinos"
+        "Match_Slug": "2013-02-17-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2013/01/26",
@@ -534,7 +536,8 @@
         "Batting": "0 (7)",
         "Bowling": "0/23",
         "Fielding": "",
-        "Match_Slug": "2013-01-26-lions-rhinos"
+        "Match_Slug": "2013-01-26-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2013/01/13",
@@ -542,7 +545,8 @@
         "Batting": "10 (0)",
         "Bowling": "0/15",
         "Fielding": "",
-        "Match_Slug": "2013-01-13-rhinos-titans"
+        "Match_Slug": "2013-01-13-rhinos-titans",
+        "Role": ""
       },
       {
         "Date": "2012/01/15",
@@ -550,7 +554,8 @@
         "Batting": "7 (25)",
         "Bowling": "1/38",
         "Fielding": "",
-        "Match_Slug": "2012-01-15-titans-rhinos"
+        "Match_Slug": "2012-01-15-titans-rhinos",
+        "Role": ""
       },
       {
         "Date": "2011/10/09",
@@ -558,7 +563,8 @@
         "Batting": "1 (7)",
         "Bowling": "2/16",
         "Fielding": "",
-        "Match_Slug": "2011-10-09-eastern-storm-rhinos"
+        "Match_Slug": "2011-10-09-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2011/03/26",
@@ -566,7 +572,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/17",
         "Fielding": "",
-        "Match_Slug": "2011-03-26-eastern-storm-rhinos"
+        "Match_Slug": "2011-03-26-eastern-storm-rhinos",
+        "Role": ""
       },
       {
         "Date": "2011/02/27",
@@ -574,7 +581,8 @@
         "Batting": "1 (0)",
         "Bowling": "0/25",
         "Fielding": "",
-        "Match_Slug": "2011-02-27-rhinos-lions"
+        "Match_Slug": "2011-02-27-rhinos-lions",
+        "Role": ""
       },
       {
         "Date": "2011/02/12",
@@ -582,7 +590,8 @@
         "Batting": "1 (12)",
         "Bowling": "0/33",
         "Fielding": "",
-        "Match_Slug": "2011-02-12-rhinos-limpopo-lillies"
+        "Match_Slug": "2011-02-12-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2011/01/29",
@@ -590,7 +599,8 @@
         "Batting": "3 (12)",
         "Bowling": "0/61",
         "Fielding": "1 ct",
-        "Match_Slug": "2011-01-29-lions-rhinos"
+        "Match_Slug": "2011-01-29-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2010/11/06",
@@ -598,7 +608,8 @@
         "Batting": "–",
         "Bowling": "3/28",
         "Fielding": "",
-        "Match_Slug": "2010-11-06-limpopo-lillies-rhinos"
+        "Match_Slug": "2010-11-06-limpopo-lillies-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -608,7 +619,8 @@
         "Batting": "0 (2)",
         "Bowling": "0/24",
         "Fielding": "",
-        "Match_Slug": "2013-09-28-rhinos-lions"
+        "Match_Slug": "2013-09-28-rhinos-lions",
+        "Role": ""
       }
     ]
   },
@@ -1063,6 +1075,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 5,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "List A",
+        "matches": 4,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/09/28",
       "team": "Rhinos",

@@ -231,7 +231,8 @@
         "Batting": "7 (40)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-02-29-warriors-iinyathi"
+        "Match_Slug": "2020-02-29-warriors-iinyathi",
+        "Role": ""
       },
       {
         "Date": "2020/02/01",
@@ -239,7 +240,8 @@
         "Batting": "19 (29)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-02-01-warriors-kei"
+        "Match_Slug": "2020-02-01-warriors-kei",
+        "Role": ""
       }
     ],
     "T20": [
@@ -249,7 +251,8 @@
         "Batting": "–",
         "Bowling": "2/1",
         "Fielding": "",
-        "Match_Slug": "2020-02-02-warriors-kei"
+        "Match_Slug": "2020-02-02-warriors-kei",
+        "Role": ""
       }
     ]
   },
@@ -338,6 +341,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2020/02/29",
       "team": "Warriors",

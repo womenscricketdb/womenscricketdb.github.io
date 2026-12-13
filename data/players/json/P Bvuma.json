@@ -325,7 +325,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/12",
         "Fielding": "",
-        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies"
+        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2013/10/05",
@@ -333,7 +334,8 @@
         "Batting": "1 (6)",
         "Bowling": "0/28",
         "Fielding": "",
-        "Match_Slug": "2013-10-05-dragons-limpopo-lillies"
+        "Match_Slug": "2013-10-05-dragons-limpopo-lillies",
+        "Role": ""
       }
     ],
     "List A": [
@@ -343,7 +345,8 @@
         "Batting": "2 (19)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-15-tuskers-limpopo-lillies"
+        "Match_Slug": "2014-11-15-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2014/02/08",
@@ -351,7 +354,8 @@
         "Batting": "0 (1)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-02-08-limpopo-lillies-eastern-storm"
+        "Match_Slug": "2014-02-08-limpopo-lillies-eastern-storm",
+        "Role": ""
       }
     ]
   },
@@ -506,6 +510,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2014/11/30",
       "team": "Limpopo Lillies",

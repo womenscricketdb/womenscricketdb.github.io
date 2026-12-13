@@ -270,7 +270,8 @@
         "Batting": "3 (8)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2022-02-06-warriors-kei"
+        "Match_Slug": "2022-02-06-warriors-kei",
+        "Role": ""
       }
     ],
     "List A": [
@@ -280,7 +281,8 @@
         "Batting": "0 (1)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2022-02-19-badgers-kei"
+        "Match_Slug": "2022-02-19-badgers-kei",
+        "Role": "c"
       }
     ]
   },
@@ -389,6 +391,22 @@
     },
     "div1": null,
     "same": false,
+    "seasons": [
+      {
+        "season": "21/22",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "21/22",
+        "format": "List A",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 1
+      }
+    ],
     "latest": {
       "date": "2022/02/19",
       "team": "Kei",

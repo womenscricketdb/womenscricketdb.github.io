@@ -156,7 +156,8 @@
         "Batting": "1 (13)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-22-dolphins-limpopo-lillies"
+        "Match_Slug": "2006-10-22-dolphins-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2006/10/21",
@@ -164,7 +165,8 @@
         "Batting": "3 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies"
+        "Match_Slug": "2006-10-21-tuskers-limpopo-lillies",
+        "Role": ""
       }
     ]
   },
@@ -246,6 +248,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2006/10/22",
       "team": "Limpopo Lillies",

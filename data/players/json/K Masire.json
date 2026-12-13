@@ -139,7 +139,8 @@
         "Batting": "0* (4)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2011-01-15-knights-dragons"
+        "Match_Slug": "2011-01-15-knights-dragons",
+        "Role": ""
       },
       {
         "Date": "2010/11/07",
@@ -147,7 +148,8 @@
         "Batting": "0 (9)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2010-11-07-tuskers-dragons"
+        "Match_Slug": "2010-11-07-tuskers-dragons",
+        "Role": ""
       }
     ]
   },
@@ -229,6 +231,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "10/11",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2011/01/15",
       "team": "Dragons",

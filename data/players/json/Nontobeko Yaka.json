@@ -643,7 +643,8 @@
         "Batting": "–",
         "Bowling": "1/27",
         "Fielding": "",
-        "Match_Slug": "2025-01-26-eastern-storm-tuskers"
+        "Match_Slug": "2025-01-26-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2024/11/17",
@@ -651,7 +652,8 @@
         "Batting": "–",
         "Bowling": "2/19",
         "Fielding": "",
-        "Match_Slug": "2024-11-17-tuskers-rhinos"
+        "Match_Slug": "2024-11-17-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/11/10",
@@ -659,7 +661,8 @@
         "Batting": "2* (1)",
         "Bowling": "1/18",
         "Fielding": "",
-        "Match_Slug": "2024-11-10-tuskers-limpopo-lillies"
+        "Match_Slug": "2024-11-10-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2020/03/08",
@@ -667,7 +670,8 @@
         "Batting": "6 (17)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2020-03-08-dolphins-cobras"
+        "Match_Slug": "2020-03-08-dolphins-cobras",
+        "Role": "wk"
       }
     ],
     "List A": [
@@ -677,7 +681,8 @@
         "Batting": "4* (13)",
         "Bowling": "1/27",
         "Fielding": "",
-        "Match_Slug": "2025-04-02-warriors-tuskers"
+        "Match_Slug": "2025-04-02-warriors-tuskers",
+        "Role": ""
       },
       {
         "Date": "2025/04/01",
@@ -685,7 +690,8 @@
         "Batting": "–",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2025-04-01-iinyathi-tuskers"
+        "Match_Slug": "2025-04-01-iinyathi-tuskers",
+        "Role": ""
       },
       {
         "Date": "2025/03/31",
@@ -693,7 +699,8 @@
         "Batting": "0 (3)",
         "Bowling": "3/38",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-31-boland-tuskers"
+        "Match_Slug": "2025-03-31-boland-tuskers",
+        "Role": ""
       },
       {
         "Date": "2025/03/30",
@@ -701,7 +708,8 @@
         "Batting": "4* (17)",
         "Bowling": "0/22",
         "Fielding": "",
-        "Match_Slug": "2025-03-30-tuskers-heat"
+        "Match_Slug": "2025-03-30-tuskers-heat",
+        "Role": ""
       },
       {
         "Date": "2025/03/29",
@@ -709,7 +717,8 @@
         "Batting": "–",
         "Bowling": "0/16",
         "Fielding": "1 ct",
-        "Match_Slug": "2025-03-29-kei-tuskers"
+        "Match_Slug": "2025-03-29-kei-tuskers",
+        "Role": ""
       },
       {
         "Date": "2025/01/25",
@@ -717,7 +726,8 @@
         "Batting": "1 (4)",
         "Bowling": "0/39",
         "Fielding": "",
-        "Match_Slug": "2025-01-25-eastern-storm-tuskers"
+        "Match_Slug": "2025-01-25-eastern-storm-tuskers",
+        "Role": ""
       },
       {
         "Date": "2024/11/16",
@@ -725,7 +735,8 @@
         "Batting": "0 (2)",
         "Bowling": "2/19",
         "Fielding": "",
-        "Match_Slug": "2024-11-16-tuskers-rhinos"
+        "Match_Slug": "2024-11-16-tuskers-rhinos",
+        "Role": ""
       },
       {
         "Date": "2024/11/09",
@@ -733,7 +744,8 @@
         "Batting": "0* (0)",
         "Bowling": "2/52",
         "Fielding": "",
-        "Match_Slug": "2024-11-09-tuskers-limpopo-lillies"
+        "Match_Slug": "2024-11-09-tuskers-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2024/10/12",
@@ -741,7 +753,8 @@
         "Batting": "0 (1)",
         "Bowling": "0/55",
         "Fielding": "",
-        "Match_Slug": "2024-10-12-dragons-tuskers"
+        "Match_Slug": "2024-10-12-dragons-tuskers",
+        "Role": ""
       }
     ]
   },
@@ -1172,6 +1185,29 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "19/20",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 1,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "List A",
+        "matches": 9,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "24/25",
+        "format": "T20",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2025/04/02",
       "team": "Tuskers",

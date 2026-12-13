@@ -391,7 +391,8 @@
         "Batting": "2 (20)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2015-01-17-rhinos-eastern-storm"
+        "Match_Slug": "2015-01-17-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2014/11/29",
@@ -399,7 +400,8 @@
         "Batting": "5 (7)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-29-rhinos-limpopo-lillies"
+        "Match_Slug": "2014-11-29-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/02/11",
@@ -407,7 +409,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2012-02-11-rhinos-limpopo-lillies"
+        "Match_Slug": "2012-02-11-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/01/15",
@@ -415,7 +418,8 @@
         "Batting": "0 (7)",
         "Bowling": "1/15",
         "Fielding": "",
-        "Match_Slug": "2012-01-15-titans-rhinos"
+        "Match_Slug": "2012-01-15-titans-rhinos",
+        "Role": ""
       }
     ],
     "T20": [
@@ -425,7 +429,8 @@
         "Batting": "0 (12)",
         "Bowling": "–",
         "Fielding": "1 ct",
-        "Match_Slug": "2015-01-18-rhinos-eastern-storm"
+        "Match_Slug": "2015-01-18-rhinos-eastern-storm",
+        "Role": ""
       },
       {
         "Date": "2014/11/30",
@@ -433,7 +438,8 @@
         "Batting": "3* (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies"
+        "Match_Slug": "2014-11-30-rhinos-limpopo-lillies",
+        "Role": ""
       },
       {
         "Date": "2012/10/07",
@@ -441,7 +447,8 @@
         "Batting": "0* (6)",
         "Bowling": "0/11",
         "Fielding": "",
-        "Match_Slug": "2012-10-07-lions-rhinos"
+        "Match_Slug": "2012-10-07-lions-rhinos",
+        "Role": ""
       }
     ]
   },
@@ -650,6 +657,36 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "11/12",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "12/13",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "14/15",
+        "format": "T20",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2015/01/18",
       "team": "Rhinos",

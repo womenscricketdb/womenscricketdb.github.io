@@ -205,7 +205,8 @@
         "Batting": "–",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-10-12-knights-dolphins"
+        "Match_Slug": "2013-10-12-knights-dolphins",
+        "Role": ""
       }
     ],
     "List A": [
@@ -215,7 +216,8 @@
         "Batting": "0 (5)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2013-11-10-dolphins-knights"
+        "Match_Slug": "2013-11-10-dolphins-knights",
+        "Role": ""
       },
       {
         "Date": "2013/11/09",
@@ -223,7 +225,8 @@
         "Batting": "0 (7)",
         "Bowling": "0/19",
         "Fielding": "",
-        "Match_Slug": "2013-11-09-tuskers-knights"
+        "Match_Slug": "2013-11-09-tuskers-knights",
+        "Role": ""
       }
     ]
   },
@@ -318,6 +321,22 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "13/14",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
+      {
+        "season": "13/14",
+        "format": "List A",
+        "matches": 2,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2013/11/10",
       "team": "Knights",

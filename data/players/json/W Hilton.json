@@ -167,7 +167,8 @@
         "Batting": "0 (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-03-17-lions-rhinos"
+        "Match_Slug": "2007-03-17-lions-rhinos",
+        "Role": ""
       },
       {
         "Date": "2007/03/10",
@@ -175,7 +176,8 @@
         "Batting": "2* (11)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-03-10-tuskers-lions"
+        "Match_Slug": "2007-03-10-tuskers-lions",
+        "Role": ""
       },
       {
         "Date": "2007/02/03",
@@ -183,7 +185,8 @@
         "Batting": "0 (0)",
         "Bowling": "–",
         "Fielding": "",
-        "Match_Slug": "2007-02-03-limpopo-lillies-lions"
+        "Match_Slug": "2007-02-03-limpopo-lillies-lions",
+        "Role": ""
       }
     ]
   },
@@ -283,6 +286,15 @@
       "field": null
     },
     "same": true,
+    "seasons": [
+      {
+        "season": "06/07",
+        "format": "List A",
+        "matches": 3,
+        "keeper": 0,
+        "captain": 0
+      }
+    ],
     "latest": {
       "date": "2007/03/17",
       "team": "Lions",
