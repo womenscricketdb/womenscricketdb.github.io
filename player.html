@@ -183,6 +183,28 @@
             return o;
         });
     }
+    /** Column order for the Career, Season by Season and Career Prog tables, most important first: what the row
+     *  is about, then the headline stats (runs / wickets, best, average, rates, milestones), then the supporting
+     *  numbers (not outs, boundaries, overs, maidens, runs conceded). Unlisted columns go last, in their own order. */
+    const COLUMN_ORDER = {
+        batting: ["Format", "Season", "Teams", "Matches", "Innings", "Date", "Opposition",
+                  "Runs", "High Score", "Highest Score", "Average", "Strike-Rate", "Strike Rate", "100s", "50s", "50+",
+                  "4s", "6s", "0s", "Not Out"],
+        bowling: ["Format", "Season", "Teams", "Matches", "Innings", "Date", "Opposition",
+                  "Wickets", "Best Figures", "BBI", "Average", "Economy", "Strike-Rate", "3-fors", "4 Wickets", "5 Wickets", "5-fors",
+                  "Overs", "Maidens", "Runs"],
+    };
+    /** Bowling columns where low is good: the first click on the header puts the best at the top. */
+    const LOWER_IS_BETTER = { batting: [], bowling: ["Average", "Economy", "Strike-Rate", "Strike Rate"] };
+    function orderColumns(rows, discipline) {
+        const order = COLUMN_ORDER[discipline];
+        return (rows || []).map(r => {
+            const o = {};
+            order.forEach(k => { if (k in r) o[k] = r[k]; });
+            Object.keys(r).forEach(k => { if (!(k in o)) o[k] = r[k]; });
+            return o;
+        });
+    }
     /** Career rows: the highest score gets its not-out star back from the Top 5 innings (same format, same runs). */
     function starHighScores(career, top5) {
         if (!career || !top5) return career;
@@ -282,7 +304,7 @@
      * apart, rather than being hidden behind a filter as it is everywhere
      * else on the site.
      */
-    function renderFormatColumnSubtable(container, title, rows) {
+    function renderFormatColumnSubtable(container, title, rows, lowerIsBetterCols = []) {
         if (!rows || !rows.length) return;
         if (title) {
             const heading = document.createElement("div");
@@ -292,11 +314,11 @@
         }
         const tableRoot = document.createElement("div");
         container.appendChild(tableRoot);
-        WCA_TABLE.render(tableRoot, rows, { compact: true, showStampColumns: true, noFilters: true });
+        WCA_TABLE.render(tableRoot, rows, { compact: true, showStampColumns: true, noFilters: true, lowerIsBetterCols });
     }
 
     /** Top 5-style subtable: split into one table per format, format column dropped. */
-    function renderSplitByFormat(container, title, rows) {
+    function renderSplitByFormat(container, title, rows, lowerIsBetterCols = []) {
         if (!rows || !rows.length) return;
         const formats = Array.from(new Set(rows.map(r => r.Format).filter(Boolean)));
         formats.forEach(fmt => {
@@ -310,6 +332,7 @@
             container.appendChild(tableRoot);
             WCA_TABLE.render(tableRoot, subset, {
                 compact: true,
+                lowerIsBetterCols,
                 linkMatchDate: true,
                 matchDateLink: { index: matchLookupIndex || {} },
             });
@@ -347,17 +370,18 @@
         });
     }
 
-    function renderBattingBowlingSection(containerId, sectionData) {
+    function renderBattingBowlingSection(containerId, sectionData, discipline) {
         const container = document.getElementById(containerId);
         if (!WCA.hasData(sectionData)) {
             container.innerHTML = `<div class="wca-empty-state">No data recorded for this section.</div>`;
             return;
         }
+        const lowerIsBetterCols = LOWER_IS_BETTER[discipline];
         const listAFirst = rows => (rows || []).slice().sort((a, b) => (a.Format === "List A" ? 0 : 1) - (b.Format === "List A" ? 0 : 1));
-        renderFormatColumnSubtable(container, "Career", tidyRows(starHighScores(sectionData.career, sectionData.top5)));
-        renderSplitByFormat(container, "Top 5 Innings", tidyRows(listAFirst(sectionData.top5)));
-        WCA_TABLE.renderFormatToggleTable(container, "By Opposition", tidyRows(listAFirst(sectionData.byOpposition)), { compact: true });
-        WCA_TABLE.renderFormatToggleTable(container, "By Venue", tidyRows(listAFirst(sectionData.byVenue)), { compact: true });
+        renderFormatColumnSubtable(container, "Career", orderColumns(tidyRows(starHighScores(sectionData.career, sectionData.top5)), discipline), lowerIsBetterCols);
+        renderSplitByFormat(container, "Top 5 Innings", tidyRows(listAFirst(sectionData.top5)), lowerIsBetterCols);
+        WCA_TABLE.renderFormatToggleTable(container, "By Opposition", tidyRows(listAFirst(sectionData.byOpposition)), { compact: true, lowerIsBetterCols });
+        WCA_TABLE.renderFormatToggleTable(container, "By Venue", tidyRows(listAFirst(sectionData.byVenue)), { compact: true, lowerIsBetterCols });
     }
 
     function renderMiscSection(containerId, sectionData) {
@@ -386,8 +410,8 @@
      * drops the seasons she didn't bowl in at all, so what's left is real.
      */
     function renderSeasonTab(container, data) {
-        const battingRows = (data.batting && data.batting.bySeason) || [];
-        const bowlingRows = (data.bowling && data.bowling.bySeason) || [];
+        const battingRows = orderColumns(data.batting && data.batting.bySeason, "batting");
+        const bowlingRows = orderColumns(data.bowling && data.bowling.bySeason, "bowling");
 
         if (!battingRows.length && !bowlingRows.length) {
             container.innerHTML = `<div class="wca-empty-state">No season-by-season data recorded for this player.</div>`;
@@ -416,7 +440,7 @@
             WCA_TABLE.renderChartableTable(container, "Batting", battingRows, tableOpts, chartOpts);
         }
         if (bowlingRows.length) {
-            WCA_TABLE.renderChartableTable(container, "Bowling", bowlingRows, tableOpts, chartOpts);
+            WCA_TABLE.renderChartableTable(container, "Bowling", bowlingRows, { ...tableOpts, lowerIsBetterCols: LOWER_IS_BETTER.bowling }, chartOpts);
         }
         // matches as wicketkeeper / captain per season (profile.seasons, gen_player_profile.py), only for
         // players who ever kept or captained
@@ -445,8 +469,8 @@
      */
     function renderProgressionTab(container, data) {
         // List A and T20 only: a combined progression mixes two formats with different scoring
-        const battingRows = ((data.progression && data.progression.batting) || []).filter(r => r.Format !== "OVERALL");
-        const bowlingRows = ((data.progression && data.progression.bowling) || []).filter(r => r.Format !== "OVERALL");
+        const battingRows = orderColumns(((data.progression && data.progression.batting) || []).filter(r => r.Format !== "OVERALL"), "batting");
+        const bowlingRows = orderColumns(((data.progression && data.progression.bowling) || []).filter(r => r.Format !== "OVERALL"), "bowling");
 
         if (!battingRows.length && !bowlingRows.length) {
             container.innerHTML = `<div class="wca-empty-state">No career progression data recorded for this player.</div>`;
@@ -471,7 +495,7 @@
             WCA_TABLE.renderChartableTable(container, "Batting", battingRows, tableOpts, chartOpts);
         }
         if (bowlingRows.length) {
-            WCA_TABLE.renderChartableTable(container, "Bowling", bowlingRows, tableOpts, chartOpts);
+            WCA_TABLE.renderChartableTable(container, "Bowling", bowlingRows, { ...tableOpts, lowerIsBetterCols: LOWER_IS_BETTER.bowling }, chartOpts);
         }
     }
 
@@ -753,8 +777,8 @@
             tabContent.appendChild(pane);
         });
 
-        if (tabs.some(t => t.id === "batting")) renderBattingBowlingSection("content-batting", data.batting);
-        if (tabs.some(t => t.id === "bowling")) renderBattingBowlingSection("content-bowling", data.bowling);
+        if (tabs.some(t => t.id === "batting")) renderBattingBowlingSection("content-batting", data.batting, "batting");
+        if (tabs.some(t => t.id === "bowling")) renderBattingBowlingSection("content-bowling", data.bowling, "bowling");
         if (tabs.some(t => t.id === "season")) renderSeasonTab(document.getElementById("content-season"), data);
         if (tabs.some(t => t.id === "progression")) renderProgressionTab(document.getElementById("content-progression"), data);
         if (tabs.some(t => t.id === "misc")) renderMiscSection("content-misc", data.misc);

@@ -238,7 +238,9 @@ const WCA_TABLE = (() => {
     function sortValue(key, raw) {
         if (raw === null || raw === undefined) return null;
         const val = String(raw).trim();
-        if (val === "" || val === "-") return null;
+        // "–" is how the player Matches tab writes "did not bat / bowl". Left as text, a single one turned the
+        // whole column into a text sort (0, 1, 11, 115, 12 ...).
+        if (val === "" || val === "-" || val === "–") return null;
 
         // Full dates ("2012/10/14") sort as one yyyymmdd number. Without this
         // they fell through to parseFloat() below, which reads only the
@@ -250,12 +252,17 @@ const WCA_TABLE = (() => {
         if (dm) return Number(dm[1]) * 10000 + Number(dm[2]) * 100 + Number(dm[3]);
 
         // Bowling figures like "3/24", sort by wickets first, runs second.
-        if (/^BBI$|Best.?Bowl/i.test(key) && val.includes("/")) {
+        if (/^BBI$|Best.?Bowl|Figures|^Bowling$/i.test(key) && val.includes("/")) {
             const parts = val.split("/");
             if (parts.length === 2) {
                 const w = parseInt(parts[0], 10), r = parseInt(parts[1], 10);
                 if (!isNaN(w) && !isNaN(r)) return (w * 10000) - r;
             }
+        }
+
+        // Fielding like "2 ct, 1 st", sort by total dismissals.
+        if (key === "Fielding" && /^\d+ (ct|st)(, \d+ (ct|st))*$/.test(val)) {
+            return val.match(/\d+/g).reduce((sum, n) => sum + Number(n), 0);
         }
 
         // Not-out scores like "78*", sort fractionally above the plain score.
