@@ -9,7 +9,6 @@
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-    <link rel="canonical" href="https://womenscricketdb.github.io/venue.html">
     <meta name="description" content="Scoring history and records for South African women's domestic cricket venues.">
 
     <meta property="og:type" content="website">
@@ -97,6 +96,12 @@
     const E = WCA_ENTITY, esc = E.esc;
     const params = new URLSearchParams(location.search);
     const venueName = params.get("name") || "";
+    if (venueName) {
+        const canon = document.createElement("link");
+        canon.rel = "canonical";
+        canon.href = "https://womenscricketdb.github.io/venue?name=" + encodeURIComponent(venueName);
+        document.head.appendChild(canon);
+    }
     let fmt = "List A";
     let data = null;
 

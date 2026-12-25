@@ -9,7 +9,6 @@
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-    <link rel="canonical" href="https://womenscricketdb.github.io/match.html">
     <meta name="description" content="Match summaries derived from ball-by-ball archive data for South African women's domestic cricket.">
 
     <meta property="og:type" content="website">
@@ -337,6 +336,12 @@
     async function load() {
         const params = new URLSearchParams(location.search);
         const slug = params.get("slug");
+        if (slug) {
+            const canon = document.createElement("link");
+            canon.rel = "canonical";
+            canon.href = "https://womenscricketdb.github.io/match?slug=" + encodeURIComponent(slug);
+            document.head.appendChild(canon);
+        }
         const body = document.getElementById("matchBody");
 
         if (!slug) {

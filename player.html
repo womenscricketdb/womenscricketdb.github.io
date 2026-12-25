@@ -9,7 +9,6 @@
     <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-    <link rel="canonical" href="https://womenscricketdb.github.io/player.html">
     <meta name="description" content="Career batting, bowling and fielding statistics for South African women's domestic cricket players.">
 
     <meta property="og:type" content="website">
@@ -129,6 +128,12 @@
 
     const params = new URLSearchParams(location.search);
     const playerName = params.get("name") || "";
+    if (playerName) {
+        const canon = document.createElement("link");
+        canon.rel = "canonical";
+        canon.href = "https://womenscricketdb.github.io/player?name=" + encodeURIComponent(playerName);
+        document.head.appendChild(canon);
+    }
 
     document.getElementById("playerName").textContent = playerName || "Unknown player";
     document.getElementById("crumbName").textContent = playerName || "Unknown";
