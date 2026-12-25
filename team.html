@@ -113,6 +113,17 @@
     WCA_NAV.renderFooter();
 
     const E = WCA_ENTITY, esc = E.esc;
+
+    function wcaNoindex() {
+        const m = document.createElement("meta");
+        m.name = "robots"; m.content = "noindex";
+        document.head.appendChild(m);
+    }
+    function wcaDescribe(text) {
+        const m = document.querySelector('meta[name="description"]');
+        if (m) m.setAttribute("content", text);
+    }
+
     const params = new URLSearchParams(location.search);
     const teamName = params.get("name") || "";
     if (teamName) {
@@ -127,6 +138,7 @@
     document.getElementById("teamName").textContent = teamName || "Unknown team";
     document.getElementById("crumbName").textContent = teamName || "Unknown";
     document.title = `${teamName || "Team"} - Women's Provincial Cricket Database`;
+    if (teamName) wcaDescribe(`${teamName} in South African women's provincial cricket: List A and T20 results, season records and squads.`);
 
     if (teamName && TEAM_NAME_TO_UNION[teamName]) {
         renderUnionHighlight("#teamHighlightMap", teamName, { geojsonUrl: "assets/geo/CricketUnions.geojson" });
@@ -258,11 +270,13 @@
         const tabContent = document.getElementById("teamTabContent");
         if (!teamName) {
             tabContent.innerHTML = `<div class="wca-empty-state">No team specified. Head back to the <a href="teams.html">teams list</a>.</div>`;
+            wcaNoindex();
             return;
         }
         data = await WCA.fetchTeam(teamName);
         if (!data || !data.page) {
             tabContent.innerHTML = `<div class="wca-empty-state">Couldn't find a record for "${esc(teamName)}".</div>`;
+            wcaNoindex();
             return;
         }
         const p = data.page;

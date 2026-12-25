@@ -94,6 +94,17 @@
     WCA_NAV.renderFooter();
 
     const E = WCA_ENTITY, esc = E.esc;
+
+    function wcaNoindex() {
+        const m = document.createElement("meta");
+        m.name = "robots"; m.content = "noindex";
+        document.head.appendChild(m);
+    }
+    function wcaDescribe(text) {
+        const m = document.querySelector('meta[name="description"]');
+        if (m) m.setAttribute("content", text);
+    }
+
     const params = new URLSearchParams(location.search);
     const venueName = params.get("name") || "";
     if (venueName) {
@@ -108,6 +119,7 @@
     document.getElementById("venueName").textContent = venueName || "Unknown venue";
     document.getElementById("crumbName").textContent = venueName || "Unknown";
     document.title = `${venueName || "Venue"} - Women's Provincial Cricket Database`;
+    if (venueName) wcaDescribe(`${venueName}: women's provincial cricket matches, scoring history and records.`);
 
     const TABS = [["matches", "Matches"], ["records", "Records"], ["players", "Players"]];
     const panes = {};
@@ -160,11 +172,13 @@
         const tabContent = document.getElementById("venueTabContent");
         if (!venueName) {
             tabContent.innerHTML = `<div class="wca-empty-state">No venue specified. Head back to the <a href="venues.html">venues list</a>.</div>`;
+            wcaNoindex();
             return;
         }
         data = await WCA.fetchVenue(venueName);
         if (!data || !data.page) {
             tabContent.innerHTML = `<div class="wca-empty-state">Couldn't find a record for "${esc(venueName)}".</div>`;
+            wcaNoindex();
             return;
         }
         // a map failure must never take the rest of the page down

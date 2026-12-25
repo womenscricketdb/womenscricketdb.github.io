@@ -333,6 +333,17 @@
         body.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
     }
 
+
+    function wcaNoindex() {
+        const m = document.createElement("meta");
+        m.name = "robots"; m.content = "noindex";
+        document.head.appendChild(m);
+    }
+    function wcaDescribe(text) {
+        const m = document.querySelector('meta[name="description"]');
+        if (m) m.setAttribute("content", text);
+    }
+
     async function load() {
         const params = new URLSearchParams(location.search);
         const slug = params.get("slug");
@@ -346,12 +357,14 @@
 
         if (!slug) {
             body.innerHTML = `<div class="wca-empty-state">No match specified.</div>`;
+            wcaNoindex();
             return;
         }
 
         const match = await WCA.fetchMatch(slug);
         if (!match) {
             body.innerHTML = `<div class="wca-empty-state">Match not found.</div>`;
+            wcaNoindex();
             return;
         }
 
@@ -363,10 +376,12 @@
 
         if (!meta) {
             body.innerHTML = `<div class="wca-empty-state">This match has no recorded details.</div>`;
+            wcaNoindex();
             return;
         }
 
         document.getElementById("pageTitle").textContent = `${meta.Team_Home_Name} v ${meta.Team_Away_Name} - Women's Provincial Cricket Database`;
+        wcaDescribe(`${meta.Team_Home_Name} v ${meta.Team_Away_Name}, ${[meta.Tournament, meta.Format, meta.Venue_Name, meta.Match_Date].filter(Boolean).join(", ")}. Scorecard summary from South African women's provincial cricket.`);
         document.getElementById("crumbSeason").textContent = meta.Season || "";
         document.getElementById("matchTitle").innerHTML =
             `${WCA.entityLink(meta.Team_Home_Name, "team")} v ${WCA.entityLink(meta.Team_Away_Name, "team")}`;

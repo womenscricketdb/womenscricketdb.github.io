@@ -126,6 +126,17 @@
     WCA_NAV.render("players");
     WCA_NAV.renderFooter();
 
+
+    function wcaNoindex() {
+        const m = document.createElement("meta");
+        m.name = "robots"; m.content = "noindex";
+        document.head.appendChild(m);
+    }
+    function wcaDescribe(text) {
+        const m = document.querySelector('meta[name="description"]');
+        if (m) m.setAttribute("content", text);
+    }
+
     const params = new URLSearchParams(location.search);
     const playerName = params.get("name") || "";
     if (playerName) {
@@ -685,6 +696,7 @@
         if (!playerName) {
             document.getElementById("playerTabContent").innerHTML =
                 `<div class="wca-empty-state">No player specified. Head back to the <a href="players.html">players list</a>.</div>`;
+            wcaNoindex();
             return;
         }
 
@@ -698,6 +710,7 @@
             document.getElementById("playerName").textContent = playerName;
             document.getElementById("playerTabContent").innerHTML =
                 `<div class="wca-empty-state">Couldn't find a record for "${WCA.escapeHtml(playerName)}".</div>`;
+            wcaNoindex();
             return;
         }
 
@@ -713,6 +726,16 @@
         const doublesEntries = (holders && holders.doubles && holders.doubles[playerName]) || {};
 
         if (data.profile) {
+            const p = data.profile;
+            const teamList = (p.teams || []).map(t => t.team);
+            const firsts = (p.teams || []).map(t => t.first).filter(Boolean).sort();
+            const lasts = (p.teams || []).map(t => t.last).filter(Boolean).sort();
+            const span = firsts.length ? (firsts[0] === lasts[lasts.length - 1] ? firsts[0] : `${firsts[0]} to ${lasts[lasts.length - 1]}`) : "";
+            const m = (p.tiles && p.tiles.matches) || {};
+            const counts = ["List A", "T20"].filter(f => m[f]).map(f => `${m[f]} ${f}`).join(" and ");
+            const teamText = teamList.join(", ");
+            document.title = `${playerName}${teamText ? " – " + teamText : ""} | SA women's domestic cricket stats`;
+            wcaDescribe(`${playerName}'s provincial career${teamText ? " for " + teamText : ""}${span ? ", " + span : ""}${counts ? ": " + counts + " matches" : ""}. Batting, bowling and fielding records.`);
             renderProfile(data.profile);
         } else {
             renderSummary(data);       // a player file from before profiles existed
