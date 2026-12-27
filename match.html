@@ -197,6 +197,7 @@
 
 <script src="assets/js/nav.js"></script>
 <script src="assets/js/data-loader.js"></script>
+<script src="assets/js/performers.js"></script>
 <script>
     WCA_NAV.render("seasons");
     WCA_NAV.renderFooter();
@@ -427,10 +428,12 @@
         }
 
         renderBody(
-            innings.map(inningsCard).join("") ||
-                `<p class="wca-not-played-note">The scorecard for this match is not currently available.</p>`,
+            (innings.map(inningsCard).join("") ||
+                `<p class="wca-not-played-note">The scorecard for this match is not currently available.</p>`)
+                + `<div id="performersRoot"></div>`,
             weatherCard(match.weather, meta.Match_Date)
         );
+        WCA_PERFORMERS.renderMatch(document.getElementById("performersRoot"), meta.Season, slug);
     }
 
     /**

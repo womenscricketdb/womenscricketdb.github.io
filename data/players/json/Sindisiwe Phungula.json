@@ -59,6 +59,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Kei",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Rhinos",
         "Innings": "0",
         "Runs": "0",
@@ -177,6 +185,17 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2017/02/26",
+        "Opposition": "Kei",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
       }
     ],
     "bySeason": [
@@ -199,7 +218,7 @@
       },
       {
         "Season": "16/17",
-        "Matches": "3",
+        "Matches": "4",
         "Innings": "1",
         "Not Out": "1",
         "Runs": "0",
@@ -244,6 +263,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Kei",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "14.00",
+        "Economy": "4.67"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Badgers",
         "Innings": "1",
         "Wickets": "0",
@@ -259,6 +286,14 @@
         "Wickets": "1",
         "Average": "39.00",
         "Economy": "9.75"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Khaya Majola Oval",
+        "Innings": "1",
+        "Wickets": "1",
+        "Average": "14.00",
+        "Economy": "4.67"
       }
     ],
     "career": [
@@ -274,11 +309,11 @@
       },
       {
         "Format": "T20",
-        "Innings": "1",
-        "Wickets": "0",
-        "Average": "-",
-        "Economy": "4.00",
-        "Best Figures": "0/4",
+        "Innings": "2",
+        "Wickets": "1",
+        "Average": "18.00",
+        "Economy": "4.50",
+        "Best Figures": "1/14",
         "3-fors": "0",
         "5-fors": "0"
       }
@@ -310,6 +345,14 @@
       },
       {
         "Format": "T20",
+        "Date": "2017/02/26",
+        "Opposition": "Kei",
+        "Figures": "1-14",
+        "Overs": "3",
+        "Economy": "4.67"
+      },
+      {
+        "Format": "T20",
         "Date": "2016/10/30",
         "Opposition": "Badgers",
         "Figures": "0-4",
@@ -338,16 +381,16 @@
       {
         "Season": "16/17",
         "Teams": "Tuskers",
-        "Matches": "3",
-        "Innings": "1",
-        "Overs": "1.0",
+        "Matches": "4",
+        "Innings": "2",
+        "Overs": "4.0",
         "Maidens": "0",
-        "Runs": "4",
-        "Wickets": "0",
-        "BBI": "0/4",
-        "Average": "-",
-        "Economy": "4.00",
-        "Strike-Rate": "-",
+        "Runs": "18",
+        "Wickets": "1",
+        "BBI": "1/14",
+        "Average": "18.00",
+        "Economy": "4.50",
+        "Strike-Rate": "24.00",
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "T20"
@@ -376,23 +419,32 @@
       {
         "Format": "T20",
         "Teams Represented": "Tuskers",
-        "Total Matches": "4",
+        "Total Matches": "5",
         "First Match": "2016/02/28",
-        "Last Match": "2016/11/13",
-        "Career Span": "2016 - 2016"
+        "Last Match": "2017/02/26",
+        "Career Span": "2016 - 2017"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Tuskers",
-        "Total Matches": "8",
+        "Total Matches": "9",
         "First Match": "2016/02/28",
-        "Last Match": "2017/02/25",
+        "Last Match": "2017/02/26",
         "Career Span": "2016 - 2017"
       }
     ]
   },
   "matches": {
     "T20": [
+      {
+        "Date": "2017/02/26",
+        "Opponent": "Kei",
+        "Batting": "–",
+        "Bowling": "1/14",
+        "Fielding": "",
+        "Match_Slug": "2017-02-26-kei-tuskers",
+        "Role": ""
+      },
       {
         "Date": "2016/11/13",
         "Opponent": "Dolphins",
@@ -582,6 +634,15 @@
         "Format": "T20"
       },
       {
+        "Innings": "2",
+        "Wickets": "1",
+        "Average": "18.00",
+        "Economy": "4.50",
+        "Opposition": "Kei",
+        "Date": "2017/02/26",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Wickets": "0",
         "Average": "-",
@@ -615,6 +676,15 @@
         "Economy": "9.17",
         "Opposition": "Dolphins",
         "Date": "2016/11/12",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "5",
+        "Wickets": "2",
+        "Average": "34.50",
+        "Economy": "7.67",
+        "Opposition": "Kei",
+        "Date": "2017/02/26",
         "Format": "OVERALL"
       }
     ]
@@ -659,29 +729,26 @@
       {
         "season": "16/17",
         "format": "T20",
-        "matches": 3,
+        "matches": 4,
         "keeper": 0,
         "captain": 0
       }
     ],
     "latest": {
-      "date": "2017/02/25",
+      "date": "2017/02/26",
       "team": "Tuskers",
       "opposition": "Kei",
-      "format": "List A",
-      "slug": "2017-02-25-kei-tuskers",
-      "bat": {
-        "runs": "0*",
-        "balls": 0
-      },
-      "bowl": null,
+      "format": "T20",
+      "slug": "2017-02-26-kei-tuskers",
+      "bat": null,
+      "bowl": "1/14",
       "field": null
     },
     "tiles": {
       "matches": {
-        "total": 8,
+        "total": 9,
         "List A": 4,
-        "T20": 4
+        "T20": 5
       },
       "runs": {
         "total": 0,
@@ -696,9 +763,9 @@
         "opposition": "Badgers"
       },
       "wickets": {
-        "total": 1,
+        "total": 2,
         "List A": 1,
-        "T20": 0
+        "T20": 1
       },
       "best_bowling": {
         "value": "1/12",

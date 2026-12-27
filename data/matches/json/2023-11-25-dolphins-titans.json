@@ -450,11 +450,11 @@
   "weather": {
     "windowSource": "actual",
     "onTheDay": {
-      "tempMinC": 23.1,
+      "tempMinC": 25.2,
       "tempMaxC": 27.5,
-      "rainMM": 1.8,
+      "rainMM": 0.6,
       "maxWindKMH": 17.3,
-      "avgHumidityPct": 76.5,
+      "avgHumidityPct": 69.8,
       "hourly": [
         {
           "time": "2023-11-25T09:00",
@@ -503,36 +503,6 @@
           "icon": "cloud-rain",
           "tempC": 25.2,
           "rainMM": 0.2
-        },
-        {
-          "time": "2023-11-25T17:00",
-          "icon": "cloud-rain",
-          "tempC": 24.8,
-          "rainMM": 0.4
-        },
-        {
-          "time": "2023-11-25T18:00",
-          "icon": "cloud-rain",
-          "tempC": 23.9,
-          "rainMM": 0.2
-        },
-        {
-          "time": "2023-11-25T19:00",
-          "icon": "cloud-rain",
-          "tempC": 23.5,
-          "rainMM": 0.2
-        },
-        {
-          "time": "2023-11-25T20:00",
-          "icon": "cloud-rain",
-          "tempC": 23.3,
-          "rainMM": 0.1
-        },
-        {
-          "time": "2023-11-25T21:00",
-          "icon": "cloud-rain",
-          "tempC": 23.1,
-          "rainMM": 0.3
         }
       ]
     },

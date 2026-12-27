@@ -15,5 +15,68 @@
   "teams": {},
   "topBatting": {},
   "topBowling": {},
-  "allPlayers": {}
+  "allPlayers": {},
+  "weather": {
+    "windowSource": "actual",
+    "onTheDay": {
+      "tempMinC": 15.3,
+      "tempMaxC": 18.2,
+      "rainMM": 4.2,
+      "maxWindKMH": 18.6,
+      "avgHumidityPct": 89.6,
+      "hourly": [
+        {
+          "time": "2026-10-03T09:00",
+          "icon": "cloud-rain",
+          "tempC": 15.3,
+          "rainMM": 2.6
+        },
+        {
+          "time": "2026-10-03T10:00",
+          "icon": "cloud-rain",
+          "tempC": 15.8,
+          "rainMM": 1.0
+        },
+        {
+          "time": "2026-10-03T11:00",
+          "icon": "cloud-rain",
+          "tempC": 16.6,
+          "rainMM": 0.3
+        },
+        {
+          "time": "2026-10-03T12:00",
+          "icon": "cloud-rain",
+          "tempC": 18.2,
+          "rainMM": 0.1
+        },
+        {
+          "time": "2026-10-03T13:00",
+          "icon": "cloud-rain",
+          "tempC": 18.1,
+          "rainMM": 0.2
+        }
+      ]
+    },
+    "leadingIntoMatch": {
+      "rainMM": 1.6,
+      "maxTempC": 22.4,
+      "daily": [
+        {
+          "date": "2026-09-30",
+          "rainMM": 0.0,
+          "tempMaxC": 19.8
+        },
+        {
+          "date": "2026-10-01",
+          "rainMM": 0.0,
+          "tempMaxC": 22.4
+        },
+        {
+          "date": "2026-10-02",
+          "rainMM": 1.6,
+          "tempMaxC": 21.9
+        }
+      ]
+    }
+  }
 }

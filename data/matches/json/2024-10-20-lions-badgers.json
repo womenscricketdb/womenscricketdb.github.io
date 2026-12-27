@@ -435,11 +435,11 @@
   "weather": {
     "windowSource": "actual",
     "onTheDay": {
-      "tempMinC": 16.8,
-      "tempMaxC": 28.5,
-      "rainMM": 2.4,
+      "tempMinC": 22.3,
+      "tempMaxC": 27.3,
+      "rainMM": 0.0,
       "maxWindKMH": 25.1,
-      "avgHumidityPct": 44.9,
+      "avgHumidityPct": 32.8,
       "hourly": [
         {
           "time": "2024-10-20T09:00",
@@ -470,42 +470,6 @@
           "icon": "sun",
           "tempC": 27.3,
           "rainMM": 0.0
-        },
-        {
-          "time": "2024-10-20T14:00",
-          "icon": "cloud-rain",
-          "tempC": 28.5,
-          "rainMM": 0.8
-        },
-        {
-          "time": "2024-10-20T15:00",
-          "icon": "cloud-rain",
-          "tempC": 22.1,
-          "rainMM": 0.9
-        },
-        {
-          "time": "2024-10-20T16:00",
-          "icon": "cloud-rain",
-          "tempC": 18.5,
-          "rainMM": 0.4
-        },
-        {
-          "time": "2024-10-20T17:00",
-          "icon": "cloud-rain",
-          "tempC": 19.8,
-          "rainMM": 0.2
-        },
-        {
-          "time": "2024-10-20T18:00",
-          "icon": "cloud",
-          "tempC": 17.0,
-          "rainMM": 0.0
-        },
-        {
-          "time": "2024-10-20T19:00",
-          "icon": "cloud-rain",
-          "tempC": 16.8,
-          "rainMM": 0.1
         }
       ]
     },

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keepers - Women's Provincial Cricket Database</title>
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link rel="canonical" href="https://womenscricketdb.github.io/keepers.html">
+    <meta name="description" content="Who has kept wicket in Division 1 of South African women's provincial cricket since 2023/24: matches, catches, stumpings, byes and batting.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Women's Provincial Cricket Database">
+    <meta property="og:title" content="Keepers - Women's Provincial Cricket Database">
+    <meta property="og:description" content="Who has kept wicket in Division 1 of South African women's provincial cricket since 2023/24: matches, catches, stumpings, byes and batting.">
+    <meta property="og:url" content="https://womenscricketdb.github.io/keepers.html">
+    <meta property="og:image" content="https://womenscricketdb.github.io/assets/images/share-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Keepers - Women's Provincial Cricket Database">
+    <meta name="twitter:description" content="Who has kept wicket in Division 1 of South African women's provincial cricket since 2023/24: matches, catches, stumpings, byes and batting.">
+    <meta name="twitter:image" content="https://womenscricketdb.github.io/assets/images/share-card.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css">
+
+    <style>
+        .wca-kept-by { display: inline-block; margin-right: 1.1rem; white-space: nowrap; }
+        #keepersRoot th button { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+        #keepersRoot th button:hover, #keepersRoot th button.on { text-decoration: underline; text-underline-offset: 3px; }
+        @media (max-width: 991px) { #keepersRoot th, #keepersRoot th button { white-space: normal; text-align: right; } #keepersRoot th:first-child { text-align: left; } }
+        @media (max-width: 575px) { #keepersRoot th button { min-height: 44px; } }
+    </style>
+</head>
+<body>
+
+<div id="wca-header-root"></div>
+
+<main class="container py-4">
+    <div class="wca-breadcrumb"><a href="index.html">Home</a> / Keepers</div>
+    <h1 class="wca-section-title">Keepers</h1>
+    <p class="wca-intro">Who has kept wicket in Division 1 since 2023/24.</p>
+    <div class="wca-text-row"><span class="lbl">Format</span><div id="formatOpts"></div></div>
+
+    <h2 class="wca-h2" id="teamsTitle">Teams</h2>
+    <div id="teamsRoot"><div class="wca-loading"><div class="wca-spinner"></div> Loading keepers…</div></div>
+
+    <h2 class="wca-h2" id="keepersTitle">Keepers since 2023/24</h2>
+    <p class="wca-perf-intro">Batting is only from matches in which she kept. Select the number of matches to see them.</p>
+    <div id="keepersRoot"></div>
+</main>
+
+<div id="wca-footer-root"></div>
+
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/data-loader.js"></script>
+<script src="assets/js/entity-page.js"></script>
+<script>
+    WCA_NAV.render("keepers");
+    WCA_NAV.renderFooter();
+
+    // Data: data/performers/json/Keepers.json (gen_keepers.py), one line per match kept:
+    // [date, season, format, team, opposition, slug, catches, stumpings, byes, batting, runs, out]
+    const FORMATS = ["List A", "T20"];
+    const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const day = iso => { const [y, m, d] = iso.split("-"); return `${+d} ${MON[m - 1]} ${y}`; };
+    const e = v => WCA.escapeHtml(String(v));
+    const fixed = v => v == null ? "-" : v.toFixed(2);
+    // [key, heading, hidden on phones, lowest first]
+    const COLUMNS = [["last", "Last kept", true], ["ct", "Ct"], ["st", "St"], ["dismissals", "Dismissals per match", true],
+        ["byes", "Byes per match", true, true], ["runs", "Runs", true], ["average", "Average", true], ["matches", "Matches"]];
+    let data = null, sortKey = "matches";
+    let format = FORMATS.includes(new URLSearchParams(location.search).get("format")) ? new URLSearchParams(location.search).get("format") : "T20";
+
+    function summarise(name, all) {
+        const games = all.filter(g => g[2] === format);
+        if (!games.length) return null;
+        const sum = i => games.reduce((t, g) => t + g[i], 0);
+        const n = games.length, outs = sum(11);
+        return { name, games, matches: n, last: games[0][0], ct: sum(6), st: sum(7), dismissals: (sum(6) + sum(7)) / n,
+            byes: sum(8) / n, runs: sum(10), average: outs ? sum(10) / outs : null };
+    }
+
+    function drawTeams(rows) {
+        const teams = {};
+        rows.forEach(r => r.games.filter(g => g[1] === data.season).forEach(g => {
+            const t = teams[g[3]] = teams[g[3]] || {};
+            t[r.name] = (t[r.name] || 0) + 1;
+        }));
+        const names = Object.keys(teams).sort();
+        document.getElementById("teamsRoot").innerHTML = !names.length
+            ? `<p class="wca-empty-state">No ${e(format)} matches yet this season.</p>`
+            : `<table class="wca-plain-table"><thead><tr><th>Team</th><th>Matches kept</th></tr></thead><tbody>${names.map(t => `<tr>
+                <td>${WCA.entityLink(t, "team")}</td>
+                <td>${Object.entries(teams[t]).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+                    .map(([k, n]) => `<span class="wca-kept-by">${WCA.entityLink(k, "player")} ${n}</span>`).join(" ")}</td></tr>`).join("")}</tbody></table>`;
+    }
+
+    function drawKeepers(rows) {
+        const lowFirst = COLUMNS.find(c => c[0] === sortKey)[3];
+        rows.sort((a, b) => {
+            const x = a[sortKey], y = b[sortKey];
+            if ((x == null) !== (y == null)) return x == null ? 1 : -1;      // no average: always last
+            return (x === y ? 0 : (x < y) === !!lowFirst ? -1 : 1) || b.matches - a.matches || a.name.localeCompare(b.name);
+        });
+        const hide = c => c[2] ? " hide-sm" : "";
+        const root = document.getElementById("keepersRoot");
+        root.innerHTML = `<table class="wca-plain-table wca-perf-table"><thead><tr><th>Keeper</th>${COLUMNS.map(c =>
+            `<th class="num${hide(c)}"${c[0] === sortKey ? ` aria-sort="${lowFirst ? "ascending" : "descending"}"` : ""}><button type="button" data-sort="${c[0]}"${c[0] === sortKey ? ' class="on"' : ""}>${c[1]}</button></th>`).join("")}</tr></thead>
+            <tbody>${rows.map((r, i) => `<tr>
+                <td>${WCA.entityLink(r.name, "player")}<span class="sub">Last kept ${day(r.last)}</span></td>
+                <td class="num hide-sm">${day(r.last)}</td><td class="num">${r.ct}</td><td class="num">${r.st}</td>
+                <td class="num hide-sm">${fixed(r.dismissals)}</td><td class="num hide-sm">${fixed(r.byes)}</td>
+                <td class="num hide-sm">${r.runs}</td><td class="num hide-sm">${fixed(r.average)}</td>
+                <td class="num"><button type="button" class="wca-perf-toggle" aria-expanded="false" aria-controls="kept${i}" aria-label="${e(r.name)}, ${r.matches} ${r.matches === 1 ? "match" : "matches"} kept, one by one">${r.matches} <i class="bi bi-chevron-down" aria-hidden="true"></i></button></td>
+            </tr>
+            <tr id="kept${i}" class="games" hidden><td colspan="9"><table class="wca-plain-table">
+                <thead><tr><th>Match</th><th class="num">Ct</th><th class="num">St</th><th class="num">Byes</th><th class="num">Batting</th></tr></thead>
+                <tbody>${r.games.map(g => `<tr><td><a href="${WCA.matchUrl(g[5])}">${day(g[0])}, ${e(g[3])} v ${e(g[4])}</a></td>
+                    <td class="num">${g[6]}</td><td class="num">${g[7]}</td><td class="num">${g[8]}</td><td class="num">${e(g[9] || "-")}</td></tr>`).join("")}</tbody></table></td></tr>`).join("")}</tbody></table>`;
+        root.querySelectorAll("[data-sort]").forEach(b => b.addEventListener("click", () => {
+            sortKey = b.dataset.sort;
+            drawKeepers(rows);
+            root.querySelector(`[data-sort="${sortKey}"]`).focus();
+        }));
+        root.querySelectorAll(".wca-perf-toggle").forEach(b => b.addEventListener("click", () => {
+            const open = b.getAttribute("aria-expanded") !== "true";
+            b.setAttribute("aria-expanded", open);
+            document.getElementById(b.getAttribute("aria-controls")).hidden = !open;
+        }));
+    }
+
+    function draw() {
+        const rows = Object.entries(data.keepers).map(([name, games]) => summarise(name, games)).filter(Boolean);
+        drawTeams(rows);
+        drawKeepers(rows);
+    }
+
+    (async function load() {
+        data = await WCA.fetchKeepers();
+        if (!data) {
+            document.getElementById("teamsRoot").innerHTML = `<div class="wca-empty-state">Couldn't load the keepers.</div>`;
+            return;
+        }
+        document.getElementById("teamsTitle").textContent = `Teams, 20${data.season}`;
+        document.getElementById("formatOpts").appendChild(WCA_ENTITY.textOptions(FORMATS, format, f => {
+            format = f;
+            history.replaceState(null, "", `keepers.html?format=${encodeURIComponent(f)}`);
+            draw();
+        }, { label: "Format" }));
+        draw();
+    })();
+</script>
+</body>
+</html>

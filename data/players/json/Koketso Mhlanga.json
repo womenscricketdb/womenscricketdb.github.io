@@ -51,6 +51,14 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Limpopo Lillies",
+        "Innings": "2",
+        "Runs": "7",
+        "Average": "3.50",
+        "Strike-Rate": "30.43"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Dragons",
         "Innings": "2",
         "Runs": "6",
@@ -71,14 +79,6 @@
         "Innings": "3",
         "Runs": "3",
         "Average": "1.00",
-        "Strike-Rate": "25.00"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Limpopo Lillies",
-        "Innings": "1",
-        "Runs": "3",
-        "Average": "3.00",
         "Strike-Rate": "25.00"
       },
       {
@@ -157,19 +157,19 @@
       },
       {
         "Format": "List A",
+        "Venue": "Bloemfontein Oval",
+        "Innings": "2",
+        "Runs": "16",
+        "Average": "8.00",
+        "Strike-Rate": "55.17"
+      },
+      {
+        "Format": "List A",
         "Venue": "SASOL Club",
         "Innings": "3",
         "Runs": "12",
         "Average": "4.00",
         "Strike-Rate": "44.44"
-      },
-      {
-        "Format": "List A",
-        "Venue": "Bloemfontein Oval",
-        "Innings": "1",
-        "Runs": "12",
-        "Average": "12.00",
-        "Strike-Rate": "66.67"
       },
       {
         "Format": "List A",
@@ -255,13 +255,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "20",
-        "Runs": "152",
+        "Innings": "21",
+        "Runs": "156",
         "High Score": "30",
-        "Average": "7.60",
+        "Average": "7.43",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "57.58"
+        "Strike Rate*": "56.73"
       },
       {
         "Format": "T20",
@@ -491,13 +491,13 @@
       },
       {
         "Season": "25/26",
-        "Matches": "6",
-        "Innings": "6",
+        "Matches": "7",
+        "Innings": "7",
         "Not Out": "0",
-        "Runs": "44",
+        "Runs": "48",
         "Highest Score": "12",
-        "Average": "7.33",
-        "Strike-Rate": "39.64",
+        "Average": "6.86",
+        "Strike-Rate": "39.34",
         "100s": "0",
         "50s": "0",
         "0s": "0",
@@ -742,7 +742,7 @@
       {
         "Format": "List A",
         "Teams Represented": "Knights, Rhinos",
-        "Total Matches": "21",
+        "Total Matches": "22",
         "First Match": "2022/10/01",
         "Last Match": "2026/04/01",
         "Career Span": "2022 - 2026"
@@ -758,7 +758,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Knights, Rhinos",
-        "Total Matches": "28",
+        "Total Matches": "29",
         "First Match": "2022/10/01",
         "Last Match": "2026/04/01",
         "Career Span": "2022 - 2026"
@@ -810,6 +810,15 @@
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2026-02-07-tuskers-knights",
+        "Role": ""
+      },
+      {
+        "Date": "2025/11/01",
+        "Opponent": "Limpopo Lillies",
+        "Batting": "4 (11)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2025-11-01-knights-limpopo-lillies",
         "Role": ""
       },
       {
@@ -1162,45 +1171,54 @@
       },
       {
         "Innings": "16",
-        "Runs": "129",
-        "Average": "8.06",
-        "Strike-Rate": "65.15",
+        "Runs": "121",
+        "Average": "7.56",
+        "Strike-Rate": "69.14",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2025/11/01",
+        "Format": "List A"
+      },
+      {
+        "Innings": "17",
+        "Runs": "133",
+        "Average": "7.82",
+        "Strike-Rate": "63.64",
         "Opposition": "Tuskers",
         "Date": "2026/02/07",
         "Format": "List A"
       },
       {
-        "Innings": "17",
-        "Runs": "141",
-        "Average": "8.29",
-        "Strike-Rate": "65.28",
+        "Innings": "18",
+        "Runs": "145",
+        "Average": "8.06",
+        "Strike-Rate": "63.88",
         "Opposition": "Eastern Storm",
         "Date": "2026/02/14",
-        "Format": "List A"
-      },
-      {
-        "Innings": "18",
-        "Runs": "143",
-        "Average": "7.94",
-        "Strike-Rate": "64.71",
-        "Opposition": "Heat",
-        "Date": "2026/03/30",
         "Format": "List A"
       },
       {
         "Innings": "19",
         "Runs": "147",
         "Average": "7.74",
-        "Strike-Rate": "58.10",
+        "Strike-Rate": "63.36",
+        "Opposition": "Heat",
+        "Date": "2026/03/30",
+        "Format": "List A"
+      },
+      {
+        "Innings": "20",
+        "Runs": "151",
+        "Average": "7.55",
+        "Strike-Rate": "57.20",
         "Opposition": "Boland",
         "Date": "2026/03/31",
         "Format": "List A"
       },
       {
-        "Innings": "20",
-        "Runs": "152",
-        "Average": "7.60",
-        "Strike-Rate": "57.58",
+        "Innings": "21",
+        "Runs": "156",
+        "Average": "7.43",
+        "Strike-Rate": "56.73",
         "Opposition": "Warriors",
         "Date": "2026/04/01",
         "Format": "List A"
@@ -1441,54 +1459,63 @@
       },
       {
         "Innings": "21",
-        "Runs": "151",
-        "Average": "7.19",
-        "Strike-Rate": "63.98",
+        "Runs": "143",
+        "Average": "6.81",
+        "Strike-Rate": "67.14",
+        "Opposition": "Limpopo Lillies",
+        "Date": "2025/11/01",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "22",
+        "Runs": "155",
+        "Average": "7.05",
+        "Strike-Rate": "62.75",
         "Opposition": "Tuskers",
         "Date": "2026/02/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "22",
-        "Runs": "151",
-        "Average": "6.86",
-        "Strike-Rate": "62.66",
+        "Innings": "23",
+        "Runs": "155",
+        "Average": "6.74",
+        "Strike-Rate": "61.51",
         "Opposition": "Tuskers",
         "Date": "2026/02/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "23",
-        "Runs": "163",
-        "Average": "7.09",
-        "Strike-Rate": "62.93",
+        "Innings": "24",
+        "Runs": "167",
+        "Average": "6.96",
+        "Strike-Rate": "61.85",
         "Opposition": "Eastern Storm",
         "Date": "2026/02/14",
-        "Format": "OVERALL"
-      },
-      {
-        "Innings": "24",
-        "Runs": "165",
-        "Average": "6.88",
-        "Strike-Rate": "62.50",
-        "Opposition": "Heat",
-        "Date": "2026/03/30",
         "Format": "OVERALL"
       },
       {
         "Innings": "25",
         "Runs": "169",
         "Average": "6.76",
-        "Strike-Rate": "57.09",
+        "Strike-Rate": "61.45",
+        "Opposition": "Heat",
+        "Date": "2026/03/30",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "26",
+        "Runs": "173",
+        "Average": "6.65",
+        "Strike-Rate": "56.35",
         "Opposition": "Boland",
         "Date": "2026/03/31",
         "Format": "OVERALL"
       },
       {
-        "Innings": "26",
-        "Runs": "174",
-        "Average": "6.69",
-        "Strike-Rate": "56.68",
+        "Innings": "27",
+        "Runs": "178",
+        "Average": "6.59",
+        "Strike-Rate": "55.97",
         "Opposition": "Warriors",
         "Date": "2026/04/01",
         "Format": "OVERALL"
@@ -1682,7 +1709,7 @@
       {
         "season": "25/26",
         "format": "List A",
-        "matches": 6,
+        "matches": 7,
         "keeper": 0,
         "captain": 0
       },
@@ -1709,12 +1736,12 @@
     },
     "tiles": {
       "matches": {
-        "total": 28,
-        "List A": 21,
+        "total": 29,
+        "List A": 22,
         "T20": 7
       },
       "runs": {
-        "total": 174,
+        "total": 178,
         "hundreds": 0,
         "fifties": 0
       },

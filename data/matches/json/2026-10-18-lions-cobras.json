@@ -435,5 +435,68 @@
       "Stumpings": "0",
       "Balls_Bowled": ""
     }
-  ]
+  ],
+  "weather": {
+    "windowSource": "actual",
+    "onTheDay": {
+      "tempMinC": 21.2,
+      "tempMaxC": 27.0,
+      "rainMM": 0.0,
+      "maxWindKMH": 13.0,
+      "avgHumidityPct": 28.4,
+      "hourly": [
+        {
+          "time": "2026-10-18T08:00",
+          "icon": "cloud",
+          "tempC": 21.2,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-18T09:00",
+          "icon": "cloud",
+          "tempC": 22.4,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-18T10:00",
+          "icon": "sun",
+          "tempC": 24.0,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-18T11:00",
+          "icon": "sun",
+          "tempC": 25.8,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-18T12:00",
+          "icon": "sun",
+          "tempC": 27.0,
+          "rainMM": 0.0
+        }
+      ]
+    },
+    "leadingIntoMatch": {
+      "rainMM": 0.1,
+      "maxTempC": 28.3,
+      "daily": [
+        {
+          "date": "2026-10-15",
+          "rainMM": 0.0,
+          "tempMaxC": 26.9
+        },
+        {
+          "date": "2026-10-16",
+          "rainMM": 0.1,
+          "tempMaxC": 28.3
+        },
+        {
+          "date": "2026-10-17",
+          "rainMM": 0.0,
+          "tempMaxC": 28.2
+        }
+      ]
+    }
+  }
 }

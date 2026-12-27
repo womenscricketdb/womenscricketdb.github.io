@@ -157,7 +157,7 @@
       },
       {
         "Season": "09/10",
-        "Matches": "4",
+        "Matches": "5",
         "Innings": "2",
         "Not Out": "0",
         "Runs": "2",
@@ -195,19 +195,19 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Rhinos",
+        "Innings": "3",
+        "Wickets": "5",
+        "Average": "6.80",
+        "Economy": "2.13"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Eastern Storm",
         "Innings": "3",
         "Wickets": "4",
         "Average": "12.75",
         "Economy": "2.43"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Rhinos",
-        "Innings": "2",
-        "Wickets": "4",
-        "Average": "5.50",
-        "Economy": "2.44"
       },
       {
         "Format": "List A",
@@ -253,6 +253,14 @@
       },
       {
         "Format": "List A",
+        "Venue": "Landau Rec Oval",
+        "Innings": "2",
+        "Wickets": "2",
+        "Average": "15.00",
+        "Economy": "2.50"
+      },
+      {
+        "Format": "List A",
         "Venue": "Willowmoore Park Main Oval",
         "Innings": "1",
         "Wickets": "2",
@@ -269,14 +277,6 @@
       },
       {
         "Format": "List A",
-        "Venue": "Landau Rec Oval",
-        "Innings": "1",
-        "Wickets": "1",
-        "Average": "18.00",
-        "Economy": "3.60"
-      },
-      {
-        "Format": "List A",
         "Venue": "Sinovich Park",
         "Innings": "1",
         "Wickets": "1",
@@ -287,10 +287,10 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "9",
-        "Wickets": "15",
-        "Average": "7.67",
-        "Economy": "2.48",
+        "Innings": "10",
+        "Wickets": "16",
+        "Average": "7.94",
+        "Economy": "2.38",
         "Best Figures": "3/4",
         "3-fors": "1",
         "5-fors": "0"
@@ -342,16 +342,16 @@
       {
         "Season": "09/10",
         "Teams": "Lions",
-        "Matches": "4",
-        "Innings": "4",
-        "Overs": "16.2",
-        "Maidens": "2",
-        "Runs": "50",
-        "Wickets": "6",
+        "Matches": "5",
+        "Innings": "5",
+        "Overs": "23.2",
+        "Maidens": "3",
+        "Runs": "62",
+        "Wickets": "7",
         "BBI": "2/5",
-        "Average": "8.33",
-        "Economy": "3.06",
-        "Strike-Rate": "16.33",
+        "Average": "8.86",
+        "Economy": "2.66",
+        "Strike-Rate": "20.00",
         "4 Wickets": "0",
         "5 Wickets": "0",
         "Format": "List A"
@@ -389,7 +389,7 @@
       {
         "Format": "List A",
         "Teams Represented": "Lions",
-        "Total Matches": "11",
+        "Total Matches": "12",
         "First Match": "2008/01/19",
         "Last Match": "2011/03/26",
         "Career Span": "2008 - 2011"
@@ -397,7 +397,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Lions",
-        "Total Matches": "11",
+        "Total Matches": "12",
         "First Match": "2008/01/19",
         "Last Match": "2011/03/26",
         "Career Span": "2008 - 2011"
@@ -485,6 +485,15 @@
         "Bowling": "1/20",
         "Fielding": "",
         "Match_Slug": "2009-11-22-titans-lions",
+        "Role": ""
+      },
+      {
+        "Date": "2009/11/01",
+        "Opponent": "Rhinos",
+        "Batting": "–",
+        "Bowling": "1/12",
+        "Fielding": "",
+        "Match_Slug": "2009-11-01-rhinos-lions",
         "Role": ""
       },
       {
@@ -613,71 +622,80 @@
       {
         "Innings": "2",
         "Wickets": "2",
-        "Average": "15.00",
-        "Economy": "3.75",
+        "Average": "11.00",
+        "Economy": "2.00",
+        "Opposition": "Rhinos",
+        "Date": "2009/11/01",
+        "Format": "List A"
+      },
+      {
+        "Innings": "3",
+        "Wickets": "3",
+        "Average": "14.00",
+        "Economy": "2.80",
         "Opposition": "Titans",
         "Date": "2009/11/22",
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Wickets": "4",
-        "Average": "8.75",
-        "Economy": "3.39",
+        "Innings": "4",
+        "Wickets": "5",
+        "Average": "9.40",
+        "Economy": "2.71",
         "Opposition": "Titans",
         "Date": "2010/02/13",
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Wickets": "6",
-        "Average": "8.33",
-        "Economy": "3.06",
+        "Innings": "5",
+        "Wickets": "7",
+        "Average": "8.86",
+        "Economy": "2.66",
         "Opposition": "Dolphins",
         "Date": "2010/03/06",
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Wickets": "8",
-        "Average": "6.50",
-        "Economy": "2.56",
+        "Innings": "6",
+        "Wickets": "9",
+        "Average": "7.11",
+        "Economy": "2.34",
         "Opposition": "Limpopo Lillies",
         "Date": "2010/11/07",
         "Format": "List A"
       },
       {
-        "Innings": "6",
-        "Wickets": "9",
-        "Average": "7.00",
-        "Economy": "2.30",
+        "Innings": "7",
+        "Wickets": "10",
+        "Average": "7.50",
+        "Economy": "2.18",
         "Opposition": "Eastern Storm",
         "Date": "2011/01/15",
         "Format": "List A"
       },
       {
-        "Innings": "7",
-        "Wickets": "12",
-        "Average": "5.58",
-        "Economy": "2.14",
+        "Innings": "8",
+        "Wickets": "13",
+        "Average": "6.08",
+        "Economy": "2.06",
         "Opposition": "Rhinos",
         "Date": "2011/01/29",
         "Format": "List A"
       },
       {
-        "Innings": "8",
-        "Wickets": "14",
-        "Average": "6.93",
-        "Economy": "2.35",
+        "Innings": "9",
+        "Wickets": "15",
+        "Average": "7.27",
+        "Economy": "2.26",
         "Opposition": "Eastern Storm",
         "Date": "2011/02/26",
         "Format": "List A"
       },
       {
-        "Innings": "9",
-        "Wickets": "15",
-        "Average": "7.67",
-        "Economy": "2.48",
+        "Innings": "10",
+        "Wickets": "16",
+        "Average": "7.94",
+        "Economy": "2.38",
         "Opposition": "Rhinos",
         "Date": "2011/02/27",
         "Format": "List A"
@@ -694,71 +712,80 @@
       {
         "Innings": "2",
         "Wickets": "2",
-        "Average": "15.00",
-        "Economy": "3.75",
+        "Average": "11.00",
+        "Economy": "2.00",
+        "Opposition": "Rhinos",
+        "Date": "2009/11/01",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "3",
+        "Wickets": "3",
+        "Average": "14.00",
+        "Economy": "2.80",
         "Opposition": "Titans",
         "Date": "2009/11/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
-        "Wickets": "4",
-        "Average": "8.75",
-        "Economy": "3.39",
+        "Innings": "4",
+        "Wickets": "5",
+        "Average": "9.40",
+        "Economy": "2.71",
         "Opposition": "Titans",
         "Date": "2010/02/13",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Wickets": "6",
-        "Average": "8.33",
-        "Economy": "3.06",
+        "Innings": "5",
+        "Wickets": "7",
+        "Average": "8.86",
+        "Economy": "2.66",
         "Opposition": "Dolphins",
         "Date": "2010/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Wickets": "8",
-        "Average": "6.50",
-        "Economy": "2.56",
+        "Innings": "6",
+        "Wickets": "9",
+        "Average": "7.11",
+        "Economy": "2.34",
         "Opposition": "Limpopo Lillies",
         "Date": "2010/11/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
-        "Wickets": "9",
-        "Average": "7.00",
-        "Economy": "2.30",
+        "Innings": "7",
+        "Wickets": "10",
+        "Average": "7.50",
+        "Economy": "2.18",
         "Opposition": "Eastern Storm",
         "Date": "2011/01/15",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
-        "Wickets": "12",
-        "Average": "5.58",
-        "Economy": "2.14",
+        "Innings": "8",
+        "Wickets": "13",
+        "Average": "6.08",
+        "Economy": "2.06",
         "Opposition": "Rhinos",
         "Date": "2011/01/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
-        "Wickets": "14",
-        "Average": "6.93",
-        "Economy": "2.35",
+        "Innings": "9",
+        "Wickets": "15",
+        "Average": "7.27",
+        "Economy": "2.26",
         "Opposition": "Eastern Storm",
         "Date": "2011/02/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
-        "Wickets": "15",
-        "Average": "7.67",
-        "Economy": "2.48",
+        "Innings": "10",
+        "Wickets": "16",
+        "Average": "7.94",
+        "Economy": "2.38",
         "Opposition": "Rhinos",
         "Date": "2011/02/27",
         "Format": "OVERALL"
@@ -813,7 +840,7 @@
       {
         "season": "09/10",
         "format": "List A",
-        "matches": 4,
+        "matches": 5,
         "keeper": 0,
         "captain": 0
       },
@@ -840,8 +867,8 @@
     },
     "tiles": {
       "matches": {
-        "total": 11,
-        "List A": 11,
+        "total": 12,
+        "List A": 12,
         "T20": 0
       },
       "runs": {
@@ -857,8 +884,8 @@
         "opposition": "Eastern Storm"
       },
       "wickets": {
-        "total": 15,
-        "List A": 15,
+        "total": 16,
+        "List A": 16,
         "T20": 0
       },
       "best_bowling": {

@@ -593,8 +593,15 @@ const WCA_TABLE = (() => {
 
         const pageLength = topN ? topN : (opts.pageLength || (opts.compact ? rows.length : 25));
 
+        // Speed: DataTables only gets the rows of the view on screen (the default filters' rows here, the chosen ones in
+        // applyCustomFilter below), not every season and tier at once: the archive files hold 15,000 to 48,000 rows for the
+        // 2,000 or so one view needs. Not for topN tables, whose cap works on row indexes in the whole file.
+        const viewOnly = !topN && filterDefs.length > 0;
         const dt = $(`#${tableId}`).DataTable({
-            data: rows,
+            data: viewOnly
+                ? defaultScopeRows.filter(r => [...bandMin].every(([k, min]) => { const v = sortValue(k, r[k]); return typeof v === "number" && v >= min; }))
+                : rows,
+            deferRender: true,   // build a row's HTML when its page is first shown, not for every row up front
             columns: cols.map(c => ({
                 // DataTables treats an unescaped "." in a data path as a
                 // nested-property separator (row["a"]["b"] for "a.b"), not
@@ -661,6 +668,8 @@ const WCA_TABLE = (() => {
                 // that's an internal detail (how big the raw dataset is
                 // before filtering), not something a visitor needs to know.
                 infoFiltered: "",
+                // a viewOnly table is simply empty when nothing passes the filters: same words as a filtered one
+                emptyTable: "No matching records found",
             },
         });
 
@@ -786,6 +795,7 @@ const WCA_TABLE = (() => {
 
         const customFilterFn = function (settings, searchData, dataIndex, rowData) {
             if (settings.nTable !== dt.table().node()) return true; // don't affect other tables on the page
+            if (viewOnly) return true; // it only holds rows that pass already
             return allowed ? allowed.has(dataIndex) : rowPasses(rowData);
         };
         $.fn.dataTable.ext.search.push(customFilterFn);
@@ -794,10 +804,21 @@ const WCA_TABLE = (() => {
         // search function existed, so it always showed every row regardless
         // of any pre-selected filter default (e.g. OVERALL). Redraw
         // once now that the search function is actually registered.
-        refreshAllowed();
-        dt.draw();
+        if (!viewOnly) {
+            refreshAllowed();
+            dt.draw();
+        }
 
-        function applyCustomFilter() { refreshAllowed(); dt.draw(); }
+        function applyCustomFilter() {
+            if (viewOnly) {
+                dt.clear();
+                dt.rows.add(rows.filter(rowPasses));
+                dt.columns.adjust();
+            } else {
+                refreshAllowed();
+            }
+            dt.draw();
+        }
 
         // clean up this table's custom search function when the container is
         // re-rendered (caller calls render() again), otherwise filters from

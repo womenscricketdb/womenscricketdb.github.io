@@ -23,6 +23,7 @@ const WCA_NAV = (() => {
         { key: "venues", label: "Venues", href: "venues.html" },
         { key: "records", label: "Records", href: "records.html" },
         { key: "seasons", label: "Seasons", href: "seasons.html" },
+        { key: "keepers", label: "Keepers", href: "keepers.html" },
         { key: "about", label: "About", href: "about.html" },
     ];
 

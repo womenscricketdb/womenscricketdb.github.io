@@ -65,7 +65,7 @@
     {
       "Match_Slug": "2019-02-02-limpopo-lillies-rhinos",
       "Innings_Number": "2",
-      "Player": "M Hattingh",
+      "Player": "Mericha Hattingh",
       "Runs": "23",
       "Balls": "19"
     }
@@ -268,21 +268,6 @@
     },
     {
       "Match_Slug": "2019-02-02-limpopo-lillies-rhinos",
-      "Known_Name": "M Hattingh",
-      "Team_Name": "Limpopo Lillies",
-      "Team_Opposition": "Rhinos",
-      "Batting_Runs": "23",
-      "Balls_Faced": "19",
-      "Is_Not_Out": "0",
-      "Wickets_Taken": "",
-      "Runs_Conceded": "",
-      "Catches_Fielder": "",
-      "Catches_WK": "",
-      "Stumpings": "",
-      "Balls_Bowled": ""
-    },
-    {
-      "Match_Slug": "2019-02-02-limpopo-lillies-rhinos",
       "Known_Name": "M Motshabi",
       "Team_Name": "Limpopo Lillies",
       "Team_Opposition": "Rhinos",
@@ -303,6 +288,21 @@
       "Team_Opposition": "Rhinos",
       "Batting_Runs": "0",
       "Balls_Faced": "1",
+      "Is_Not_Out": "0",
+      "Wickets_Taken": "",
+      "Runs_Conceded": "",
+      "Catches_Fielder": "",
+      "Catches_WK": "",
+      "Stumpings": "",
+      "Balls_Bowled": ""
+    },
+    {
+      "Match_Slug": "2019-02-02-limpopo-lillies-rhinos",
+      "Known_Name": "Mericha Hattingh",
+      "Team_Name": "Limpopo Lillies",
+      "Team_Opposition": "Rhinos",
+      "Batting_Runs": "23",
+      "Balls_Faced": "19",
       "Is_Not_Out": "0",
       "Wickets_Taken": "",
       "Runs_Conceded": "",
@@ -431,5 +431,104 @@
       "Stumpings": "",
       "Balls_Bowled": "42"
     }
-  ]
+  ],
+  "weather": {
+    "windowSource": "default",
+    "onTheDay": {
+      "tempMinC": 22.9,
+      "tempMaxC": 29.7,
+      "rainMM": 0.0,
+      "maxWindKMH": 12.8,
+      "avgHumidityPct": 36.7,
+      "hourly": [
+        {
+          "time": "2019-02-02T09:00",
+          "icon": "sun",
+          "tempC": 22.9,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T10:00",
+          "icon": "sun",
+          "tempC": 25.0,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T11:00",
+          "icon": "sun",
+          "tempC": 26.8,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T12:00",
+          "icon": "cloud",
+          "tempC": 28.6,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T13:00",
+          "icon": "cloud",
+          "tempC": 29.7,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T14:00",
+          "icon": "cloud",
+          "tempC": 28.3,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T15:00",
+          "icon": "cloud",
+          "tempC": 28.3,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T16:00",
+          "icon": "cloud",
+          "tempC": 27.5,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T17:00",
+          "icon": "cloud",
+          "tempC": 26.7,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T18:00",
+          "icon": "cloud",
+          "tempC": 26.7,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2019-02-02T19:00",
+          "icon": "cloud",
+          "tempC": 25.1,
+          "rainMM": 0.0
+        }
+      ]
+    },
+    "leadingIntoMatch": {
+      "rainMM": 5.0,
+      "maxTempC": 29.4,
+      "daily": [
+        {
+          "date": "2019-01-30",
+          "rainMM": 0.7,
+          "tempMaxC": 26.9
+        },
+        {
+          "date": "2019-01-31",
+          "rainMM": 2.0,
+          "tempMaxC": 29.4
+        },
+        {
+          "date": "2019-02-01",
+          "rainMM": 2.3,
+          "tempMaxC": 29.0
+        }
+      ]
+    }
+  }
 }

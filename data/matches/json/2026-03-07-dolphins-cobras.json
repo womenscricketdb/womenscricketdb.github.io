@@ -435,11 +435,11 @@
   "weather": {
     "windowSource": "actual",
     "onTheDay": {
-      "tempMinC": 24.6,
+      "tempMinC": 25.0,
       "tempMaxC": 27.2,
       "rainMM": 0.0,
       "maxWindKMH": 36.1,
-      "avgHumidityPct": 62.6,
+      "avgHumidityPct": 62.9,
       "hourly": [
         {
           "time": "2026-03-07T08:00",
@@ -487,12 +487,6 @@
           "time": "2026-03-07T15:00",
           "icon": "cloud",
           "tempC": 25.0,
-          "rainMM": 0.0
-        },
-        {
-          "time": "2026-03-07T16:00",
-          "icon": "cloud",
-          "tempC": 24.6,
           "rainMM": 0.0
         }
       ]

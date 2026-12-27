@@ -19,6 +19,14 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Titans",
+        "Innings": "3",
+        "Runs": "11",
+        "Average": "5.50",
+        "Strike-Rate": "31.43"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Tuskers",
         "Innings": "2",
         "Runs": "4",
@@ -37,14 +45,6 @@
         "Format": "List A",
         "Opposition": "Dolphins",
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Titans",
-        "Innings": "2",
         "Runs": "0",
         "Average": "0.00",
         "Strike-Rate": "0.00"
@@ -74,6 +74,14 @@
         "Runs": "20",
         "Average": "20.00",
         "Strike-Rate": "44.44"
+      },
+      {
+        "Format": "List A",
+        "Venue": "Sinovich Park",
+        "Innings": "1",
+        "Runs": "11",
+        "Average": "11.00",
+        "Strike-Rate": "33.33"
       },
       {
         "Format": "List A",
@@ -111,13 +119,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "11",
-        "Runs": "73",
+        "Innings": "12",
+        "Runs": "84",
         "High Score": "43",
-        "Average": "7.30",
+        "Average": "7.64",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "44.79"
+        "Strike Rate*": "42.86"
       },
       {
         "Format": "T20",
@@ -155,6 +163,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2011/01/30",
+        "Opposition": "Titans",
+        "Position": "3",
+        "Runs": "11",
+        "Balls": "33",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "33.33"
+      },
+      {
+        "Format": "List A",
         "Date": "2006/10/21",
         "Opposition": "Tuskers",
         "Position": "3",
@@ -174,17 +193,6 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "50"
-      },
-      {
-        "Format": "List A",
-        "Date": "2007/02/03",
-        "Opposition": "Lions",
-        "Position": "4",
-        "Runs": "3",
-        "Balls": "12",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "25"
       },
       {
         "Format": "T20",
@@ -235,17 +243,17 @@
       },
       {
         "Season": "10/11",
-        "Matches": "2",
-        "Innings": "2",
+        "Matches": "3",
+        "Innings": "3",
         "Not Out": "0",
-        "Runs": "63",
+        "Runs": "74",
         "Highest Score": "43",
-        "Average": "31.50",
-        "Strike-Rate": "58.88",
+        "Average": "24.67",
+        "Strike-Rate": "52.86",
         "100s": "0",
         "50s": "0",
         "0s": "0",
-        "4s": "6",
+        "4s": "7",
         "6s": "0",
         "Teams": "Limpopo Lillies",
         "Format": "List A"
@@ -383,7 +391,7 @@
       {
         "Season": "10/11",
         "Teams": "Limpopo Lillies",
-        "Matches": "2",
+        "Matches": "3",
         "Innings": "1",
         "Overs": "1.0",
         "Maidens": "0",
@@ -413,7 +421,7 @@
       {
         "Format": "List A",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "13",
+        "Total Matches": "14",
         "First Match": "2005/10/23",
         "Last Match": "2011/10/08",
         "Career Span": "2005 - 2011"
@@ -429,7 +437,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Limpopo Lillies",
-        "Total Matches": "14",
+        "Total Matches": "15",
         "First Match": "2005/10/23",
         "Last Match": "2012/10/07",
         "Career Span": "2005 - 2012"
@@ -454,6 +462,15 @@
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2011-02-12-rhinos-limpopo-lillies",
+        "Role": ""
+      },
+      {
+        "Date": "2011/01/30",
+        "Opponent": "Titans",
+        "Batting": "11 (33)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2011-01-30-titans-limpopo-lillies",
         "Role": ""
       },
       {
@@ -653,18 +670,27 @@
       },
       {
         "Innings": "10",
-        "Runs": "73",
-        "Average": "8.11",
-        "Strike-Rate": "45.91",
+        "Runs": "64",
+        "Average": "7.11",
+        "Strike-Rate": "43.54",
+        "Opposition": "Titans",
+        "Date": "2011/01/30",
+        "Format": "List A"
+      },
+      {
+        "Innings": "11",
+        "Runs": "84",
+        "Average": "8.40",
+        "Strike-Rate": "43.75",
         "Opposition": "Rhinos",
         "Date": "2011/02/12",
         "Format": "List A"
       },
       {
-        "Innings": "11",
-        "Runs": "73",
-        "Average": "7.30",
-        "Strike-Rate": "44.79",
+        "Innings": "12",
+        "Runs": "84",
+        "Average": "7.64",
+        "Strike-Rate": "42.86",
         "Opposition": "Lions",
         "Date": "2011/10/08",
         "Format": "List A"
@@ -761,27 +787,36 @@
       },
       {
         "Innings": "10",
-        "Runs": "73",
-        "Average": "8.11",
-        "Strike-Rate": "45.91",
+        "Runs": "64",
+        "Average": "7.11",
+        "Strike-Rate": "43.54",
+        "Opposition": "Titans",
+        "Date": "2011/01/30",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "11",
+        "Runs": "84",
+        "Average": "8.40",
+        "Strike-Rate": "43.75",
         "Opposition": "Rhinos",
         "Date": "2011/02/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
-        "Runs": "73",
-        "Average": "7.30",
-        "Strike-Rate": "44.79",
+        "Innings": "12",
+        "Runs": "84",
+        "Average": "7.64",
+        "Strike-Rate": "42.86",
         "Opposition": "Lions",
         "Date": "2011/10/08",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
-        "Runs": "75",
-        "Average": "6.82",
-        "Strike-Rate": "43.35",
+        "Innings": "13",
+        "Runs": "86",
+        "Average": "7.17",
+        "Strike-Rate": "41.75",
         "Opposition": "Titans",
         "Date": "2012/10/07",
         "Format": "OVERALL"
@@ -899,7 +934,7 @@
       {
         "season": "10/11",
         "format": "List A",
-        "matches": 2,
+        "matches": 3,
         "keeper": 0,
         "captain": 0
       },
@@ -933,12 +968,12 @@
     },
     "tiles": {
       "matches": {
-        "total": 14,
-        "List A": 13,
+        "total": 15,
+        "List A": 14,
         "T20": 1
       },
       "runs": {
-        "total": 75,
+        "total": 86,
         "hundreds": 0,
         "fifties": 0
       },

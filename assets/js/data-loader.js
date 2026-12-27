@@ -71,11 +71,16 @@ const WCA = (() => {
     function fetchRecord(section, file) {
         return fetchJSON(`records/${section}/json/${encodeURIComponent(file)}.json`).then(rehydrateColumnar);
     }
-    function fetchSummary(name) {
-        return fetchJSON(`summaries/json/${encodeURIComponent(name)}.json`).then(rehydrateColumnar);
+    /** The Archive Viewer's building blocks, e.g. "Batting_List_A" (gen_archive.py; added up by archive-data.js). */
+    function fetchArchive(name) {
+        return fetchJSON(`archive/json/${encodeURIComponent(name)}.json`);
     }
     function fetchRecordHolders() {
         return fetchJSON(`metadata/record_holders.json`);
+    }
+    /** International teams for the player pages (gen_international.py). */
+    function fetchInternational() {
+        return fetchJSON(`metadata/international.json`);
     }
     function fetchStandings() {
         return fetchJSON(`standings/json/Standings.json`);
@@ -83,6 +88,18 @@ const WCA = (() => {
     /** One match, by its slug (filename, no .json / no encoding needed - slugs are already URL-safe). */
     function fetchMatch(slug) {
         return fetchJSON(`matches/json/${slug}.json`);
+    }
+    /** Top performers of every Division 1 match in a season ("26/27"; professional era only), keyed by slug (gen_performers.py). */
+    function fetchMatchPerformers(season) {
+        return fetchJSON(`performers/json/Matches_${String(season).replace("/", "-")}.json`);
+    }
+    /** A season's top performers tables. */
+    function fetchSeasonPerformers(season) {
+        return fetchJSON(`performers/json/Season_${String(season).replace("/", "-")}.json`);
+    }
+    /** Everyone who has kept wicket in Division 1 since 2023/24, match by match (gen_keepers.py). */
+    function fetchKeepers() {
+        return fetchJSON(`performers/json/Keepers.json`);
     }
     /** Flat list of every match (season/format/venue/teams/result) - for seasons.html and team/venue "recent results". */
     function fetchMatchIndex() {
@@ -495,8 +512,9 @@ const WCA = (() => {
     }
 
     return {
-        fetchJSON, fetchPlayer, fetchTeam, fetchVenue, fetchRecord, fetchSummary, fetchRecordHolders,
+        fetchJSON, fetchPlayer, fetchTeam, fetchVenue, fetchRecord, fetchArchive, fetchInternational, fetchRecordHolders,
         fetchStandings,
+        fetchMatchPerformers, fetchSeasonPerformers, fetchKeepers,
         fetchMatch, fetchMatchIndex, fetchMatchLookupIndex, resolveMatchSlug, matchUrl,
         fetchNameIndex, fetchVenueCoords, fetchTeamAliases, fetchHomeGrounds,
         hasData, playerUrl, teamUrl, venueUrl, entityLink, entityLinkMulti,

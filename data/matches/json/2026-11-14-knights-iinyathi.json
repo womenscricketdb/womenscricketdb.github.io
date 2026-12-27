@@ -197,7 +197,7 @@
     },
     {
       "Match_Slug": "2026-11-14-knights-iinyathi",
-      "Known_Name": "J Minnie",
+      "Known_Name": "Jasmine Minnie",
       "Team_Name": "Iinyathi",
       "Team_Opposition": "Knights",
       "Batting_Runs": "0",
@@ -439,5 +439,104 @@
       "Stumpings": "",
       "Balls_Bowled": "12"
     }
-  ]
+  ],
+  "weather": {
+    "windowSource": "default",
+    "onTheDay": {
+      "tempMinC": 17.9,
+      "tempMaxC": 25.2,
+      "rainMM": 2.6,
+      "maxWindKMH": 19.1,
+      "avgHumidityPct": 50.2,
+      "hourly": [
+        {
+          "time": "2026-11-14T09:00",
+          "icon": "cloud",
+          "tempC": 22.0,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-14T10:00",
+          "icon": "cloud",
+          "tempC": 23.5,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-14T11:00",
+          "icon": "cloud",
+          "tempC": 24.9,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-14T12:00",
+          "icon": "cloud-rain",
+          "tempC": 24.0,
+          "rainMM": 0.7
+        },
+        {
+          "time": "2026-11-14T13:00",
+          "icon": "cloud-rain",
+          "tempC": 25.2,
+          "rainMM": 0.2
+        },
+        {
+          "time": "2026-11-14T14:00",
+          "icon": "cloud-rain",
+          "tempC": 24.5,
+          "rainMM": 0.5
+        },
+        {
+          "time": "2026-11-14T15:00",
+          "icon": "cloud-rain",
+          "tempC": 22.9,
+          "rainMM": 0.3
+        },
+        {
+          "time": "2026-11-14T16:00",
+          "icon": "cloud",
+          "tempC": 23.0,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-14T17:00",
+          "icon": "cloud",
+          "tempC": 23.1,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-14T18:00",
+          "icon": "cloud",
+          "tempC": 21.0,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-14T19:00",
+          "icon": "cloud-rain",
+          "tempC": 17.9,
+          "rainMM": 0.9
+        }
+      ]
+    },
+    "leadingIntoMatch": {
+      "rainMM": 0.0,
+      "maxTempC": 34.6,
+      "daily": [
+        {
+          "date": "2026-11-11",
+          "rainMM": 0.0,
+          "tempMaxC": 34.5
+        },
+        {
+          "date": "2026-11-12",
+          "rainMM": 0.0,
+          "tempMaxC": 34.6
+        },
+        {
+          "date": "2026-11-13",
+          "rainMM": 0.0,
+          "tempMaxC": 33.9
+        }
+      ]
+    }
+  }
 }

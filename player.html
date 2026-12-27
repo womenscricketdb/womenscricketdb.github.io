@@ -42,6 +42,7 @@
             flex-wrap: wrap;
         }
         .wca-player-heading h1 { margin-bottom: 0; }
+        .wca-player-code { font-family: var(--wca-font-body); font-size: 0.95rem; font-weight: 600; letter-spacing: 0.04em; color: var(--wca-text-dim); }
 
         .wca-team-logos {
             display: flex;
@@ -98,6 +99,7 @@
         <div class="wca-breadcrumb"><a href="index.html">Home</a> / <a href="players.html">Players</a> / <span id="crumbName">…</span></div>
         <div class="wca-player-heading">
             <h1 id="playerName">Loading player…</h1>
+            <span id="playerCode" class="wca-player-code" hidden></span>
             <div id="playerLogos" class="wca-team-logos"></div>
             <a id="compareLink" href="#" class="wca-compare-link"><i class="bi bi-arrow-left-right"></i> Compare</a>
         </div>
@@ -258,7 +260,7 @@
     }
 
     /** The page header: teams with seasons and captaincy, the dates line, and six tiles - the same six for every player. */
-    function renderProfile(p) {
+    function renderProfile(p, intl) {
         const host = document.getElementById("playerSummary");
         // teams
         const teams = document.createElement("div");
@@ -276,6 +278,22 @@
                  + `<a href="${WCA.teamUrl(t.team)}">${WCA.escapeHtml(t.team)}</a> <span class="dim">${span}${cap}</span></span>`;
         }).join("");
         host.appendChild(teams);
+        // international teams
+        if (intl) {
+            if (intl.code) {
+                const code = document.getElementById("playerCode");
+                code.textContent = intl.code;
+                code.title = intl.country;
+                code.hidden = false;
+            }
+            if (intl.teams.length) {
+                const text = intl.teams.join(", ");
+                const line = document.createElement("div");
+                line.className = "wca-player-dates";
+                line.innerHTML = `<span class="item"><span><span class="dim">International</span> ${WCA.escapeHtml(text)}</span></span>`;
+                host.appendChild(line);
+            }
+        }
         // dates
         const dates = document.createElement("div");
         dates.className = "wca-player-dates";
@@ -700,10 +718,11 @@
             return;
         }
 
-        const [data, holders, lookupIndex] = await Promise.all([
+        const [data, holders, lookupIndex, international] = await Promise.all([
             WCA.fetchPlayer(playerName),
             WCA.fetchRecordHolders(),
             WCA.fetchMatchLookupIndex(),
+            WCA.fetchInternational(),
         ]);
         matchLookupIndex = lookupIndex;
         if (!data) {
@@ -736,7 +755,7 @@
             const teamText = teamList.join(", ");
             document.title = `${playerName}${teamText ? " – " + teamText : ""} | SA women's domestic cricket stats`;
             wcaDescribe(`${playerName}'s provincial career${teamText ? " for " + teamText : ""}${span ? ", " + span : ""}${counts ? ": " + counts + " matches" : ""}. Batting, bowling and fielding records.`);
-            renderProfile(data.profile);
+            renderProfile(data.profile, international && international[playerName]);
         } else {
             renderSummary(data);       // a player file from before profiles existed
         }

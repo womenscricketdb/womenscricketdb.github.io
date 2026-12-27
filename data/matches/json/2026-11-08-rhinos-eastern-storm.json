@@ -414,5 +414,104 @@
       "Balls_Bowled": "",
       "Did_Not_Bat": "1"
     }
-  ]
+  ],
+  "weather": {
+    "windowSource": "default",
+    "onTheDay": {
+      "tempMinC": 11.9,
+      "tempMaxC": 17.1,
+      "rainMM": 12.2,
+      "maxWindKMH": 31.9,
+      "avgHumidityPct": 76.6,
+      "hourly": [
+        {
+          "time": "2026-11-08T09:00",
+          "icon": "cloud-rain",
+          "tempC": 16.4,
+          "rainMM": 1.2
+        },
+        {
+          "time": "2026-11-08T10:00",
+          "icon": "cloud-rain",
+          "tempC": 16.7,
+          "rainMM": 0.9
+        },
+        {
+          "time": "2026-11-08T11:00",
+          "icon": "cloud-rain",
+          "tempC": 17.1,
+          "rainMM": 4.8
+        },
+        {
+          "time": "2026-11-08T12:00",
+          "icon": "cloud-rain",
+          "tempC": 16.7,
+          "rainMM": 3.3
+        },
+        {
+          "time": "2026-11-08T13:00",
+          "icon": "cloud-rain",
+          "tempC": 16.7,
+          "rainMM": 1.0
+        },
+        {
+          "time": "2026-11-08T14:00",
+          "icon": "cloud-rain",
+          "tempC": 15.4,
+          "rainMM": 0.5
+        },
+        {
+          "time": "2026-11-08T15:00",
+          "icon": "cloud-rain",
+          "tempC": 14.7,
+          "rainMM": 0.1
+        },
+        {
+          "time": "2026-11-08T16:00",
+          "icon": "cloud-rain",
+          "tempC": 14.1,
+          "rainMM": 0.4
+        },
+        {
+          "time": "2026-11-08T17:00",
+          "icon": "cloud",
+          "tempC": 14.1,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-08T18:00",
+          "icon": "cloud",
+          "tempC": 12.8,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-08T19:00",
+          "icon": "cloud",
+          "tempC": 11.9,
+          "rainMM": 0.0
+        }
+      ]
+    },
+    "leadingIntoMatch": {
+      "rainMM": 8.6,
+      "maxTempC": 29.5,
+      "daily": [
+        {
+          "date": "2026-11-05",
+          "rainMM": 1.3,
+          "tempMaxC": 29.5
+        },
+        {
+          "date": "2026-11-06",
+          "rainMM": 2.4,
+          "tempMaxC": 29.0
+        },
+        {
+          "date": "2026-11-07",
+          "rainMM": 4.9,
+          "tempMaxC": 27.0
+        }
+      ]
+    }
+  }
 }

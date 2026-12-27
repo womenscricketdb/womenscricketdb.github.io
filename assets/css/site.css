@@ -168,7 +168,7 @@ a:hover { color: var(--wca-link-hover); text-decoration: underline; }
     display: none;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 991px) {
     /* Nav collapses into a floating dropdown on mobile, it never pushes
        the header row itself taller, per the fixed-height requirement. */
     .wca-nav {
@@ -968,3 +968,43 @@ table.dataTable td { vertical-align: middle; }
 .wca-compare-link { color: var(--wca-link); }
 .wca-compare-link:hover { color: var(--wca-link-hover); }
 .wca-text-row .wca-format-toggle { margin: 0; flex-wrap: wrap; row-gap: 0.35rem; }
+
+/* Top performers (performers.js): cards under a match's innings, tables under a season's matches. */
+.wca-perf-toggle { background: none; border: 0; padding: 0.2rem 0; font: 700 0.9rem var(--wca-font-body); font-variant-numeric: tabular-nums; color: var(--wca-link); white-space: nowrap; cursor: pointer; }
+.wca-perf-toggle:hover { color: var(--wca-link-hover); text-decoration: underline; }
+.wca-perf-toggle:focus-visible, .wca-perf-tabs button:focus-visible { outline: 2px solid var(--wca-link); outline-offset: 2px; }
+.wca-perf-toggle .bi { display: inline-block; font-size: 0.75em; margin-left: 0.1rem; }
+.wca-perf-toggle[aria-expanded="true"] .bi { transform: rotate(180deg); }
+.wca-perf-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.6rem; align-items: start; font-family: var(--wca-font-body); font-size: 0.9rem; }
+.wca-perf-card { background: var(--wca-surface); border: 1px solid var(--wca-border); border-radius: var(--wca-radius); padding: 0.85rem 1rem 0.5rem; line-height: 1.5; }
+.wca-perf-card .dim, .wca-perf-table .dim { color: var(--wca-text-dim); }
+.wca-perf-card .top { display: flex; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.35rem; }
+.wca-perf-card .pts { text-align: right; font-size: 0.8rem; }
+.wca-perf-card .pts b { display: block; font-family: var(--wca-font-display); font-size: 1.75rem; line-height: 1.1; }
+.wca-perf-card .rank, .wca-perf-table .rank { color: var(--wca-text-dim); }
+.wca-perf-card .rank { font-size: 0.8rem; font-weight: 700; }
+.wca-perf-card .rank.first, .wca-perf-table .rank.first { background: var(--wca-highlight); color: var(--wca-text); border-radius: 4px; padding: 0.1rem 0.45rem; font-weight: 700; }
+.wca-perf-card .calc { font-size: 0.85rem; font-variant-numeric: tabular-nums; padding-bottom: 0.35rem; }
+.wca-perf-card .calc .part { border-top: 1px solid var(--wca-border); padding: 0.45rem 0; }
+.wca-perf-card .calc .part.total { border-top: 2px solid var(--wca-border-strong); padding-bottom: 0; }
+.wca-perf-card .calc .line { display: flex; justify-content: space-between; gap: 0.75rem; padding: 0.1rem 0; }
+.wca-perf-card .calc .head { font-weight: 700; }
+.wca-perf-intro { font-family: var(--wca-font-body); font-size: 0.9rem; color: var(--wca-text-dim); margin: -0.35rem 0 0.6rem; }
+.wca-perf-tabs { display: flex; flex-wrap: wrap; gap: 0 1.6rem; border-bottom: 1px solid var(--wca-border); margin-bottom: 0.85rem; }
+.wca-perf-tabs button { background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 0.5rem 0; font: 600 1rem var(--wca-font-body); color: var(--wca-link); cursor: pointer; }
+.wca-perf-tabs button:hover { color: var(--wca-link-hover); border-bottom-color: var(--wca-border); }
+.wca-perf-tabs button.active { color: var(--wca-text); font-weight: 700; }
+.wca-perf-table > tbody > tr > td { vertical-align: middle; }
+.wca-perf-table .sub { display: none; font-size: 0.8rem; color: var(--wca-text-dim); }
+.wca-perf-table .games > td { background: var(--wca-bg); padding: 0.35rem 0.9rem 0.9rem; }
+.wca-perf-table .games .wca-plain-table { background: none; font-size: 0.85rem; }
+.wca-perf-table .games th { font-weight: 600; border-bottom-width: 1px; }
+.wca-perf-note { margin-top: 0.6rem; }
+@media (max-width: 575px) {
+    .wca-perf-table .sub { display: block; }
+    .wca-perf-table .wca-entity-link { white-space: normal; }
+    .wca-perf-table .games > td { padding: 0.25rem 0.25rem 0.75rem; }
+    .wca-perf-toggle, .wca-perf-tabs button { min-height: 44px; }
+    .wca-perf-tabs { gap: 0 1.25rem; }
+}
+.wca-perf-table .games td + td { white-space: nowrap; }

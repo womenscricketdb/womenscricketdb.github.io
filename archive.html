@@ -34,8 +34,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/site.css">
     <style>
-        .wca-archive-format { display: flex; align-items: baseline; gap: 1rem; margin: 0 0 1rem; font-family: var(--wca-font-body); }
-        .wca-archive-format .lbl { font-size: 0.85rem; color: var(--wca-text-dim); }
+        .wca-archive-format { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 1rem; margin: 0 0 0.6rem; font-family: var(--wca-font-body); }
+        #archiveTableRoot { margin-top: 1rem; }
+        .wca-archive-format .lbl { font-size: 0.85rem; color: var(--wca-text-dim); min-width: 5.5rem; }
+        .wca-archive-format .to { font-size: 0.85rem; color: var(--wca-text-dim); }
+        .wca-archive-format .range { display: inline-flex; align-items: baseline; gap: 0.5rem; }
+        .wca-archive-format .wca-format-toggle { margin: 0; }
+        @media (max-width: 575px) { .wca-archive-format { margin-bottom: 0.2rem; } #seasonShortcuts { flex-basis: 100%; } }
         /* phones: no length menu or search box (as on Records); the category's own figure sits next to the name */
         @media (max-width: 767px) {
             #archiveTableRoot .dataTables_length, #archiveTableRoot .dataTables_filter { display: none; }
@@ -54,6 +59,11 @@
 
     <div class="wca-section-pills" id="typePills"></div>
     <div class="wca-archive-format"><span class="lbl">Format</span><span id="formatToggle"></span></div>
+    <div class="wca-archive-format"><span class="lbl">Seasons</span>
+        <span class="range"><select class="wca-inline-select" id="fromSeason" aria-label="From season"></select><span class="to">to</span><select class="wca-inline-select" id="toSeason" aria-label="To season"></select></span>
+        <span id="seasonShortcuts"></span></div>
+    <div class="wca-archive-format"><span class="lbl">Opposition <i class="bi bi-info-circle-fill wca-info-icon" data-bs-toggle="tooltip" data-bs-placement="top"
+        title="For some seasons, official divisions did not exist. Selecting Div 1 or Div 2 applies a 'Proxy Opposition Tier' based on end-of-season standings. This can be used to distinguish the standard of opposition rather than the official competition structure. See the About page for more information."></i></span><span id="tierToggle"></span></div>
 
     <div id="archiveTableRoot">
         <div class="wca-loading"><div class="wca-spinner"></div> Loading archive…</div>
@@ -73,35 +83,45 @@
 <script src="assets/js/data-loader.js"></script>
 <script src="assets/js/table-render.js"></script>
 <script src="assets/js/entity-page.js"></script>
+<script src="assets/js/archive-data.js"></script>
 <script>
     WCA_NAV.render("archive");
     WCA_NAV.renderFooter();
 
-    // Each category maps to data/summaries/json/Archive_{file}_{format}.json (consolidate.py splits them by format, so
-    // the format choice fetches another file rather than filtering). lead = the category's own figure: the default
+    // Each category has two files, data/archive/json/<key>_List_A.json and _T20.json (gen_archive.py); "Both" fetches both.
+    // archive-data.js adds up the chosen seasons and opposition. lead = the category's own figure: the default
     // sort, and on phones the column moved next to the name. rename: clearer column names, the same words as the
     // player and records pages.
     const STAT_TYPES = [
-        { key: "Batting", file: "Archive_Batting", label: "Batting", lead: "Runs", lowerIsBetterCols: [],
+        { key: "Batting", label: "Batting", lead: "Runs", lowerIsBetterCols: [],
           rename: { "50s": "50+", "0s": "Ducks" } },
-        { key: "Bowling", file: "Archive_Bowling", label: "Bowling", lead: "Wickets", lowerIsBetterCols: ["Economy", "Average", "Strike-Rate"],
+        { key: "Bowling", label: "Bowling", lead: "Wickets", lowerIsBetterCols: ["Economy", "Average", "Strike-Rate"],
           rename: { BBI: "Best" } },
-        { key: "Fielding", file: "Archive_Fielding", label: "Fielding", lead: "Catches", lowerIsBetterCols: [],
+        { key: "Fielding", label: "Fielding", lead: "Catches", lowerIsBetterCols: [],
           rename: { "Fielder Catches": "Catches", "WK DIsmissals": "WK Dismissals" } },
-        { key: "Partnerships", file: "Archive_Partnerships", label: "Partnerships", lead: "Runs", lowerIsBetterCols: [],
+        { key: "Partnerships", label: "Partnerships", lead: "Runs", lowerIsBetterCols: [],
           rename: { "Highest Score": "Highest" } },
-        { key: "Misc", file: "Archive_Misc", label: "Other", lead: "Matches", lowerIsBetterCols: [], rename: {} },
+        { key: "Misc", label: "Other", lead: "Matches", lowerIsBetterCols: [], rename: {} },
     ];
     const FORMATS = [["List A", "List A"], ["T20", "T20"], ["OVERALL", "Both"]];
 
     const params = new URLSearchParams(location.search);
     let currentType = STAT_TYPES.find(t => t.key === params.get("type")) ? params.get("type") : STAT_TYPES[0].key;
     let currentFormat = FORMATS.find(f => f[0] === params.get("format")) ? params.get("format") : "List A";
+    // null = open ended, so "all seasons" stays all seasons when a format starts later (T20) or a new season begins
+    let from = params.get("from"), to = params.get("to");
+    let tier = { d1: "Div 1", d2: "Div 2" }[params.get("vs")] || WCA_ARCHIVE.ALL;
+    const PRO_ERA = "23/24";
+
+    let files = [], seasons = [], table = null;
 
     function setUrl() {
         const p = new URLSearchParams();
         p.set("type", currentType);
         p.set("format", currentFormat);
+        if (from) p.set("from", from);
+        if (to) p.set("to", to);
+        if (tier === "Div 1" || tier === "Div 2") p.set("vs", tier === "Div 1" ? "d1" : "d2");
         history.replaceState(null, "", `archive.html?${p.toString()}`);
     }
 
@@ -133,22 +153,84 @@
         });
     }
 
-    async function loadAndRender() {
+    const at = season => seasons.indexOf(season);
+    const range = () => [from || seasons[0], to || seasons[seasons.length - 1]];
+
+    /** Choose a run of seasons; the ends of the list are kept as "open". */
+    function pickSeasons(a, b) {
+        if (at(a) > at(b)) [a, b] = [b, a];
+        from = at(a) === 0 ? null : a;
+        to = at(b) === seasons.length - 1 ? null : b;
+        update();
+    }
+
+    function renderFilters() {
+        const [a, b] = range();
+        const options = sel => seasons.map(s => `<option${s === sel ? " selected" : ""}>${s}</option>`).join("");
+        document.getElementById("fromSeason").innerHTML = options(a);
+        document.getElementById("toSeason").innerHTML = options(b);
+
+        const last = seasons[seasons.length - 1], back = n => seasons[Math.max(0, seasons.length - n)];
+        const starts = { "All": seasons[0], "Last 3": back(3), "Last 5": back(5), "Professional era": PRO_ERA };
+        const picked = b === last ? Object.keys(starts).find(k => starts[k] === a) : null;
+        document.getElementById("seasonShortcuts").replaceChildren(WCA_ENTITY.textOptions(Object.keys(starts), picked,
+            k => pickSeasons(starts[k], last), { label: "Season shortcuts", wrap: true }));
+
+        const tiers = WCA_ARCHIVE.tiers(a, b);
+        if (!tiers.includes(tier)) tier = WCA_ARCHIVE.ALL;
+        document.getElementById("tierToggle").replaceChildren(WCA_ENTITY.textOptions(tiers, tier, t => { tier = t; update(); },
+            { label: "Opposition", labelOf: t => t === WCA_ARCHIVE.ALL ? "All" : (/bio-bubble/i.test(t) ? "No division" : t) }));
+    }
+
+    const view = () => shape(WCA_ARCHIVE.rows(currentType, files, ...range(), tier), STAT_TYPES.find(t => t.key === currentType));
+
+    /** New seasons or opposition: the same table with other rows, so the sort, search and minimum stay as they were. */
+    function update() {
+        renderFilters();
         setUrl();
+        if (!table) return;
+        table.clear();
+        table.rows.add(view());
+        table.columns.adjust().draw();
+    }
+
+    let loading = 0;
+    async function loadAndRender() {
+        const turn = ++loading;
         renderPills();
         const meta = STAT_TYPES.find(t => t.key === currentType);
         const root = document.getElementById("archiveTableRoot");
+        table = null;
         root.innerHTML = `<div class="wca-loading"><div class="wca-spinner"></div> Loading ${meta.label.toLowerCase()}…</div>`;
-        const rows = await WCA.fetchSummary(`${meta.file}_${currentFormat.replace(" ", "_")}`);
-        WCA_TABLE.render(root, shape(rows || [], meta), {
+        const names = currentFormat === "OVERALL" ? ["List_A", "T20"] : [currentFormat.replace(" ", "_")];
+        const got = await Promise.all(names.map(n => WCA.fetchArchive(`${currentType}_${n}`)));
+        if (turn !== loading) return;                                  // another category or format was chosen while this loaded
+        files = got.filter(Boolean);
+        seasons = WCA_ARCHIVE.seasons(files);
+        if (!seasons.length) { WCA_TABLE.render(root, [], { emptyMessage: `No ${meta.label.toLowerCase()} data available.` }); return; }
+        if (from && at(from) < 1) from = null;                         // not in this format (T20 starts in 12/13), or not a season
+        if (to && (at(to) === -1 || at(to) === seasons.length - 1)) to = null;
+        if (from && to && at(from) > at(to)) from = to = null;
+        renderFilters();
+        setUrl();
+        // built from every season first, so the columns and the Minimum choices don't depend on the seasons picked
+        const every = shape(WCA_ARCHIVE.rows(currentType, files, seasons[0], seasons[seasons.length - 1], WCA_ARCHIVE.ALL), meta);
+        table = WCA_TABLE.render(root, every, {
             emptyMessage: `No ${meta.label.toLowerCase()} data available.`,
             defaultSort: { col: meta.lead, dir: "desc" },
             lowerIsBetterCols: meta.lowerIsBetterCols,
             enableThresholdFilter: true,
-            filterButtons: true,
             pageLength: 50,
         });
+        if (from || to || tier !== WCA_ARCHIVE.ALL) update();
     }
+
+    ["fromSeason", "toSeason"].forEach(id => document.getElementById(id).addEventListener("change", e => {
+        let a = document.getElementById("fromSeason").value, b = document.getElementById("toSeason").value;
+        if (at(a) > at(b)) { if (id === "fromSeason") b = a; else a = b; }   // the end just chosen wins
+        pickSeasons(a, b);
+    }));
+    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
 
     document.getElementById("formatToggle").appendChild(WCA_ENTITY.textOptions(FORMATS.map(f => f[0]), currentFormat,
         f => { currentFormat = f; loadAndRender(); }, { label: "Format", labelOf: v => (FORMATS.find(f => f[0] === v) || [v, v])[1] }));

@@ -434,5 +434,86 @@
       "Stumpings": "0",
       "Balls_Bowled": ""
     }
-  ]
+  ],
+  "weather": {
+    "windowSource": "actual",
+    "onTheDay": {
+      "tempMinC": 25.5,
+      "tempMaxC": 30.5,
+      "rainMM": 0.5,
+      "maxWindKMH": 21.8,
+      "avgHumidityPct": 56.5,
+      "hourly": [
+        {
+          "time": "2026-11-28T08:00",
+          "icon": "cloud",
+          "tempC": 29.7,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-28T09:00",
+          "icon": "cloud",
+          "tempC": 30.5,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-28T10:00",
+          "icon": "cloud",
+          "tempC": 28.0,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-28T11:00",
+          "icon": "cloud",
+          "tempC": 28.3,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-28T12:00",
+          "icon": "cloud",
+          "tempC": 28.1,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-28T13:00",
+          "icon": "sun",
+          "tempC": 26.9,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-28T14:00",
+          "icon": "cloud",
+          "tempC": 27.6,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-11-28T15:00",
+          "icon": "cloud-rain",
+          "tempC": 25.5,
+          "rainMM": 0.5
+        }
+      ]
+    },
+    "leadingIntoMatch": {
+      "rainMM": 3.1,
+      "maxTempC": 30.9,
+      "daily": [
+        {
+          "date": "2026-11-25",
+          "rainMM": 3.1,
+          "tempMaxC": 23.1
+        },
+        {
+          "date": "2026-11-26",
+          "rainMM": 0.0,
+          "tempMaxC": 26.6
+        },
+        {
+          "date": "2026-11-27",
+          "rainMM": 0.0,
+          "tempMaxC": 30.9
+        }
+      ]
+    }
+  }
 }

@@ -3,19 +3,19 @@
     "byOpposition": [
       {
         "Format": "List A",
+        "Opposition": "Kei",
+        "Innings": "3",
+        "Runs": "35",
+        "Average": "35.00",
+        "Strike-Rate": "109.38"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Boland",
         "Innings": "3",
         "Runs": "31",
         "Average": "15.50",
         "Strike-Rate": "100.00"
-      },
-      {
-        "Format": "List A",
-        "Opposition": "Kei",
-        "Innings": "2",
-        "Runs": "20",
-        "Average": "20.00",
-        "Strike-Rate": "86.96"
       },
       {
         "Format": "List A",
@@ -141,6 +141,14 @@
       },
       {
         "Format": "List A",
+        "Venue": "Kemsley Park",
+        "Innings": "2",
+        "Runs": "15",
+        "Average": "15.00",
+        "Strike-Rate": "115.38"
+      },
+      {
+        "Format": "List A",
         "Venue": "Gelvandale Oval",
         "Innings": "1",
         "Runs": "5",
@@ -239,13 +247,13 @@
     "career": [
       {
         "Format": "List A",
-        "Innings": "8",
-        "Runs": "55",
+        "Innings": "9",
+        "Runs": "70",
         "High Score": "26",
-        "Average": "9.17",
+        "Average": "11.67",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "82.09"
+        "Strike Rate*": "92.11"
       },
       {
         "Format": "T20",
@@ -283,6 +291,17 @@
       },
       {
         "Format": "List A",
+        "Date": "2014/11/15",
+        "Opposition": "Kei",
+        "Position": "4",
+        "Runs": "15*",
+        "Balls": "9",
+        "Fours": "1",
+        "Sixes": "0",
+        "Strike-Rate": "166.67"
+      },
+      {
+        "Format": "List A",
         "Date": "2017/02/04",
         "Opposition": "Boland",
         "Position": "9",
@@ -302,17 +321,6 @@
         "Fours": "1",
         "Sixes": "0",
         "Strike-Rate": "66.67"
-      },
-      {
-        "Format": "List A",
-        "Date": "2018/01/20",
-        "Opposition": "Kei",
-        "Position": "8",
-        "Runs": "1",
-        "Balls": "5",
-        "Fours": "0",
-        "Sixes": "0",
-        "Strike-Rate": "20"
       },
       {
         "Format": "T20",
@@ -373,17 +381,17 @@
     "bySeason": [
       {
         "Season": "14/15",
-        "Matches": "1",
-        "Innings": "1",
-        "Not Out": "0",
-        "Runs": "0",
-        "Highest Score": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
+        "Matches": "2",
+        "Innings": "2",
+        "Not Out": "1",
+        "Runs": "15",
+        "Highest Score": "15*",
+        "Average": "15.00",
+        "Strike-Rate": "115.38",
         "100s": "0",
         "50s": "0",
         "0s": "1",
-        "4s": "0",
+        "4s": "1",
         "6s": "0",
         "Teams": "Warriors",
         "Format": "List A"
@@ -424,7 +432,7 @@
       },
       {
         "Season": "17/18",
-        "Matches": "3",
+        "Matches": "4",
         "Innings": "2",
         "Not Out": "0",
         "Runs": "1",
@@ -805,7 +813,7 @@
       {
         "Season": "14/15",
         "Teams": "Warriors",
-        "Matches": "1",
+        "Matches": "2",
         "Innings": "1",
         "Overs": "4.1",
         "Maidens": "2",
@@ -907,7 +915,7 @@
       {
         "Season": "17/18",
         "Teams": "Warriors",
-        "Matches": "3",
+        "Matches": "4",
         "Innings": "2",
         "Overs": "8.0",
         "Maidens": "0",
@@ -995,10 +1003,10 @@
       {
         "Format": "List A",
         "Teams Represented": "Warriors",
-        "Total Matches": "13",
-        "First Match": "2015/02/07",
+        "Total Matches": "15",
+        "First Match": "2014/11/15",
         "Last Match": "2022/03/12",
-        "Career Span": "2015 - 2022"
+        "Career Span": "2014 - 2022"
       },
       {
         "Format": "T20",
@@ -1011,10 +1019,10 @@
       {
         "Format": "Overall",
         "Teams Represented": "Warriors",
-        "Total Matches": "27",
-        "First Match": "2015/02/07",
+        "Total Matches": "29",
+        "First Match": "2014/11/15",
         "Last Match": "2022/03/13",
-        "Career Span": "2015 - 2022"
+        "Career Span": "2014 - 2022"
       }
     ]
   },
@@ -1084,6 +1092,15 @@
         "Role": ""
       },
       {
+        "Date": "2017/10/21",
+        "Opponent": "Badgers",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2017-10-21-badgers-warriors",
+        "Role": ""
+      },
+      {
         "Date": "2017/04/02",
         "Opponent": "Knights",
         "Batting": "–",
@@ -1135,6 +1152,15 @@
         "Bowling": "3/4",
         "Fielding": "3 ct",
         "Match_Slug": "2015-02-07-warriors-iinyathi",
+        "Role": ""
+      },
+      {
+        "Date": "2014/11/15",
+        "Opponent": "Kei",
+        "Batting": "15* (9)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2014-11-15-warriors-kei",
         "Role": ""
       }
     ],
@@ -1271,72 +1297,81 @@
     "batting": [
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
+        "Runs": "15",
+        "Average": "-",
+        "Strike-Rate": "166.67",
+        "Opposition": "Kei",
+        "Date": "2014/11/15",
+        "Format": "List A"
+      },
+      {
+        "Innings": "2",
+        "Runs": "15",
+        "Average": "15.00",
+        "Strike-Rate": "115.38",
         "Opposition": "Iinyathi",
         "Date": "2015/02/07",
         "Format": "List A"
       },
       {
-        "Innings": "2",
-        "Runs": "5",
-        "Average": "5.00",
-        "Strike-Rate": "45.45",
+        "Innings": "3",
+        "Runs": "20",
+        "Average": "20.00",
+        "Strike-Rate": "100.00",
         "Opposition": "Boland",
         "Date": "2017/02/04",
         "Format": "List A"
       },
       {
-        "Innings": "3",
-        "Runs": "6",
-        "Average": "3.00",
-        "Strike-Rate": "37.50",
+        "Innings": "4",
+        "Runs": "21",
+        "Average": "10.50",
+        "Strike-Rate": "84.00",
         "Opposition": "Kei",
         "Date": "2018/01/20",
         "Format": "List A"
       },
       {
-        "Innings": "4",
-        "Runs": "6",
-        "Average": "2.00",
-        "Strike-Rate": "33.33",
+        "Innings": "5",
+        "Runs": "21",
+        "Average": "7.00",
+        "Strike-Rate": "77.78",
         "Opposition": "Boland",
         "Date": "2018/02/03",
         "Format": "List A"
       },
       {
-        "Innings": "5",
-        "Runs": "32",
-        "Average": "8.00",
-        "Strike-Rate": "80.00",
+        "Innings": "6",
+        "Runs": "47",
+        "Average": "11.75",
+        "Strike-Rate": "95.92",
         "Opposition": "Boland",
         "Date": "2022/01/22",
         "Format": "List A"
       },
       {
-        "Innings": "6",
-        "Runs": "51",
-        "Average": "12.75",
-        "Strike-Rate": "87.93",
+        "Innings": "7",
+        "Runs": "66",
+        "Average": "16.50",
+        "Strike-Rate": "98.51",
         "Opposition": "Kei",
         "Date": "2022/02/05",
         "Format": "List A"
       },
       {
-        "Innings": "7",
-        "Runs": "51",
-        "Average": "10.20",
-        "Strike-Rate": "83.61",
+        "Innings": "8",
+        "Runs": "66",
+        "Average": "13.20",
+        "Strike-Rate": "94.29",
         "Opposition": "Badgers",
         "Date": "2022/03/05",
         "Format": "List A"
       },
       {
-        "Innings": "8",
-        "Runs": "55",
-        "Average": "9.17",
-        "Strike-Rate": "82.09",
+        "Innings": "9",
+        "Runs": "70",
+        "Average": "11.67",
+        "Strike-Rate": "92.11",
         "Opposition": "Iinyathi",
         "Date": "2022/03/12",
         "Format": "List A"
@@ -1424,153 +1459,162 @@
       },
       {
         "Innings": "1",
-        "Runs": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
+        "Runs": "15",
+        "Average": "-",
+        "Strike-Rate": "166.67",
+        "Opposition": "Kei",
+        "Date": "2014/11/15",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "2",
+        "Runs": "15",
+        "Average": "15.00",
+        "Strike-Rate": "115.38",
         "Opposition": "Iinyathi",
         "Date": "2015/02/07",
         "Format": "OVERALL"
       },
       {
-        "Innings": "2",
-        "Runs": "8",
-        "Average": "4.00",
-        "Strike-Rate": "42.11",
+        "Innings": "3",
+        "Runs": "23",
+        "Average": "11.50",
+        "Strike-Rate": "82.14",
         "Opposition": "Lions",
         "Date": "2016/10/30",
         "Format": "OVERALL"
       },
       {
-        "Innings": "3",
-        "Runs": "11",
-        "Average": "3.67",
-        "Strike-Rate": "40.74",
+        "Innings": "4",
+        "Runs": "26",
+        "Average": "8.67",
+        "Strike-Rate": "72.22",
         "Opposition": "Cobras",
         "Date": "2017/01/29",
         "Format": "OVERALL"
       },
       {
-        "Innings": "4",
-        "Runs": "16",
-        "Average": "5.33",
-        "Strike-Rate": "47.06",
+        "Innings": "5",
+        "Runs": "31",
+        "Average": "10.33",
+        "Strike-Rate": "72.09",
         "Opposition": "Boland",
         "Date": "2017/02/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "5",
-        "Runs": "19",
-        "Average": "4.75",
-        "Strike-Rate": "44.19",
+        "Innings": "6",
+        "Runs": "34",
+        "Average": "8.50",
+        "Strike-Rate": "65.38",
         "Opposition": "Boland",
         "Date": "2017/02/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "6",
-        "Runs": "20",
-        "Average": "4.00",
-        "Strike-Rate": "41.67",
+        "Innings": "7",
+        "Runs": "35",
+        "Average": "7.00",
+        "Strike-Rate": "61.40",
         "Opposition": "Badgers",
         "Date": "2017/10/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "7",
-        "Runs": "64",
-        "Average": "12.80",
-        "Strike-Rate": "64.00",
+        "Innings": "8",
+        "Runs": "79",
+        "Average": "15.80",
+        "Strike-Rate": "72.48",
         "Opposition": "Heat",
         "Date": "2017/11/26",
         "Format": "OVERALL"
       },
       {
-        "Innings": "8",
-        "Runs": "65",
-        "Average": "10.83",
-        "Strike-Rate": "61.90",
+        "Innings": "9",
+        "Runs": "80",
+        "Average": "13.33",
+        "Strike-Rate": "70.18",
         "Opposition": "Kei",
         "Date": "2018/01/20",
         "Format": "OVERALL"
       },
       {
-        "Innings": "9",
-        "Runs": "65",
-        "Average": "9.29",
-        "Strike-Rate": "60.75",
+        "Innings": "10",
+        "Runs": "80",
+        "Average": "11.43",
+        "Strike-Rate": "68.97",
         "Opposition": "Boland",
         "Date": "2018/02/03",
         "Format": "OVERALL"
       },
       {
-        "Innings": "10",
-        "Runs": "66",
-        "Average": "8.25",
-        "Strike-Rate": "55.93",
+        "Innings": "11",
+        "Runs": "81",
+        "Average": "10.12",
+        "Strike-Rate": "63.78",
         "Opposition": "Boland",
         "Date": "2018/02/04",
         "Format": "OVERALL"
       },
       {
-        "Innings": "11",
-        "Runs": "92",
-        "Average": "10.22",
-        "Strike-Rate": "65.71",
+        "Innings": "12",
+        "Runs": "107",
+        "Average": "11.89",
+        "Strike-Rate": "71.81",
         "Opposition": "Boland",
         "Date": "2022/01/22",
         "Format": "OVERALL"
       },
       {
-        "Innings": "12",
-        "Runs": "93",
-        "Average": "10.33",
-        "Strike-Rate": "65.49",
+        "Innings": "13",
+        "Runs": "108",
+        "Average": "12.00",
+        "Strike-Rate": "71.52",
         "Opposition": "Boland",
         "Date": "2022/01/23",
         "Format": "OVERALL"
       },
       {
-        "Innings": "13",
-        "Runs": "112",
-        "Average": "12.44",
-        "Strike-Rate": "70.00",
+        "Innings": "14",
+        "Runs": "127",
+        "Average": "14.11",
+        "Strike-Rate": "75.15",
         "Opposition": "Kei",
         "Date": "2022/02/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "14",
-        "Runs": "112",
-        "Average": "11.20",
-        "Strike-Rate": "68.71",
+        "Innings": "15",
+        "Runs": "127",
+        "Average": "12.70",
+        "Strike-Rate": "73.84",
         "Opposition": "Badgers",
         "Date": "2022/03/05",
         "Format": "OVERALL"
       },
       {
-        "Innings": "15",
-        "Runs": "149",
-        "Average": "13.55",
-        "Strike-Rate": "76.41",
+        "Innings": "16",
+        "Runs": "164",
+        "Average": "14.91",
+        "Strike-Rate": "80.39",
         "Opposition": "Badgers",
         "Date": "2022/03/06",
         "Format": "OVERALL"
       },
       {
-        "Innings": "16",
-        "Runs": "153",
-        "Average": "12.75",
-        "Strike-Rate": "76.12",
+        "Innings": "17",
+        "Runs": "168",
+        "Average": "14.00",
+        "Strike-Rate": "80.00",
         "Opposition": "Iinyathi",
         "Date": "2022/03/12",
         "Format": "OVERALL"
       },
       {
-        "Innings": "17",
-        "Runs": "163",
-        "Average": "13.58",
-        "Strike-Rate": "73.09",
+        "Innings": "18",
+        "Runs": "178",
+        "Average": "14.83",
+        "Strike-Rate": "76.72",
         "Opposition": "Iinyathi",
         "Date": "2022/03/13",
         "Format": "OVERALL"
@@ -2021,17 +2065,17 @@
       }
     ],
     "debut": {
-      "date": "2015/02/07",
+      "date": "2014/11/15",
       "team": "Warriors",
-      "opposition": "Iinyathi",
+      "opposition": "Kei",
       "format": "List A",
-      "slug": "2015-02-07-warriors-iinyathi",
+      "slug": "2014-11-15-warriors-kei",
       "bat": {
-        "runs": "0",
-        "balls": 4
+        "runs": "15*",
+        "balls": 9
       },
-      "bowl": "3/4",
-      "field": "3 ct",
+      "bowl": null,
+      "field": null,
       "note": null
     },
     "div1": {
@@ -2049,7 +2093,7 @@
       {
         "season": "14/15",
         "format": "List A",
-        "matches": 1,
+        "matches": 2,
         "keeper": 0,
         "captain": 0
       },
@@ -2090,14 +2134,14 @@
       },
       {
         "season": "17/18",
-        "format": "T20",
-        "matches": 3,
+        "format": "List A",
+        "matches": 4,
         "keeper": 0,
         "captain": 0
       },
       {
         "season": "17/18",
-        "format": "List A",
+        "format": "T20",
         "matches": 3,
         "keeper": 0,
         "captain": 0
@@ -2132,12 +2176,12 @@
     },
     "tiles": {
       "matches": {
-        "total": 27,
-        "List A": 13,
+        "total": 29,
+        "List A": 15,
         "T20": 14
       },
       "runs": {
-        "total": 163,
+        "total": 178,
         "hundreds": 0,
         "fifties": 0
       },

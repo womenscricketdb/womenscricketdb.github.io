@@ -441,11 +441,11 @@
   "weather": {
     "windowSource": "actual",
     "onTheDay": {
-      "tempMinC": 13.7,
+      "tempMinC": 14.4,
       "tempMaxC": 18.2,
-      "rainMM": 1.7,
+      "rainMM": 1.6,
       "maxWindKMH": 21.1,
-      "avgHumidityPct": 73.9,
+      "avgHumidityPct": 72.7,
       "hourly": [
         {
           "time": "2023-10-07T09:00",
@@ -512,18 +512,6 @@
           "icon": "cloud-rain",
           "tempC": 14.4,
           "rainMM": 0.1
-        },
-        {
-          "time": "2023-10-07T20:00",
-          "icon": "cloud-rain",
-          "tempC": 13.9,
-          "rainMM": 0.1
-        },
-        {
-          "time": "2023-10-07T21:00",
-          "icon": "cloud",
-          "tempC": 13.7,
-          "rainMM": 0.0
         }
       ]
     },

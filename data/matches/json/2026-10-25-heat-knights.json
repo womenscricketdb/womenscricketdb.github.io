@@ -437,5 +437,104 @@
       "Balls_Bowled": "12",
       "Did_Not_Bat": "1"
     }
-  ]
+  ],
+  "weather": {
+    "windowSource": "default",
+    "onTheDay": {
+      "tempMinC": 27.1,
+      "tempMaxC": 34.7,
+      "rainMM": 0.0,
+      "maxWindKMH": 27.0,
+      "avgHumidityPct": 17.3,
+      "hourly": [
+        {
+          "time": "2026-10-25T09:00",
+          "icon": "sun",
+          "tempC": 27.1,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T10:00",
+          "icon": "sun",
+          "tempC": 29.6,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T11:00",
+          "icon": "cloud",
+          "tempC": 31.7,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T12:00",
+          "icon": "sun",
+          "tempC": 32.7,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T13:00",
+          "icon": "sun",
+          "tempC": 34.3,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T14:00",
+          "icon": "cloud",
+          "tempC": 34.7,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T15:00",
+          "icon": "sun",
+          "tempC": 34.4,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T16:00",
+          "icon": "sun",
+          "tempC": 33.6,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T17:00",
+          "icon": "sun",
+          "tempC": 32.5,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T18:00",
+          "icon": "cloud",
+          "tempC": 31.2,
+          "rainMM": 0.0
+        },
+        {
+          "time": "2026-10-25T19:00",
+          "icon": "cloud",
+          "tempC": 28.9,
+          "rainMM": 0.0
+        }
+      ]
+    },
+    "leadingIntoMatch": {
+      "rainMM": 0.0,
+      "maxTempC": 30.8,
+      "daily": [
+        {
+          "date": "2026-10-22",
+          "rainMM": 0.0,
+          "tempMaxC": 26.8
+        },
+        {
+          "date": "2026-10-23",
+          "rainMM": 0.0,
+          "tempMaxC": 28.4
+        },
+        {
+          "date": "2026-10-24",
+          "rainMM": 0.0,
+          "tempMaxC": 30.8
+        }
+      ]
+    }
+  }
 }

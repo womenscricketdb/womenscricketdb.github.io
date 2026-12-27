@@ -51,6 +51,14 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Dolphins",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Dragons",
         "Innings": "2",
         "Runs": "0",
@@ -155,6 +163,17 @@
         "Format": "List A",
         "Date": "2017/04/03",
         "Opposition": "Knights",
+        "Position": "11",
+        "Runs": "0",
+        "Balls": "0",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": ""
+      },
+      {
+        "Format": "T20",
+        "Date": "2017/02/26",
+        "Opposition": "Dolphins",
         "Position": "11",
         "Runs": "0",
         "Balls": "0",
@@ -439,22 +458,69 @@
       {
         "Format": "T20",
         "Teams Represented": "Iinyathi",
-        "Total Matches": "4",
-        "First Match": "2017/10/15",
+        "Total Matches": "5",
+        "First Match": "2017/02/26",
         "Last Match": "2018/11/18",
         "Career Span": "2017 - 2018"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Iinyathi",
-        "Total Matches": "10",
-        "First Match": "2017/03/31",
+        "Total Matches": "11",
+        "First Match": "2017/02/26",
         "Last Match": "2018/11/18",
         "Career Span": "2017 - 2018"
       }
     ]
   },
   "matches": {
+    "T20": [
+      {
+        "Date": "2018/11/18",
+        "Opponent": "Boland",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2018-11-18-boland-iinyathi",
+        "Role": ""
+      },
+      {
+        "Date": "2018/11/04",
+        "Opponent": "Dragons",
+        "Batting": "0 (8)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2018-11-04-iinyathi-dragons",
+        "Role": ""
+      },
+      {
+        "Date": "2017/11/26",
+        "Opponent": "Cobras",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2017-11-26-iinyathi-cobras",
+        "Role": ""
+      },
+      {
+        "Date": "2017/10/15",
+        "Opponent": "Dragons",
+        "Batting": "0 (1)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2017-10-15-dragons-iinyathi",
+        "Role": ""
+      },
+      {
+        "Date": "2017/02/26",
+        "Opponent": "Dolphins",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2017-02-26-dolphins-iinyathi",
+        "Role": ""
+      }
+    ],
     "List A": [
       {
         "Date": "2018/11/17",
@@ -508,44 +574,6 @@
         "Bowling": "0/6",
         "Fielding": "",
         "Match_Slug": "2017-03-31-iinyathi-lions",
-        "Role": ""
-      }
-    ],
-    "T20": [
-      {
-        "Date": "2018/11/18",
-        "Opponent": "Boland",
-        "Batting": "–",
-        "Bowling": "–",
-        "Fielding": "",
-        "Match_Slug": "2018-11-18-boland-iinyathi",
-        "Role": ""
-      },
-      {
-        "Date": "2018/11/04",
-        "Opponent": "Dragons",
-        "Batting": "0 (8)",
-        "Bowling": "–",
-        "Fielding": "",
-        "Match_Slug": "2018-11-04-iinyathi-dragons",
-        "Role": ""
-      },
-      {
-        "Date": "2017/11/26",
-        "Opponent": "Cobras",
-        "Batting": "–",
-        "Bowling": "–",
-        "Fielding": "",
-        "Match_Slug": "2017-11-26-iinyathi-cobras",
-        "Role": ""
-      },
-      {
-        "Date": "2017/10/15",
-        "Opponent": "Dragons",
-        "Batting": "0 (1)",
-        "Bowling": "–",
-        "Fielding": "",
-        "Match_Slug": "2017-10-15-dragons-iinyathi",
         "Role": ""
       }
     ]
@@ -746,16 +774,13 @@
       }
     ],
     "debut": {
-      "date": "2017/03/31",
+      "date": "2017/02/26",
       "team": "Iinyathi",
-      "opposition": "Lions",
-      "format": "List A",
-      "slug": "2017-03-31-iinyathi-lions",
-      "bat": {
-        "runs": "2*",
-        "balls": 9
-      },
-      "bowl": "0/6",
+      "opposition": "Dolphins",
+      "format": "T20",
+      "slug": "2017-02-26-dolphins-iinyathi",
+      "bat": null,
+      "bowl": null,
       "field": null,
       "note": null
     },
@@ -774,6 +799,13 @@
     },
     "same": false,
     "seasons": [
+      {
+        "season": "16/17",
+        "format": "T20",
+        "matches": 1,
+        "keeper": 0,
+        "captain": 0
+      },
       {
         "season": "16/17",
         "format": "List A",
@@ -822,9 +854,9 @@
     },
     "tiles": {
       "matches": {
-        "total": 10,
+        "total": 11,
         "List A": 6,
-        "T20": 4
+        "T20": 5
       },
       "runs": {
         "total": 12,

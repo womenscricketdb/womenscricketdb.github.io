@@ -89,6 +89,8 @@
     <div id="matchesRoot">
         <div class="wca-loading"><div class="wca-spinner"></div> Loading matches…</div>
     </div>
+
+    <section id="performersRoot" hidden></section>
 </main>
 
 <div id="wca-footer-root"></div>
@@ -102,6 +104,7 @@
 <script src="assets/js/data-loader.js"></script>
 <script src="assets/js/table-render.js"></script>
 <script src="assets/js/entity-page.js"></script>
+<script src="assets/js/performers.js"></script>
 <script>
     WCA_NAV.render("seasons");
     WCA_NAV.renderFooter();
@@ -249,6 +252,7 @@
         const hasDivisions = divisionSelect.options.length > 0;
         const division = divisionSelect.value;
         setUrl(season, format, division);
+        WCA_PERFORMERS.renderSeason(document.getElementById("performersRoot"), season, format, hasDivisions ? division : "");
 
         const root = document.getElementById("standingsRoot");
         document.getElementById("posNote").hidden = true;

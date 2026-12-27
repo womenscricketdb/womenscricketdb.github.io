@@ -27,6 +27,14 @@
       },
       {
         "Format": "List A",
+        "Opposition": "Kei",
+        "Innings": "0",
+        "Runs": "0",
+        "Average": "-",
+        "Strike-Rate": "-"
+      },
+      {
+        "Format": "List A",
         "Opposition": "Limpopo Lillies",
         "Innings": "0",
         "Runs": "0",
@@ -224,12 +232,12 @@
       },
       {
         "Season": "22/23",
-        "Matches": "2",
+        "Matches": "3",
         "Innings": "2",
         "Not Out": "2",
         "Runs": "9",
         "Highest Score": "9*",
-        "Average": "-",
+        "Average": "",
         "Strike-Rate": "37.50",
         "100s": "0",
         "50s": "0",
@@ -420,7 +428,7 @@
       {
         "Season": "22/23",
         "Teams": "Knights",
-        "Matches": "2",
+        "Matches": "3",
         "Innings": "1",
         "Overs": "3.0",
         "Maidens": "1",
@@ -439,6 +447,13 @@
   "misc": {
     "career": [
       {
+        "Format": "List A",
+        "Catches": "1",
+        "Stumpings": "0",
+        "Matches as Wicketkeeper": "0",
+        "Matches as Captain": "0"
+      },
+      {
         "Format": "T20",
         "Catches": "1",
         "Stumpings": "0",
@@ -450,7 +465,7 @@
       {
         "Format": "List A",
         "Teams Represented": "Knights",
-        "Total Matches": "6",
+        "Total Matches": "7",
         "First Match": "2022/01/22",
         "Last Match": "2023/02/04",
         "Career Span": "2022 - 2023"
@@ -466,7 +481,7 @@
       {
         "Format": "Overall",
         "Teams Represented": "Knights",
-        "Total Matches": "9",
+        "Total Matches": "10",
         "First Match": "2022/01/16",
         "Last Match": "2023/02/04",
         "Career Span": "2022 - 2023"
@@ -511,6 +526,15 @@
         "Bowling": "–",
         "Fielding": "",
         "Match_Slug": "2023-02-04-knights-warriors",
+        "Role": ""
+      },
+      {
+        "Date": "2022/10/29",
+        "Opponent": "Kei",
+        "Batting": "–",
+        "Bowling": "–",
+        "Fielding": "1 ct",
+        "Match_Slug": "2022-10-29-kei-knights",
         "Role": ""
       },
       {
@@ -786,7 +810,7 @@
       {
         "season": "22/23",
         "format": "List A",
-        "matches": 2,
+        "matches": 3,
         "keeper": 0,
         "captain": 0
       }
@@ -806,8 +830,8 @@
     },
     "tiles": {
       "matches": {
-        "total": 9,
-        "List A": 6,
+        "total": 10,
+        "List A": 7,
         "T20": 3
       },
       "runs": {
@@ -835,8 +859,8 @@
         "opposition": "Rhinos"
       },
       "dismissals": {
-        "total": 1,
-        "caught": 1,
+        "total": 2,
+        "caught": 2,
         "stumped": 0
       }
     }

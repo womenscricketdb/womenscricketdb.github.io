@@ -11,6 +11,22 @@
       },
       {
         "Format": "T20",
+        "Opposition": "Heat",
+        "Innings": "1",
+        "Runs": "5",
+        "Average": "-",
+        "Strike-Rate": "50.00"
+      },
+      {
+        "Format": "T20",
+        "Opposition": "Warriors",
+        "Innings": "1",
+        "Runs": "4",
+        "Average": "4.00",
+        "Strike-Rate": "66.67"
+      },
+      {
+        "Format": "T20",
         "Opposition": "Badgers",
         "Innings": "1",
         "Runs": "0",
@@ -26,6 +42,14 @@
         "Runs": "16",
         "Average": "16.00",
         "Strike-Rate": "61.54"
+      },
+      {
+        "Format": "T20",
+        "Venue": "Khaya Majola Oval",
+        "Innings": "2",
+        "Runs": "9",
+        "Average": "9.00",
+        "Strike-Rate": "56.25"
       }
     ],
     "career": [
@@ -41,13 +65,13 @@
       },
       {
         "Format": "T20",
-        "Innings": "1",
-        "Runs": "0",
-        "High Score": "0",
-        "Average": "0.00",
+        "Innings": "3",
+        "Runs": "9",
+        "High Score": "5",
+        "Average": "4.50",
         "50s": "0",
         "100s": "0",
-        "Strike Rate*": "0.00"
+        "Strike Rate*": "50.00"
       }
     ],
     "top5": [
@@ -61,6 +85,28 @@
         "Fours": "0",
         "Sixes": "0",
         "Strike-Rate": "61.54"
+      },
+      {
+        "Format": "T20",
+        "Date": "2015/11/29",
+        "Opposition": "Heat",
+        "Position": "7",
+        "Runs": "5*",
+        "Balls": "10",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "50"
+      },
+      {
+        "Format": "T20",
+        "Date": "2016/01/10",
+        "Opposition": "Warriors",
+        "Position": "7",
+        "Runs": "4",
+        "Balls": "6",
+        "Fours": "0",
+        "Sixes": "0",
+        "Strike-Rate": "66.67"
       },
       {
         "Format": "T20",
@@ -94,13 +140,13 @@
       },
       {
         "Season": "15/16",
-        "Matches": "1",
-        "Innings": "1",
-        "Not Out": "0",
-        "Runs": "0",
-        "Highest Score": "0",
-        "Average": "0.00",
-        "Strike-Rate": "0.00",
+        "Matches": "3",
+        "Innings": "3",
+        "Not Out": "1",
+        "Runs": "9",
+        "Highest Score": "5*",
+        "Average": "4.50",
+        "Strike-Rate": "50.00",
         "100s": "0",
         "50s": "0",
         "0s": "1",
@@ -170,18 +216,18 @@
       {
         "Format": "T20",
         "Teams Represented": "Kei",
-        "Total Matches": "1",
+        "Total Matches": "3",
         "First Match": "2015/11/01",
-        "Last Match": "2015/11/01",
-        "Career Span": "2015 - 2015"
+        "Last Match": "2016/01/10",
+        "Career Span": "2015 - 2016"
       },
       {
         "Format": "Overall",
         "Teams Represented": "Kei",
-        "Total Matches": "2",
+        "Total Matches": "4",
         "First Match": "2015/10/31",
-        "Last Match": "2015/11/01",
-        "Career Span": "2015 - 2015"
+        "Last Match": "2016/01/10",
+        "Career Span": "2015 - 2016"
       }
     ]
   },
@@ -198,6 +244,24 @@
       }
     ],
     "T20": [
+      {
+        "Date": "2016/01/10",
+        "Opponent": "Warriors",
+        "Batting": "4 (6)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2016-01-10-kei-warriors",
+        "Role": ""
+      },
+      {
+        "Date": "2015/11/29",
+        "Opponent": "Heat",
+        "Batting": "5* (10)",
+        "Bowling": "–",
+        "Fielding": "",
+        "Match_Slug": "2015-11-29-kei-heat",
+        "Role": ""
+      },
       {
         "Date": "2015/11/01",
         "Opponent": "Badgers",
@@ -230,6 +294,24 @@
         "Format": "T20"
       },
       {
+        "Innings": "2",
+        "Runs": "5",
+        "Average": "5.00",
+        "Strike-Rate": "41.67",
+        "Opposition": "Heat",
+        "Date": "2015/11/29",
+        "Format": "T20"
+      },
+      {
+        "Innings": "3",
+        "Runs": "9",
+        "Average": "4.50",
+        "Strike-Rate": "50.00",
+        "Opposition": "Warriors",
+        "Date": "2016/01/10",
+        "Format": "T20"
+      },
+      {
         "Innings": "1",
         "Runs": "16",
         "Average": "16.00",
@@ -245,6 +327,24 @@
         "Strike-Rate": "57.14",
         "Opposition": "Badgers",
         "Date": "2015/11/01",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "3",
+        "Runs": "21",
+        "Average": "10.50",
+        "Strike-Rate": "55.26",
+        "Opposition": "Heat",
+        "Date": "2015/11/29",
+        "Format": "OVERALL"
+      },
+      {
+        "Innings": "4",
+        "Runs": "25",
+        "Average": "8.33",
+        "Strike-Rate": "56.82",
+        "Opposition": "Warriors",
+        "Date": "2016/01/10",
         "Format": "OVERALL"
       }
     ],
@@ -286,32 +386,32 @@
       {
         "season": "15/16",
         "format": "T20",
-        "matches": 1,
+        "matches": 3,
         "keeper": 0,
         "captain": 0
       }
     ],
     "latest": {
-      "date": "2015/11/01",
+      "date": "2016/01/10",
       "team": "Kei",
-      "opposition": "Badgers",
+      "opposition": "Warriors",
       "format": "T20",
-      "slug": "2015-11-01-badgers-kei",
+      "slug": "2016-01-10-kei-warriors",
       "bat": {
-        "runs": "0",
-        "balls": 2
+        "runs": "4",
+        "balls": 6
       },
       "bowl": null,
       "field": null
     },
     "tiles": {
       "matches": {
-        "total": 2,
+        "total": 4,
         "List A": 1,
-        "T20": 1
+        "T20": 3
       },
       "runs": {
-        "total": 16,
+        "total": 25,
         "hundreds": 0,
         "fifties": 0
       },
