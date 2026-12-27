@@ -326,11 +326,11 @@
     // weather card in a two-column row, IF there's weather to show, and
     // (re)initialises Bootstrap's tooltips afterwards, they don't
     // activate on their own just from the data-bs-toggle attribute.
-    function renderBody(mainHtml, weatherHtml) {
+    function renderBody(mainHtml, weatherHtml, belowHtml = "") {
         const body = document.getElementById("matchBody");
         body.innerHTML = weatherHtml
-            ? `<div class="row g-3 align-items-start"><div class="col-lg-8">${mainHtml}</div><div class="col-lg-4">${weatherHtml}</div></div>`
-            : mainHtml;
+            ? `<div class="row g-3 align-items-start"><div class="col-lg-8">${mainHtml}</div><div class="col-lg-4">${weatherHtml}</div></div>${belowHtml}`
+            : mainHtml + belowHtml;
         body.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
     }
 
@@ -429,9 +429,9 @@
 
         renderBody(
             (innings.map(inningsCard).join("") ||
-                `<p class="wca-not-played-note">The scorecard for this match is not currently available.</p>`)
-                + `<div id="performersRoot"></div>`,
-            weatherCard(match.weather, meta.Match_Date)
+                `<p class="wca-not-played-note">The scorecard for this match is not currently available.</p>`),
+            weatherCard(match.weather, meta.Match_Date),
+            `<div id="performersRoot"></div>`                  // full width, under the innings and the weather
         );
         WCA_PERFORMERS.renderMatch(document.getElementById("performersRoot"), meta.Season, slug);
     }
