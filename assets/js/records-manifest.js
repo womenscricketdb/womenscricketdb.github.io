@@ -220,7 +220,7 @@ const WCA_RECORD_SECTIONS = {
             { file: "Most_Titles", grain: "career", label: "Most Division 1 Titles", sortCol: "Titles", qualifier: null, note: "Showing every team with at least one Division 1 title. Division 2 is promotion-based, not a title." },
             { file: "Highest_Total", grain: "innings", label: "Highest Total", qualifier: null, note: "Top 25 for the selected filters." },
             { file: "Lowest_Total", grain: "innings", label: "Lowest Total", qualifier: null, note: "Top 25 for the selected filters." },
-            { file: "Highest_Successful_Chase", grain: "innings", label: "Highest Successful Chase", qualifier: null,
+            { file: "Highest_Successful_Chase", grain: "innings", label: "Highest Chase", qualifier: null,
               note: "Top 25 for the selected filters. Matches decided by DLS are left out, since the target was not the first innings total." },
             { file: "Lowest_Total_Defended", grain: "innings", label: "Lowest Total Defended", qualifier: null,
               note: "Top 25 for the selected filters. Matches decided by DLS are left out. Shortened matches count, so check the overs." },
